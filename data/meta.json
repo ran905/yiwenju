@@ -6801,5 +6801,242 @@
     "comment": "",
     "url": "https://arxiv.org/abs/2611.26517",
     "pdf": "https://arxiv.org/pdf/2611.26517v1"
+  },
+  "2611.26593": {
+    "id": "2611.26593",
+    "title": "Star-forming disc galaxies align tangentially with the cosmic tidal field",
+    "abstract": "The alignments of galaxy shapes, with one another and with the large-scale structure of the Universe, have been a topic of considerable investigation within cosmology and extragalactic astrophysics for the last 60 years. Galaxy alignments are a major systematic for weak gravitational lensing and help us learn about the processes of galaxy formation. Red early-type galaxies are known to show strong radial alignments around other galaxies; however, blue star-forming galaxies have shown little evidence of alignment. We combine SPHEREx spectrophotometry with DESI Legacy Imaging Surveys to build a full-sky catalogue of 71 million galaxies with precise redshifts. With this catalogue we are able to measure alignment signals by splitting galaxies into colour and morphological samples. We detect tangential alignment of blue disc galaxies at $22.5σ$ and radial alignment of red spheroidal galaxies at $65σ$. By measuring the alignment signal separately around overdensities and underdensities, we show that each of these alignments has the scale and environmental dependence of a linear response to the cosmic tidal field; a response purely quadratic in the Gaussian tidal field, as in classic tidal torque theory is ruled out.",
+    "authors": [
+      "Calum Murray",
+      "Roman Paviot",
+      "Martin Kilbinger",
+      "Cail Daley",
+      "Ken Ganga",
+      "Michael J. Hudson"
+    ],
+    "published": "2026-11-19T18:48:05Z",
+    "primary": "astro-ph.CO",
+    "comment": "25 pages, 15 figures",
+    "url": "https://arxiv.org/abs/2611.26593",
+    "pdf": "https://arxiv.org/pdf/2611.26593v1"
+  },
+  "2611.26435": {
+    "id": "2611.26435",
+    "title": "Aggron: Aggressive Compression of Agentic KV Caches during Head-of-Line Stalls in the Request Queue",
+    "abstract": "LLM agents run long, multi-turn programs whose contexts grow at every step, and serving them is limited by KV cache capacity. To alleviate this limitation, systems use context compression techniques, which typically wait until the KV cache crosses a large threshold and then summarize large spans of history at once, either in the background while the agent progresses or on the critical path. These summarizations can be done using the same model running on the same engine, or using the same or a different model running on extra hardware. When running on the same engine, summarization competes with the requests being served for both compute and memory capacity. To maximize the cost-effectiveness of summarization, this paper presents a new serving system called {\\em Aggron}. Aggron summarizes agentic requests at every turn and selectively summarizes only certain parts of the KV cache. As a result, Aggron retains accuracy and keeps summarization requests lightweight. Moreover, Aggron launches summarization requests from a separate {\\em Summarization Queue} while the corresponding agentic request whose KV cache we want to compress is stalled in the main request queue due to head-of-line stalls. The Summarization queue utilizes compute and memory capacity left over by the head-of-line stalls in the main queue. Further, to maximize efficiency, the server issues summarizations only when it predicts that they can complete before the corresponding agentic request will finally execute. In our evaluation, we compare Aggron to state-of-the-art asynchronous summarization. At high load, Aggron reduces P99 program latency by $27$--$31\\%$, and raises throughput by $1.34$--$1.40\\times$.",
+    "authors": [
+      "Rishabh Ravi",
+      "Tony Hong",
+      "Chen Wang",
+      "Yue Zhu",
+      "Mengmei Ye",
+      "Hubertus Franke",
+      "Fan Lai",
+      "Josep Torrellas"
+    ],
+    "published": "2026-11-19T17:09:37Z",
+    "primary": "cs.DC",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.26435",
+    "pdf": "https://arxiv.org/pdf/2611.26435v1"
+  },
+  "2611.26307": {
+    "id": "2611.26307",
+    "title": "Scalable fault vulnerability analysis for ReRAM-based process-in-memory CNN accelerators",
+    "abstract": "Resistive random-access memory (ReRAM)-based processing-in-memory (PIM) accelerators offer a highly efficient platform for parallel matrix-vector multiplications (VMM) in neural networks, leveraging analog computation, high density, low leakage, and non-volatility. However, their susceptibility to permanent faults, such as stuck-at-high (\\textit{SaH}) and stuck-at-low (\\textit{SaL}) resistance states, permanently corrupts the convolutional neural networks (CNNs) weights mapped onto ReRAM cell conductance values, thereby degrading inference accuracy and leading to system unreliability in safety-critical applications. Fault injection is a commonly used technique to assess the vulnerability of neural networks by systematically injecting faults into individual parameters and measuring the resulting accuracy degradation. Although this method is accurate, it is prohibitively time-consuming and computationally expensive, especially for large-scale CNNs. In this paper, we propose a fast, scalable, and analytical framework to quantify the fault vulnerability of convolutional neural networks deployed on ReRAM-based PIM accelerators. This method quantifies vulnerability at different granularities, including weights, kernels, and layers, without the need for exhaustive simulation, enabling the design of fault-tolerant accelerators for edge and safety-critical applications. The comparison between the results of the proposed vulnerability score (VS) metrics with performance metric of CNNs captured with fault injection simulations confirms the effectiveness of our proposed method. Unlike exhaustive fault injection, which requires days or weeks, whereas the proposed approach achieves a speedup of about $10^4\\times-10^5\\times$, enabling fast and accurate vulnerability analysis for large-scale CNNs within only a few minutes or hours.",
+    "authors": [
+      "Aniseh Dorostkar",
+      "Hamed Farbeh",
+      "Hamid R. Zarandi",
+      "Meysam Sharifzadeh"
+    ],
+    "published": "2026-11-19T15:55:47Z",
+    "primary": "cs.AR",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.26307",
+    "pdf": "https://arxiv.org/pdf/2611.26307v1"
+  },
+  "2611.26101": {
+    "id": "2611.26101",
+    "title": "Revealing Pathway Interactions in Network Computations with Complete Path Contribution",
+    "abstract": "Networks pass signals through many layers of interconnected units, so explaining what they compute means tracing how information travels from input to output and how pathways interact. Most existing approaches analyze only pairwise interactions between components such as units, layers or attention heads. Even when these measurements are combined post hoc into a circuit, they do not capture higher-order interactions along full causal chains (paths) from input to output, and so cannot address how exponentially many paths interact to construct network computation. This leaves a large set of mechanistic questions unanswerable, for example whether inhibitory pathways veto excitatory ones, and how the two combine to yield network decisions. To address this gap, we introduce Complete Path Contribution, a method to decompose the network output into mathematically complete contributions of individual paths to study path-level interactions directly and at scale. Partial summation then induces definitions of contributions for any circuit at any granularity level, with completeness guaranteed at every level. We further present an efficient algorithm that identifies the $k$ strongest paths without examining all of them, with runtime empirically linear in $k$ rather than exponential in depth. By applying Path Contribution to benchmark image classification networks, we quantify excitatory-inhibitory interactions and show how they collectively construct network decisions at a level of detail previously unmeasurable. Furthermore, in an interpretable model of the mouse retina, it reveals how dynamic receptive fields emerge from excitatory-inhibitory interaction motifs among pathways between different cell types in response to time-varying natural stimuli. Overall, Path Contribution reveals how a network's causal pathways interact at scale to transform input to output.",
+    "authors": [
+      "Shenghua Liu",
+      "Youssef Faragalla",
+      "Surya Ganguli",
+      "Stephen A. Baccus"
+    ],
+    "published": "2026-11-19T13:34:00Z",
+    "primary": "cs.LG",
+    "comment": "40 pages, 24 figures",
+    "url": "https://arxiv.org/abs/2611.26101",
+    "pdf": "https://arxiv.org/pdf/2611.26101v1"
+  },
+  "2611.25315": {
+    "id": "2611.25315",
+    "title": "When Should Deployed BCI Decoders Adapt? A Resource-Priced Ladder for Frozen EEG Trunks",
+    "abstract": "When should a deployed MI decoder spend adaptation resources-not only how to adapt under shift? We study a thin control layer outside a frozen encoder: a resource ladder (factory -> Bayesian head -> affine map, with full fine-tune as an escape hatch) governed by regime-aware gating under a utility that prices accuracy, fit time, and label cost. The head is Bayesian in the conjugate sense: a Normal-Inverse-Wishart prior over the class conditional Gaussians in embedding space, updated in closed form (no gradients) as labelled trials arrive. Full estimators, constants, and the reanalysis code are in the companion paper and the ancillary bundle of this submission. Thesis: adaptation should be gated and capped, not always-on and not blindly fine-tuned. Evidence: (i) utility-max gating over-adapts on clean data that already carries session drift; a clean-referenced gate restores low false-entry rates (e.g. dropping the adaptation rate from 0.56 to 0.11 on field-like sessions, with the cascade staying on the factory decoder for ~87% of clean cells). (ii) Under severe synthetic stress, a lightweight LDA head matches or exceeds the frozen trunk's accuracy across five encoder architectures (n=155 subject x trunk cells, pooled across shared subjects), at ~23x lower fit time than full warm-start fine-tuning. Always-on baselines favor capping the default below full fine-tune. (iii) In two no-perturbation BNCI session checks the factory model transferred without intervention (no reliable head gain), so the control layer's value under natural drift is cost-efficiency and clean-safety rather than demonstrated accuracy gains. (iv) Adaptation severity does not follow a universal ordinal ladder across datasets, highlighting the need for dynamic gating over fixed adaptation policies.",
+    "authors": [
+      "Sergey Musienko"
+    ],
+    "published": "2026-11-19T00:34:41Z",
+    "primary": "cs.HC",
+    "comment": "16 pages, 7 tables, 5 figures, 1 appendix. Companion paper: arXiv:2607.22397. Code: pip install nimbus-bci (v0.9.0)",
+    "url": "https://arxiv.org/abs/2611.25315",
+    "pdf": "https://arxiv.org/pdf/2611.25315v1"
+  },
+  "2611.26010": {
+    "id": "2611.26010",
+    "title": "Lattice dynamics study of (Bi1-xSbx)2Te3 compounds: Comparative compositional study of force constants and Grüneisen parameters",
+    "abstract": "We performed a comprehensive Raman spectroscopy study of (Bi1-xSbx)2Te3 (BST-x) compounds, with varying Sb concentration, under ambient and high-pressure conditions. At ambient conditions, the frequency of all observed Raman-active modes (E1g, A11g, E2g, A21g) is blue-shifting with increasing Sb concentration, albeit with varying concentration-dependent rate. Based on these results, we calculated the relative force constants as a function of Sb concentration using a harmonic approximation, which shows a mode-dependent variation. The force constants for the lower frequency Raman modes (E1 g and A11g) remain almost composition-independent, while for the higher-frequency ones a profound softening (E2g) or stiffening (A21g) was determined. From the Raman spectroscopy measurements under high-pressure conditions, the corresponding Grüneisen parameters for the three observed Raman-active modes (A11g, E2g, A21g) as a function of composition were determined by combining them with the previously reported Equation of States and the corresponding bulk modulus B0 of the ambient-conditions R-3m phase. The average Grüneisen parameter exhibits a clear maximum for BST-07. Based on Slack's equation, these results are directly related to the optimal ZT values for this composition. Our study provides a solid framework for connecting composition, lattice dynamics, and thermal-transport behaviour, towards establishing the microscopic origin of thermoelectric optimization in BST compounds.",
+    "authors": [
+      "Baihong Sun",
+      "Chenxin Wei",
+      "Elissaios Stavrou"
+    ],
+    "published": "2026-11-19T12:29:16Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "19 Pages, 5 figures",
+    "url": "https://arxiv.org/abs/2611.26010",
+    "pdf": "https://arxiv.org/pdf/2611.26010v1"
+  },
+  "2611.26622": {
+    "id": "2611.26622",
+    "title": "Quasipolynomial pyjamas",
+    "abstract": "The ``pyjama stripe\" $E(\\varepsilon)$ is the set of all complex numbers whose real part lies within $\\varepsilon$ of the nearest integer. The Pyjama Problem asks whether, for each $\\varepsilon > 0$, there exists some union of finitely many rotations of $E(\\varepsilon)$ about the origin that covers the plane. This was answered in the affirmative by Manners. Kravitz and Leng subsequently showed that $\\exp(\\exp(\\exp(\\varepsilon^{-O(1)})))$ rotations suffice. In this paper, we prove an upper bound of \\[\\exp((\\log \\varepsilon^{-1})^{50000})\\] rotations. We also show that at least $(π/2 + 0.003 + o(1))\\varepsilon^{-1}$ rotations are necessary, improving upon the natural lower bound of $(π/2 + o(1))\\varepsilon^{-1}$.",
+    "authors": [
+      "Sida Li"
+    ],
+    "published": "2026-11-19T18:59:08Z",
+    "primary": "math.CO",
+    "comment": "43 pages",
+    "url": "https://arxiv.org/abs/2611.26622",
+    "pdf": "https://arxiv.org/pdf/2611.26622v1"
+  },
+  "2611.26591": {
+    "id": "2611.26591",
+    "title": "Which black hole modes ring freely? Horizon regularity, the forced ringdown transient, and GW250114",
+    "abstract": "The quasinormal modes (QNMs) of a black hole are defined by keeping only ingoing waves at the horizon. We ask what horizon regularity requires of the outgoing waves this condition discards. For a scalar-like perturbation, bounded first derivatives in a frame regular at the future horizon rule out outgoing waves that decay more slowly than the surface gravity $κ$, and smoothness singles out a ladder of frequencies, $ω=mΩ_{\\rm H}-ijκ$ with $j=1,2,\\dots$ and $Ω_{\\rm H}$ the horizon angular velocity. We call these the horizon modes. For Schwarzschild black holes and the dominant $\\ell=m=2$ Kerr modes, only the fundamental QNM decays more slowly than $κ$. These local statements leave the QNM spectrum unchanged but matter for merger ringdowns, because a source falling through the horizon drives the exterior at the horizon frequencies. Each QNM then has a driven and a free part, and the free part takes over only once the driving decays faster than the mode. The fundamental mode separates from the driving early. The overtones stay driven until the source is hidden behind the potential barrier, so overtone amplitudes fitted near the signal peak are in general not those of free oscillations. In GW250114, a ringdown model of the fundamental mode plus the first horizon mode, $ω=2Ω_{\\rm H}-iκ$, is preferred over the fundamental mode plus its first overtone, with Bayes factors between 2 and 30, for start times from $2M_f$ before to $8M_f$ after coalescence. The horizon-mode fit returns a remnant that is heavier and spins faster than the inspiral predicts, as expected from nonlinear backreaction: the horizon that emits the mode has not yet settled to its final mass and spin. Zero-noise injections of numerical-relativity-calibrated waveforms reproduce both the preference and the shift, which are therefore features of general relativity.",
+    "authors": [
+      "Jahed Abedi",
+      "Niayesh Afshordi"
+    ],
+    "published": "2026-11-19T18:47:24Z",
+    "primary": "gr-qc",
+    "comment": "23 pages, 9 figures, 5 tables. Data and analysis scripts available at https://github.com/jahedabedi/horizon-mode-ringdown-GW250114",
+    "url": "https://arxiv.org/abs/2611.26591",
+    "pdf": "https://arxiv.org/pdf/2611.26591v1"
+  },
+  "2611.26432": {
+    "id": "2611.26432",
+    "title": "MaskPE: One Mask, Two Roles: Weight Placement and MAC Gating in Systolic Arrays",
+    "abstract": "Unstructured pruning reduces weight storage but does not inherently reduce execution cost in conventional weight-stationary systolic arrays. Packed nonzero weights must be restored to fixed processing-element positions, while zero-weight positions must preserve data forwarding. This paper presents MaskPE, a mask-directed systolic architecture that uses positional masks to steer nonzero weights during preload and clock-gate arithmetic registers in zero-weight processing elements during execution, reducing dynamic power while preserving systolic dataflow. At 50% sparsity, MaskPE reduces compressed weight storage by 34.9%, including metadata overhead. RTL validation confirms exact execution with no additional steady-state tile stalls, while gate-level simulations demonstrate 12.5--14.4% lower execution energy across samples of seven LLM projections.",
+    "authors": [
+      "Shu-Lin Shih",
+      "Chandra Sekhar Mummidi",
+      "Aamir Gujral Elhaissouni",
+      "Sandip Kundu"
+    ],
+    "published": "2026-11-19T17:08:22Z",
+    "primary": "cs.AR",
+    "comment": "7 pages, 11 figures",
+    "url": "https://arxiv.org/abs/2611.26432",
+    "pdf": "https://arxiv.org/pdf/2611.26432v1"
+  },
+  "2611.26258": {
+    "id": "2611.26258",
+    "title": "Temporal Contrastive Alignment of EEG and Naturalistic Video Only Beats Linear Decoding On In-Sample Stimuli",
+    "abstract": "Neural tracking, the temporal alignment between a continuous stimulus and the elicited brain response, enables decoding of attention from electroencephalography (EEG), yet its application to naturalistic video remains largely unexplored and mainly relies on linear canonical correlation analysis (CCA). We investigate whether a temporal contrastive model, pairing pretrained VideoMAE features with a lightweight EEG encoder trained on a correlation-based InfoNCE objective, can strengthen EEG-video alignment. Benchmarked against CCA under three generalization regimes, the model outperforms CCA across subjects (leave-one-subject-out), matches it within the stimulus manifold (leave-video-segment-out), and falls behind CCA when extrapolating to entirely novel videos (leave-one-video-out). Because this advantage appears only for seen stimuli, we probe its basis: a sham control shows that a high accuracy does not certify genuine alignment, as a synthesized correspondence fit to the seen stimuli can reproduce it without genuine temporal alignment in the training pairs. This does not preclude practical use: on a downstream attention-decoding task with seen stimuli, the model remains better than CCA since the decoding only requires a strong statistical coupling, regardless of whether that coupling is physiologically meaningful. Using a group-averaged EEG reference, we further show that genuine, generalizable coupling is nonetheless learned, only buried in the noise of single-subject EEG. These results indicate that progress hinges on data scale, diversity, and single-subject denoising.",
+    "authors": [
+      "Yuanyuan Yao",
+      "Simon Geirnaert",
+      "Alexander Bertrand"
+    ],
+    "published": "2026-11-19T15:31:27Z",
+    "primary": "eess.SP",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.26258",
+    "pdf": "https://arxiv.org/pdf/2611.26258v1"
+  },
+  "2611.26513": {
+    "id": "2611.26513",
+    "title": "Hypergraph Hajnal-Szemerédi",
+    "abstract": "A seminal result of Hajnal and Szemerédi from 1970 asserts that every graph on $n$ vertices with $q\\;|\\;n$ and minimum degree at least $\\Big(1-\\frac{1}{q}\\Big)n$ admits a $K_q$-factor (a collection of vertex-disjoint copies of $K_q$ spanning all vertices). There has been sustained interest in extending this result to hypergraph $K_q^r$-factors. For general $q$ and $r$, Lu and Székely in 2007 showed that every large enough, $r$-graph $G$ with $q\\mid v(G)$ and $δ_{r-1}(G) \\ge \\left(1- \\frac{c}{q^{r-1}}\\right)v(G)$ admits a $K_q^r$-factor (where $c$ is a constant depending on $r$ but not $q$), and there have been various subsequent improvements to the constant (but not the order) of this bound over the ensuing decades. Meanwhile, results from codegree Turán theory show that $δ_{r-1}(G) \\ge \\left(1 - \\frac{c \\cdot \\log q}{q^{r-1}} \\right)v(G)$ is necessary. Surprisingly, our main result shows that the order of this upper bound is not correct and, in fact, the codegree $K_q^r$-factor threshold is much closer to this codegree Turán theory bound. In particular, we show that $δ_{r-1}(G) \\ge \\left( 1-c\\cdot \\frac{\\log^{1-1/(r-1)}q}{q^{r-1}}\\right)v(G)$ suffices for the existence of a $K_q^r$-factor. Our key contribution is showing the same is true for the fractional threshold. Inspired by the first and fourth author's recent proof of the Nash-Williams' Conjecture, we accomplish this by combining a linear programming framework with ideas from discharging. Additionally, we establish a technical result about finding large independent sets in sparse, non-uniform hypergraphs, which may be of independent interest.",
+    "authors": [
+      "Michelle Delcourt",
+      "Cicely Henderson",
+      "Thomas Lesgourgues",
+      "Luke Postle"
+    ],
+    "published": "2026-11-19T17:58:38Z",
+    "primary": "math.CO",
+    "comment": "26 pages plus references and appendix",
+    "url": "https://arxiv.org/abs/2611.26513",
+    "pdf": "https://arxiv.org/pdf/2611.26513v1"
+  },
+  "2611.26473": {
+    "id": "2611.26473",
+    "title": "Preventing cycles in Lotka--Volterra systems",
+    "abstract": "We study cycles of heteroclinic connections between equilibria of Lotka--Volterra systems with negative self-interactions. We prove that generalized strict diagonal dominance makes the invasion, connection, and weak graphs acyclic for every intrinsic growth vector. No hyperbolicity assumption is needed, and the associated semiflow is gradient with respect to its equilibria. For the broader class of Volterra--Lyapunov stable matrices, we show that two equilibria are joined by a heteroclinic connection exactly when the species that enter have positive invasion rates at the source and the species that leave have nonpositive invasion rates at the target. We show by examples that the three graphs can differ, that the dominance threshold is sharp, and that generalized dominance is not necessary for acyclicity. We also give a quantitative criterion for cycle exclusion in terms of the symmetric and skew parts of a weighted interaction matrix.",
+    "authors": [
+      "Matheus C. Bortolan",
+      "Piotr Kalita",
+      "José Antonio Langa",
+      "Rafael O. Moura"
+    ],
+    "published": "2026-11-19T17:34:19Z",
+    "primary": "math.DS",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.26473",
+    "pdf": "https://arxiv.org/pdf/2611.26473v1"
+  },
+  "2611.26594": {
+    "id": "2611.26594",
+    "title": "UV Bounds on Inflationary Parity Violation",
+    "abstract": "A question of fundamental interest is whether parity is violated on large scales in the Universe. This possibility has been motivated by recent analyses of the four-point matter correlation function. It has also been suggested that detectable parity violation could be generated during inflation by the dynamical Chern-Simons operator, a leading effective field theory correction to general relativity. In this work, we examine this possibility in realistic UV completions, including fermionic and string-theoretic examples. We show that existing bounds on the tensor-scalar-scalar (TSS) bispectrum strongly constrain the possibility of generating a detectable parity-odd trispectrum. For tensor-to-scalar ratios near current observational limits, detectability is incompatible with, or pushes against, the regime of validity of these UV completions. A detectable signal can remain possible for a sufficiently small tensor-to-scalar ratio, but only at the cost of an extremely large enhancement of the TSS vertex. Thus, while a future search for large scale parity violation is worth pursuing, generating a detectable signal within a consistent effective theory is highly nontrivial.",
+    "authors": [
+      "Alexander Cassem",
+      "Mark P. Hertzberg"
+    ],
+    "published": "2026-11-19T18:51:13Z",
+    "primary": "hep-th",
+    "comment": "9 pages in double column format",
+    "url": "https://arxiv.org/abs/2611.26594",
+    "pdf": "https://arxiv.org/pdf/2611.26594v1"
+  },
+  "2611.26528": {
+    "id": "2611.26528",
+    "title": "Constitutive Kolmogorov-Arnold Networks in Finite Element Model Updating: Closed-Form Hyperelastic Strain Energies from Heterogeneous Experiments",
+    "abstract": "Calibrating a hyperelastic constitutive model for a soft material traditionally poses two problems: an expert must choose its functional form, and several homogeneous tests must determine its parameters. Neural constitutive models solve the first, but either remain black boxes or draw on a library of candidate terms fixed in advance. Full-field measurements, such as those from digital image correlation (DIC), promise to solve the second, replacing those tests by a single heterogeneous one. Two gaps remain: flexibility during training with interpretability afterwards, and a way to train such a model on one heterogeneous test. Here we close both. We embed a constitutive Kolmogorov-Arnold network (CKAN) in finite element model updating (FEMU) and train it by minimizing the mismatch between the predicted and the measured kinematic fields and reaction forces. Pruning and symbolic regression then reduce the trained network to a compact closed-form strain energy that satisfies every constitutive requirement. On perforated natural-rubber membranes, the CKANs reproduce the DIC displacement fields with median errors between one and two percent, and transfer to a hole pattern withheld from training. On a perforated silicone plate, a CKAN trained on one stretch profile at a single load reproduces that profile and the measured reaction force to within a few percent. On an aortic specimen inflated under pressure, an anisotropic CKAN predicts the inflated three-dimensional shape. The discovered closed-form energies match the CKANs they replace on the training data and can be compared directly with established models.",
+    "authors": [
+      "Kian P. Abdolazizi",
+      "Kevin Linka",
+      "Christian J. Cyron"
+    ],
+    "published": "2026-11-19T18:10:33Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.26528",
+    "pdf": "https://arxiv.org/pdf/2611.26528v1"
+  },
+  "2611.26186": {
+    "id": "2611.26186",
+    "title": "Reward misalignment as an opportunity for materials discovery",
+    "abstract": "Reward misalignment is usually regarded as a failure of artificial intelligence. In materials discovery with generative AI models, however, disagreement between predefined rewards and expert judgment may reveal materials that the rewards overlook. We investigate this possibility using electronic flat bands as a prime example. Experts mostly agree with a numerical bandwidth score, but their disagreements are systematic and cannot be explained by an estimated 5% rate of mistaken labels. We learn the experts' preferences from pairwise comparisons and use them to guide a crystal diffusion model. The learned preferences and numerical score agree on the flattest bands but diverge elsewhere. For example, the preferences favor KCo2As2 and CoGa, reported compounds with partially flat bands that the score would discard. The framework also extends to synthesizability and phonon properties. Our findings suggest that reward misalignment can expose opportunities for materials discovery beyond what fixed rewards are designed to find.",
+    "authors": [
+      "Ryotaro Okabe",
+      "Shoki Kishida",
+      "Abhijatmedhi Chotrattanapituk",
+      "Dominic Bollettieri",
+      "Takuya Isogawa",
+      "Yongqiang Cheng",
+      "Mingda Li",
+      "Masaki Adachi"
+    ],
+    "published": "2026-11-19T14:36:15Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "33 pages (15 pages main text and 18 pages Supplementary Information), 4 figures",
+    "url": "https://arxiv.org/abs/2611.26186",
+    "pdf": "https://arxiv.org/pdf/2611.26186v1"
   }
 }
