@@ -7038,5 +7038,265 @@
     "comment": "33 pages (15 pages main text and 18 pages Supplementary Information), 4 figures",
     "url": "https://arxiv.org/abs/2611.26186",
     "pdf": "https://arxiv.org/pdf/2611.26186v1"
+  },
+  "2611.27650": {
+    "id": "2611.27650",
+    "title": "Emergent Causality of Macroscopic Transport and Equilibration in Long-Range Quantum Systems",
+    "abstract": "Long-range couplings in quantum many-body systems challenge conventional notions of locality and causality. Here, we show that macroscopic particle transport nevertheless exhibits emergent causality --- an effective light cone that becomes strict in the thermodynamic limit. For power-law hopping with a decay exponent $α\\in(D,D+1)$ in $D$ spatial dimensions, the emergent causality cone expands super-ballistically, and we establish that its scaling is optimal. Our results imply lower bounds on the equilibration time of long-range systems. Finally, we construct an example of a long-range free-fermion chain with $α\\in (1,3/2)$, whose macroscopic density equilibrates super-ballistically, i.e., in a time sub-linear in the system size. While long-range interactions are usually associated with slow equilibration due to increased energy barriers, our example demonstrates that long-range hopping can lead to accelerated equilibration.",
+    "authors": [
+      "Hongchao Li",
+      "Marius Lemm"
+    ],
+    "published": "2026-11-20T14:14:00Z",
+    "primary": "quant-ph",
+    "comment": "6 pages, 1 figure+18 pages",
+    "url": "https://arxiv.org/abs/2611.27650",
+    "pdf": "https://arxiv.org/pdf/2611.27650v1"
+  },
+  "2611.27640": {
+    "id": "2611.27640",
+    "title": "Ancilla-Free Exact Dicke-State Synthesis with Optimal Size and Depth",
+    "abstract": "We construct exact circuits for $n$-qubit Dicke states of any Hamming weight $k$ using $O(n)$ single-qubit gates and CNOTs in $O(\\log n)$ depth without ancillary qubits. The gate count and depth are asymptotically optimal for every $0<k<n$. We compress symmetric blocks to free output qubits for weight-dependent phases. A sign correction followed by a collective rotation produces a state whose overlap with the target is at least a positive constant, so exact amplitude amplification takes $O(1)$ steps. For balanced Dicke states ($k=\\lfloor n/2\\rfloor$), the logarithmic depth disproves the $Ω(k)$ depth lower bound conjectured by Yuan and Zhang (2025).",
+    "authors": [
+      "Yunqi Huang",
+      "Wei Zi",
+      "Jianhao He",
+      "Zekun Ye",
+      "Shenggen Zheng"
+    ],
+    "published": "2026-11-20T14:04:03Z",
+    "primary": "quant-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.27640",
+    "pdf": "https://arxiv.org/pdf/2611.27640v1"
+  },
+  "2611.27627": {
+    "id": "2611.27627",
+    "title": "Generalized Markov numbers and plane lattices",
+    "abstract": "We give new explicit constructions of lattice rules in the two-dimensional square and torus. It is well-known that uniformly distributed lattices (in the sense of low-discrepancy) arise from continued fractions with bounded partial denominators. We demonstrate how integers solutions of the generalized Markov equation $x^2+y^2+z^2 = kxyz-k+3$ give rise to such lattices.",
+    "authors": [
+      "Nicolas Nagel",
+      "Friedrich Pillichshammer"
+    ],
+    "published": "2026-11-20T13:52:45Z",
+    "primary": "math.NT",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.27627",
+    "pdf": "https://arxiv.org/pdf/2611.27627v1"
+  },
+  "2611.27580": {
+    "id": "2611.27580",
+    "title": "Designing Perovskites for Chemical Looping Hydrogen Production",
+    "abstract": "Perovskites are promising materials for chemical looping hydrogen production (CLHP) due to their compositional flexibility and tunable redox properties. However, cation substitution opens a vast compositional space, making screening for new high-performing materials computationally demanding. Here, an autonomous active-learning framework combining a Wasserstein autoencoder (WAE) with a deep ensemble surrogate model was used to search for perovskites with a high hydrogen production capacity (HPC). In seven independent runs of 50 cycles, the mean HPC of the acquired compositions rose from 0.41 mmol H$_2$ g$^{-1}$ in the starting set to 2.05 mmol H$_2$ g$^{-1}$, and the best compositions reached 2.65-2.99 mmol H$_2$ g$^{-1}$. All runs enriched Sn on the B-site, mostly combined with Ti and with Mg, Ce, K and Y on the A-site. Twenty diverse candidates (2.22-2.84 mmol H$_2$ g$^{-1}$) were then selected by a multi-objective ranking that also accounts for raw-material price, supply resilience and potential environmental and health impacts. The approach links materials discovery with practical deployment constraints, and the methodology is transferable to other chemical looping processes.",
+    "authors": [
+      "Ivana Staničić",
+      "Alfred Juhlin Onbeck",
+      "Anders Hellman",
+      "Tobias Mattisson",
+      "Magnus Rydén"
+    ],
+    "published": "2026-11-20T13:14:34Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "26 pages, 8 figures, plus 13 pages of Supplementary Information. Code and active-learning databases: https://github.com/stanicic-chalmers/DesigningPerovskitesForCLHP (archived at https://doi.org/10.5281/zenodo.24393271) SQS structures and phonon data: https://doi.org/10.5281/zenodo.24197403",
+    "url": "https://arxiv.org/abs/2611.27580",
+    "pdf": "https://arxiv.org/pdf/2611.27580v1"
+  },
+  "2611.27563": {
+    "id": "2611.27563",
+    "title": "Saddle Buckling of a Multicellular Alga Driven by Differential Growth",
+    "abstract": "During development of many simple multicellular organisms there is a complex interplay between cell growth and generation of an extracellular matrix that confers structure. We study this problem quantitatively using $Gonium~pectorale$, a 16-cell alga that transforms from a flat to a buckled shape during growth without cell division or rearrangement. Cell-level measurements and 3D reconstructions show that the $12$ peripheral cells grow faster than the central $4$, producing hoop stress that selects the saddle mode, whose amplitude displays a continuous bifurcation with classical square root singularity. These results are consistent with a continuum model of differential growth within Föppl--von Kármán theory, which yields information on the mechanical properties of the ECM. Implications of this transformation in evolutionary transitions to multicellularity are discussed.",
+    "authors": [
+      "Zhao Wang",
+      "Sumit Kumar Birwa",
+      "Jane Y. Y. Chui",
+      "Kyriacos Leptos",
+      "Raymond E. Goldstein"
+    ],
+    "published": "2026-11-20T13:00:17Z",
+    "primary": "cond-mat.soft",
+    "comment": "7 pages, 4 figures plus Supplementary Material and 3 videos (available at website of REG)",
+    "url": "https://arxiv.org/abs/2611.27563",
+    "pdf": "https://arxiv.org/pdf/2611.27563v1"
+  },
+  "2611.27422": {
+    "id": "2611.27422",
+    "title": "One-Step Self-Assembling Lipopolymer Coatings Enable Direct Longitudinal Biosensing in Native Biological Matrices",
+    "abstract": "Sample-driven cross-reactivity remains a fundamental bottleneck for sensitive and selective biosensing in complex biological environments, particularly in microfluidic systems where high surface-to-volumes ratios amplify non-specific interactions. Here, we address this challenge with a one-step, biomimetic surface functionalization strategy based on engineered lipid-based nanocarriers that self-assemble within minutes into immunoassay-ready, antifouling interfaces that couple pegylated-lipid passivation with biorthogonal, site-specific probe conjugation. This approach enables rapid, tuneable, and reproducible surface functionalization, which suppresses sample-specific cross-reactivity even in undiluted serum, and supports direct, label-free digital biosensing assays directly in native biological environments. When integrated into an optofluidic platform combining digital in-line holography and microfluidics, this approach allows time-resolved quantification of tetraspanin-positive extracellular vesicle secretion dynamics from two-dimensional and three-dimensional lung cancer cell models using 50 μL of sample within 10 min, without isolation or purification. Because the presented surface functionalization proceeds via self-assembly rather than covalent surface modification, this one-step modular-approach is intrinsically decoupled from device fabrication and applies to both glass and PDMS, coating the entire microfluidic channel, thereby establishing a general route for integrating biomimetic nanostructures into robust, high-performance immunoassays, advancing biosensing beyond end-point measurements, and towards rapid and continuous real-time monitoring.",
+    "authors": [
+      "Pascal Rüedi",
+      "Sarina Seiter",
+      "Stephan Handschin",
+      "Chiara Lombardo",
+      "Jaime Ortega Arroyo",
+      "Romain Quidant"
+    ],
+    "published": "2026-11-20T10:24:01Z",
+    "primary": "q-bio.QM",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.27422",
+    "pdf": "https://arxiv.org/pdf/2611.27422v1"
+  },
+  "2611.27559": {
+    "id": "2611.27559",
+    "title": "Can Language Models See the Circuit in Pixelated RFIC Passives?",
+    "abstract": "The emergence of inverse-designed, pixelated passives for microwave and millimeter-wave applications has been a major development in the field of RFIC design. These devices, which appear to be QR-code-like in structure, exist in a generalizable, high-dimensional design space that includes conventional passive topologies. However, these structures are naturally unintuitive for designers, and failures or deviations in performance are difficult to debug. In this work, we ask whether a frontier language model can understand, predict, and edit the responses and layout structure of pixelated passives. The agent, run with all tools disabled, is first asked to read layouts on 18x18 and 27x27 tile grids and, in a single reply, predict the input impedance and loss of the structure from 20-100 GHz. On eight GA-synthesized layouts and five random fills, the predicted Smith-chart locus follows full-wave simulation results closely, with a systematic shift that places features about 16% lower in frequency than EM. On multipath loop structures it identifies notches successfully but shows a smaller frequency bias, about half that of an ideal transmission-line model that ignores bends. The agent is then asked to debug seven designs that fail their specification, and given a budget of five EM simulations and at most twelve changed tiles, it is able to improve all seven and bring five designs within specification. These experiments suggest language models can serve as an interpretability and debugging tool for traditionally non-intuitive inverse-designed passives.",
+    "authors": [
+      "Jonathan Zhou",
+      "Kaushik Sengupta"
+    ],
+    "published": "2026-11-20T12:55:27Z",
+    "primary": "cs.AI",
+    "comment": "21 pages, 24 figures (5 main, 19 supplementary), 2 tables",
+    "url": "https://arxiv.org/abs/2611.27559",
+    "pdf": "https://arxiv.org/pdf/2611.27559v1"
+  },
+  "2611.27242": {
+    "id": "2611.27242",
+    "title": "Classical visual illusions in vision-language models under an instruction ladder",
+    "abstract": "Vision-language models (VLMs) often name the \"illusory\" answer when shown a classical visual illusion, but it is unclear whether that answer comes from the picture or from knowledge about famous figures. We drew 300 new stimuli of 25 classical illusions in three conditions--the illusion, the illusion with its inducing elements reversed, and a control with the inducing elements removed--and asked about each image at eight rungs of an instruction ladder that runs from a false fact, through a neutral question and an instruction to report the physical truth, to telling the model the name of the illusion and finally the true answer. Claude Sonnet 5.5 and Claude Haiku 5.5, with thinking off and on, gave 460,800 answers. When asked for the physical fact, all four settings almost never gave the illusion answer, and they resolved real 10% differences in the same displays. When asked how the picture looks, the illusion answers returned, and they did not vanish after the true answer was stated. Two measures that cancel position preferences and recognition of the figure suggest that much of this depends on the stimulus: among side answers, Sonnet with thinking chose the illusion side in 85% of cases after being told the truth (95% CI 74--96%), with 16 of the 25 illusions showing a stimulus-driven effect. Yet for five figures--the Fraser spiral, Kanizsa triangle, Pinna--Brelstaff rings, Ouchi pattern and, for Haiku, the rotating snakes--the models gave the illusion answer to the control images as well, which suggests that they answered from the figure rather than from the effect. A false fact was mostly followed on control images but not on illusion images. The stimuli, prompts, all responses and the code are released for testing further models; the Python code that draws the stimuli is parametric and can generate new illusion images for other studies with models or human observers.",
+    "authors": [
+      "Eiji Watanabe"
+    ],
+    "published": "2026-11-20T07:46:18Z",
+    "primary": "q-bio.NC",
+    "comment": "10 pages, 3 figures, 1 table. Data and code: https://github.com/eijwat/vlm-illusion-ladder, doi:10.5281/zenodo.24390082",
+    "url": "https://arxiv.org/abs/2611.27242",
+    "pdf": "https://arxiv.org/pdf/2611.27242v1"
+  },
+  "2611.27479": {
+    "id": "2611.27479",
+    "title": "3D-NAND-CIM: A Hybrid-Bonded 3D-NAND-Flash-based Analog In-Memory-Compute macro offering 4.8M weights/mm$^2$",
+    "abstract": "We describe an analog-in-memory-compute macro hybrid-bonding a 14nm logic die onto a 3D NAND Flash memory wafer, achieving weight density of 4.8M weights/mm$^2$. Weights are programmed to 1-of-16 conductances. MACs with current-controlled oscillator ADCs show weight-equivalent precision between 3 and 4 bits for 8-bit inputs on multiple NAND tiers at energy efficiencies up to 4.2 TOPS/W. A charge-retention circuit improves accuracy, with $\\sim$0.4% (3.23%) accuracy drop on a WideResNet for CIFAR-10 (100).",
+    "authors": [
+      "Pritish Narayanan",
+      "Athanasios Vasilopoulos",
+      "Geoffrey W. Burr",
+      "Manuel Le Gallo",
+      "Bill Filipiak",
+      "Hernan Castro",
+      "Jeremy Binfet",
+      "Jeremy Hirst",
+      "Henry Utomo",
+      "Kunal Parekh",
+      "Bharat Bhushan",
+      "Rajasekhar Venigalla",
+      "Kyle Kirby",
+      "Urs Egger",
+      "Jose Luquin",
+      "Vara Prasad Jonnalagadda",
+      "Athanasios Siampakos",
+      "Theodore Antonakopoulos",
+      "Kohji Hosokawa",
+      "Masatoshi Ishii",
+      "Yasuteru Kohda",
+      "Seiji Munetoh",
+      "Abhairaj Singh",
+      "Alexander Friz",
+      "Julian Büchel",
+      "Iason Chalas",
+      "Charles Mackin",
+      "Akul Malhotra",
+      "Akira Goda",
+      "Duane Mills",
+      "Gregory Atwood",
+      "Mark Helm",
+      "Jeffrey Burns",
+      "Vijay Narayanan",
+      "Hsinyu Tsai",
+      "Abu Sebastian"
+    ],
+    "published": "2026-11-20T11:28:43Z",
+    "primary": "cs.ET",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.27479",
+    "pdf": "https://arxiv.org/pdf/2611.27479v1"
+  },
+  "2611.26949": {
+    "id": "2611.26949",
+    "title": "Serial Dependence Emerges from Optimizing Vision for Noise Robustness",
+    "abstract": "Human visual perception is dynamically shaped by the recent past, a phenomenon known as serial dependence. Mechanistic models show that a residual memory trace can generate this dependency, yet its functional purpose (why the visual system should carry information forward in time at all) remains debated. We tested the hypothesis that serial dependence emerges as a normative consequence of optimizing vision for robustness against sensory noise. We trained recurrent autoencoders (a CNN encoder, a ConvGRU memory module, and a CNN decoder) to reconstruct natural videos corrupted by Gaussian noise, with no objective referring to perceptual history. Models that used their temporal memory achieved lower reconstruction error than memory-free counterparts, and this advantage widened as training noise increased, indicating that integrating past context is an adaptive denoising strategy. Probing the trained models with Gabor and dot sequences, we found that memory gave rise to serial dependence spontaneously: an attractive bias toward previous orientations and a spatial \"continuity field\" toward recently seen locations, both strengthening with training noise. Across temporal delays, the model's serial dependence was strongest for the immediately preceding stimulus and decayed monotonically. This profile quantitatively matched human orientation judgments, including an independent public dataset, once a known response-autocorrelation confound was controlled: an apparent non-monotonicity in one dataset reflected this measurement artifact rather than a genuine model-human mismatch. These findings suggest that serial dependence need not be an idiosyncratic quirk but can arise as a byproduct of optimizing for noise robustness, offering a normative account of perceptual history-dependence that complements existing mechanistic explanations and links behavior to an underlying computational objective.",
+    "authors": [
+      "Hiroshi Higashi",
+      "Keigo Sugihara",
+      "Yuichi Tanaka"
+    ],
+    "published": "2026-11-20T01:00:28Z",
+    "primary": "q-bio.NC",
+    "comment": "20 pages, 10 figures, 1 table. Code and data: https://github.com/labbip/noise_sd",
+    "url": "https://arxiv.org/abs/2611.26949",
+    "pdf": "https://arxiv.org/pdf/2611.26949v1"
+  },
+  "2611.27706": {
+    "id": "2611.27706",
+    "title": "Projectivized ASEP-Bethe system and counting solutions",
+    "abstract": "This paper addresses the problem of counting solutions to the ASEP-Bethe ansatz equations. In an earlier preprint, Brattain, Do, and Saenz presented an algebro-geometric method for counting the number of such solutions. As their method relies on sophisticated machinery, it requires advanced knowledge of algebraic geometry and topology. In this paper, we provide an alternative and simpler method for counting solutions, based on a standard intersection theory on projective varieties. We take a conventional approach in algebraic geometry: ``Projectivize the problem and count degrees.'' We introduce a projectivized version of the ASEP-Bethe equations, whose solution set is realized as a subscheme of a certain projective variety. Varying the hopping-rate parameter $p$, we give a one-parameter family $S$ of the solution sets. We show that, for the ASEP with $n$ sites and $m$ particles, the fiber $S|_p$ with generic $p$ contains $\\binom{n}{m}$ points with multiplicity, which equals the expected number of admissible Bethe roots to the ASEP-Bethe ansatz equation.",
+    "authors": [
+      "Shinsuke Iwao"
+    ],
+    "published": "2026-11-20T15:11:30Z",
+    "primary": "math.AG",
+    "comment": "36 pages, 3 figures",
+    "url": "https://arxiv.org/abs/2611.27706",
+    "pdf": "https://arxiv.org/pdf/2611.27706v1"
+  },
+  "2611.27702": {
+    "id": "2611.27702",
+    "title": "Full-chip constrained quantum annealing via self-calibrating spin-susceptibility control",
+    "abstract": "Discrete optimization in finance, power grids, and logistics requires minimizing Ising Hamiltonians under coupled linear constraints. However, quadratic-penalty formulations generate dense cliques that exhaust the minor-embedding capacity of sparse superconducting processors at 128-176 spins, and first-order dual subgradient schemes diverge or stall under constraint coupling. Accordingly, this study proposes a closed-loop primal-dual scheme, designated as Self-Calibrating Quantum Susceptibility Quasi-Newton (SelfCal-QSQN), in which linear constraints are encoded in longitudinal fields and dual curvature is reconstructed from single-shot spin-fluctuation covariances. This scheme requires no penalty couplers, slack qubits, or perturbation queries. Evaluated over 891 runs on D-Wave Advantage (5,612 qubits) and Advantage2 (4,560 qubits), SelfCal-QSQN achieves 83.3% full-chip exact feasibility, reduces high-constraint error by 6.1-20.1-fold over $K$-scaled first-order updates (138.4-323.3-fold over fixed-gain curvature), outperforms time-matched mixed-integer programming at 256 spins, and attains 95.0%-96.7% feasibility on non-native and inequality benchmarks. Moreover, the scheme is robust toward shot noise and freeze-out drift.",
+    "authors": [
+      "Chia-Ho Ou"
+    ],
+    "published": "2026-11-20T15:08:03Z",
+    "primary": "quant-ph",
+    "comment": "13 pages, 5 figures, 3 tables",
+    "url": "https://arxiv.org/abs/2611.27702",
+    "pdf": "https://arxiv.org/pdf/2611.27702v1"
+  },
+  "2611.27685": {
+    "id": "2611.27685",
+    "title": "Proximity and Remoteness in Trees with given Segment Sequence",
+    "abstract": "The average distance of a vertex $v$ of a connected graph $G$ is the arithmetic mean of the distances from $v$ to all other vertices of $G$. The proximity $π(G)$ and the remoteness $ρ(G)$ of $G$ are the minimum and the maximum of the average distances of the vertices of $G$, respectively. A segment $S$ of a tree is a path-subtree whose terminal vertices are either branching or pendant vertices, and all internal vertices have degree $2$. The segment sequence $(\\ell_{S_1}, \\ell_{S_2},\\ldots,\\ell_{S_m})$ of T is the non-increasing sequence of the lengths of all segments of T. In this paper, we characterise trees with a given segment sequence that minimise proximity and those that maximise remoteness. For trees that minimise remoteness, we establish sufficient conditions under which the tree is starlike and conjecture that a remoteness-minimising tree is always either starlike or a ($Δ,2$)-tree. For trees that maximise proximity, we derive a collection of necessary conditions that any tree maximising proximity must satisfy.",
+    "authors": [
+      "Imran Allie",
+      "Brandon Du Preez",
+      "Zion Hefty",
+      "Sonwabile Mafunda"
+    ],
+    "published": "2026-11-20T14:54:28Z",
+    "primary": "math.CO",
+    "comment": "17 pages",
+    "url": "https://arxiv.org/abs/2611.27685",
+    "pdf": "https://arxiv.org/pdf/2611.27685v1"
+  },
+  "2611.27583": {
+    "id": "2611.27583",
+    "title": "Edge-dislocation interactions with sub 3 nm vacancy and interstitial clusters in FeCr alloys: Mechanisms, Obstacle strength and Fate",
+    "abstract": "Fe-Cr alloys harden at irradiation doses where transmission electron microscopy (TEM) shows no defects, implicating defects too small to be resolved. Their obstacle strength is unknown, so hardening models ignore them and fit measured hardening to visible defects alone. Here, molecular dynamics drives an edge dislocation through relaxed 1-3 nm vacancy and mixed Fe-Cr interstitial clusters in Fe-3Cr, Fe-5Cr and Fe-10Cr at 300 K. Vacancy clusters relax into platelets whose strength rises with size to about 350 MPa at 2.9 nm, following strong-obstacle scaling independently of Cr content, and always survive dislocation passage. Interstitial clusters relax into $\\frac{1}{2}\\langle 111 \\rangle$, mixed or $\\langle 100 \\rangle$ loops. They are mostly weaker than platelets of the same size, their strength varies up to fivefold with the local Cr arrangement, and most are absorbed. Only $\\langle 100 \\rangle$ loops in Fe-5Cr and Fe-10Cr often survive. During pinning, Cr collects at the junction between these loops and the dislocation; atom tracking for one loop shows that more than half comes from the loop itself. Surviving loops are not stronger than absorbed ones: strength and survival are thus distinct. Computed dispersed-barrier strengths ($α\\approx$ 0.02-0.25) are upper bounds that lie below the $α$ values obtained in earlier studies by fitting hardening to TEM-visible loops. These earlier values are therefore inflated by TEM-invisible defects. Wherever small vacancy clusters form, they are more effective obstacles than interstitial clusters of the same size. These defect-specific strengths and fates provide a physical basis for models of low-dose hardening.",
+    "authors": [
+      "Layatmika Sahoo",
+      "Suchandrima Das"
+    ],
+    "published": "2026-11-20T13:16:01Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "23 pages, 9 figures, supplementary material included. Submitted to Journal of Nuclear Materials",
+    "url": "https://arxiv.org/abs/2611.27583",
+    "pdf": "https://arxiv.org/pdf/2611.27583v1"
+  },
+  "2611.27561": {
+    "id": "2611.27561",
+    "title": "Exploring the Potential of Ultra-Low-Bit Inference on LLM Accelerators",
+    "abstract": "Vector quantization (VQ) enables ultra-low-bit compression of large language models (LLMs) by encoding groups of values as compact codebook indexes. However, reconstructing these values for computation requires frequent codebook lookups, which conflict with the dataflows of conventional LLM accelerators and limit the performance gains from VQ compression. Consequently, prior work has resorted to VQ-specific accelerator designs, which either incur substantial additional hardware overhead or support only a limited range of inference scenarios. In this work, we argue that existing systolic-array-based LLM accelerators already possess the essential hardware resources for efficient VQ inference, but lack the mechanisms to effectively exploit them. To bridge this gap, we present VQACC, an architectural enhancement that jointly redesigns the existing operand buffer's access logic and data mapping to reuse its storage and port resources for codebook lookups, seamlessly integrating dequantization into the normal operand-addressing dataflow. Evaluation shows that VQACC achieves a 2.63$\\times$ speedup over the EVA baseline, with additional hardware occupying only 0.17\\% of the compute array's area.",
+    "authors": [
+      "Hao Wang",
+      "Yang Shi",
+      "Jiageng Shi",
+      "Qiuran Li",
+      "Yaohua Wang"
+    ],
+    "published": "2026-11-20T12:57:48Z",
+    "primary": "cs.AR",
+    "comment": "8 pages, 13 figures, 3 tables",
+    "url": "https://arxiv.org/abs/2611.27561",
+    "pdf": "https://arxiv.org/pdf/2611.27561v1"
   }
 }
