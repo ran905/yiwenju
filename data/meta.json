@@ -7298,5 +7298,245 @@
     "comment": "8 pages, 13 figures, 3 tables",
     "url": "https://arxiv.org/abs/2611.27561",
     "pdf": "https://arxiv.org/pdf/2611.27561v1"
+  },
+  "2611.30885": {
+    "id": "2611.30885",
+    "title": "The Exact Value of the Rankin Number gamma_{5,2}",
+    "abstract": "The Rankin number gamma_{5,2} measures the exact upper bound for the squared determinant of the densest 2-dimensional sublattice of any 5-dimensional lattice of determinant one. We prove that gamma_{5,2}=16^{1/5}, attained by D*_5.",
+    "authors": [
+      "Zhixing Li"
+    ],
+    "published": "2026-11-23T15:52:44Z",
+    "primary": "math.NT",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.30885",
+    "pdf": "https://arxiv.org/pdf/2611.30885v1"
+  },
+  "2611.30876": {
+    "id": "2611.30876",
+    "title": "Exponential advantage in quantum observation with one extra qubit",
+    "abstract": "While quantum technologies promise to revolutionise how we observe the physical world, achieving substantial advantages with minimal overhead remains a central pursuit. Here, we show that augmenting a quantum machine with just one extra qubit yields an exponential advantage in probing quantum many-body dynamics. We propose an algorithm that uses this qubit to coherently interfere dynamical trajectories, simultaneously estimating exponentially many multi-time correlators with exponentially fewer evolutions than any ancilla-free scheme. Remarkably, this advantage holds even when the ancilla-free machine has unrestricted coherence time and arbitrary adaptive control, and persists even for a single correlator. We further prove that extending coherence time exponentially enhances observational power, establishing our protocol's optimality in both space and time. Finally, we numerically demonstrate our approach by predicting higher-order probe signals in a many-body system with orders-of-magnitude fewer experimental runs than previous methods. These results highlight the broad utility of our framework across quantum learning, sensing, and simulation.",
+    "authors": [
+      "Zhenyu Du",
+      "Xiongfeng Ma",
+      "Vlatko Vedral",
+      "Jinzhao Sun"
+    ],
+    "published": "2026-11-23T15:45:43Z",
+    "primary": "quant-ph",
+    "comment": "63 pages, 3 figures",
+    "url": "https://arxiv.org/abs/2611.30876",
+    "pdf": "https://arxiv.org/pdf/2611.30876v1"
+  },
+  "2611.30740": {
+    "id": "2611.30740",
+    "title": "All-in-one Spintronic Sensory Neurons for Magnetic Edge Intelligence",
+    "abstract": "Magnetic fields enable non-contact sensing through nonmagnetic materials, offering opportunities for magnetic edge intelligence in autonomous recognition, navigation, and control. However, directly converting magnetic stimuli into neural spikes for local neuromorphic processing remains challenging. Here, we demonstrate an all-in-one spintronic sensory neuron (SSN) based on spin-transfer-torque magnetic tunnel junctions (STT-MTJs) fabricated using a 40-nm magnetoresistive random-access memory (MRAM) process. By exploiting magnetic-field-modulated stochastic switching, the SSN enables probability-based sensing with an electrically tunable sensitive field window, allowing adaptive operation across different magnetic-field ranges without structural modification. This tunability alleviates the fixed sensitivity-range constraint of conventional tunneling magnetoresistance sensing, providing an accessible sensing range of +/-40 mT with an average probability sensitivity of 2.91%/mT. Importantly, the same stochastic switching process directly transduces magnetic stimuli into binary spike trains, integrating magnetic sensing, nonlinear rate encoding, and spike generation within a single nanoscale device. The resulting sigmoidal spike-rate response enables magnetic-field encoding, experimentally validated using the Neural Engineering Framework. Using experimentally characterized device responses, a simulated 10 x 10 SSN array achieves 90.7% accuracy in contactless magnetic-trajectory recognition with optimized encoding, approaching the software baseline. These results establish a scalable, MRAM-compatible approach to unifying programmable magnetic sensing and neural encoding for sensor-native edge intelligence.",
+    "authors": [
+      "Jiajia Jian",
+      "Bin Rong",
+      "Jiaxin Liu",
+      "Fangyi Zhao",
+      "Kai Li",
+      "Tao Huang",
+      "Xue Zhou",
+      "Xin Yue",
+      "Zeyu Ma",
+      "Xuefeng Zheng",
+      "Weidong Zhang",
+      "Jian Fu Zhang",
+      "Yumeng Yang",
+      "Zheng Chai"
+    ],
+    "published": "2026-11-23T14:19:28Z",
+    "primary": "cond-mat.mes-hall",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.30740",
+    "pdf": "https://arxiv.org/pdf/2611.30740v1"
+  },
+  "2611.30688": {
+    "id": "2611.30688",
+    "title": "The effect of isotopically-enriched 70Ge on the Raman scattering in Cr2Ge2Te6",
+    "abstract": "The highest-energy A5g Raman-active vibrational mode in chromium germanium telluride (Cr2Ge2Te6, CGT) exhibits a unique lineshape comprising a series of remarkably narrow peaks. While this multiplet was attributed to the natural isotope distribution of germanium affecting Ge-Ge pseudo-molecular vibrations, direct evidence has been lacking. Here, we present a Raman spectroscopy study of CGT isotopically enriched with 70Ge to validate this hypothesis. Upon isotopic enrichment, both the E5g and A5g modes exhibit a pronounced blue-shift. At room temperature, the A5g peak undergoes significant narrowing, while low-temperature measurements reveal a single, well-defined line instead of the previously observed multiplet. These observations align precisely with density functional theory calculations, confirming that the multi-line profile originates from Ge isotope distribution. Our findings demonstrate that similar isotope-induced Raman splitting may occur in other structurally analogous layered tellurides containing Ge or Si.",
+    "authors": [
+      "Grzegorz Krasucki",
+      "Katarzyna Olkowska-Pucko",
+      "Tomasz Woźniak",
+      "Mihai I. Sturza",
+      "Holger Kohlmann",
+      "Adam Babiński",
+      "Maciej R. Molas"
+    ],
+    "published": "2026-11-23T13:40:10Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "5 pages, 3 figures",
+    "url": "https://arxiv.org/abs/2611.30688",
+    "pdf": "https://arxiv.org/pdf/2611.30688v1"
+  },
+  "2611.30828": {
+    "id": "2611.30828",
+    "title": "Real-time optimization with online learning for pressure swing adsorption",
+    "abstract": "Real-time optimization (RTO) of pressure swing adsorption (PSA) units requires a process model that can be evaluated many times at each decision, which favours data-driven surrogates of the cyclic steady state. A surrogate, however, represents the plant only under the conditions covered by its training data, and disturbances that are not among its inputs remain outside its description. This work presents an RTO framework for PSA in which a neural network surrogate, optimized by particle swarm, is updated online with data generated at the plant when plant and model diverge. A rigorous dynamic model of a CH$_4$/CO$_2$ separation, integrated to cyclic steady state, served as virtual plant in three scenarios. In the first, five consecutive RTO events with different objectives ran without disturbance; all constraints were satisfied and the largest deviation between surrogate and plant was 1.7 percentage points. In the second, a step in the CO$_2$ feed fraction from 0.40 to 0.50 reduced the CH$_4$ purity at the operating point in force from 92.3 to 76.9%; after the network was fine-tuned on 43 local samples, the new RTO event returned a feasible optimum with a purity of 90.3%. In the third, a progressive loss of sorbent capacity was detected by the accumulated relative deviation of the CH$_4$ purity from a reference, triggering retraining before any constraint violation. Samples generated across the remaining activity range led to infeasible operation, whereas samples generated at the final activity kept the purity above 92.4% after the move transient.",
+    "authors": [
+      "Carine de Menezes Rebello",
+      "Marcio Fontana",
+      "Leizer Schnitman",
+      "Idelfonso B. R. Nogueira"
+    ],
+    "published": "2026-11-23T15:15:26Z",
+    "primary": "physics.chem-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.30828",
+    "pdf": "https://arxiv.org/pdf/2611.30828v1"
+  },
+  "2611.30814": {
+    "id": "2611.30814",
+    "title": "Programmable Broadband Polarization-Preserving Optical Delay Line with Faraday Mirrors",
+    "abstract": "We report a broadband optical delay line programmable for delays up to 1 μs with nanosecond resolution, while preserving an arbitrary and unknown polarization state of the original light. The delay line comprises bidirectional pass in cascaded segments of standard single-mode fibers, along with terminal reflection from Faraday mirrors (FMs) at both ends. Each segment contains either a short path or a long path, selected by an optical switch. The FMs auto-compensate for random polarization fluctuations introduced by the optical fibers, thereby restoring the initial polarization state. Broadband operation of the delay line was assessed by investigating dispersion of both the fiber and the FMs. Surprisingly, we found that the two-pass propagation in the fiber can mitigate dispersive distortion introduced by the FM. Numerical experiments demonstrated that the output polarization state of the delay line has a mean fidelity better than 99% over a range of 50-nm deviation from the central wavelength. Remarkably, the mean fidelity often surpasses that in the absence of the fiber itself.",
+    "authors": [
+      "Salem F. Hegazy",
+      "Salah S. A. Obayya",
+      "Bahaa E. A. Saleh"
+    ],
+    "published": "2026-11-23T15:07:13Z",
+    "primary": "physics.optics",
+    "comment": "9 pages, 10 figures, Journal of Lightwave Technology",
+    "url": "https://arxiv.org/abs/2611.30814",
+    "pdf": "https://arxiv.org/pdf/2611.30814v1"
+  },
+  "2611.30766": {
+    "id": "2611.30766",
+    "title": "Bridging the Semantic Gap from Natural Language Specifications to RTL with Layered Formal Guidance",
+    "abstract": "While large language models (LLMs) have shown promise in generating register-transfer level (RTL) code from natural-language specifications, their reliability remains limited on designs with complex control logic and temporal behavior. This stems from a fundamental semantic gap: high-level natural language often leaves implementation-critical details underspecified, forcing LLMs to infer unstated assumptions. This paper presents Layered Formal Guidance, a novel framework that bridges this semantic gap by using formal properties as an intermediate semantic layer between natural-language specifications and RTL generation. Our framework applies formal guidance across three layers: property-driven specification augmentation before generation, property-consistency checking after generation, and counterexample-guided refinement after checking. Experiments on RTLLM benchmarks and various open-source IP designs demonstrate that our framework achieves higher functional correctness and lower sampled output-trace diversity. Furthermore, we show that Layered Formal Guidance can flexibly augment both general-purpose LLMs and domain-specific models to substantially improve their generation reliability.",
+    "authors": [
+      "Yan Tan",
+      "Xiangchen Meng",
+      "Yangdi Lyu"
+    ],
+    "published": "2026-11-23T14:39:00Z",
+    "primary": "cs.AR",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.30766",
+    "pdf": "https://arxiv.org/pdf/2611.30766v1"
+  },
+  "2611.30649": {
+    "id": "2611.30649",
+    "title": "Coupled Altermagnetic and Valley Physics in Monolayer VBiSe$_3$",
+    "abstract": "The interplay of compensated magnetism, spin--orbit coupling (SOC), and valley degrees of freedom provides a promising route toward spin--valley control without conventional ferromagnetism. Here, using first-principles calculations combined with Wannier-based analysis, we reveal coupled altermagnetic and valley physics in monolayer VBiSe$_3$. In the absence of SOC, the compensated Néel antiferromagnetic state, whose opposite-spin V sublattices are related only by mirror operations, exhibits momentum-dependent spin splitting with a characteristic $i$-wave altermagnetic texture. Upon inclusion of SOC, the conduction-band states develop anisotropic Rashba-like spin splitting together with a sizable $K/K'$ valley splitting of about $112.2$~meV. Orbital analysis and an effective SOC Hamiltonian identify the hybridization between SOC-active Se-$p_{x,y}$ states and predominantly V-$d_{z^2}$ conduction-band states as an important microscopic origin of the valley splitting. The two valleys carry Berry curvature of the same sign but different magnitude, unlike the opposite-sign pattern of conventional valley Hall systems, so the large valley splitting, rather than a valley Hall effect, offers a possible route to valley-selective carrier occupation by gating. Moreover, a modest $-1\\%$ biaxial compressive strain drives the system into a quasi-half-valley-metallic state with valley-polarized electrons and non-valley-polarized holes. These results establish monolayer VBiSe$_3$ as a promising platform for coupled altermagnetic, spin--orbit, and valley phenomena with strain-tunable electronic states.",
+    "authors": [
+      "Divyanshi Tyagi",
+      "Saswata Bhattacharya"
+    ],
+    "published": "2026-11-23T13:10:42Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.30649",
+    "pdf": "https://arxiv.org/pdf/2611.30649v1"
+  },
+  "2611.30543": {
+    "id": "2611.30543",
+    "title": "Beyond the Blueprint: The Continuing Evolution of Turing's Theory of Morphogenesis",
+    "abstract": "Turing's article ``The Chemical Basis of Morphogenesis'' has profoundly influenced conceptual views on the emergence of biological form across scales and species. It has also served as a foundational framework to guide experimental investigations into the mechanisms that underlie pattern formation. In this article, we trace the historical development of Turing's ideas and examine their integration into contemporary research programs. We critically assess the broad and often overlapping concepts that have derived from Turing's work, both highlighting value in productive applications of the theory and suggesting that skepticism should remain in overly simplistic validations. By clarifying these concepts and their intrinsic limitations, we rethink contemporary approaches aimed at understanding the essential principles that govern biological pattern formation. We pose some important challenges that will require interdisciplinary expertise to overcome, and which will necessitate fundamentally new paradigms to understand the physical origin of Darwin's ``endless forms most beautiful''.",
+    "authors": [
+      "Andrew L. Krause",
+      "Kevin J. Painter",
+      "Denis J. Headon"
+    ],
+    "published": "2026-11-23T11:50:33Z",
+    "primary": "q-bio.CB",
+    "comment": "18 pages, one figure",
+    "url": "https://arxiv.org/abs/2611.30543",
+    "pdf": "https://arxiv.org/pdf/2611.30543v1"
+  },
+  "2611.30899": {
+    "id": "2611.30899",
+    "title": "The number of non-isomorphic spanning trees in regular graphs",
+    "abstract": "By a classical theorem of Otter, the number of non-isomorphic trees on $n$ vertices is $α^n\\exp(-o(n))$, where $α\\approx 2.956$ is Otter's constant. We prove that every connected $d$-regular graph $G$ on $n$ vertices contains $α^n\\exp(-o_d(n))$ non-isomorphic spanning trees, where $o_d(n)/n\\to0$ as $d\\to\\infty$.",
+    "authors": [
+      "Csongor Beke"
+    ],
+    "published": "2026-11-23T16:01:49Z",
+    "primary": "math.CO",
+    "comment": "9 pages",
+    "url": "https://arxiv.org/abs/2611.30899",
+    "pdf": "https://arxiv.org/pdf/2611.30899v1"
+  },
+  "2611.30748": {
+    "id": "2611.30748",
+    "title": "Two-dimensional Thyristor",
+    "abstract": "Two-dimensional (2D) semiconductors offer a viable platform for next-generation electronics beyond sub-3 nm nodes, yet essential nonlinear circuit elements, such as thyristors, remain unexplored on atomically thin platforms. Here, we report an atomically thin reconfigurable electro-optical thyristor based on a lateral WSe2-MoSe2-WSe2-MoSe2 PNPN heterostructure, directly grown via sequential edge epitaxy. Unlike single-junction 2D diodes, this multijunction architecture exhibits thyristor-like nonlinear switching, including forward blocking, abrupt snapback, bistability, and electrical latching. The device exhibits a forward-blocking voltage of 183 V, corresponding to a critical electric field of 1 MV/cm. Under open-gate conditions, avalanche-assisted carrier multiplication and regenerative feedback are associated with a sharp forward-voltage drop of 175 V, a pronounced current surge, and an ultralow holding voltage. Gate-pulse modulation and temperature-dependent measurements indicate avalanche-assisted thyristor operation and latching behavior. This 2D lateral heterostructure enables a new route to nonlinear and bistable switching, latching, ultralow standby power, and adaptive logic, opening the way for reconfigurable 2D electronics and photonic integrated circuits.",
+    "authors": [
+      "Purbasha Ray",
+      "Rupali Verma",
+      "Biswajeet Nayak",
+      "Suman Kumar Chakraborty",
+      "Mayank Shrivastava",
+      "Prasana Kumar Sahoo"
+    ],
+    "published": "2026-11-23T14:23:56Z",
+    "primary": "cond-mat.mes-hall",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.30748",
+    "pdf": "https://arxiv.org/pdf/2611.30748v1"
+  },
+  "2611.30465": {
+    "id": "2611.30465",
+    "title": "Pesticide mixtures may compromise ecosystem services provided by an egg parasitoid of soybean pest stink bugs: a comprehensive ecotoxicological risk assessment",
+    "abstract": "Tank mixtures of crop protection products are widely used in agricultural systems, yet their integrated effects on biological control agents remain poorly understood. We evaluated the lethal, sublethal, and transgenerational effects of four synthetic insecticides, applied alone or in binary mixtures with three fungicides and two herbicides, on adults and pupae of Telenomus podisi (Hymenoptera: Scelionidae), an important egg parasitoid of pest stink bugs. In adult bioassays, LC50 values ranged from 28.26 mg a.i. L-1 for isocycloseram + lambda-cyhalothrin to 265.88 mg a.i. L-1 for acephate. Overall, mixtures increased adverse effects relative to the individual products, reducing survival, parasitism, and longevity. The lowest parasitism rates occurred with isocycloseram + lambda-cyhalothrin combined with chlorothalonil or glyphosate SL formulation. Transgenerational effects were also detected, including reduced F1 emergence and an increased proportion of males in some treatments. Following pupal exposure, several mixtures reduced F0 emergence, whereas ethiprole + fenpropimorph and acephate + bixafen + prothioconazole + trifloxystrobin also reduced parasitism and longevity of the emerged adults. Integration of lethal and sublethal responses using the reduction coefficient (Ex) revealed increased toxicity for several mixtures and shifts in IOBC risk classification; notably, all insecticide + glyphosate mixtures reached Ex = 100% after pupal exposure. These findings show that assessing pesticides individually may underestimate ecotoxicological risk to T. podisi and highlight the need to consider pesticide mixtures in integrated pest management programs.",
+    "authors": [
+      "Matheus Rakes",
+      "Maíra Chagas Morais",
+      "Gabriel Rodrigues Palma",
+      "Daniel Bernardi",
+      "Anderson Dionei Grützmacher",
+      "Leandro do Prado Ribeiro"
+    ],
+    "published": "2026-11-23T10:57:10Z",
+    "primary": "q-bio.QM",
+    "comment": "43 pages",
+    "url": "https://arxiv.org/abs/2611.30465",
+    "pdf": "https://arxiv.org/pdf/2611.30465v1"
+  },
+  "2611.29888": {
+    "id": "2611.29888",
+    "title": "Second-Order Dynamics in Noisy RNNs Produce Exploration and Temporal Compression in Replay",
+    "abstract": "Biological neural networks (like the hippocampus) can internally generate \"replay\" resembling stimulus-driven activity. Recent computational models of replay use noisy recurrent neural networks (RNNs) trained to path-integrate. Replay in these networks is described as Langevin sampling, but this theory alone fails to capture the environmental exploration and temporal compression observed in real biological replay. To close this gap, we re-examine spontaneous noisy RNN activity (\"replay\") as Langevin sampling, one timestep at a time, from a time-series distribution resembling lived experiences (unlike previous works which defined sampling as Monte Carlo inference over a static distribution). We provide a normative second-order Langevin sampling framework wherein spike-frequency adaptation drives spatial exploration at the cost of speed, and momentum via dendritic input differentiation drives temporal compression. We numerically verify our framework via simulations of noisy RNNs trained on 2D triangular and T-maze navigation activity, and others trained on place cell activity of synthetic rats. Crucially, we observe that simultaneous adaptation and momentum increases both replay exploration and speed, and provide one of the first accounts for biologically plausible temporal compression in rate-based RNN replay. Our findings encourage experiments into whether dendritic input differentiation, or other mechanisms, may support temporal compression in memory circuits like the hippocampus.",
+    "authors": [
+      "Josue Casco-Rodriguez",
+      "Nanda H. Krishna",
+      "Richard G. Baraniuk"
+    ],
+    "published": "2026-11-23T01:40:40Z",
+    "primary": "cs.AI",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.29888",
+    "pdf": "https://arxiv.org/pdf/2611.29888v1"
+  },
+  "2611.30890": {
+    "id": "2611.30890",
+    "title": "The optimal exponent in the Erdős--Fuchs theorem for $k$-fold sums",
+    "abstract": "Let $k\\ge 2$ be an integer. For an infinite set $A$ of nonnegative integers and a real number $x\\ge0$, let $r_k(A,x)$ be the number of $k$-tuples $(a_1,\\ldots,a_k)\\in A^k$ satisfying $a_1+\\cdots +a_k\\le x$. In this paper, we prove that $r_k(A,x)=cx+o(x^{(1-1/k)^2})$ is impossible for any real number $c>0$. The exponent $(1-1/k)^2$ is best possible for $k\\ge3$ by a recent result of Guo and Yan. Moreover, we obtain a mean-square estimate of $r_k(A,x)-cx$ and confirm a conjecture of Chen and Tang for every $k\\ge3$.",
+    "authors": [
+      "Xiao-Hui Yan"
+    ],
+    "published": "2026-11-23T15:54:33Z",
+    "primary": "math.NT",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.30890",
+    "pdf": "https://arxiv.org/pdf/2611.30890v1"
+  },
+  "2611.30789": {
+    "id": "2611.30789",
+    "title": "Quantum resources constrain function approximation",
+    "abstract": "Universal function approximation is central to machine learning. Quantum learning models are universal as well, but this does not specify the resources needed to approximate a given function. We study how coherence, imaginarity, entanglement and magic constrain function approximation for a fixed encoding and readout, using the cumulative resource power of the trainable gates. In a one-qubit model with phase encoding, coherence bounds the oscillation of the model function, while imaginarity bounds its odd part. In a two-qubit model, entanglement bounds the distance from product functions. These bounds hold at any encoding depth. For magic, the phase encoding itself supplies non-Clifford operations. On domains bounded away from zero, Clifford trainable gates suffice for uniform approximation. Replacing unrestricted trainable gates by Clifford gates increases the encoding depth at most polynomially in the original depth, the inverse error and the inverse distance of the domain from zero. Magic in the trainable gates can nevertheless improve accuracy at fixed depth. These results show how the resources of a quantum model must match the structure of the target function.",
+    "authors": [
+      "Oxana Shaya",
+      "Lirandë Pira"
+    ],
+    "published": "2026-11-23T14:51:31Z",
+    "primary": "quant-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.30789",
+    "pdf": "https://arxiv.org/pdf/2611.30789v1"
   }
 }

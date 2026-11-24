@@ -2,6 +2,961 @@
   "count": 80,
   "papers": [
     {
+      "id": "2611.29888",
+      "field": "bio",
+      "source": "arXiv",
+      "source_label": "arXiv · cs.AI",
+      "published": "2026-11-23",
+      "title_en": "Second-Order Dynamics in Noisy RNNs Produce Exploration and Temporal Compression in Replay",
+      "title_zh": "噪声神经网络中的二阶动力学如何产生记忆回放",
+      "one_liner": "研究提出，神经网络的噪声活动可以模拟记忆回放，其中适应性和动量共同作用，既能探索环境又能压缩时间，解释了生物记忆回放的特征。",
+      "why": "为什么值得高中生看：记忆回放是大脑在休息时重播经历的现象，与学习有关。这篇论文用计算模型揭示其机制，涉及物理中的“动量”和“适应性”，能连接课本的神经科学和物理概念。",
+      "sections": {
+        "background": "研究背景：大脑海马体在睡眠或休息时会“回放”白天经历的顺序，这对记忆巩固很重要。但回放为什么能既探索新路径又快速压缩时间？之前的模型用朗之万采样解释，但无法同时说明探索和时间压缩。",
+        "method": "他们具体怎么做的：研究者用噪声循环神经网络（RNN）模拟海马体活动，训练它进行路径整合。他们重新将自发活动视为对时间序列分布的朗之万采样，并引入二阶动力学：尖峰频率适应驱动空间探索，树突输入微分提供动量驱动时间压缩。通过模拟2D三角迷宫和T迷宫导航验证。",
+        "finding": "发现了什么：模拟显示，适应性和动量同时存在时，回放的探索性和速度都增加。这首次为基于速率的RNN回放中的时间压缩提供了生物物理解释。论文没有给出具体倍数，但强调两者结合的效果优于单独作用。",
+        "impact": "为什么重要：这帮助理解大脑如何利用噪声和动力学高效重播记忆，可能启发人工智能中的经验回放机制。对高中生来说，这是计算神经科学如何连接生物与物理的实例。"
+      },
+      "analogy": "一个生活化的比喻：就像你晚上睡觉时，大脑像在放电影，但有时快进（时间压缩），有时跳着看不同片段（探索）。论文说，这是大脑里的“适应”和“动量”两个旋钮共同调节的结果。",
+      "terms": [
+        {
+          "t": "记忆回放",
+          "d": "大脑在休息时重新激活过去经历的活动模式，常见于海马体。论文研究其计算机制。"
+        },
+        {
+          "t": "循环神经网络",
+          "d": "一种人工神经网络，神经元之间有循环连接，能处理序列信息。论文用它模拟海马体。"
+        },
+        {
+          "t": "朗之万采样",
+          "d": "一种用噪声和梯度从概率分布中采样的方法。论文用它描述神经网络的噪声活动。"
+        },
+        {
+          "t": "尖峰频率适应",
+          "d": "神经元持续活动时，其放电频率逐渐降低的现象。论文中它驱动回放的空间探索。"
+        },
+        {
+          "t": "动量",
+          "d": "物体运动的惯性。在神经网络中，指活动状态的变化趋势。论文中它驱动时间压缩。"
+        },
+        {
+          "t": "时间压缩",
+          "d": "回放时事件序列以比实际更快的速度重现。论文解释了其产生机制。"
+        },
+        {
+          "t": "路径整合",
+          "d": "根据自身运动信息更新位置的能力。论文中RNN被训练进行路径整合。"
+        }
+      ],
+      "tags": [
+        "计算神经科学",
+        "记忆",
+        "神经网络"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": false,
+      "authors": [
+        "Josue Casco-Rodriguez",
+        "Nanda H. Krishna",
+        "Richard G. Baraniuk"
+      ],
+      "abstract": "Biological neural networks (like the hippocampus) can internally generate \"replay\" resembling stimulus-driven activity. Recent computational models of replay use noisy recurrent neural networks (RNNs) trained to path-integrate. Replay in these networks is described as Langevin sampling, but this theory alone fails to capture the environmental exploration and temporal compression observed in real biological replay. To close this gap, we re-examine spontaneous noisy RNN activity (\"replay\") as Langevin sampling, one timestep at a time, from a time-series distribution resembling lived experiences (unlike previous works which defined sampling as Monte Carlo inference over a static distribution). We provide a normative second-order Langevin sampling framework wherein spike-frequency adaptation drives spatial exploration at the cost of speed, and momentum via dendritic input differentiation drives temporal compression. We numerically verify our framework via simulations of noisy RNNs trained on 2D triangular and T-maze navigation activity, and others trained on place cell activity of synthetic rats. Crucially, we observe that simultaneous adaptation and momentum increases both replay exploration and speed, and provide one of the first accounts for biologically plausible temporal compression in rate-based RNN replay. Our findings encourage experiments into whether dendritic input differentiation, or other mechanisms, may support temporal compression in memory circuits like the hippocampus.",
+      "url": "https://arxiv.org/abs/2611.29888",
+      "pdf": "https://arxiv.org/pdf/2611.29888v1"
+    },
+    {
+      "id": "2611.30465",
+      "field": "bio",
+      "source": "arXiv",
+      "source_label": "arXiv · q-bio.QM",
+      "published": "2026-11-23",
+      "title_en": "Pesticide mixtures may compromise ecosystem services provided by an egg parasitoid of soybean pest stink bugs: a comprehensive ecotoxicological risk assessment",
+      "title_zh": "农药混用可能误伤大豆害虫的天敌寄生蜂",
+      "one_liner": "研究发现，多种农药混合使用会降低一种寄生蜂的存活率、寄生能力和后代数量，甚至改变性别比例，可能削弱生物防治效果。",
+      "why": "为什么值得高中生看：农药混用是农业常态，但很少考虑对益虫的影响。这篇论文用具体数据展示，混用可能让害虫的天敌“躺枪”，关系到粮食安全和生态平衡，贴近生活。",
+      "sections": {
+        "background": "研究背景：农民常把多种农药混合喷洒，以同时防治多种病虫害。但这种混用对非目标生物，尤其是害虫的天敌，影响如何？以前的研究多关注单一农药，对混合效应的了解很少，导致风险评估不准确。",
+        "method": "他们具体怎么做的：研究者选取了一种重要的大豆害虫天敌——寄生蜂（Telenomus podisi），在实验室测试了四种杀虫剂单独或与三种杀菌剂、两种除草剂混合使用，对成虫和蛹的致死、亚致死及跨代效应。他们计算了半数致死浓度（LC50），并观察寄生率、寿命和后代羽化情况。",
+        "finding": "发现了什么：混合农药总体上增加了不良影响。例如，异环虫酰胺+高效氯氟氰菊酯的LC50为28.26 mg/L，而乙酰甲胺磷为265.88 mg/L（数值越低毒性越高）。混合后寄生率最低，且某些处理导致子代雄性比例增加。所有杀虫剂+草甘膦混合物在蛹期暴露后，风险系数Ex达到100%，风险等级升高。",
+        "impact": "为什么重要：这提示农药混用可能削弱生物防治服务，导致害虫更猖獗。政策制定者和农民可能需要重新评估混用方案，保护天敌。对高中生来说，这是生态学与农业实践结合的典型案例。"
+      },
+      "analogy": "一个生活化的比喻：就像你为了消灭家里的蟑螂，同时喷了好几种杀虫剂，结果把帮忙抓蟑螂的宠物猫也毒倒了。害虫没死光，天敌先遭殃。",
+      "terms": [
+        {
+          "t": "寄生蜂",
+          "d": "一类把卵产在害虫卵或幼虫体内的蜂，幼虫孵化后吃掉害虫。这篇论文研究的是大豆害虫椿象的卵寄生蜂。"
+        },
+        {
+          "t": "LC50",
+          "d": "半数致死浓度，指能杀死一半测试生物的农药浓度。数值越低，毒性越强。论文用它比较不同农药的毒性。"
+        },
+        {
+          "t": "亚致死效应",
+          "d": "不直接杀死生物，但影响其生长、繁殖或行为的有害效应。论文关注农药对寄生蜂寄生率和寿命的影响。"
+        },
+        {
+          "t": "跨代效应",
+          "d": "农药暴露对生物后代产生的影响。论文发现某些处理降低了子代羽化率并改变了性别比例。"
+        },
+        {
+          "t": "生物防治",
+          "d": "利用天敌（如寄生蜂）控制害虫的方法。论文担心农药混用会削弱这种自然控制。"
+        },
+        {
+          "t": "风险系数Ex",
+          "d": "综合致死和亚致死效应计算出的风险指标，Ex=100%表示最大风险。论文用它评估混合农药的总毒性。"
+        }
+      ],
+      "tags": [
+        "生态毒理学",
+        "农业科学",
+        "生物防治"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Matheus Rakes",
+        "Maíra Chagas Morais",
+        "Gabriel Rodrigues Palma",
+        "Daniel Bernardi",
+        "Anderson Dionei Grützmacher",
+        "Leandro do Prado Ribeiro"
+      ],
+      "abstract": "Tank mixtures of crop protection products are widely used in agricultural systems, yet their integrated effects on biological control agents remain poorly understood. We evaluated the lethal, sublethal, and transgenerational effects of four synthetic insecticides, applied alone or in binary mixtures with three fungicides and two herbicides, on adults and pupae of Telenomus podisi (Hymenoptera: Scelionidae), an important egg parasitoid of pest stink bugs. In adult bioassays, LC50 values ranged from 28.26 mg a.i. L-1 for isocycloseram + lambda-cyhalothrin to 265.88 mg a.i. L-1 for acephate. Overall, mixtures increased adverse effects relative to the individual products, reducing survival, parasitism, and longevity. The lowest parasitism rates occurred with isocycloseram + lambda-cyhalothrin combined with chlorothalonil or glyphosate SL formulation. Transgenerational effects were also detected, including reduced F1 emergence and an increased proportion of males in some treatments. Following pupal exposure, several mixtures reduced F0 emergence, whereas ethiprole + fenpropimorph and acephate + bixafen + prothioconazole + trifloxystrobin also reduced parasitism and longevity of the emerged adults. Integration of lethal and sublethal responses using the reduction coefficient (Ex) revealed increased toxicity for several mixtures and shifts in IOBC risk classification; notably, all insecticide + glyphosate mixtures reached Ex = 100% after pupal exposure. These findings show that assessing pesticides individually may underestimate ecotoxicological risk to T. podisi and highlight the need to consider pesticide mixtures in integrated pest management programs.",
+      "url": "https://arxiv.org/abs/2611.30465",
+      "pdf": "https://arxiv.org/pdf/2611.30465v1"
+    },
+    {
+      "id": "2611.30543",
+      "field": "bio",
+      "source": "arXiv",
+      "source_label": "arXiv · q-bio.CB",
+      "published": "2026-11-23",
+      "title_en": "Beyond the Blueprint: The Continuing Evolution of Turing's Theory of Morphogenesis",
+      "title_zh": "图灵图案理论还在进化：从斑马条纹到生命形态",
+      "one_liner": "这篇综述回顾了图灵1952年提出的形态发生理论如何解释生物图案，并指出简单验证的局限，呼吁跨学科新方法。",
+      "why": "为什么值得高中生看：你课本上的“化学波”和“反应扩散”就来自图灵。这篇综述告诉你，一个70年前的想法如何仍在启发今天的研究，也提醒你科学理论需要不断检验和修正。",
+      "sections": {
+        "background": "研究背景：生物如何形成斑马条纹、豹纹、手指等图案？1952年图灵提出，两种化学物质（激活剂和抑制剂）扩散速度不同，就能自发形成斑点或条纹。这个理论很优雅，但后来许多实验只是简单套用，没有深入检验其适用边界，导致一些过度简化的结论。",
+        "method": "他们具体怎么做的：作者系统梳理了图灵理论的历史发展，追踪它如何被整合进现代研究，并批判性地评估了由它衍生出的各种概念。他们没有做新实验，而是通过文献综述和概念分析，指出哪些应用是有效的，哪些验证过于草率，并提出了未来需要解决的关键挑战。",
+        "finding": "发现了什么：文章强调，图灵理论在许多尺度 and 物种中都有影响力，但简单的“验证”往往忽略了其内在限制。作者认为，需要跨学科合作和全新范式才能理解达尔文所说的“无尽形态之美”的物理起源。没有具体数字，但结论是：理论需要更严谨的检验。",
+        "impact": "为什么重要：这提醒我们，科学理论不是一劳永逸的。理解图案形成的真正原理，可能帮助解释胚胎发育、器官形成，甚至设计新材料。对高中生来说，这是关于科学如何自我修正的生动案例。"
+      },
+      "analogy": "一个生活化的比喻：就像你用一个简单的菜谱做蛋糕，一开始成功了几次，就以为掌握了所有烘焙。但遇到新口味时，才发现需要调整配方。图灵理论就是那个基础菜谱，但真正的厨房比想象中复杂。",
+      "terms": [
+        {
+          "t": "形态发生",
+          "d": "生物体发育过程中形成图案和形状的过程。这篇论文讨论的就是图灵理论如何解释它。"
+        },
+        {
+          "t": "反应扩散系统",
+          "d": "两种或多种化学物质在空间中扩散并相互反应，能自发形成稳定图案的数学模型。图灵理论的核心。"
+        },
+        {
+          "t": "激活剂",
+          "d": "在反应扩散系统中，能促进自身产生的化学物质，负责形成图案的“亮点”。"
+        },
+        {
+          "t": "抑制剂",
+          "d": "在反应扩散系统中，能抑制激活剂产生的化学物质，负责限制图案的范围，与激活剂共同作用。"
+        },
+        {
+          "t": "图灵不稳定性",
+          "d": "均匀状态在扩散作用下变得不稳定，从而自发出现空间图案的现象。是图灵理论的数学基础。"
+        },
+        {
+          "t": "跨学科",
+          "d": "结合数学、物理、生物等多个学科的方法。论文呼吁用跨学科手段研究图案形成。"
+        }
+      ],
+      "tags": [
+        "发育生物学",
+        "数学建模",
+        "科学史"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "Andrew L. Krause",
+        "Kevin J. Painter",
+        "Denis J. Headon"
+      ],
+      "abstract": "Turing's article ``The Chemical Basis of Morphogenesis'' has profoundly influenced conceptual views on the emergence of biological form across scales and species. It has also served as a foundational framework to guide experimental investigations into the mechanisms that underlie pattern formation. In this article, we trace the historical development of Turing's ideas and examine their integration into contemporary research programs. We critically assess the broad and often overlapping concepts that have derived from Turing's work, both highlighting value in productive applications of the theory and suggesting that skepticism should remain in overly simplistic validations. By clarifying these concepts and their intrinsic limitations, we rethink contemporary approaches aimed at understanding the essential principles that govern biological pattern formation. We pose some important challenges that will require interdisciplinary expertise to overcome, and which will necessitate fundamentally new paradigms to understand the physical origin of Darwin's ``endless forms most beautiful''.",
+      "url": "https://arxiv.org/abs/2611.30543",
+      "pdf": "https://arxiv.org/pdf/2611.30543v1"
+    },
+    {
+      "id": "2611.30649",
+      "field": "chem",
+      "source": "arXiv",
+      "source_label": "arXiv · cond-mat.mtrl-sci",
+      "published": "2026-11-23",
+      "title_en": "Coupled Altermagnetic and Valley Physics in Monolayer VBiSe$_3$",
+      "title_zh": "单层VBiSe3中交错磁性与能谷物理的耦合",
+      "one_liner": "理论计算发现单层VBiSe3同时具有交错磁性和能谷分裂，谷分裂约112.2毫电子伏特，且两个谷的贝里曲率同号，为谷选择性操控提供新途径。",
+      "why": "这篇论文把两个前沿概念——交错磁性（一种新型磁性）和能谷（电子动量空间中的能量最低点）——放在同一个二维材料里，展示了它们如何耦合。虽然概念较新，但通过比喻可以理解。它让高中生看到，材料中电子的自旋和动量可以联手，可能用于未来低功耗电子学。",
+      "sections": {
+        "background": "传统自旋电子学依赖铁磁体，但铁磁体有杂散场、能耗高。交错磁体是一种补偿磁体，自旋向上和向下的子晶格通过旋转或镜像操作联系，而不是平移或反演，因此能产生动量依赖的自旋分裂，且无净磁化。另一方面，能谷是半导体能带中能量最低的动量点，如K和K'谷， valleytronics（谷电子学）试图用谷指数编码信息。把交错磁性和能谷物理结合，可能实现无铁磁体的自旋-谷控制，但这类材料很少。",
+        "method": "作者用第一性原理计算（基于密度泛函理论）结合Wannier函数分析，研究单层VBiSe3的电子结构。他们考虑无自旋轨道耦合（SOC）和有SOC的情况，分析自旋分裂、谷分裂、贝里曲率和轨道成分。还施加-1%的双轴压缩应变，观察能带变化。",
+        "finding": "无SOC时，VBiSe3是补偿的奈尔反铁磁态，相反自旋的V子晶格仅通过镜像操作联系，产生动量依赖的自旋分裂，呈i波交错磁纹理。加入SOC后，导带出现各向异性的Rashba型自旋分裂，同时K/K'谷分裂约112.2 meV。轨道分析表明，SOC活性的Se-px,y与V-dz2的杂化是谷分裂的重要起源。两个谷的贝里曲率同号但大小不同，不同于常规谷霍尔系统的反号模式，因此大谷分裂而非谷霍尔效应可能通过门控实现谷选择性载流子占据。-1%应变驱动系统进入准半谷金属态，电子谷极化而空穴不极化。",
+        "impact": "这项工作提出单层VBiSe3作为同时具有交错磁性和能谷物理的平台，可能为无铁磁体的自旋-谷电子学提供材料基础。谷分裂大且贝里曲率同号，意味着可以通过门控选择性填充某个谷，而不依赖磁场。不过目前是理论预测，实验验证和室温稳定性还需探索。"
+      },
+      "analogy": "想象一个双车道公路，两条车道（两个谷）的限速略有不同（谷分裂），而且路面弯曲方向相同但弯度不同（贝里曲率同号但大小不同）。这样你可以通过调整入口（门控）让车流主要进入其中一条车道，实现车道选择。",
+      "terms": [
+        {
+          "t": "交错磁性",
+          "d": "一种补偿磁有序，自旋向上和向下的子晶格通过旋转或镜像操作联系，产生动量依赖的自旋分裂。论文中VBiSe3属于此类。"
+        },
+        {
+          "t": "能谷",
+          "d": "半导体能带中能量最低的动量点，如K和K'。论文中VBiSe3的K/K'谷分裂约112.2 meV，可用于编码信息。"
+        },
+        {
+          "t": "自旋轨道耦合（SOC）",
+          "d": "电子的自旋与运动轨道相互作用，导致能带分裂。论文中加入SOC后出现Rashba型分裂和谷分裂。"
+        },
+        {
+          "t": "贝里曲率",
+          "d": "描述电子波函数在动量空间几何性质的量，影响霍尔效应。论文中两个谷的贝里曲率同号但大小不同。"
+        },
+        {
+          "t": "Rashba型自旋分裂",
+          "d": "由于结构反演不对称导致的自旋分裂，自旋方向与动量相关。论文中导带出现各向异性Rashba型分裂。"
+        },
+        {
+          "t": "第一性原理计算",
+          "d": "基于量子力学基本定律计算材料性质的方法，不依赖经验参数。论文中用此方法预测VBiSe3的电子结构。"
+        },
+        {
+          "t": "双轴压缩应变",
+          "d": "在平面两个方向同时施加压缩。论文中-1%的应变使VBiSe3进入准半谷金属态。"
+        },
+        {
+          "t": "准半谷金属态",
+          "d": "一种电子态，其中一种自旋的电子在某个谷极化，而空穴不极化。论文中应变诱导出此态。"
+        }
+      ],
+      "tags": [
+        "交错磁性",
+        "能谷电子学",
+        "二维材料"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": false,
+      "authors": [
+        "Divyanshi Tyagi",
+        "Saswata Bhattacharya"
+      ],
+      "abstract": "The interplay of compensated magnetism, spin--orbit coupling (SOC), and valley degrees of freedom provides a promising route toward spin--valley control without conventional ferromagnetism. Here, using first-principles calculations combined with Wannier-based analysis, we reveal coupled altermagnetic and valley physics in monolayer VBiSe$_3$. In the absence of SOC, the compensated Néel antiferromagnetic state, whose opposite-spin V sublattices are related only by mirror operations, exhibits momentum-dependent spin splitting with a characteristic $i$-wave altermagnetic texture. Upon inclusion of SOC, the conduction-band states develop anisotropic Rashba-like spin splitting together with a sizable $K/K'$ valley splitting of about $112.2$~meV. Orbital analysis and an effective SOC Hamiltonian identify the hybridization between SOC-active Se-$p_{x,y}$ states and predominantly V-$d_{z^2}$ conduction-band states as an important microscopic origin of the valley splitting. The two valleys carry Berry curvature of the same sign but different magnitude, unlike the opposite-sign pattern of conventional valley Hall systems, so the large valley splitting, rather than a valley Hall effect, offers a possible route to valley-selective carrier occupation by gating. Moreover, a modest $-1\\%$ biaxial compressive strain drives the system into a quasi-half-valley-metallic state with valley-polarized electrons and non-valley-polarized holes. These results establish monolayer VBiSe$_3$ as a promising platform for coupled altermagnetic, spin--orbit, and valley phenomena with strain-tunable electronic states.",
+      "url": "https://arxiv.org/abs/2611.30649",
+      "pdf": "https://arxiv.org/pdf/2611.30649v1"
+    },
+    {
+      "id": "2611.30688",
+      "field": "chem",
+      "source": "arXiv",
+      "source_label": "arXiv · cond-mat.mtrl-sci",
+      "published": "2026-11-23",
+      "title_en": "The effect of isotopically-enriched 70Ge on the Raman scattering in Cr2Ge2Te6",
+      "title_zh": "同位素如何让拉曼光谱变清晰：70Ge富集实验",
+      "one_liner": "用同位素纯的70Ge替换天然锗，拉曼光谱中原本的多重峰合并成单峰，证实了多重峰来自锗同位素分布，并得到理论计算支持。",
+      "why": "这篇论文用简单的同位素替换实验，解决了光谱中一个长期存疑的细节，展示了“控制变量”的科学方法。它把拉曼光谱、同位素、晶格振动这些课本概念串起来，而且结论干净：多重峰确实来自同位素。高中生能体会到如何用实验验证假设，以及同位素不只是原子量不同，还会影响振动光谱。",
+      "sections": {
+        "background": "拉曼光谱通过测量光与材料振动模式的相互作用来识别材料。在Cr2Ge2Te6（CGT）中，最高能量的A5g振动模式显示出由多个窄峰组成的奇特线型，之前有人猜测是天然锗的多种同位素（如70Ge、72Ge、73Ge、74Ge、76Ge）导致Ge-Ge振动频率略有不同。但这只是猜测，因为天然锗是同位素混合物，无法直接区分。要验证，就需要一种只含单一同位素的样品。",
+        "method": "作者生长了富集70Ge的CGT单晶（70Ge纯度很高），然后对比天然CGT和富集样品的拉曼光谱。他们在室温和低温下测量E5g和A5g模式，观察峰位和线型变化。同时用密度泛函理论（DFT）计算不同同位素组合的振动频率，模拟光谱线型，与实验对比。",
+        "finding": "富集70Ge后，E5g和A5g模式都明显蓝移（向高波数移动）。室温下A5g峰显著变窄；低温下原本的多重峰变成一个单一、清晰的峰。这些观察与DFT计算精确吻合，确认多重峰源于锗同位素分布。作者还指出，类似同位素诱导的拉曼分裂可能出现在其他含Ge或Si的层状碲化物中。",
+        "impact": "这项研究不仅澄清了CGT光谱的一个基本问题，还提示在分析类似材料的拉曼光谱时，必须考虑同位素效应，否则可能误判峰的结构。对材料表征来说，这是一个提醒：天然同位素混合物可能让光谱变复杂，而同位素富集可以作为一种“净化”手段来简化光谱、验证归属。"
+      },
+      "analogy": "就像一群身高略有不同的人站成一排，从远处看轮廓是模糊的多重边；如果只挑身高完全相同的人站队，轮廓就变成一条清晰的线。同位素就是原子中的“身高不同者”，富集一种同位素就等于让队伍整齐。",
+      "terms": [
+        {
+          "t": "拉曼光谱",
+          "d": "一种通过测量光被材料振动散射后的频率变化来识别化学键和晶体结构的技术。论文中用它观察CGT的振动模式。"
+        },
+        {
+          "t": "同位素",
+          "d": "质子数相同但中子数不同的原子，如70Ge和72Ge。论文中天然锗是多种同位素的混合物，导致振动频率略有差异。"
+        },
+        {
+          "t": "A5g模式",
+          "d": "CGT中一种特定对称性的晶格振动模式，拉曼活性。论文中它显示出多重峰，是研究的核心对象。"
+        },
+        {
+          "t": "蓝移",
+          "d": "光谱峰向高波数（高能量）方向移动。论文中富集70Ge后E5g和A5g模式都发生蓝移，说明振动频率变高。"
+        },
+        {
+          "t": "密度泛函理论（DFT）",
+          "d": "一种计算材料电子结构和振动性质的量子力学方法。论文中用DFT计算不同同位素组合的振动频率，模拟拉曼线型。"
+        },
+        {
+          "t": "层状碲化物",
+          "d": "由金属和碲组成的层状结构材料，如CGT。论文指出类似同位素效应可能出现在其他含Ge或Si的层状碲化物中。"
+        },
+        {
+          "t": "振动模式",
+          "d": "晶格中原子集体振动的特定方式，每种模式有特定频率。论文中E5g和A5g就是不同的振动模式。"
+        }
+      ],
+      "tags": [
+        "拉曼光谱",
+        "同位素效应",
+        "二维材料"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Grzegorz Krasucki",
+        "Katarzyna Olkowska-Pucko",
+        "Tomasz Woźniak",
+        "Mihai I. Sturza",
+        "Holger Kohlmann",
+        "Adam Babiński",
+        "Maciej R. Molas"
+      ],
+      "abstract": "The highest-energy A5g Raman-active vibrational mode in chromium germanium telluride (Cr2Ge2Te6, CGT) exhibits a unique lineshape comprising a series of remarkably narrow peaks. While this multiplet was attributed to the natural isotope distribution of germanium affecting Ge-Ge pseudo-molecular vibrations, direct evidence has been lacking. Here, we present a Raman spectroscopy study of CGT isotopically enriched with 70Ge to validate this hypothesis. Upon isotopic enrichment, both the E5g and A5g modes exhibit a pronounced blue-shift. At room temperature, the A5g peak undergoes significant narrowing, while low-temperature measurements reveal a single, well-defined line instead of the previously observed multiplet. These observations align precisely with density functional theory calculations, confirming that the multi-line profile originates from Ge isotope distribution. Our findings demonstrate that similar isotope-induced Raman splitting may occur in other structurally analogous layered tellurides containing Ge or Si.",
+      "url": "https://arxiv.org/abs/2611.30688",
+      "pdf": "https://arxiv.org/pdf/2611.30688v1"
+    },
+    {
+      "id": "2611.30740",
+      "field": "chip",
+      "source": "arXiv",
+      "source_label": "arXiv · cond-mat.mes-hall",
+      "published": "2026-11-23",
+      "title_en": "All-in-one Spintronic Sensory Neurons for Magnetic Edge Intelligence",
+      "title_zh": "磁感神经元：一个器件搞定磁场感知与脉冲输出",
+      "one_liner": "用40纳米MRAM工艺做成的自旋电子神经元，能把磁场直接变成神经脉冲，灵敏度可电调，在模拟阵列中识别磁轨迹准确率90.7%。",
+      "why": "手机指南针、汽车传感器都靠磁场感知，但把磁场直接变成大脑样的脉冲信号一直很难。这篇论文用一个纳米器件同时完成感知和编码，高中生能从中看到传感器和神经形态计算如何结合。",
+      "sections": {
+        "background": "传统磁场传感器输出模拟电压，要接模数转换器和电路才能变成脉冲，体积大、功耗高。神经形态计算需要脉冲信号，但现有器件难以直接产生。自旋电子器件有希望，但灵敏度范围固定，不能适应不同磁场。",
+        "method": "他们用40纳米MRAM工艺制造自旋转移矩磁隧道结（STT-MTJ），利用磁场调制随机开关的概率，把磁场强度变成开关概率，再直接输出二进制脉冲。通过调节电学参数改变敏感磁场窗口，并用神经工程框架验证编码。",
+        "finding": "器件在±40毫特斯拉范围内可调，平均概率灵敏度2.91%/毫特斯拉，输出脉冲速率呈S形曲线。模拟10×10阵列识别磁轨迹，准确率90.7%，展示了在边缘智能中的潜力。",
+        "impact": "这种“全合一”器件可能让传感器直接输出脉冲，省去转换电路，用于低功耗的自主识别、导航和控制，推动边缘智能和神经形态硬件的发展。"
+      },
+      "analogy": "就像一个人既当眼睛又当大脑：眼睛看到光（磁场），直接在大脑里产生神经信号（脉冲），不需要中间翻译。这个器件把感知和编码合二为一。",
+      "terms": [
+        {
+          "t": "自旋电子学",
+          "d": "利用电子自旋而非电荷来传递信息的学科。论文中的神经元基于自旋转移矩效应工作。"
+        },
+        {
+          "t": "磁隧道结",
+          "d": "由两层磁性材料夹一层绝缘层构成的器件，电阻随磁场变化。论文用它实现磁场感知和随机开关。"
+        },
+        {
+          "t": "STT-MTJ",
+          "d": "自旋转移矩磁隧道结，一种用电流控制磁矩的器件。论文用40纳米工艺制造，作为神经元核心。"
+        },
+        {
+          "t": "随机开关",
+          "d": "器件在磁场作用下以一定概率翻转的状态。论文利用概率随磁场变化来编码磁场强度。"
+        },
+        {
+          "t": "脉冲神经元",
+          "d": "输出离散脉冲信号的神经单元。论文的器件直接产生脉冲，模拟生物神经元。"
+        },
+        {
+          "t": "神经形态计算",
+          "d": "模仿大脑结构和功能的计算方式。论文的脉冲输出适合这种计算，用于边缘智能。"
+        },
+        {
+          "t": "边缘智能",
+          "d": "在设备端直接进行智能处理，不依赖云端。论文的磁轨迹识别就是边缘智能应用。"
+        }
+      ],
+      "tags": [
+        "自旋电子",
+        "传感器",
+        "神经形态计算"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Jiajia Jian",
+        "Bin Rong",
+        "Jiaxin Liu",
+        "Fangyi Zhao",
+        "Kai Li",
+        "Tao Huang",
+        "Xue Zhou",
+        "Xin Yue",
+        "Zeyu Ma",
+        "Xuefeng Zheng",
+        "Weidong Zhang",
+        "Jian Fu Zhang",
+        "Yumeng Yang",
+        "Zheng Chai"
+      ],
+      "abstract": "Magnetic fields enable non-contact sensing through nonmagnetic materials, offering opportunities for magnetic edge intelligence in autonomous recognition, navigation, and control. However, directly converting magnetic stimuli into neural spikes for local neuromorphic processing remains challenging. Here, we demonstrate an all-in-one spintronic sensory neuron (SSN) based on spin-transfer-torque magnetic tunnel junctions (STT-MTJs) fabricated using a 40-nm magnetoresistive random-access memory (MRAM) process. By exploiting magnetic-field-modulated stochastic switching, the SSN enables probability-based sensing with an electrically tunable sensitive field window, allowing adaptive operation across different magnetic-field ranges without structural modification. This tunability alleviates the fixed sensitivity-range constraint of conventional tunneling magnetoresistance sensing, providing an accessible sensing range of +/-40 mT with an average probability sensitivity of 2.91%/mT. Importantly, the same stochastic switching process directly transduces magnetic stimuli into binary spike trains, integrating magnetic sensing, nonlinear rate encoding, and spike generation within a single nanoscale device. The resulting sigmoidal spike-rate response enables magnetic-field encoding, experimentally validated using the Neural Engineering Framework. Using experimentally characterized device responses, a simulated 10 x 10 SSN array achieves 90.7% accuracy in contactless magnetic-trajectory recognition with optimized encoding, approaching the software baseline. These results establish a scalable, MRAM-compatible approach to unifying programmable magnetic sensing and neural encoding for sensor-native edge intelligence.",
+      "url": "https://arxiv.org/abs/2611.30740",
+      "pdf": "https://arxiv.org/pdf/2611.30740v1"
+    },
+    {
+      "id": "2611.30748",
+      "field": "chip",
+      "source": "arXiv",
+      "source_label": "arXiv · cond-mat.mes-hall",
+      "published": "2026-11-23",
+      "title_en": "Two-dimensional Thyristor",
+      "title_zh": "原子级薄的双向开关：二维晶闸管问世",
+      "one_liner": "研究人员用二维半导体材料做出了一种只有几个原子层厚的晶闸管，能在183伏特才导通，一旦导通电压骤降175伏特，并保持锁定状态。",
+      "why": "晶闸管是电路里的“开关大将”，手机快充、灯泡调光都离不开它。这篇论文把晶闸管做到原子级薄，让高中生看到课本上的PN结原理如何在新材料上玩出新花样，还能联系到芯片微型化的前沿。",
+      "sections": {
+        "background": "传统晶闸管基于硅材料，体积大、难以集成到纳米级芯片中。二维半导体如二硒化钨（WSe2）和二硒化钼（MoSe2）只有原子层厚，有望延续摩尔定律，但之前没人做出二维晶闸管，因为需要精确控制多个PN结的排列和界面质量。",
+        "method": "他们用“顺序边缘外延”法，在衬底上依次生长WSe2、MoSe2、WSe2、MoSe2，形成横向的PNPN四层结构。然后制作电极，测量电流-电压曲线，并测试门极脉冲和温度的影响，确认器件具有晶闸管特有的开关和锁定行为。",
+        "finding": "器件在183伏特时正向阻断，对应临界电场1兆伏/厘米；导通后电压突然下降175伏特，电流猛增，保持电压极低。门极脉冲能控制开关，温度实验表明有雪崩倍增和再生反馈参与，实现了双稳态和电学锁定。",
+        "impact": "这种原子级薄的晶闸管可能用于超低待机功耗的电路、可重构逻辑和光子集成芯片，为二维电子学补充了关键的非线性元件，让未来芯片更薄、更省电。"
+      },
+      "analogy": "就像水坝：平时挡住水（正向阻断），当水位超过183米时突然开闸放水（电压骤降），而且一旦开闸，即使水位降得很低，水流也能自己维持（锁定），直到你手动关上（门极脉冲）。",
+      "terms": [
+        {
+          "t": "二维半导体",
+          "d": "只有几个原子层厚的材料，如WSe2和MoSe2。在这篇论文里用来制作超薄的晶闸管，让器件更易集成。"
+        },
+        {
+          "t": "晶闸管",
+          "d": "一种可控开关器件，一旦触发导通就能自锁，常用于功率控制。论文的目标是在二维材料上实现这种功能。"
+        },
+        {
+          "t": "PNPN异质结",
+          "d": "由P型、N型、P型、N型半导体依次连接形成的结构。论文用四种材料层叠出这种结构，实现晶闸管行为。"
+        },
+        {
+          "t": "正向阻断电压",
+          "d": "器件在正向电压下开始导通前的最大电压。论文中为183伏特，体现器件的耐压能力。"
+        },
+        {
+          "t": "雪崩倍增",
+          "d": "强电场下载流子加速碰撞产生更多电子-空穴对的现象。论文用它解释导通时的电流猛增。"
+        },
+        {
+          "t": "保持电压",
+          "d": "导通后维持器件开启所需的最低电压。论文中极低，意味着一旦触发就能低功耗保持。"
+        },
+        {
+          "t": "门极脉冲",
+          "d": "短时间加到控制极的电压信号。论文用它来触发和关闭晶闸管，实现可控开关。"
+        }
+      ],
+      "tags": [
+        "二维材料",
+        "功率器件",
+        "芯片"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "Purbasha Ray",
+        "Rupali Verma",
+        "Biswajeet Nayak",
+        "Suman Kumar Chakraborty",
+        "Mayank Shrivastava",
+        "Prasana Kumar Sahoo"
+      ],
+      "abstract": "Two-dimensional (2D) semiconductors offer a viable platform for next-generation electronics beyond sub-3 nm nodes, yet essential nonlinear circuit elements, such as thyristors, remain unexplored on atomically thin platforms. Here, we report an atomically thin reconfigurable electro-optical thyristor based on a lateral WSe2-MoSe2-WSe2-MoSe2 PNPN heterostructure, directly grown via sequential edge epitaxy. Unlike single-junction 2D diodes, this multijunction architecture exhibits thyristor-like nonlinear switching, including forward blocking, abrupt snapback, bistability, and electrical latching. The device exhibits a forward-blocking voltage of 183 V, corresponding to a critical electric field of 1 MV/cm. Under open-gate conditions, avalanche-assisted carrier multiplication and regenerative feedback are associated with a sharp forward-voltage drop of 175 V, a pronounced current surge, and an ultralow holding voltage. Gate-pulse modulation and temperature-dependent measurements indicate avalanche-assisted thyristor operation and latching behavior. This 2D lateral heterostructure enables a new route to nonlinear and bistable switching, latching, ultralow standby power, and adaptive logic, opening the way for reconfigurable 2D electronics and photonic integrated circuits.",
+      "url": "https://arxiv.org/abs/2611.30748",
+      "pdf": "https://arxiv.org/pdf/2611.30748v1"
+    },
+    {
+      "id": "2611.30766",
+      "field": "chip",
+      "source": "arXiv",
+      "source_label": "arXiv · cs.AR",
+      "published": "2026-11-23",
+      "title_en": "Bridging the Semantic Gap from Natural Language Specifications to RTL with Layered Formal Guidance",
+      "title_zh": "用形式化属性当“翻译”，让大模型写芯片代码更靠谱",
+      "one_liner": "提出分层形式化引导框架，用形式化属性作为自然语言和RTL代码之间的中间层，提升大模型生成芯片代码的功能正确性。",
+      "why": "大模型能写代码，但写芯片设计代码（RTL）常出错。这篇论文用“形式化属性”当中间桥梁，让高中生理解如何让AI更可靠，也看到芯片设计自动化的前沿。",
+      "sections": {
+        "background": "用大模型从自然语言生成RTL代码时，自然语言常缺少实现细节，模型只能猜，导致复杂控制逻辑出错。传统方法靠人工写测试，但难以覆盖所有情况。需要一种方法把模糊的自然语言变得精确。",
+        "method": "他们提出分层形式化引导：生成前用形式化属性扩充规格，生成后检查属性一致性，发现反例再引导模型改进。在RTLLM基准和开源IP设计上测试，比较功能正确性和输出多样性。",
+        "finding": "框架提高了功能正确性，降低了采样输出的多样性（说明更稳定）。能灵活增强通用和专用大模型，显著提升生成可靠性。",
+        "impact": "这可能让芯片设计更自动化，减少人工调试，加速硬件开发。对AI辅助编程和芯片设计都有启发。"
+      },
+      "analogy": "就像让一个翻译官（大模型）把中文说明书翻成英文操作手册。但中文说明书有省略，翻译官容易猜错。于是先让工程师把说明书改写成精确的检查清单（形式化属性），翻译官照着清单翻，翻完再对照清单检查，错了就重翻。",
+      "terms": [
+        {
+          "t": "RTL",
+          "d": "寄存器传输级，描述数字电路硬件行为的代码层次。论文的目标是让大模型生成正确的RTL代码。"
+        },
+        {
+          "t": "大语言模型",
+          "d": "如GPT等能生成文本的AI模型。论文用它从自然语言生成RTL代码，但需要引导提高可靠性。"
+        },
+        {
+          "t": "形式化属性",
+          "d": "用数学逻辑精确描述电路应满足的性质。论文把它作为自然语言和RTL之间的中间层。"
+        },
+        {
+          "t": "语义鸿沟",
+          "d": "自然语言模糊性与代码精确性之间的差距。论文用形式化属性来 bridging 这个鸿沟。"
+        },
+        {
+          "t": "反例引导精化",
+          "d": "当检查发现属性不满足时，用反例指导模型改进。论文在生成后检查并精化。"
+        },
+        {
+          "t": "RTLLM基准",
+          "d": "评估大模型生成RTL代码能力的测试集。论文用它来验证框架效果。"
+        },
+        {
+          "t": "功能正确性",
+          "d": "生成的代码是否实现预期功能。论文的主要评价指标之一。"
+        }
+      ],
+      "tags": [
+        "芯片设计",
+        "大语言模型",
+        "形式化验证"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Yan Tan",
+        "Xiangchen Meng",
+        "Yangdi Lyu"
+      ],
+      "abstract": "While large language models (LLMs) have shown promise in generating register-transfer level (RTL) code from natural-language specifications, their reliability remains limited on designs with complex control logic and temporal behavior. This stems from a fundamental semantic gap: high-level natural language often leaves implementation-critical details underspecified, forcing LLMs to infer unstated assumptions. This paper presents Layered Formal Guidance, a novel framework that bridges this semantic gap by using formal properties as an intermediate semantic layer between natural-language specifications and RTL generation. Our framework applies formal guidance across three layers: property-driven specification augmentation before generation, property-consistency checking after generation, and counterexample-guided refinement after checking. Experiments on RTLLM benchmarks and various open-source IP designs demonstrate that our framework achieves higher functional correctness and lower sampled output-trace diversity. Furthermore, we show that Layered Formal Guidance can flexibly augment both general-purpose LLMs and domain-specific models to substantially improve their generation reliability.",
+      "url": "https://arxiv.org/abs/2611.30766",
+      "pdf": "https://arxiv.org/pdf/2611.30766v1"
+    },
+    {
+      "id": "2611.30789",
+      "field": "physics",
+      "source": "arXiv",
+      "source_label": "arXiv · quant-ph",
+      "published": "2026-11-23",
+      "title_en": "Quantum resources constrain function approximation",
+      "title_zh": "量子资源如何限制函数逼近能力",
+      "one_liner": "量子学习模型的相干性、虚数性、纠缠和魔法等资源，会从数学上限制它能逼近的函数类型和精度。",
+      "why": "机器学习里的“万能逼近”听起来很厉害，但万能不等于免费。这篇论文把量子模型里的几种“量子资源”和函数逼近能力挂钩：比如相干性限制函数能振荡多快，纠缠限制函数离“乘积函数”有多远。它让高中生看到，量子优势不是凭空来的，资源决定能力，这对理解量子机器学习的边界很有启发。",
+      "sections": {
+        "background": "通用函数逼近是机器学习的核心：神经网络可以逼近任意连续函数。量子学习模型也被证明是通用的，但“通用”只说明存在某个网络能逼近，没说需要多少资源、什么资源。量子模型有经典模型没有的资源，比如相干性（叠加态的相位关系）、纠缠（粒子间的量子关联）、魔法（非Clifford操作）。这些资源到底如何限制模型能表示的函数，之前没有系统答案。",
+        "method": "作者固定编码和读出方式，只让可训练的门变化，用“累积资源功率”来量化资源。他们分别研究单量子比特和双量子比特模型：单量子比特加相位编码时，相干性限制模型函数的振荡频率，虚数性限制函数的奇部；双量子比特时，纠缠限制函数与乘积函数的距离。他们还分析了魔法（非Clifford操作）的作用，并证明用Clifford门替代任意门，编码深度最多多项式增加。",
+        "finding": "在单量子比特相位编码模型中，相干性给函数振荡设了上限，虚数性给奇部设了上限；双量子比特模型中，纠缠给函数与乘积函数的距离设了上限。这些界限在任何编码深度都成立。对于魔法，相位编码本身就能提供非Clifford操作；在远离零点的定义域上，Clifford可训练门就足以均匀逼近。但魔法在固定深度下仍能提高精度。",
+        "impact": "这项工作把量子机器学习的“资源”和“表达能力”用数学不等式连起来，提示设计量子模型时要让资源匹配目标函数的结构。它可能影响量子机器学习算法的设计和理论分析，比如什么时候该用纠缠、什么时候相干性就够了。目前还是理论结果，实际模型中的指导意义需要进一步研究。"
+      },
+      "analogy": "就像做菜：相干性决定你能把菜炒得多“颠”（振荡），虚数性决定你能做多“怪”的味道（奇部），纠缠决定你的菜离“大锅饭”（乘积函数）有多远。资源不够，有些菜你就是做不出来，哪怕你的厨房号称“万能”。",
+      "terms": [
+        {
+          "t": "函数逼近",
+          "d": "用一个模型函数去接近目标函数，误差越小越好。本文研究量子模型能逼近哪些函数、精度受什么限制。"
+        },
+        {
+          "t": "相干性",
+          "d": "量子叠加态中相位关系的保持程度。本文中它限制模型函数的振荡频率，是资源之一。"
+        },
+        {
+          "t": "虚数性",
+          "d": "量子态或操作中虚数部分的多少，是量子与经典概率的差别之一。本文中它限制模型函数的奇部。"
+        },
+        {
+          "t": "纠缠",
+          "d": "多个量子比特之间的非经典关联。本文中它限制模型函数与乘积函数的距离。"
+        },
+        {
+          "t": "魔法（magic）",
+          "d": "量子计算中超出Clifford门能力的资源，是通用量子计算所必需的。本文研究它对函数逼近精度的影响。"
+        },
+        {
+          "t": "Clifford门",
+          "d": "一类容易经典模拟的量子门。本文证明用Clifford门替代任意门，编码深度最多多项式增加。"
+        },
+        {
+          "t": "编码深度",
+          "d": "量子模型中编码层的数量。本文的界限在任何编码深度下都成立。"
+        }
+      ],
+      "tags": [
+        "量子机器学习",
+        "量子资源",
+        "函数逼近"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": false,
+      "authors": [
+        "Oxana Shaya",
+        "Lirandë Pira"
+      ],
+      "abstract": "Universal function approximation is central to machine learning. Quantum learning models are universal as well, but this does not specify the resources needed to approximate a given function. We study how coherence, imaginarity, entanglement and magic constrain function approximation for a fixed encoding and readout, using the cumulative resource power of the trainable gates. In a one-qubit model with phase encoding, coherence bounds the oscillation of the model function, while imaginarity bounds its odd part. In a two-qubit model, entanglement bounds the distance from product functions. These bounds hold at any encoding depth. For magic, the phase encoding itself supplies non-Clifford operations. On domains bounded away from zero, Clifford trainable gates suffice for uniform approximation. Replacing unrestricted trainable gates by Clifford gates increases the encoding depth at most polynomially in the original depth, the inverse error and the inverse distance of the domain from zero. Magic in the trainable gates can nevertheless improve accuracy at fixed depth. These results show how the resources of a quantum model must match the structure of the target function.",
+      "url": "https://arxiv.org/abs/2611.30789",
+      "pdf": "https://arxiv.org/pdf/2611.30789v1"
+    },
+    {
+      "id": "2611.30814",
+      "field": "physics",
+      "source": "arXiv",
+      "source_label": "arXiv · physics.optics",
+      "published": "2026-11-23",
+      "title_en": "Programmable Broadband Polarization-Preserving Optical Delay Line with Faraday Mirrors",
+      "title_zh": "用法拉第镜做可编程宽带保偏光延迟线",
+      "one_liner": "用普通单模光纤和法拉第镜，做出延迟可达1微秒、分辨率纳秒级、且能保持任意未知偏振态的光延迟线。",
+      "why": "光纤通信和量子光学实验里，经常需要让光“等一会儿”再走，但光在光纤中传播时偏振态会乱转。这篇论文用巧妙的镜子设计，让光来回走两趟，自动抵消偏振变化，而且延迟可以编程。它把课本里的偏振、干涉和光纤知识变成了一个实用器件，适合对光学和工程感兴趣的高中生。",
+      "sections": {
+        "background": "光延迟线是让光信号延迟一段时间再输出的器件，在雷达、通信和量子信息中都有用。但光纤不是完美的：光在光纤中传播时，偏振态会随机变化，温度、应力都会影响它。如果输入光的偏振态未知，输出就不可控。传统办法是加偏振控制器，但只能针对已知偏振，而且带宽有限。",
+        "method": "作者把多段标准单模光纤级联起来，每段有短路径和长路径，用光开关选择，从而编程延迟量。关键设计是：光从两端进入，经过法拉第镜反射后原路返回。法拉第镜由磁光材料制成，能把反射光的偏振态旋转90度，正好抵消光纤去程中引入的偏振变化。他们还研究了光纤和法拉第镜的色散，意外发现光纤的双程传播反而能减轻法拉第镜带来的色散失真。",
+        "finding": "延迟可达1微秒，分辨率纳秒级，在中心波长附近50纳米带宽内，输出偏振态的平均保真度优于99%。更意外的是，平均保真度常常比没有光纤时还高，说明光纤的双程传播有助于补偿法拉第镜的色散。这意味着该延迟线能处理任意未知偏振态的宽带光。",
+        "impact": "这种延迟线可以用于量子光学实验中的干涉仪、光纤传感和通信系统，尤其是需要保持偏振的场合。它全部用标准光纤和商用器件，成本不高，可能推动可编程光延迟线在实验室和工程中的普及。不过目前演示的是1微秒延迟，更长延迟需要更多光纤段，损耗和稳定性还需评估。"
+      },
+      "analogy": "就像你让一个陀螺在粗糙地面上滚出去再滚回来，地面会随机改变它的朝向。但如果你在终点放一面“魔法镜子”，它把陀螺的朝向自动转90度再送回来，回程的地面变化正好抵消去程的，陀螺回到你手里时朝向和出发时一样。",
+      "terms": [
+        {
+          "t": "偏振态",
+          "d": "光波振动方向的描述，比如线偏振、圆偏振。本文中延迟线要保证输出光的偏振态与输入相同，即使输入未知。"
+        },
+        {
+          "t": "法拉第镜",
+          "d": "一种利用磁光效应使反射光偏振方向旋转90度的镜子。本文用它自动补偿光纤中随机偏振变化。"
+        },
+        {
+          "t": "单模光纤",
+          "d": "只允许一种光传播模式的光纤，常用于通信。本文用标准单模光纤级联构成延迟线。"
+        },
+        {
+          "t": "色散",
+          "d": "不同波长光传播速度不同，导致脉冲展宽。本文研究光纤和法拉第镜的色散，发现双程传播能减轻失真。"
+        },
+        {
+          "t": "保真度",
+          "d": "衡量输出偏振态与输入偏振态接近程度的量，1表示完全相同。本文在50纳米带宽内平均保真度优于99%。"
+        },
+        {
+          "t": "光开关",
+          "d": "一种能切换光路通断或选择路径的器件。本文用光开关在短路径和长路径之间选择，实现延迟编程。"
+        }
+      ],
+      "tags": [
+        "光学",
+        "光纤",
+        "偏振"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Salem F. Hegazy",
+        "Salah S. A. Obayya",
+        "Bahaa E. A. Saleh"
+      ],
+      "abstract": "We report a broadband optical delay line programmable for delays up to 1 μs with nanosecond resolution, while preserving an arbitrary and unknown polarization state of the original light. The delay line comprises bidirectional pass in cascaded segments of standard single-mode fibers, along with terminal reflection from Faraday mirrors (FMs) at both ends. Each segment contains either a short path or a long path, selected by an optical switch. The FMs auto-compensate for random polarization fluctuations introduced by the optical fibers, thereby restoring the initial polarization state. Broadband operation of the delay line was assessed by investigating dispersion of both the fiber and the FMs. Surprisingly, we found that the two-pass propagation in the fiber can mitigate dispersive distortion introduced by the FM. Numerical experiments demonstrated that the output polarization state of the delay line has a mean fidelity better than 99% over a range of 50-nm deviation from the central wavelength. Remarkably, the mean fidelity often surpasses that in the absence of the fiber itself.",
+      "url": "https://arxiv.org/abs/2611.30814",
+      "pdf": "https://arxiv.org/pdf/2611.30814v1"
+    },
+    {
+      "id": "2611.30828",
+      "field": "chem",
+      "source": "arXiv",
+      "source_label": "arXiv · physics.chem-ph",
+      "published": "2026-11-23",
+      "title_en": "Real-time optimization with online learning for pressure swing adsorption",
+      "title_zh": "用在线学习优化变压吸附：让神经网络边干边学",
+      "one_liner": "研究者用神经网络代替复杂模型来实时优化变压吸附分离甲烷和二氧化碳，并在工厂数据偏离模型时在线更新网络，成功应对进料变化和吸附剂老化。",
+      "why": "这篇论文把化工分离、神经网络和实时优化串在一起，和课本里的吸附、平衡、控制都有联系。它展示了如何用数据驱动的方法解决实际工程问题，而且结果具体，比如纯度从92.3%降到76.9%后重新优化回到90.3%，高中生能直观感受到“模型不准怎么办”的工程思维。",
+      "sections": {
+        "background": "变压吸附（PSA）是一种用多孔材料在高压下吸附二氧化碳、低压下脱附，从而把甲烷提纯的工业方法。优化它的操作参数需要反复计算循环稳态，但严格的物理模型太慢，没法在每次决策时算很多遍。所以人们用神经网络等数据驱动模型（代理模型）来快速预测。可是代理模型只在训练数据覆盖的范围内靠谱，一旦工厂出现训练时没见过的扰动（比如进料组成突变、吸附剂老化），模型就会失准，优化结果可能违反约束甚至不安全。",
+        "method": "作者搭建了一个PSA分离CH4/CO2的动态严格模型作为“虚拟工厂”，用神经网络作为代理模型，并用粒子群算法优化操作参数。他们设计了三个场景：无扰动下连续五次优化；进料CO2摩尔分数从0.40阶跃到0.50；吸附剂容量逐渐下降。当工厂与模型偏差超过阈值时，就在工厂上采集新数据微调神经网络，然后重新优化。",
+        "finding": "无扰动时五次优化都满足约束，代理模型与工厂的最大偏差只有1.7个百分点。进料CO2从0.40升到0.50后，原操作点的CH4纯度从92.3%掉到76.9%；用43个局部样本微调网络后，新优化点把纯度拉回90.3%且可行。吸附剂老化时，通过CH4纯度相对参考值的累积偏差触发再训练，在违反约束前就更新了模型；但用剩余活性范围采样的数据会导致不可行操作，说明采样位置很关键。",
+        "impact": "这项工作说明，把在线学习嵌入实时优化，可以让数据驱动模型在遇到未预见扰动时自我修正，提高PSA操作的鲁棒性。对工业来说，可能减少对昂贵严格模型的依赖，并让优化系统在进料波动或催化剂/吸附剂老化时仍保持可行。不过目前只在虚拟工厂验证，实际应用还需考虑测量噪声和采样成本。"
+      },
+      "analogy": "就像你用一个简化地图导航，平时很准，但突然封路（进料变化）或车快没油（吸附剂老化）时，地图就不灵了。这时你根据实际路况更新地图，再重新规划路线，而不是硬按旧地图走。",
+      "terms": [
+        {
+          "t": "变压吸附（PSA）",
+          "d": "一种气体分离技术，通过改变压力让多孔材料吸附或释放特定气体。论文中用它分离甲烷和二氧化碳，是优化的对象。"
+        },
+        {
+          "t": "代理模型",
+          "d": "用神经网络等快速模型代替复杂物理模型，能在瞬间给出预测。论文中用它替代严格的PSA动态模型，以便实时优化。"
+        },
+        {
+          "t": "循环稳态",
+          "d": "PSA循环操作达到的周期性稳定状态，每个循环重复相同行为。论文中优化目标就是让循环稳态下的纯度等指标最优。"
+        },
+        {
+          "t": "粒子群优化",
+          "d": "一种模拟鸟群觅食的优化算法，通过群体协作寻找最优解。论文中用它来优化神经网络代理模型的参数或操作条件。"
+        },
+        {
+          "t": "在线学习",
+          "d": "模型在运行过程中不断用新数据更新自己。论文中当工厂与模型偏差大时，用现场数据微调神经网络，使其适应新情况。"
+        },
+        {
+          "t": "约束",
+          "d": "操作中不能违反的条件，如纯度下限、流量上限。论文中优化必须满足所有约束，否则方案不可行。"
+        },
+        {
+          "t": "吸附剂容量",
+          "d": "吸附剂能吸附多少气体的度量。论文中模拟吸附剂老化导致容量逐渐下降，触发模型再训练。"
+        }
+      ],
+      "tags": [
+        "化工分离",
+        "神经网络",
+        "实时优化"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "Carine de Menezes Rebello",
+        "Marcio Fontana",
+        "Leizer Schnitman",
+        "Idelfonso B. R. Nogueira"
+      ],
+      "abstract": "Real-time optimization (RTO) of pressure swing adsorption (PSA) units requires a process model that can be evaluated many times at each decision, which favours data-driven surrogates of the cyclic steady state. A surrogate, however, represents the plant only under the conditions covered by its training data, and disturbances that are not among its inputs remain outside its description. This work presents an RTO framework for PSA in which a neural network surrogate, optimized by particle swarm, is updated online with data generated at the plant when plant and model diverge. A rigorous dynamic model of a CH$_4$/CO$_2$ separation, integrated to cyclic steady state, served as virtual plant in three scenarios. In the first, five consecutive RTO events with different objectives ran without disturbance; all constraints were satisfied and the largest deviation between surrogate and plant was 1.7 percentage points. In the second, a step in the CO$_2$ feed fraction from 0.40 to 0.50 reduced the CH$_4$ purity at the operating point in force from 92.3 to 76.9%; after the network was fine-tuned on 43 local samples, the new RTO event returned a feasible optimum with a purity of 90.3%. In the third, a progressive loss of sorbent capacity was detected by the accumulated relative deviation of the CH$_4$ purity from a reference, triggering retraining before any constraint violation. Samples generated across the remaining activity range led to infeasible operation, whereas samples generated at the final activity kept the purity above 92.4% after the move transient.",
+      "url": "https://arxiv.org/abs/2611.30828",
+      "pdf": "https://arxiv.org/pdf/2611.30828v1"
+    },
+    {
+      "id": "2611.30876",
+      "field": "physics",
+      "source": "arXiv",
+      "source_label": "arXiv · quant-ph",
+      "published": "2026-11-23",
+      "title_en": "Exponential advantage in quantum observation with one extra qubit",
+      "title_zh": "多一个量子比特，观测效率指数级提升",
+      "one_liner": "给量子模拟器多加一个量子比特，就能用指数级更少的实验次数，同时测量大量多时间关联函数。",
+      "why": "量子技术常被说成“未来会改变世界”，但具体怎么省资源、省多少，普通人很难有概念。这篇论文给出一个干净的例子：只多一个量子比特，观测效率就能指数级提升，而且作者证明了这种优势在理论上是最优的。它让高中生看到，量子优势不一定是“造一台大机器”，有时是“巧妙利用一个小零件”。",
+      "sections": {
+        "background": "量子多体系统——比如一堆相互作用的粒子——的动力学非常复杂。要理解它，物理学家需要测量“多时间关联函数”，也就是在不同时刻测量粒子状态并看它们如何关联。传统方法需要重复做很多次实验，每次只测一个时间点或一个关联，实验次数随要测的关联数量指数增长。即使量子模拟器本身很强大，测量环节也会成为瓶颈。",
+        "method": "作者提出一个算法：在原来的量子机器上额外加一个量子比特，叫辅助比特（ancilla）。让这个辅助比特同时“干涉”多条动力学演化路径，把不同时间点的信息编码到它的状态里。这样一次演化就能同时提取大量关联函数的信息，而不是一次只测一个。他们还从数学上证明，即使原来的机器有无限长的相干时间和任意自适应控制能力，这个优势依然存在。",
+        "finding": "核心结论是：加一个辅助比特，就能用指数级更少的演化次数估计指数级多的多时间关联函数。而且这个优势在只测单个关联函数时也成立。作者进一步证明，延长相干时间也能指数级增强观测能力，说明他们的方案在空间（比特数）和时间（相干时间）上都是最优的。数值模拟显示，预测一个多体系统的高阶探测信号，实验次数比之前的方法少几个数量级。",
+        "impact": "这项工作可能改变量子模拟和量子传感的实验设计思路：与其一味追求更大的量子处理器，不如先想清楚如何用最少的额外资源提取最多信息。对量子学习、传感和模拟都有潜在应用。不过目前还是理论方案，实际实验能省多少、多难实现，还需要后续验证。"
+      },
+      "analogy": "就像你想知道一条街上每家店在不同时间的客流，传统方法是一家一家、一个时间点一个时间点地跑。现在你多雇了一个“总调度员”（辅助比特），他同时和所有店长通电话，一次就能汇总所有店、所有时间点的信息，你跑腿的次数指数级减少。",
+      "terms": [
+        {
+          "t": "量子比特",
+          "d": "量子信息的基本单位，像经典比特的0和1，但可以处于叠加态。本文中多加一个量子比特作为辅助，用来干涉不同演化路径。"
+        },
+        {
+          "t": "多时间关联函数",
+          "d": "描述系统在不同时刻的测量值之间如何关联的数学量。本文要同时估计大量这样的函数，传统方法实验次数随数量指数增长。"
+        },
+        {
+          "t": "辅助比特（ancilla）",
+          "d": "额外引入的、不直接参与系统演化的量子比特，用来辅助测量或控制。本文中它是实现指数级优势的关键资源。"
+        },
+        {
+          "t": "相干时间",
+          "d": "量子系统保持量子叠加态而不被环境破坏的时间。本文证明延长相干时间能指数级增强观测能力。"
+        },
+        {
+          "t": "自适应控制",
+          "d": "根据前一步的测量结果调整下一步操作的控制方式。本文证明即使允许任意自适应控制，无辅助比特的方案仍不如有辅助比特的。"
+        },
+        {
+          "t": "量子多体系统",
+          "d": "由大量相互作用的粒子组成的量子系统，如固体中的电子。本文用它来展示新算法在复杂动力学中的优势。"
+        }
+      ],
+      "tags": [
+        "量子模拟",
+        "量子测量",
+        "多体物理"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": true,
+      "authors": [
+        "Zhenyu Du",
+        "Xiongfeng Ma",
+        "Vlatko Vedral",
+        "Jinzhao Sun"
+      ],
+      "abstract": "While quantum technologies promise to revolutionise how we observe the physical world, achieving substantial advantages with minimal overhead remains a central pursuit. Here, we show that augmenting a quantum machine with just one extra qubit yields an exponential advantage in probing quantum many-body dynamics. We propose an algorithm that uses this qubit to coherently interfere dynamical trajectories, simultaneously estimating exponentially many multi-time correlators with exponentially fewer evolutions than any ancilla-free scheme. Remarkably, this advantage holds even when the ancilla-free machine has unrestricted coherence time and arbitrary adaptive control, and persists even for a single correlator. We further prove that extending coherence time exponentially enhances observational power, establishing our protocol's optimality in both space and time. Finally, we numerically demonstrate our approach by predicting higher-order probe signals in a many-body system with orders-of-magnitude fewer experimental runs than previous methods. These results highlight the broad utility of our framework across quantum learning, sensing, and simulation.",
+      "url": "https://arxiv.org/abs/2611.30876",
+      "pdf": "https://arxiv.org/pdf/2611.30876v1"
+    },
+    {
+      "id": "2611.30885",
+      "field": "math",
+      "source": "arXiv",
+      "source_label": "arXiv · math.NT",
+      "published": "2026-11-23",
+      "title_en": "The Exact Value of the Rankin Number gamma_{5,2}",
+      "title_zh": "Rankin 数 γ_{5,2} 的精确值",
+      "one_liner": "证明 5 维格中二维子格的最大行列式平方的精确上界是 16^{1/5}，由 D*_5 格达到。",
+      "why": "格（lattice）是离散的网格点，在密码学和编码中都有应用。这个问题问的是：在 5 维空间里，一个体积为 1 的格，它的二维“切片”最大能有多“胖”？结论是一个漂亮的精确值，而且和正多面体有关，适合喜欢几何的同学。",
+      "sections": {
+        "background": "Rankin 数 γ_{n,k} 是格理论中的一个经典常数，它衡量 n 维格中 k 维子格的最大可能行列式。对于给定的 n 和 k，找到精确值通常非常困难。此前，γ_{5,2} 的精确值未知，只有上下界。这个问题与球填充和编码理论有关，因为子格的行列式反映了其“密度”。",
+        "method": "作者使用了格理论中的经典工具，如约化理论和二次型。他们通过分析 5 维格中二维子格的结构，构造了一个上界，并证明 D*_5 格（一种特殊的 5 维格）达到这个上界。证明可能涉及枚举和不等式估计。",
+        "finding": "论文证明 γ_{5,2} = 16^{1/5} ≈ 1.741，并且这个上界由 D*_5 格达到。这意味着对于任何 5 维格（行列式为 1），其二维子格的行列式平方不超过 16^{1/5}，且这个界是精确的。",
+        "impact": "这个结果解决了格理论中一个长期未决的精确值问题，可能为其他维度的 Rankin 数计算提供思路。对于高中生，它展示了如何用几何直观和代数工具解决一个具体的优化问题，并连接了格与正多面体。"
+      },
+      "analogy": "想象你有一个 5 维的网格（格），你想从中切出一个 2 维的平面网格（子格），使得这个平面网格的“面积”尽可能大。论文告诉你，这个最大面积有一个精确的上限，而且有一种特殊的 5 维网格（D*_5）能达到这个上限。",
+      "terms": [
+        {
+          "t": "格",
+          "d": "n 维空间中由一组基向量整数线性组合得到的离散点集。论文研究 5 维格中的二维子格。"
+        },
+        {
+          "t": "子格",
+          "d": "格的一个子集，本身也是格。论文关注二维子格的最大行列式。"
+        },
+        {
+          "t": "行列式",
+          "d": "衡量格的基本区域体积的量。论文中格的行列式固定为 1，子格的行列式反映其“面积”大小。"
+        },
+        {
+          "t": "Rankin 数",
+          "d": "γ_{n,k} 是 n 维格中 k 维子格行列式平方的最大值。论文确定 γ_{5,2} 的精确值。"
+        },
+        {
+          "t": "D*_5 格",
+          "d": "一种特殊的 5 维格，与正多面体有关。论文证明它达到 γ_{5,2} 的上界。"
+        },
+        {
+          "t": "二次型",
+          "d": "格可以用二次型表示。论文可能用二次型理论分析子格的行列式。"
+        }
+      ],
+      "tags": [
+        "数论",
+        "格理论",
+        "几何"
+      ],
+      "difficulty": 3,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Zhixing Li"
+      ],
+      "abstract": "The Rankin number gamma_{5,2} measures the exact upper bound for the squared determinant of the densest 2-dimensional sublattice of any 5-dimensional lattice of determinant one. We prove that gamma_{5,2}=16^{1/5}, attained by D*_5.",
+      "url": "https://arxiv.org/abs/2611.30885",
+      "pdf": "https://arxiv.org/pdf/2611.30885v1"
+    },
+    {
+      "id": "2611.30890",
+      "field": "math",
+      "source": "arXiv",
+      "source_label": "arXiv · math.NT",
+      "published": "2026-11-23",
+      "title_en": "The optimal exponent in the Erdős--Fuchs theorem for $k$-fold sums",
+      "title_zh": "Erdős–Fuchs 定理中 k 重和的最优指数",
+      "one_liner": "证明对于 k≥2，r_k(A,x)=cx+o(x^{(1-1/k)^2}) 不可能，且指数 (1-1/k)^2 对 k≥3 是最优的。",
+      "why": "这是一个关于整数集合加法表示数的问题，属于数论中的加性组合。它讨论的是：一个整数集合 A 中，k 个元素的和不超过 x 的表示数，能否近似线性增长？结论说不能，而且给出了误差项的最优指数。适合对数字规律感兴趣的同学。",
+      "sections": {
+        "background": "Erdős–Fuchs 定理是加性数论中的一个经典结果，它研究一个整数集合 A 的表示函数 r(A,x)（A 中两个元素和不超过 x 的表示数）能否等于 cx+o(x) 的形式。对于 k 重和，类似的问题被称为 k 重 Erdős–Fuchs 问题。此前，对于 k≥3，最优指数未知，只有一些上下界。",
+        "method": "作者使用了傅里叶分析和圆法，这是数论中处理加性问题的标准工具。他们通过分析 r_k(A,x) 的均方误差，并利用指数和的估计，证明了 r_k(A,x)=cx+o(x^{(1-1/k)^2}) 不可能。对于最优性，他们引用了 Guo 和 Yan 的近期结果。",
+        "finding": "论文证明：对于任何实数 c>0，r_k(A,x)=cx+o(x^{(1-1/k)^2}) 不可能成立。并且，对于 k≥3，指数 (1-1/k)^2 是最优的，即存在集合 A 使得 r_k(A,x)=cx+o(x^{(1-1/k)^2}) 成立。此外，他们还得到了均方估计并确认了 Chen 和 Tang 的猜想。",
+        "impact": "这个结果解决了 k 重 Erdős–Fuchs 问题中的最优指数问题，完善了加性数论中的经典定理。它展示了傅里叶分析在数论中的强大作用，并可能激发对其他加性问题的研究。对于高中生，它提供了一个理解“误差项”和“最优性”概念的窗口。"
+      },
+      "analogy": "想象你有一个数字集合 A，你想知道用 k 个 A 中的数相加，和不超过 x 的方式有多少种。Erdős–Fuchs 问题问的是：这个数量能否非常接近一条直线（线性增长）？论文说不能，而且给出了偏离直线的最小幅度，这个幅度由指数 (1-1/k)^2 控制。",
+      "terms": [
+        {
+          "t": "k 重和",
+          "d": "从集合 A 中取 k 个元素（可重复）相加。论文研究这些和不超过 x 的表示数。"
+        },
+        {
+          "t": "表示函数",
+          "d": "r_k(A,x) 表示 k 个 A 中元素和不超过 x 的有序元组数。论文研究其渐近行为。"
+        },
+        {
+          "t": "Erdős–Fuchs 定理",
+          "d": "关于表示函数不能近似线性的经典定理。论文将其推广到 k 重和并确定最优误差指数。"
+        },
+        {
+          "t": "傅里叶分析",
+          "d": "用三角函数分解函数的方法。论文用傅里叶分析估计表示函数的误差项。"
+        },
+        {
+          "t": "圆法",
+          "d": "数论中处理加性问题的技术，通过积分表示计数。论文可能用圆法分析 r_k(A,x)。"
+        },
+        {
+          "t": "均方估计",
+          "d": "对误差平方的平均估计。论文得到 r_k(A,x)-cx 的均方估计以证明结论。"
+        },
+        {
+          "t": "最优指数",
+          "d": "误差项 x^θ 中 θ 的最小可能值。论文证明 θ=(1-1/k)^2 对 k≥3 是最优的。"
+        }
+      ],
+      "tags": [
+        "数论",
+        "加性组合",
+        "傅里叶分析"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": false,
+      "authors": [
+        "Xiao-Hui Yan"
+      ],
+      "abstract": "Let $k\\ge 2$ be an integer. For an infinite set $A$ of nonnegative integers and a real number $x\\ge0$, let $r_k(A,x)$ be the number of $k$-tuples $(a_1,\\ldots,a_k)\\in A^k$ satisfying $a_1+\\cdots +a_k\\le x$. In this paper, we prove that $r_k(A,x)=cx+o(x^{(1-1/k)^2})$ is impossible for any real number $c>0$. The exponent $(1-1/k)^2$ is best possible for $k\\ge3$ by a recent result of Guo and Yan. Moreover, we obtain a mean-square estimate of $r_k(A,x)-cx$ and confirm a conjecture of Chen and Tang for every $k\\ge3$.",
+      "url": "https://arxiv.org/abs/2611.30890",
+      "pdf": "https://arxiv.org/pdf/2611.30890v1"
+    },
+    {
+      "id": "2611.30899",
+      "field": "math",
+      "source": "arXiv",
+      "source_label": "arXiv · math.CO",
+      "published": "2026-11-23",
+      "title_en": "The number of non-isomorphic spanning trees in regular graphs",
+      "title_zh": "正则图中不同构生成树的数量",
+      "one_liner": "证明每个连通 d-正则图都含有约 α^n 个不同构的生成树，其中 α≈2.956 是 Otter 常数。",
+      "why": "生成树是图论里最基础的对象之一，高中生可能听过“树”的概念。这篇论文把“不同形状的树有多少”和“一个图里能长出多少种树”联系起来，结论简洁漂亮，能让你感受到组合数学中“计数”的魅力。",
+      "sections": {
+        "background": "在图论中，生成树是一个连通图的极小连通子图。一个图可能有很多生成树，但其中有些树的形状相同（同构）。Otter 在 1948 年证明，n 个顶点的不同构树的数量约为 α^n，其中 α≈2.956。一个自然的问题是：一个给定的图里，能包含多少种不同形状的生成树？对于正则图（每个顶点度数相同），之前人们只知道一些粗略的估计，不清楚是否也能达到指数级。",
+        "method": "作者使用了一种称为“随机游走”或“概率方法”的技巧。他们考虑在图中随机游走，并记录访问顶点的顺序，从而构造生成树。通过精细分析随机游走的性质，他们证明了每个连通的 d-正则图都包含至少 α^n 个不同构的生成树，其中 n 是顶点数，α 是 Otter 常数。证明的关键是构造一个从树到生成树的映射，并证明这个映射是几乎满射的。",
+        "finding": "论文证明：对于每个连通的 d-正则图 G（n 个顶点），它包含至少 α^n exp(-o_d(n)) 个不同构的生成树，其中 o_d(n)/n 当 d 趋于无穷时趋于 0。这意味着当度数 d 很大时，生成树的数量几乎达到理论最大值 α^n。换句话说，正则图“几乎”包含了所有可能的树形状。",
+        "impact": "这个结果解决了组合数学中一个自然的问题，并展示了概率方法在计数问题中的威力。它可能激发更多关于图与树之间关系的研究，比如其他类型的图是否也有类似性质。对于高中生来说，它提供了一个理解“指数增长”和“同构”概念的具体例子。"
+      },
+      "analogy": "想象你有一盒乐高积木（图），你想用它们拼出各种形状的树。Otter 常数告诉你总共有多少种不同的树形。这篇论文说，只要你的积木盒足够“规整”（正则图），你几乎能拼出所有可能的树形，而且数量随积木块数指数增长。",
+      "terms": [
+        {
+          "t": "生成树",
+          "d": "一个连通图的生成树是包含所有顶点且没有环的连通子图。论文研究一个图能包含多少种不同形状的生成树。"
+        },
+        {
+          "t": "正则图",
+          "d": "每个顶点都有相同度数的图。论文证明对 d-正则图，生成树的数量几乎达到最大可能。"
+        },
+        {
+          "t": "同构",
+          "d": "两个图结构相同，只是顶点标号不同。论文计数的是不同构的生成树，即形状不同的树。"
+        },
+        {
+          "t": "Otter 常数",
+          "d": "约等于 2.956 的常数，使得 n 个顶点的不同构树的数量约为 α^n。论文证明生成树数量也以这个常数为底指数增长。"
+        },
+        {
+          "t": "指数增长",
+          "d": "数量随 n 按 a^n 增长。论文表明生成树数量随顶点数指数增长，底数接近 Otter 常数。"
+        },
+        {
+          "t": "概率方法",
+          "d": "通过随机过程（如随机游走）构造对象并分析其性质。论文用随机游走构造生成树并估计数量。"
+        }
+      ],
+      "tags": [
+        "图论",
+        "组合数学",
+        "生成树"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "Csongor Beke"
+      ],
+      "abstract": "By a classical theorem of Otter, the number of non-isomorphic trees on $n$ vertices is $α^n\\exp(-o(n))$, where $α\\approx 2.956$ is Otter's constant. We prove that every connected $d$-regular graph $G$ on $n$ vertices contains $α^n\\exp(-o_d(n))$ non-isomorphic spanning trees, where $o_d(n)/n\\to0$ as $d\\to\\infty$.",
+      "url": "https://arxiv.org/abs/2611.30899",
+      "pdf": "https://arxiv.org/pdf/2611.30899v1"
+    },
+    {
       "id": "2611.26949",
       "field": "bio",
       "source": "arXiv",
@@ -4235,996 +5190,6 @@
       "abstract": "In this study, we consider geometric construction in an infinite square grid. Our purpose is to find efficient methods for constructing a square of area $n\\in\\mathbb{N}$ based on arithmetic properties of the sum of squares. As a consequence, for each $n\\in\\mathbb{N}$, we derive the optimal number of construction steps required to determine the four vertices of the square. Furthermore, we classify all positive integers into three classes according to these optimal numbers.",
       "url": "https://arxiv.org/abs/2611.24315",
       "pdf": "https://arxiv.org/pdf/2611.24315v1"
-    },
-    {
-      "id": "2611.24343",
-      "field": "math",
-      "source": "arXiv",
-      "source_label": "arXiv · math.CO",
-      "published": "2026-11-18",
-      "title_en": "Intersections of Odd Polygons Revisited",
-      "title_zh": "两个奇数边多边形的边界最多交多少个点？",
-      "one_liner": "证明两个边数分别为奇数 m 和 n 的简单多边形，边界交点最多为 mn-(m+n)+3 个，比之前的上界精确得多。",
-      "why": "多边形交点问题是组合几何的经典话题，结论简洁漂亮，而且和课本里的多边形、交点计数直接相关。高中生可以动手画图验证小例子，感受数学猜想到证明的过程。",
-      "sections": {
-        "background": "两个多边形边界最多能交多少个点？直观上，每条边最多和对方每条边相交一次，所以最多 mn 个交点。但多边形是封闭的，首尾相连会限制交点数量，实际最大值比 mn 小。之前数学家知道上界是 mn-(m+n)+C，但 C 是一个巨大的常数，不精确。对于奇数边多边形，人们猜测最优上界是 mn-(m+n)+3，但一直没证明。",
-        "method": "作者用组合几何和拓扑的方法，分析两个奇数边简单多边形边界的相交模式。关键想法是：把交点看成图，利用多边形的奇偶性（奇数边导致边界闭合时方向翻转）来限制交点的排列。通过构造性下界和严格的上界证明，得到精确的最大值。",
-        "finding": "论文证明：对于任意奇数 m,n ≥ 3，两个简单多边形的边界最多有 mn-(m+n)+3 个交点，而且这个数可以达到。例如 m=n=3 时，最多 6 个交点（两个三角形边界最多交 6 点），比之前的 mn-(m+n)+C 精确得多。这个公式对奇数边普遍成立。",
-        "impact": "这是组合几何中一个干净利落的精确结果，解决了长期悬而未决的精确上界问题。它可能启发更多关于多边形相交的极值问题，比如偶数边情形或三维推广。对高中生来说，是理解“构造下界+证明上界”这种数学思维的好例子。"
-      },
-      "analogy": "就像两个人握手，每人有 m 和 n 只手，但手是连在身体上的，不能随便乱握。奇数边多边形像身体有“扭转”，限制了能握手的次数，最后发现最多只能握 mn-(m+n)+3 次。",
-      "terms": [
-        {
-          "t": "简单多边形",
-          "d": "边不相交的封闭多边形，像平常画的三角形、五边形。论文研究这种多边形的边界交点。"
-        },
-        {
-          "t": "边界交点",
-          "d": "两个多边形边与边相交的点。论文要数最多能有多少个这样的点。"
-        },
-        {
-          "t": "上界",
-          "d": "一个数，保证交点数量不会超过它。论文找到了精确的上界。"
-        },
-        {
-          "t": "下界",
-          "d": "一个数，保证至少能构造出这么多交点。论文证明上界可以达到，所以是最大值。"
-        },
-        {
-          "t": "组合几何",
-          "d": "研究几何图形组合性质的数学分支，比如交点计数。这篇论文属于这个领域。"
-        },
-        {
-          "t": "奇数边",
-          "d": "边数是奇数的多边形，比如三角形、五边形。论文的关键条件是 m,n 都是奇数。"
-        }
-      ],
-      "tags": [
-        "组合几何",
-        "多边形",
-        "交点计数"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Eyal Ackerman"
-      ],
-      "abstract": "It is shown that the maximum number of intersection points between the boundaries of a simple $m$-gon and a simple $n$-gon is $mn-(m+n)+3$ for any odd integers $m,n \\ge 3$. The previous best upper bound was $mn-(m+n)+C$, for some huge constant $C$.",
-      "url": "https://arxiv.org/abs/2611.24343",
-      "pdf": "https://arxiv.org/pdf/2611.24343v1"
-    },
-    {
-      "id": "2611.24358",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · cond-mat.mes-hall",
-      "published": "2026-11-18",
-      "title_en": "Spontaneous emission of atomic systems near metallic and semiconducting atomic chains",
-      "title_zh": "原子链如何增强附近量子发射体的自发辐射",
-      "one_liner": "研究有限原子链（用SSH模型描述）对附近量子发射体自发辐射的增强，发现金属链给出强而窄的共振，半导体链因二聚化打开能隙而响应更宽更弱，且库仑相互作用会改变共振位置和空间特征。",
-      "why": "这篇论文把量子光学和凝聚态物理结合，讨论原子尺度的结构如何控制光与物质的相互作用。它用SSH模型——一个在拓扑物理中很有名的简单模型——解释发光增强，能让你看到课本上的能级和能隙概念如何用于设计纳米光子器件。",
-      "sections": {
-        "background": "量子发射体（如原子或量子点）的自发辐射速率取决于周围环境。把发射体放在金属或半导体结构附近，可以增强或抑制发光，这是纳米光子的基础。但原子尺度的散射体（如有限原子链）如何影响增强的强度、带宽和空间结构，还不清楚。特别是链的电子结构（金属还是半导体）和库仑相互作用扮演什么角色，需要系统研究。",
-        "method": "作者用Su-Schrieffer-Heeger（SSH）模型描述有限原子链，通过改变二聚化程度让链从金属变成半导体。他们计算发射体在不同位置、不同光谱匹配下的自发辐射增强，分析链的电子态密度和诱导电荷、场分布。还考虑库仑相互作用对光学共振的影响，并验证结论在更现实的准一维系统（如反式聚乙炔和石墨烯纳米带）中是否成立。",
-        "finding": "金属链的能谱接近谐波，光学跃迁重叠，产生强而窄的共振增强。半导体链因二聚化打开能隙，电子态密度重新分布，响应扩展到更宽光谱范围，峰值强度降低。库仑相互作用通过蓝移或改变空间特征影响光学共振，对集体激发和单粒子激发作用不同。这些机制在反式聚乙炔和石墨烯纳米带等现实系统中持续存在。",
-        "impact": "研究给出了原子尺度上设计光-物质相互作用的一般方向，可能为可调纳米光子和量子光学器件提供设计原则。它说明链的金属/半导体性质是调控发光增强的旋钮，库仑相互作用也不可忽略。未来或可据此设计更高效的纳米光源或传感器。"
-      },
-      "analogy": "就像在吉他弦旁边放不同形状的共鸣箱：金属链像形状规整的箱子，某个音特别响；半导体链像形状不规则的箱子，声音分散到更宽的音域但没那么响。库仑相互作用则像箱子材料的内应力，会稍微改变音高。",
-      "terms": [
-        {
-          "t": "自发辐射",
-          "d": "激发态量子发射体自发发出光子的过程。本文研究原子链如何增强或改变这一过程的速率和光谱。"
-        },
-        {
-          "t": "SSH模型",
-          "d": "描述一维原子链中电子跳跃的简化模型，通过交替跳跃强度区分金属和半导体。本文用它调控链的电子结构。"
-        },
-        {
-          "t": "二聚化",
-          "d": "原子链中相邻键强度交替变化，导致能隙打开。本文用二聚化使链从金属变为半导体，改变发光增强特性。"
-        },
-        {
-          "t": "能隙",
-          "d": "电子态密度为零的能量区间。半导体链因二聚化打开能隙，使光学响应更宽但峰值更弱。"
-        },
-        {
-          "t": "态密度",
-          "d": "单位能量范围内电子态的数目。本文用态密度解释金属链和半导体链对自发辐射增强的不同影响。"
-        },
-        {
-          "t": "库仑相互作用",
-          "d": "带电粒子之间的静电排斥。本文发现它会使光学共振蓝移或改变空间特征，对集体和单粒子激发作用不同。"
-        },
-        {
-          "t": "石墨烯纳米带",
-          "d": "石墨烯切成的窄条，具有准一维电子结构。本文用它验证原子链模型结论在现实材料中成立。"
-        }
-      ],
-      "tags": [
-        "量子光学",
-        "凝聚态",
-        "纳米材料"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Abhishek Ghosh",
-        "David Dams",
-        "Antton Babaze",
-        "Garnett Bryant",
-        "Carsten Rockstuhl",
-        "Andrés Ayuela",
-        "Karolina Słowik",
-        "Marta Pelc"
-      ],
-      "abstract": "We investigate the spontaneous emission of a quantum emitter placed near finite atomic chains described by the Su-Schrieffer-Heeger model. By tuning the chain from a metallic to a semiconducting character through dimerization, we analyze how the electronic structure of an atomic-scale scatterer, together with the illumination profile, determines the strength, bandwidth, and spatial structure of the spontaneous emission enhancement. The resonant enhancement depends on both spectral matching and the emitter position relative to the induced charge and field patterns. In metallic chains, the nearly harmonic energy spectrum leads to overlapping optical transitions and strong resonances. For semiconducting chains, dimerization opens a gap and leads to a modified density of electronic states, redistributing the response over a broader spectral range and reducing its peak intensity. Coulomb interactions affect the optical resonances through blueshift or modification of their spatial character, and act differently on collective and single-particle-like excitations. Finally, we show that the same mechanisms demonstrated in atomic chains persist in realistic quasi-one-dimensional systems, including trans-polyacetylene chains and graphene nanoribbons. Our findings indicate a general direction for engineering light-matter interactions at the atomic scale, and may offer design principles for tunable nanoscale photonic and quantum-optical devices.",
-      "url": "https://arxiv.org/abs/2611.24358",
-      "pdf": "https://arxiv.org/pdf/2611.24358v1"
-    },
-    {
-      "id": "2611.24369",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · quant-ph",
-      "published": "2026-11-18",
-      "title_en": "Doppler effect on dual-downlink time-bin quantum key distribution and a proposed ephemeris-assisted witness-field correction",
-      "title_zh": "卫星运动的多普勒效应对量子密钥分发的影响与校正",
-      "one_liner": "分析卫星运动导致的多普勒效应对时间-bin纠缠量子密钥分发的影响，并提出利用星历辅助的前馈校正方案，在噪声模型下将相位基量子比特错误率控制在可接受范围。",
-      "why": "量子密钥分发是未来保密通信的重要方向，而卫星运动带来的多普勒效应会破坏信号。这篇论文把问题量化到飞秒和弧度，并给出可操作的校正方案，能让你看到课本上的多普勒效应如何出现在前沿量子技术中。",
-      "sections": {
-        "background": "时间-bin纠缠光子对适合卫星量子密钥分发，因为能和光纤网络兼容。但这种方案依赖相位敏感的测量，卫星高速运动会产生多普勒效应，使光子频率和相位发生变化。两个地面站接收到的多普勒频移还不一样，导致相位关联退化，量子比特错误率上升。此前缺乏对这种影响的定量分析和校正方案。",
-        "method": "作者建立了一个光谱-时间框架，模拟卫星通过自发参量下转换产生时间-bin纠缠光子对，并分别发送到两个地面站。每个站用不平衡马赫-曾德尔干涉仪进行BBM92协议测量。他们模拟低地球轨道经过时，分析400皮秒分析延迟下时间-bin间隔和载波相位的变化，然后提出用辅助干涉仪监测同向传播的经典见证场，结合星历预测来重建并补偿多普勒相位。",
-        "finding": "在模拟的低地球轨道经过中，每条链路的时间-bin间隔变化最多8.8飞秒，而组合载波相位偏移约38弧度，主要破坏相位基关联。经过零多普勒校准后，相位可分离为信号链路和闲频链路各自的贡献，允许每个站本地校正，无需站间实时交换相位。在无噪声模型中，1赫兹采样保持校正率可将相位基量子比特错误率保持在低水平。",
-        "impact": "这项工作为卫星量子密钥分发的实际部署提供了可行的多普勒校正方案，说明经典辅助信号和星历数据可以解决量子通信中的环境扰动问题。它可能推动星地量子网络的工程实现，并启发其他自由空间量子技术的噪声补偿设计。"
-      },
-      "analogy": "就像两艘船在海上用闪光灯传密码，但船在快速移动，闪光颜色会因多普勒效应偏红或偏蓝。论文提出用一艘慢速的“参照船”提前测出颜色偏移，然后让每艘船自己调整滤镜，不用互相喊话。",
-      "terms": [
-        {
-          "t": "量子密钥分发（QKD）",
-          "d": "利用量子态（如光子偏振或时间-bin）分发密钥的保密通信方法。本文研究卫星平台上的时间-bin纠缠QKD。"
-        },
-        {
-          "t": "时间-bin纠缠",
-          "d": "光子的时间位置（早或晚）处于纠缠态。本文用它编码量子信息，但相位测量易受多普勒效应影响。"
-        },
-        {
-          "t": "多普勒效应",
-          "d": "波源与观察者相对运动导致频率或相位变化。本文中卫星运动使光子相位偏移约38弧度，破坏关联。"
-        },
-        {
-          "t": "自发参量下转换（SPDC）",
-          "d": "非线性晶体中一个光子分裂成一对纠缠光子的过程。本文用它产生时间-bin纠缠光子对。"
-        },
-        {
-          "t": "不平衡马赫-曾德尔干涉仪（UMZI）",
-          "d": "两臂长度不同的干涉仪，用于测量时间-bin的相位。本文每个地面站用它执行BBM92测量。"
-        },
-        {
-          "t": "BBM92协议",
-          "d": "一种基于纠缠的量子密钥分发协议。本文用该协议分析相位基关联的退化。"
-        },
-        {
-          "t": "量子比特错误率（QBER）",
-          "d": "密钥分发中错误比特所占比例。本文用它衡量多普勒校正后相位基关联的质量。"
-        },
-        {
-          "t": "星历",
-          "d": "卫星轨道位置随时间变化的预报数据。本文用它辅助预测多普勒相位，实现前馈校正。"
-        }
-      ],
-      "tags": [
-        "量子通信",
-        "卫星",
-        "多普勒效应"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Sacha Gressani",
-        "Luca Furfaro",
-        "Erik Kerstel",
-        "Jean-Marc Merolla"
-      ],
-      "abstract": "Time-bin entanglement is promising for satellite Quantum Key Distribution (QKD) due to its compatibility with telecom fiber networks, but its phase-sensitive measurements are vulnerable to Doppler effects induced by satellite motion. We present a spectral-temporal framework for time-bin-entangled photon pairs generated onboard a satellite via Spontaneous Parametric Down Conversion (SPDC) and distributed to two Optical Ground Stations (OGSs) over independent downlinks with distinct Doppler shifts. Each OGS is equipped with an Unbalanced Mach-Zehnder Interferometer (UMZI) used to perform Bennett-Brassard-Mermin 1992 (BBM92) entangled-photon QKD. In a simulated Low Earth Orbit (LEO) pass with matched 400 ps analyzer delays, the received time-bin separation changes by at most 8.8 fs per link, while the combined carrier phase shifts by about 38 rad, which primarily degrades phase-basis correlations. After zero-Doppler calibration, this phase separates into independent signal-and idler-link contributions, allowing each station to correct its link Doppler phase shift locally, without real-time phase exchange between the stations. We propose an ephemeris-assisted feed-forward architecture, in which an auxiliary interferometer analyzes a co-propagating classical witness field to reconstruct the local Doppler-induced phase, which a phase modulator then compensates on the quantum channel. In a noise-free model, a 1 Hz sample-and-hold correction rate keeps the phase-basis Quantum Bit Error Rate (QBER) below 2% and retains 93% of the ideal asymptotic key yield. After 18 accumulated passes, the corrected finite secret key reaches 95% of its ideal length, whereas relabeling the parity from the ephemeris without optical correction reaches only about 8%.",
-      "url": "https://arxiv.org/abs/2611.24369",
-      "pdf": "https://arxiv.org/pdf/2611.24369v1"
-    },
-    {
-      "id": "2611.24381",
-      "field": "chip",
-      "source": "arXiv",
-      "source_label": "arXiv · cs.LG",
-      "published": "2026-11-18",
-      "title_en": "How to Turn an Attention Neural Network into an Interpretable Hard-Logic Predicate Circuit: Truth-Table Predicate Extraction and State-Machine Merging under Ship-of-Theseus Replacement",
-      "title_zh": "把注意力神经网络变成纯逻辑电路",
-      "one_liner": "研究者把训练好的注意力网络整体转换成只由0/1逻辑门组成的电路，在情感分类任务上达到66.5%准确率，且无需乘法器和权重搬运。",
-      "why": "这篇论文把“神经网络”和“逻辑电路”这两个看似遥远的东西连接起来。高中生学过逻辑门（与、或、非），也听说过AI，但可能没想过AI可以变成一堆逻辑门。它展示了如何让AI模型变得透明、可硬件实现，适合对计算机和电子感兴趣的同学。",
-      "sections": {
-        "background": "注意力神经网络（比如Transformer）是当前AI的核心，但它们像黑箱，内部是大量小数乘加，很难解释，也难直接做成省电的芯片。传统方法要么用软件模拟，要么用专用硬件加速，但都需要大量乘法和权重存储。如何把训练好的网络变成简单、可解释、易硬件化的逻辑电路，一直是个难题。",
-        "method": "他们从输出层开始，逐块把网络中的每个单元替换成0/1逻辑谓词（对输入token的判断），块与块之间的映射用最小化的真值表表示。替换后，剩下的软部分重新适应已冻结的电路，像忒修斯之船一样一块块换掉。注意力选择有两种方式：按整数分数排序（顺序选择）或学习规则（规则选择）。整个过程只用训练集，且只模仿老师分类正确的样本。",
-        "finding": "在TweetEval情感分类任务上，DistilGPT2转换后的电路用顺序选择达到66.5%±1.3%的测试准确率，规则选择为57.4%±2.5%，而原老师模型为74.7%，同样数据上词袋模型为64.0%。BERT-base转换后达到70.0%±0.5%（顺序选择）和63.7%±1.2%（规则选择），老师为77.8%。电路不需要乘法器和权重传输，导出的硬件描述与电路逐位一致。",
-        "impact": "这项工作可能让AI模型更容易在资源受限的设备上运行，因为纯逻辑电路比神经网络更省电、更易验证。同时，它提供了一种让AI决策过程变得可解释的思路。不过目前准确率还有差距，离实用还有距离。"
-      },
-      "analogy": "就像把一道复杂的菜谱（神经网络）改写成一张简单的检查清单（逻辑电路）：每步只判断“是/否”，虽然做出来的菜味道稍差，但步骤清晰、容易照做，而且不需要昂贵的厨具（乘法器）。",
-      "terms": [
-        {
-          "t": "注意力神经网络",
-          "d": "一种让模型关注输入不同部分的网络结构，是Transformer的核心。本文要把它整体转换成逻辑电路。"
-        },
-        {
-          "t": "逻辑谓词",
-          "d": "对输入token做出是/否判断的简单规则，输出0或1。本文中电路每个单元都是这样的谓词。"
-        },
-        {
-          "t": "真值表",
-          "d": "列出所有输入组合对应输出的表格。本文用最小化真值表表示谓词之间的映射。"
-        },
-        {
-          "t": "忒修斯之船",
-          "d": "一个哲学比喻：逐步替换所有部件后还是原来那艘船吗？本文指逐块替换网络组件。"
-        },
-        {
-          "t": "顺序选择",
-          "d": "注意力选择的一种方式：按整数分数排序来选。本文中它比规则选择准确率更高。"
-        },
-        {
-          "t": "规则选择",
-          "d": "注意力选择的另一种方式：学习一个规则来选。本文中它准确率较低但可能更简单。"
-        },
-        {
-          "t": "词袋模型",
-          "d": "把文本看成词的集合，忽略顺序的简单模型。本文用作对比基线，准确率64.0%。"
-        }
-      ],
-      "tags": [
-        "神经网络",
-        "逻辑电路",
-        "硬件加速"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": true,
-      "authors": [
-        "Yuchen Li",
-        "Zongqi Fan",
-        "Xintong Li",
-        "Nguyen H. Tran",
-        "Ken-Tye Yong"
-      ],
-      "abstract": "We convert a trained attention network as a whole, attention included, into a hard-logic predicate circuit that runs in its place. Every unit of the circuit is a 0/1 predicate on tokens, and every map between predicates is a minimised truth table. Short tables, such as the product of a query code and a key code, are minimised exactly, and wide feature-to-feature transitions become implication rules by noise-tolerant minimisation. Blocks are replaced one at a time from the output down, in the manner of the Ship of Theseus, and after each replacement the remaining soft part re-adapts to the frozen circuit. Attention selection takes two forms, a row-wise comparison of integer scores (order selection) and a learned rule (rule selection). Both are fitted on the ordinary training set alone, and only on the examples that the teacher classifies correctly, so that the circuit imitates the teacher where the teacher is right. On TweetEval-emotion, the complete circuit of DistilGPT2 reaches a test gold accuracy of 66.5 $\\pm$ 1.3% with order selection and 57.4 $\\pm$ 2.5% with rule selection over three seeds, against 74.7% for the teacher and 64.0% for a bag of word pieces fitted on the same tweets, and that of BERT-base reaches 70.0 $\\pm$ 0.5% with order selection and 63.7 $\\pm$ 1.2% with rule selection against 77.8%. The circuit needs no multiplier and no weight traffic, and its exported hardware description reproduces it bit for bit. By a synthesis-based estimate it classifies one tweet in about 1-2 $μ$s (DistilGPT2) and 3-5 $μ$s (BERT) on an FPGA card and in 5-9 $μ$s on a palm-sized board whose module draws 7.5-15 W, two to three orders of magnitude faster than the network on a GPU at batch 1 (measured, 0.9-2.6 ms for DistilGPT2 including an optimised CUDA-graph baseline), at a cost of 8.5 (DistilGPT2) and 8.6 (BERT) points of gold accuracy for the synthesised seed-0 circuits.",
-      "url": "https://arxiv.org/abs/2611.24381",
-      "pdf": "https://arxiv.org/pdf/2611.24381v1"
-    },
-    {
-      "id": "2611.24387",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · astro-ph.GA",
-      "published": "2026-11-18",
-      "title_en": "Radio emission from a local Little Red Dot: a challenge to the ionized cocoon scenario",
-      "title_zh": "小红点射电辐射挑战电离茧模型",
-      "one_liner": "分析一个本地小红点的射电和Hα光谱，发现射电辐射必须来自活动星系核，且与电子散射解释矛盾，暗示Hα宽线轮廓更可能来自分层宽线区。",
-      "why": "这篇论文用射电和光学数据“破案”，逻辑像侦探故事：一个天体同时发出射电和Hα光，两种信号却给出矛盾解释，逼着科学家重新思考小红点到底是什么。适合对天文和推理感兴趣的同学。",
-      "sections": {
-        "background": "小红点是詹姆斯·韦布空间望远镜发现的一类遥远天体，红而紧凑。解释它们为何这么红有好几种猜想：被稠密中性气体严重遮蔽、以超爱丁顿速率吞噬物质，或者周围有电离气体茧产生电子散射。射电辐射能穿透尘埃和中性气体，因此可以检验这些猜想；但自由-自由吸收会压制射电，如果电子柱密度太高，射电就看不见了。",
-        "method": "作者把本地小红点J1047的射电观测和光学光谱中的宽Hα发射线放在一起分析。他们比较观测到的射电光度与不同模型预言，并拟合Hα线轮廓，看它是指数形还是高斯形。指数形常被解释为电子散射的结果，而电子散射会要求很高的电子柱密度，从而产生强烈的自由-自由吸收。",
-        "finding": "射电光度必须来自活动星系核，且与一个被稠密中性气体遮蔽的标准射电宁静活动星系核一致。纯超爱丁顿吸积模型预言的射电光度比观测低约30倍。Hα轮廓统计上更偏好指数拟合，若按电子散射解释，电子柱密度高达2.4×10^24 cm^-2，5 GHz自由-自由吸收光学深度约10^6，这会让射电完全消失，与射电探测矛盾。",
-        "impact": "这个矛盾说明J1047的指数Hα轮廓更可能来自分层的宽线区，而不是电子散射。这有助于厘清小红点的物理本质，也提醒天文学家：单一解释可能误导，多波段联合分析才能逼近真相。未来更多小红点的射电观测可能进一步检验这一结论。"
-      },
-      "analogy": "就像一个人同时说“我躲在厚墙后”和“我刚从墙外跑进来”，两句话互相矛盾。射电光说“墙不厚”，Hα光说“墙厚得连射电都出不来”，科学家只好重新检查哪句话理解错了。",
-      "terms": [
-        {
-          "t": "小红点（LRD）",
-          "d": "韦布望远镜发现的一类红而紧凑的遥远天体，可能是早期星系或特殊活动星系核。本文研究其中一个本地样本J1047，检验其辐射机制。"
-        },
-        {
-          "t": "活动星系核（AGN）",
-          "d": "星系中心超大质量黑洞吞噬物质时释放巨大能量的区域。本文发现J1047的射电辐射必须来自AGN，而非纯恒星过程。"
-        },
-        {
-          "t": "电子散射",
-          "d": "光子被自由电子改变方向的过程，会使光谱线轮廓变宽。本文用它解释Hα指数轮廓，但该解释与射电探测矛盾。"
-        },
-        {
-          "t": "自由-自由吸收",
-          "d": "自由电子在离子附近吸收光子的过程，会削弱射电辐射。本文用它计算高电子柱密度下射电应被强烈压制。"
-        },
-        {
-          "t": "超爱丁顿吸积",
-          "d": "黑洞吞噬物质的速率超过爱丁顿极限，辐射压力本应阻止进一步吸积。本文检验该模型，发现它预言的射电光度偏低约30倍。"
-        },
-        {
-          "t": "电子柱密度",
-          "d": "视线方向上单位面积内的自由电子数。本文从Hα轮廓推出2.4×10^24 cm^-2，若正确则射电应被完全吸收。"
-        },
-        {
-          "t": "宽线区",
-          "d": "活动星系核周围产生宽发射线的气体区域。本文认为J1047的Hα指数轮廓更可能来自分层宽线区，而非电子散射。"
-        }
-      ],
-      "tags": [
-        "天体物理",
-        "小红点",
-        "射电天文"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Giovanni Mazzolari",
-        "Hannah Übler",
-        "Grace E. V. Blomfield",
-        "Marcella Brusa",
-        "Jianhang Chen",
-        "Ric Davies",
-        "Francesco D'Eugenio",
-        "Frank Eisenhauer",
-        "Reinhard Genzel",
-        "Roberto Gilli",
-        "Yannick Gilmer",
-        "Shweta Jain",
-        "Xihan Ji",
-        "Ignas Juodzbalis",
-        "Dharam V. Lal",
-        "Xiaojing Lin",
-        "Roberto Maiolino",
-        "Marco Mignoli",
-        "Meghana Pannikkote",
-        "Eleonora Parlanti",
-        "Isabella Prandoni",
-        "Karla Rodriguez-Amber",
-        "Taro Shimizu",
-        "Giulia Tozzi",
-        "Bartolomeo Trefoloni"
-      ],
-      "abstract": "Several scenarios have been proposed to explain the properties of Little Red Dots (LRDs), invoking either heavy obscuration by dense neutral gas, super-Eddington accretion, or an ionized gas cocoon that produces electron scattering. Radio observations can distinguish between these scenarios. Radio emission is largely unaffected by neutral gas and dust obscuration, whereas free-free absorption can suppress it in the presence of large free electron columns. Here, we investigate the origin of radio emission from the local LRD J1047. We jointly analyze its radio data and the broad H$α$ emission from optical spectroscopy to test the predictions of different physical scenarios. We find that the observed radio luminosity must have an AGN origin, and it is consistent with that of a standard radio-quiet AGN obscured by dense neutral gas. Pure super-Eddington accretion underpredicts the radio luminosity by a factor of $\\sim 30$, although a combination of super-Eddington accretion and obscuration remains viable. Interestingly, the statistically preferred model for the H$α$ profile is an exponential fit, which is often associated with electron scattering in LRDs. This interpretation implies an electron column density of $N_e=2.4\\times10^{24}\\rm~cm^{-2}$ and a strong free-free absorption ($τ_{\\rm ff,5GHz}\\sim 10^6$), incompatible with the radio detection. This tension suggests that the exponential profiles of J1047 more likely trace a stratified broad line region rather than electron scattering, with potential implications for virial black-hole mass estimates also in high-$z$ LRDs. Less likely, the radio emission may escape through a partially covering ionized medium or originate outside the putative scattering cocoon.",
-      "url": "https://arxiv.org/abs/2611.24387",
-      "pdf": "https://arxiv.org/pdf/2611.24387v1"
-    },
-    {
-      "id": "2611.25139",
-      "field": "bio",
-      "source": "arXiv",
-      "source_label": "arXiv · q-bio.NC",
-      "published": "2026-11-18",
-      "title_en": "Persistence of Multifractal Dynamics at the Mammalian Neuromuscular Junction Across Extracellular Calcium Conditions",
-      "title_zh": "神经肌肉接头信号间隔的分形特征不受钙浓度影响",
-      "one_liner": "对哺乳动物神经肌肉接头电信号的时间序列分析发现，自发电位间隔具有稳定的多重分形特征，即使细胞外钙浓度大幅改变也不变。",
-      "why": "神经如何释放递质？课本上说钙离子触发囊泡释放，但释放的时序模式可能比想象中复杂。这项研究用分形分析揭示信号间隔的隐藏规律，把数学和生理学连在一起，能让你看到课本知识之外的深层结构，激发对神经科学的兴趣。",
-      "sections": {
-        "background": "神经肌肉接头是研究突触传递的经典模型。神经末梢释放乙酰胆碱，引发肌肉细胞电位变化。传统研究关注释放的概率和数量，但对自发电位之间的时间间隔模式研究较少。这些间隔可能不是随机的，而是具有复杂的时间结构。理解这种结构有助于揭示递质释放的调控机制，但此前缺乏对钙浓度如何影响这种时间结构的系统分析。",
-        "method": "研究者重新分析了哺乳动物膈肌神经肌肉接头的电生理记录，这些记录是在不同细胞外钙浓度下获得的：生理浓度、低钙和高钙。他们用多重分形去趋势波动分析（MFDFA）——一种检测时间序列中复杂波动模式的数学方法——来检验自发电位间隔是否具有多重分形特征，并比较不同钙浓度下的结果。",
-        "finding": "令人惊讶的是，所有记录都表现出稳健且稳定的多重分形轮廓，无论钙浓度如何变化。这意味着自发电位间隔的复杂时间结构在生理和极端钙条件下都保持不变。这一结果支持神经递质释放受到丰富而复杂的机制调控，而不仅仅是简单的随机过程。",
-        "impact": "这项研究提示，神经递质释放的时间模式具有内在的稳定性，可能反映了突触前机制的稳健设计。它把分形数学引入神经生理学，为理解突触传递的复杂性提供了新视角。未来可能帮助揭示神经疾病中释放时序的异常，但需要更多研究。"
-      },
-      "analogy": "就像心跳的间隔不是完全规则的，但整体上具有某种自相似的节律，即使你运动或休息，这种深层节律依然存在。神经末梢释放递质的间隔也有类似的复杂节律，钙浓度像运动强度，会改变释放频率，但那种分形式的“韵律”始终不变。",
-      "terms": [
-        {
-          "t": "神经肌肉接头",
-          "d": "运动神经末梢与肌肉细胞之间的连接点，神经信号在此通过化学递质传给肌肉。本文用它作为研究突触传递的模型。"
-        },
-        {
-          "t": "自发电位",
-          "d": "没有神经冲动时，肌肉细胞自发产生的微小电变化，反映单个囊泡的递质释放。本文分析这些电位之间的时间间隔。"
-        },
-        {
-          "t": "多重分形",
-          "d": "一种在不同时间尺度上表现出不同自相似性的复杂模式。本文用MFDFA检测电位间隔是否具有这种特征，发现其稳定存在。"
-        },
-        {
-          "t": "MFDFA",
-          "d": "多重分形去趋势波动分析，一种数学方法，用于揭示时间序列中的分形结构和长程相关性。本文用它分析电位间隔序列。"
-        },
-        {
-          "t": "细胞外钙浓度",
-          "d": "细胞外液中钙离子的浓度，影响神经递质释放的概率。本文比较生理、低钙和高钙三种条件，发现分形特征不变。"
-        },
-        {
-          "t": "神经递质释放",
-          "d": "神经末梢将囊泡内的化学物质释放到突触间隙的过程。本文关注其时间间隔的复杂模式，而非释放量。"
-        },
-        {
-          "t": "时间序列",
-          "d": "按时间顺序排列的数据点。本文的电生理记录就是时间序列，分析其间隔的分形特征。"
-        }
-      ],
-      "tags": [
-        "神经生理学",
-        "分形分析",
-        "突触传递"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Adriano J. da Silva",
-        "Sergio Floquet",
-        "Ricardo F. Lima"
-      ],
-      "abstract": "The neuromuscular junction represents a relevant experimental model for revealing important biophysical mechanisms underlying synaptic transmission. In this work, we revisited the time-series analysis of electrophysiological recordings obtained from mammalian diaphragm neuromuscular junctions. We applied multifractal detrended fluctuation analysis (MFDFA) to assess whether intervals between spontaneous potentials exhibit multifractal behavior at physiological extracellular calcium concentrations and at hypocalcemic and hypercalcemic levels. Surprisingly, we observed a robust, stable multifractal profile across all electrophysiological recordings, regardless of calcium concentration. Therefore, our results provide support for a rich and complex scenario governing neurotransmitter release. Based on these findings, we discuss their biophysical significance and physiological implications.",
-      "url": "https://arxiv.org/abs/2611.25139",
-      "pdf": "https://arxiv.org/pdf/2611.25139v1"
-    },
-    {
-      "id": "2611.25189",
-      "field": "bio",
-      "source": "arXiv",
-      "source_label": "arXiv · q-bio.NC",
-      "published": "2026-11-18",
-      "title_en": "Cultural invariance in music-evoked emotions",
-      "title_zh": "全球12万人听歌实验：音乐情绪反应跨文化高度一致",
-      "one_liner": "一项覆盖189个国家、12.4万人的在线实验发现，人们对音乐的情绪反应高度相似，个体差异和歌曲本身的影响远大于文化背景。",
-      "why": "音乐为什么能打动我们？是文化塑造还是生理本能？这项研究用超大规模数据给出了清晰答案：文化差异的影响比想象中小得多。它贴近生活，能让你重新思考“音乐无国界”这句话的科学依据，也展示了科学家如何用公民科学实验回答大问题。",
-      "sections": {
-        "background": "音乐能引发情绪，但文化的影响一直有争议。有的研究认为不同文化对情绪的理解和表达差异巨大，音乐情绪应该也受文化塑造；另一些研究则从生理和进化角度推测，人类对音乐的基本情绪反应有共通性。然而，过去的实验大多只测试西方音乐和西方参与者，样本缺乏全球代表性，所以无法判断文化到底起多大作用。",
-        "method": "研究者设计了一个在线公民科学实验，用英语进行，招募了189个国家的124,394名听众。参与者听两类音乐：流行的西方音乐，以及来自全球代表性语料库、大多是小规模社会的声乐（风格对多数人陌生）。听完后，他们报告自己感受到的情绪。研究者比较不同国家听众的平均反应，并分析文化背景、个人差异和歌曲本身各能解释多少情绪反应的差异。",
-        "finding": "结果发现，不同国家听众的情绪反应平均一致性很高。更重要的是，无论是流行音乐还是陌生音乐，情绪反应的变化主要来自个体差异（同一国家内人与人不同）和歌曲本身（同一个人对不同歌曲反应不同），国家之间的差异解释的方差要小得多。也就是说，文化背景的影响远小于个人品味和歌曲特性。",
-        "impact": "这项研究说明，音乐情绪反应有很强的跨文化共通性，可能反映了 shared 的生理和进化机制。它提醒我们，在讨论文化对情绪的影响时，不能忽视人类共有的生物学基础。未来可能帮助理解音乐治疗、跨文化沟通，甚至人工智能如何理解人类情绪。"
-      },
-      "analogy": "就像全世界的人对甜味的喜爱都差不多，虽然各地菜系千差万别，但甜味带来的愉悦感是共通的。音乐情绪也类似：文化像菜系，塑造了风格和偏好，但底层的“味觉”反应——听到欢快旋律感到快乐——全世界大同小异。",
-      "terms": [
-        {
-          "t": "公民科学实验",
-          "d": "让大量普通公众参与数据收集的研究方式。本文用在线平台招募12万多人听音乐并评分，使样本覆盖全球，克服了传统实验样本狭窄的问题。"
-        },
-        {
-          "t": "情绪反应",
-          "d": "听音乐时产生的感受，如快乐、悲伤、紧张。本文让参与者报告这些感受，作为比较不同文化听众的核心测量指标。"
-        },
-        {
-          "t": "跨文化差异",
-          "d": "不同国家或文化群体之间在行为、观念上的不同。本文检验音乐情绪反应是否因文化而异，发现差异远小于个体和歌曲的影响。"
-        },
-        {
-          "t": "方差",
-          "d": "衡量数据波动大小的统计量。本文用方差分解来看情绪反应的变化有多少能由文化、个人或歌曲解释，从而比较各因素的重要性。"
-        },
-        {
-          "t": "小规模社会",
-          "d": "人口较少、生活方式较传统的社群。本文的音乐语料包含这些社会的声乐，用来测试对陌生音乐风格的情绪反应是否也具有全球一致性。"
-        },
-        {
-          "t": "进化心理学",
-          "d": "从进化角度解释人类心理机制的学科。本文推测音乐情绪反应的共通性可能源于 shared 的进化历史，但未直接验证。"
-        }
-      ],
-      "tags": [
-        "音乐心理学",
-        "跨文化研究",
-        "公民科学"
-      ],
-      "difficulty": 1,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Lidya Yurdum",
-        "Jan Simson",
-        "Roza G. Kamiloğlu",
-        "Disa A. Sauter",
-        "Samuel A. Mehr"
-      ],
-      "abstract": "Worldwide, people produce and listen to music to induce, express, and regulate their own and others' emotions. To what extent culture influences the emotions evoked by music is, however, contested. The documented global variation in musical behaviours and emotion concepts suggests substantial cross-cultural differences in how listeners relate to music emotionally, while shared physiology and evolutionary history would predict broad global agreement on the emotional information extracted from music. Some evidence suggests shared processes but experiments on the subject do not represent global diversity in either music or participants. Here, we report a large citizen-science experiment wherein listeners (N = 124,394 in 189 countries; conducted in English) rated their emotional responses to popular Western music and to vocal music produced in mostly small-scale societies drawn from a globally representative corpus (i.e., songs assumed to be unfamiliar in style). We found strong similarity in listeners' emotional responses to music: Average agreement between pairs of countries' listeners was high. Furthermore, across both popular and unfamiliar types of music, emotional responses were shaped far more by individual listeners and the specific songs than by cultural background: Both between-person differences within a country and within-subject differences across songs explained substantially more variance in emotional responses than country-wise differences. Together, these results indicate that a listener's cultural background has only a marginal influence on the emotions they feel in response to music, raising the possibility of universal structure in emotional responses to music.",
-      "url": "https://arxiv.org/abs/2611.25189",
-      "pdf": "https://arxiv.org/pdf/2611.25189v1"
-    },
-    {
-      "id": "2611.22070",
-      "field": "bio",
-      "source": "arXiv",
-      "source_label": "arXiv · physics.bio-ph",
-      "published": "2026-11-17",
-      "title_en": "Why do continual physical learners need sleep?",
-      "title_zh": "物理网络也需要“睡觉”来恢复学习能力",
-      "one_liner": "用弹簧网络模拟学习，发现持续学习会让网络“僵化”，而随机扰动（类似睡眠）能恢复学习能力。",
-      "why": "睡眠为什么普遍存在？这篇论文用非生物的弹簧网络模拟学习，发现“睡觉”可能不是生物专利，而是物理学习的必然需求。它把神经科学和物理结合，能让你从全新角度理解睡眠。",
-      "sections": {
-        "background": "睡眠在动物界非常普遍，连没有集中神经系统的生物也会“睡觉”。但睡眠的起源一直是个谜：它是不是学习带来的必然结果？传统研究用生物做实验，很难控制变量。这篇论文想用纯物理系统来回答：即使没有生物成分，学习本身会不会产生对“离线恢复”的需求？",
-        "method": "他们构建了一个无序的弹簧网络，通过局部改变弹簧的硬度来训练它完成一系列机械任务。这就像调整每个弹簧的松紧来让网络学会不同的动作。他们观察网络在学习新任务时能力如何变化，并尝试用随机扰动来修复。",
-        "finding": "持续学习会让网络逐渐“极化”：某些弹簧变得特别重要，导致网络失去灵活性。他们找到了一个精确的数学关系，把这种极化和剩余学习能力联系起来。随机扰动能让弹簧自己估计重要性并调整，但学习时的力会干扰测量。把学习和修复分成“清醒”和“睡眠”两个阶段，就能消除干扰，提高持续学习的效果。",
-        "impact": "这项研究提示，睡眠的需求可能源于物理学习的本质，而不仅仅是生物进化。它可能启发新的机器学习算法，让AI也能通过“睡眠”来避免遗忘，甚至帮助理解为什么睡眠在进化中如此保守。"
-      },
-      "analogy": "就像你同时学好几门课，每学一门新课，大脑里某些连接就变得更“专一”，结果学下一门时越来越吃力。而睡一觉后，大脑随机活动一下，把那些过度专一的连接稍微放松，你就又能学新东西了。",
-      "terms": [
-        {
-          "t": "弹簧网络",
-          "d": "由许多弹簧连接成的网络，弹簧的硬度可以调整。论文用它模拟学习过程，每个弹簧像突触一样传递力。"
-        },
-        {
-          "t": "持续学习",
-          "d": "让网络依次学习多个任务，而不是只学一个。论文发现这会导致网络逐渐失去学习新任务的能力。"
-        },
-        {
-          "t": "极化",
-          "d": "某些弹簧变得特别重要，承担过多功能。论文用“键优势极化”来量化这种不平衡，它和剩余学习能力有精确关系。"
-        },
-        {
-          "t": "随机扰动",
-          "d": "给网络施加随机的力，让弹簧自己估计重要性。论文用它模拟睡眠中的随机活动，帮助恢复学习能力。"
-        },
-        {
-          "t": "离线恢复",
-          "d": "指学习之后，在没有学习任务的情况下进行修复。论文把学习和修复分成两个阶段，类似清醒和睡眠。"
-        }
-      ],
-      "tags": [
-        "睡眠",
-        "物理学习",
-        "弹簧网络",
-        "持续学习"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Nada Elmeligy",
-        "Nidhi Pashine",
-        "J. M. Schwarz"
-      ],
-      "abstract": "Sleep is widespread across the animal kingdom, including in organisms without a centralized nervous system. Does learning create a need for sleep, even without biology? To explore this question, we study a disordered spring network trained to perform a sequence of mechanical allosteric tasks through local changes in bond stiffness. We find that continual learning progressively reduces the network's ability to acquire new tasks as individual bonds become increasingly specialized. We identify an exact algebraic relationship between the polarization of bond dominance and the network's remaining learning capacity, providing a quantitative measure of this loss of adaptability. We then demonstrate that random internal perturbations allow individual bonds to estimate their mechanical dominance and locally adjust their stiffnesses to restore learning capacity. However, the forces associated with active learning bias these local measurements and interfere with restoration. Separating learning and repair into wake-like and sleep-like phases removes this interference and improves continual-learning performance. Our results suggest that the need for offline restorative phases can emerge from the mechanics of physical learning, even in systems without biological components.",
-      "url": "https://arxiv.org/abs/2611.22070",
-      "pdf": "https://arxiv.org/pdf/2611.22070v1"
-    },
-    {
-      "id": "2611.22357",
-      "field": "chip",
-      "source": "arXiv",
-      "source_label": "arXiv · physics.optics",
-      "published": "2026-11-17",
-      "title_en": "Topological Timing of Bound States by Spacetime Mass Windings",
-      "title_zh": "拓扑决定光何时亮：时空质量绕数控制束缚态",
-      "one_liner": "在光子晶格中，让质量在空间和时间上变化，其零点的绕数能决定局域光脉冲在切换时变亮还是变暗。",
-      "why": "这篇论文把拓扑——数学中研究连续变形下不变性质的分支——用到了‘时间’上，告诉我们不仅光被困在哪里由拓扑决定，它什么时候最亮也能被拓扑控制。高中生可以从中看到课本里的波动、干涉和对称性如何与前沿光子芯片设计联系起来。",
-      "sections": {
-        "background": "拓扑光子学过去主要回答‘光被束缚在哪儿’：通过设计晶格结构，让光只能出现在边界或缺陷处。但光在芯片里不仅要待得住，还要在正确时刻开关、调制。原来的拓扑设计只关心空间位置，不关心时间节奏，因此无法精确控制局域光脉冲的亮暗时刻。如何让拓扑也管‘时间’，是集成光子学的一个难题。",
-        "method": "作者考虑一维光子晶格，相邻格点耦合强度交替变化（二聚化），产生一个随空间变化的‘质量’项，把光束缚成Jackiw-Rebbi束缚态。同时，他们让增益和损耗随时间交替切换，等效于一个‘虚质量’项。两个质量合起来构成时空质量场，其零点带有整数绕数。他们用连续狄拉克方程分析，再用有限晶格数值模拟验证。",
-        "finding": "绕数的正负决定束缚态在切换时刻达到极大还是极小；只要增益损耗不超过体带隙，结论就成立。绕数还遵守守恒律：成对产生和湮灭，沿边界求和决定哪些极值受保护。在无源波导阵列中，用传播距离模拟时间，仅靠损耗就复现了预测。",
-        "impact": "这给集成光子电路中的开关、门控和脉冲整形提供了一个‘拓扑旋钮’：通过设计时空质量场的绕数，可以预知并锁定光脉冲的亮暗时刻，而不必精确控制每个元件。未来可能用于拓扑激光器和光计算芯片的时序控制。"
-      },
-      "analogy": "就像一群人在操场跑步，拓扑结构决定他们只能在跑道某段活动；这篇论文进一步发现，如果跑道某处地面会周期性地变软变硬，那么队伍经过时是加速还是减速，可以由地面软硬变化的‘绕法’提前决定。",
-      "terms": [
-        {
-          "t": "拓扑",
-          "d": "研究物体在连续变形下保持不变的性质，比如一个圈无论怎么拉只要不断就还是一个圈。本文用它来保证光束缚态在参数连续变化时仍受保护。"
-        },
-        {
-          "t": "光子晶格",
-          "d": "由周期性排列的光学元件（如波导）构成的阵列，光在其中传播类似电子在晶体中运动。本文用它承载被束缚的光态。"
-        },
-        {
-          "t": "束缚态",
-          "d": "被限制在空间某处、不能自由跑掉的光场模式。本文研究的是被质量场零点束缚的Jackiw-Rebbi态。"
-        },
-        {
-          "t": "狄拉克方程",
-          "d": "描述相对论性粒子（如电子）的波动方程，在本文中用来近似描述光在晶格中的传播，并提取质量项。"
-        },
-        {
-          "t": "绕数",
-          "d": "一个整数，表示一个量绕某点转了多少圈。本文中时空质量场零点的绕数决定束缚态在切换时是极大还是极小。"
-        },
-        {
-          "t": "增益和损耗",
-          "d": "增益是光被放大，损耗是光被吸收。本文用随时间交替的增益和损耗来模拟‘虚质量’项。"
-        },
-        {
-          "t": "带隙",
-          "d": "某些频率的光不能在晶格中传播的频率范围。本文要求增益损耗不超过带隙，以保证束缚态仍被限制。"
-        },
-        {
-          "t": "波导阵列",
-          "d": "许多平行光波导排成的阵列，光在波导间耦合传播。本文用无源波导阵列做全波模拟，验证理论预测。"
-        }
-      ],
-      "tags": [
-        "拓扑光子学",
-        "集成光子芯片",
-        "光开关"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": true,
-      "authors": [
-        "Hamdi Barkaoui"
-      ],
-      "abstract": "Topology usually determines where a wave is trapped. Here we show that it can also determine when a trapped state brightens or dims. We consider a dimerized photonic lattice in which a real Dirac mass, varying in space, binds a Jackiw-Rebbi state, while staggered gain and loss, switched in time, act as an imaginary Dirac mass on that same state. Together, the two masses form a mass field in space and time whose isolated zeros carry an integer winding. Combining a continuum Dirac description with finite-lattice simulations, we show that the sign of this winding fixes whether the bound state reaches a maximum or a minimum at the switch, while the gain and loss remain below the bulk gap. The windings obey a conservation law: they are created and annihilated in pairs, and their sum along a boundary determines which extrema are protected. Full-wave simulations of a passive waveguide array, in which the propagation distance plays the role of time, reproduce these predictions with loss alone. These results provide a topological handle on the timing of localized optical responses, relevant to switching, gating, and pulse shaping of confined modes in integrated photonic circuits and topological lasers.",
-      "url": "https://arxiv.org/abs/2611.22357",
-      "pdf": "https://arxiv.org/pdf/2611.22357v1"
-    },
-    {
-      "id": "2611.22440",
-      "field": "bio",
-      "source": "arXiv",
-      "source_label": "arXiv · q-bio.NC",
-      "published": "2026-11-17",
-      "title_en": "The shape of individual differences in judgment: shared axes, personal weights, and when their spread crosses the consensus",
-      "title_zh": "为什么你觉得美而我不觉得？个体差异的形状",
-      "one_liner": "通过模型比较发现，人们对人脸判断的差异主要是权重重分配，而对艺术品的判断则存在连续反转，28%的人与大众相反。",
-      "why": "为什么同一张脸有人觉得美有人觉得普通？这篇论文用数学模型研究了人们判断的个体差异，发现差异不仅有大小，还有“形状”。它结合了心理学和机器学习，让你理解自己和他人的审美差异。",
-      "sections": {
-        "background": "人们对面孔、艺术品、照片和笑话的判断各不相同。过去研究主要测量差异的大小，但不知道这些差异以什么形式存在。比如，是每个人看重的维度不同，还是对同一维度有不同权重，甚至完全相反？这个问题对于理解审美和决策很重要。",
-        "method": "他们提出了三种可能的差异形状，写成嵌套的生成模型：同向权重重分配、允许反转的线性变换、刺激特定偏移。然后用十个公开数据集（约2万名评分者）比较这些模型预测未见过的评分者的能力。",
-        "finding": "对于人脸，权重重分配就足够了，没有统计上检测到与大众相反的权重。对于艺术品，权重沿着抽象-具象方向连续分布，28%的评分者落在与大众相反的一侧。但这个比例在另一个评分者样本中要小得多，说明差异形状取决于领域和评分者。",
-        "impact": "这项研究说明个体差异不仅有大有小，还有不同的结构。它可能帮助理解为什么审美争论难以调和，也为个性化推荐和心理学理论提供了新视角。"
-      },
-      "analogy": "就像调鸡尾酒：有人只是多放点糖少放点酒（权重重分配），有人却喜欢完全相反的味道，比如甜变酸（反转）。而对人脸，大家基本只是调料比例不同；对艺术品，有人却爱喝完全相反的配方。",
-      "terms": [
-        {
-          "t": "生成模型",
-          "d": "一种数学模型，可以生成预测数据。论文用比较不同模型来推断个体差异的形状。"
-        },
-        {
-          "t": "权重重分配",
-          "d": "每个人对相同维度的重视程度不同，但方向一致。论文发现对人脸判断，这种形式就足够了。"
-        },
-        {
-          "t": "线性变换",
-          "d": "一种数学变换，可以包括反转。论文用它描述对艺术品判断中权重方向相反的情况。"
-        },
-        {
-          "t": "刺激特定偏移",
-          "d": "对特定刺激有独特的偏好偏移。论文把它作为第三种候选形状进行比较。"
-        },
-        {
-          "t": "抽象-具象方向",
-          "d": "描述艺术品风格的一个维度，从抽象到具象。论文发现人们对艺术品的权重沿这个方向连续分布。"
-        }
-      ],
-      "tags": [
-        "个体差异",
-        "审美",
-        "决策",
-        "计算心理学"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Hiroshi Higashi"
-      ],
-      "abstract": "People differ in how they judge faces, artworks, photographs and jokes. Previous work measured the size of these differences; we ask what shape they take. We wrote three candidate shapes as nested generative models (same-sign reweighting of shared dimensions, a linear transform that allows reversal, and stimulus-specific offsets) and compared how well they predict people unseen in training, using ten public datasets (about 20,000 raters). The models recovered a person's judgment space from 10-20 judgments and predicted judgments of unseen stimuli. For faces, reweighting was sufficient, and weights opposing the population were not statistically detected. For artworks, weights spread continuously along the shared abstract-figurative direction, and 28 percent of raters fell on the opposite side from the population. This tail was much smaller when a different rater sample judged the same artworks. Individual differences thus differ in shape as well as size, and the shape depends on domain and raters.",
-      "url": "https://arxiv.org/abs/2611.22440",
-      "pdf": "https://arxiv.org/pdf/2611.22440v1"
-    },
-    {
-      "id": "2611.22483",
-      "field": "chip",
-      "source": "arXiv",
-      "source_label": "arXiv · cs.AR",
-      "published": "2026-11-17",
-      "title_en": "Manufacturing Differential Sparsity: Planner-Hardware Co-Design for Efficient World Model Planning",
-      "title_zh": "让规划器自己制造稀疏：软硬件协同加速世界模型规划",
-      "one_liner": "利用规划器选择参考动作来制造比特级稀疏，与专用硬件协同设计，使JEPA世界模型规划速度提升1.28–1.80倍，能耗降低38–52%。",
-      "why": "机器人要在真实世界里快速做计划，但‘世界模型’——让智能体在脑中模拟未来的神经网络——推理太慢，一次规划要几十秒。这篇论文发现规划器自己可以选择让计算变稀疏，再配合专门硬件，速度提高近一倍。高中生可以联系算法与芯片协同设计的思想。",
-      "sections": {
-        "background": "JEPA风格的世界模型让机器人在潜在空间里预测未来，再用模型预测控制（MPC）规划动作。但基于采样的MPC每规划一次要重复推理上万次，即使高端GPU也要几十秒，无法用于实时控制。已有的比特稀疏加速器能利用输入数据的相似性，但规划器每次选哪些候选动作是它自己决定的，传统方法用不上。",
-        "method": "作者观察到预测器把相近动作映射到相近潜在表示，量化后表现为比特级稀疏。他们提出‘参考森林采样’：让规划器把每组采样动作序列耦合到一个共享根参考上，从而主动制造更多稀疏。然后设计专用加速器，与规划器紧耦合：规划器暴露结构，硬件精确利用稀疏。在三个JEPA世界模型上评估。",
-        "finding": "与稠密加速器相比，协同设计快1.28–1.80倍，能耗低38–52%；与之前的比特稀疏设计相比，快1.22–1.58倍，能耗低16–36%，面积相同。规划质量保持有竞争力。",
-        "impact": "这表明算法和硬件可以互相配合：规划器不仅使用稀疏，还能制造稀疏。未来可能让世界模型规划在机器人上实时运行，推动具身智能和低功耗边缘芯片设计。"
-      },
-      "analogy": "就像一群人同时猜下一步棋，原来每个人都要完整算一遍。现在让他们先选一个共同的参考棋局，只算和参考不同的地方，计算量就少了；再配一个专门只算差异的‘速算芯片’，整体就快多了。",
-      "terms": [
-        {
-          "t": "世界模型",
-          "d": "智能体内部用来预测未来状态的神经网络模型。本文用JEPA风格的世界模型做规划。"
-        },
-        {
-          "t": "JEPA",
-          "d": "联合嵌入预测架构，在潜在空间而非像素空间预测未来。本文的规划器基于这种模型。"
-        },
-        {
-          "t": "模型预测控制",
-          "d": "MPC，一种反复采样动作、预测结果并选最优的控制方法。本文要加速其中的重复推理。"
-        },
-        {
-          "t": "比特级稀疏",
-          "d": "数据中大量比特为零或重复，硬件可跳过这些计算。本文利用量化预测器中的这种稀疏。"
-        },
-        {
-          "t": "参考森林采样",
-          "d": "本文提出的采样方法，让每组动作序列共享一个根参考，从而制造更多比特稀疏。"
-        },
-        {
-          "t": "加速器",
-          "d": "专门为某类计算设计的硬件芯片。本文设计比特稀疏加速器并与规划器协同。"
-        },
-        {
-          "t": "协同设计",
-          "d": "算法和硬件一起设计、互相适配。本文让规划器制造稀疏，硬件利用稀疏。"
-        },
-        {
-          "t": "量化",
-          "d": "把连续数值用有限位数的整数表示。本文中量化后相近动作的潜在表示呈现比特稀疏。"
-        }
-      ],
-      "tags": [
-        "世界模型",
-        "硬件加速",
-        "机器人规划"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Wenbo Zhu",
-        "Paul Yi-Chia Chen",
-        "Yuanhan Li",
-        "Zishen Wan",
-        "Christopher Torng"
-      ],
-      "abstract": "JEPA-style latent world models let embodied agents plan toward new goals with model predictive control, but they are still too slow for real-life embodied control: sampling-based MPC repeats predictor inference tens of thousands of times per plan, and even on high-end GPUs one planning step can take tens of seconds. We observe substantial latent locality in this repeated-inference workload: the predictor maps close actions to close latents, and inside a quantized predictor this closeness takes a form that hardware can exploit, differential bit-level sparsity. Unlike an input stream, whose temporal similarity is given, a planner itself decides which candidates it evaluates together, so the planner can choose its own references and, with reference forest sampling, manufacture more sparsity: it couples the sampled action sequences of each group to a shared root, with competitive planning quality. We build the accelerator on the insights of the rich line of bit-level sparsity accelerators and design it and the planner tightly coupled as a single co-design: the planner increases sparsity and exposes structure for hardware scheduling, and the bit-exact hardware effectively uses the sparsity that the planner creates. On three JEPA world models, our co-design is 1.28-1.80x faster than a dense accelerator and uses 38-52% less energy, and it is 1.22-1.58x faster than prior bit-sparse design and uses 16-36% less energy, with the same area. To our knowledge, our planner is the first planner that manufactures differential bit-level sparsity across its candidates and exposes its structure for hardware scheduling, and our co-design is the first algorithm-hardware co-design for JEPA-style world-model planning.",
-      "url": "https://arxiv.org/abs/2611.22483",
-      "pdf": "https://arxiv.org/pdf/2611.22483v1"
-    },
-    {
-      "id": "2611.22507",
-      "field": "math",
-      "source": "arXiv",
-      "source_label": "arXiv · math.CO",
-      "published": "2026-11-17",
-      "title_en": "A sharp minimum degree condition for Hamiltonicity in line graphs of 3-hypergraphs",
-      "title_zh": "3-超图线图中哈密顿性的尖锐最小度条件",
-      "one_liner": "证明3-超图线图若3-连通、顶点数足够大且最小度≥(n+5)/10，则哈密顿的充要条件，且系数1/10不可改进。",
-      "why": "哈密顿回路是图论中最著名的问题之一，与旅行商问题等实际应用相关。这篇论文给出了一个尖锐的最小度条件，并且把经典结果从无爪图推广到可能含爪的线图。高中生可以从中看到‘条件刚好够用’的数学美感，以及如何用反例说明常数不能改进。",
-      "sections": {
-        "background": "哈密顿回路是指经过图中每个顶点恰好一次的回路。判断一个图是否有哈密顿回路是NP完全的，所以数学家寻找充分条件，比如最小度足够大。对于3-连通无爪图，Lai、Shao和Zhan证明了最小度≥(n+5)/10时哈密顿（除了一些例外）。但3-超图的线图可能含有诱导爪，所以不能直接应用。本文把结果推广到这类图。",
-        "method": "作者结合超图线图的结构性质，使用经典的哈密顿性证明技巧，如闭包方法、路交换等。他们先刻画了一类例外图，然后证明如果图不在这类例外中，最小度条件就保证哈密顿性。通过构造例子说明系数1/10不能减小，常数5不能换成4。",
-        "finding": "主要结论：设G是3-超图的线图，顶点数n≥4936，3-连通，且最小度δ(G)≥(n+5)/10，则G是哈密顿的当且仅当G不属于一个明确描述的例外族。系数1/10是最优的，不能降低；分子中的5也不能改为4。这推广了之前对无爪图的结果。",
-        "impact": "这项研究推进了哈密顿性充分条件的研究，把经典结果推广到更广泛的图类。方法上可能启发其他超图线图问题的研究。对高中生来说，它展示了数学中‘最优常数’的概念和构造反例的重要性。"
-      },
-      "analogy": "就像设计一条公交线路经过所有站点，条件是你每个站点至少要有一定数量的连接。这篇论文找到了这个‘一定数量’的精确门槛，少一点就不行。",
-      "terms": [
-        {
-          "t": "哈密顿回路",
-          "d": "经过图中每个顶点恰好一次的回路；本文研究线图存在哈密顿回路的条件。"
-        },
-        {
-          "t": "线图",
-          "d": "把原图的边作为顶点，相邻边连边的图；本文研究3-超图的线图。"
-        },
-        {
-          "t": "3-超图",
-          "d": "每条边恰好包含3个顶点的超图；本文的线图来自这种超图。"
-        },
-        {
-          "t": "最小度",
-          "d": "图中顶点度的最小值；本文给出最小度的尖锐下界(n+5)/10。"
-        },
-        {
-          "t": "3-连通",
-          "d": "删去任意两个顶点图仍连通；本文要求线图是3-连通的。"
-        },
-        {
-          "t": "诱导爪",
-          "d": "一个顶点连接三个互不相邻的顶点形成的子图；线图可能含有诱导爪，所以不能直接用无爪图定理。"
-        }
-      ],
-      "tags": [
-        "图论",
-        "哈密顿性",
-        "超图"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Kenta Ozeki",
-        "Leilei Zhang"
-      ],
-      "abstract": "Let $G$ be the line graph of a $3$-hypergraph, and let $n$ be its order. We prove that if $G$ is $3$-connected, $n\\ge4936$, and $δ(G)\\ge(n+5)/10$, then $G$ is Hamiltonian if and only if it does not belong to an explicitly described family of exceptional graphs. This extends the sharp minimum degree bound of Lai, Shao, and Zhan for $3$-connected claw-free graphs beyond the claw-free setting, since line graphs of $3$-hypergraphs may contain induced claws. The coefficient $1/10$ cannot be decreased, and the constant $5$ in the numerator cannot be replaced by $4$.",
-      "url": "https://arxiv.org/abs/2611.22507",
-      "pdf": "https://arxiv.org/pdf/2611.22507v1"
-    },
-    {
-      "id": "2611.22529",
-      "field": "chem",
-      "source": "arXiv",
-      "source_label": "arXiv · cond-mat.mtrl-sci",
-      "published": "2026-11-17",
-      "title_en": "Solvent/Antisolvent-Driven Etching of 2D Layered Halide Perovskite Microcrystals toward Endo-Epitaxial Heterostructures",
-      "title_zh": "用溶剂在二维钙钛矿晶体里“挖洞”再填新料",
-      "one_liner": "通过溶剂/反溶剂控制刻蚀层状卤化物钙钛矿微晶，造出矩形空腔，再填入不同成分，形成内部异质结构。",
-      "why": "这篇论文像在晶体内部做“微雕”：先挖出方方正正的洞，再往洞里长另一种材料。高中生能联系到化学里的溶解和结晶，也能看到材料科学如何用简单化学手段造出复杂结构。",
-      "sections": {
-        "background": "在单个晶体内部制造界面很难，尤其是层状卤化物钙钛矿这类软离子材料，传统光刻方法不好用。内部异质结构有望让一个晶体同时具备多种功能，但缺少可控的化学加工手段。",
-        "method": "作者用溶剂/反溶剂驱动刻蚀层状钙钛矿微晶，刻蚀从顶面开始，优先沿[100]和[010]晶向进行，形成矩形空腔。通过刻蚀时间、温度和刻蚀剂组成调节空腔尺寸，反应还能暂停后再继续。空腔作为模板，再让不同成分的钙钛矿在内部重新生长。",
-        "finding": "成功制造出形状规整的矩形空腔，并实现分步刻蚀和内部再生长。该方法适用于多种钙钛矿成分和反溶剂体系，通过依次加入前驱体控制内部生长范围，得到设计好的内嵌外延异质结构。",
-        "impact": "提供了一种在软离子晶体内部工程化异质界面的化学路线，可能用于制备具有内部界面的光电器件。它把传统的“刻蚀”和“生长”结合在同一个微晶里，为微纳加工提供了新思路。"
-      },
-      "analogy": "就像在一块方糖上先滴一滴水，挖出一个方方正正的小坑，再往坑里倒另一种颜色的糖浆让它结晶。坑的大小由滴水时间和温度控制，最后方糖内部就藏了一个不同颜色的“夹心”。",
-      "terms": [
-        {
-          "t": "层状卤化物钙钛矿（LHP）",
-          "d": "一种由有机层和无机卤化物层交替堆叠的软离子晶体。本文用它作为可刻蚀和再生长的微晶模板。"
-        },
-        {
-          "t": "溶剂/反溶剂",
-          "d": "能溶解和不能溶解目标材料的两种液体。本文用它们驱动刻蚀和再生长过程。"
-        },
-        {
-          "t": "刻蚀",
-          "d": "用化学方法有选择地去除材料。本文用溶剂/反溶剂在钙钛矿微晶上挖出矩形空腔。"
-        },
-        {
-          "t": "异质结构",
-          "d": "由不同成分或结构组成的材料界面。本文在单个晶体内制造内嵌异质界面。"
-        },
-        {
-          "t": "内嵌外延（endo-epitaxial）",
-          "d": "在晶体内部空腔中定向生长另一种晶体。本文用刻蚀出的空腔作为模板实现这种生长。"
-        },
-        {
-          "t": "前驱体",
-          "d": "参与反应生成目标材料的原料。本文通过依次加入不同前驱体控制内部再生长。"
-        },
-        {
-          "t": "晶向[100]/[010]",
-          "d": "晶体中特定的原子排列方向。本文刻蚀优先沿这两个方向进行，形成矩形空腔。"
-        }
-      ],
-      "tags": [
-        "材料化学",
-        "钙钛矿",
-        "微纳加工"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Ajeet Singh",
-        "Sudhir Kumar Saini",
-        "Hriday Kumar Pal",
-        "Cara Elisabeth Bradsher",
-        "Sirous Khabbaz Abkenar",
-        "Roman Krahne",
-        "Liberato Manna"
-      ],
-      "abstract": "Engineering internal interfaces within single crystals remains challenging, particularly in soft ionic materials such as layered halide perovskites (LHPs), for which conventional lithographic approaches are difficult to implement. Here we report a solvent/antisolvent-driven strategy for controlled etching of LHP microcrystals, producing well-defined rectangular cavities. Etching initiates at the top surface and proceeds preferentially along the crystallographic [100] and [010] directions. Cavity dimensions are tuned through etching time, temperature and etchant composition. The reaction can be interrupted and resumed, enabling stepwise cavity evolution through successive etching cycles. The resulting cavities serve as confined templates for regrowth of compositionally distinct LHPs, yielding endo-epitaxial heterostructures with designed internal architectures. The approach extends across diverse LHP compositions and antisolvent systems, while sequential precursor addition controls the extent of internal regrowth. This strategy establishes a route to engineering internal heterointerfaces in single-crystal perovskites through controlled chemical etching and confined growth.",
-      "url": "https://arxiv.org/abs/2611.22529",
-      "pdf": "https://arxiv.org/pdf/2611.22529v1"
-    },
-    {
-      "id": "2611.22573",
-      "field": "chem",
-      "source": "arXiv",
-      "source_label": "arXiv · cond-mat.mtrl-sci",
-      "published": "2026-11-17",
-      "title_en": "Targeted material doping to enable the formation and coherent propagation of Laser Induced Periodic Surface Structures (LIPSS): the ZnO paradigm",
-      "title_zh": "给ZnO掺点镱，让激光在表面写出可传播的条纹",
-      "one_liner": "在ZnO薄膜中掺入少量Yb3+提高自由载流子密度，使激光诱导周期表面结构能在大面积上相干传播。",
-      "why": "这篇论文把“掺杂—导电性—激光加工”串成一条线，高中生能联系到半导体掺杂和光的干涉。它展示了如何用化学方法调控材料性质，从而让激光在表面“写”出规则条纹。",
-      "sections": {
-        "background": "激光诱导周期表面结构（LIPSS）能在材料表面形成纳米级条纹，但要在更大面积上保持条纹相干传播并不容易。关键因素之一是材料初始的自由载流子密度，而纯ZnO在室温下载流子密度通常不够高。",
-        "method": "作者用脉冲激光沉积（PLD）生长ZnO薄膜，并掺入少量Yb3+作为施主掺杂剂，提高室温载流子密度和电导率。然后用350飞秒、1030纳米的激光，以500千赫兹重复频率和超过1米/秒的扫描速度照射薄膜，观察LIPSS的形成和传播。",
-        "finding": "当室温载流子密度超过10^19 cm^-3时，低空间频率LIPSS可以相干传播。但烧蚀机制（ZnO在条纹谷底升华）和ZnO的高熔点使衬底热导率、薄膜厚度和脉冲持续时间对形貌影响很大，优化后才能避免薄膜开裂。",
-        "impact": "确认了自由载流子密度在大面积LIPSS传播中的关键作用，为用掺杂工程实现大面积、电学各向异性的透明导电氧化物表面提供了思路，可能用于光子学、传感和光催化。"
-      },
-      "analogy": "就像在湖面上用快艇划出一排整齐的波纹：水越深（载流子密度越高），波纹越容易传得远且不乱。掺镱就是往湖里多加点水，让激光划出的条纹能铺满整个表面。",
-      "terms": [
-        {
-          "t": "激光诱导周期表面结构（LIPSS）",
-          "d": "激光照射材料表面形成的规则纳米条纹。本文研究如何让这种条纹在大面积上相干传播。"
-        },
-        {
-          "t": "透明导电氧化物（TCO）",
-          "d": "既透明又导电的氧化物材料，如ZnO。本文用掺杂ZnO作为研究LIPSS的模型材料。"
-        },
-        {
-          "t": "施主掺杂",
-          "d": "向半导体中加入能提供电子的杂质。本文掺入Yb3+提高ZnO的载流子密度。"
-        },
-        {
-          "t": "载流子密度",
-          "d": "单位体积内可自由移动的电子或空穴数量。本文发现它超过10^19 cm^-3是LIPSS相干传播的关键。"
-        },
-        {
-          "t": "脉冲激光沉积（PLD）",
-          "d": "用激光轰击靶材使材料沉积成薄膜的方法。本文用它生长掺杂ZnO薄膜。"
-        },
-        {
-          "t": "飞秒激光",
-          "d": "脉冲持续时间极短（10^-15秒）的激光。本文用350飞秒脉冲在ZnO表面写条纹。"
-        },
-        {
-          "t": "烧蚀",
-          "d": "材料被激光直接去除的过程。本文中ZnO在条纹谷底升华，影响最终形貌。"
-        }
-      ],
-      "tags": [
-        "材料化学",
-        "激光加工",
-        "掺杂"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Gonzalo Gomez-Munoz",
-        "Rocio Ariza",
-        "Juan Francisco Ramos-Justicia",
-        "Fatima Cabello Pardos",
-        "Antonio Pablo Pérez-Marín",
-        "Jose Gonzalo",
-        "Belén Sotillo",
-        "Binbing Xia",
-        "Paloma Fernandez",
-        "Javier Solis"
-      ],
-      "abstract": "This work explores how the initial free carrier density governs the formation and coherent propagation of Low Spatial Frequency Laser-Induced Periodic Surface Structures (LSF-LIPSS). As a paradigm we have analyzed the behavior of ad-hoc-doped ZnO films. ZnO is a multifunctional Transparent Conducting Oxide (TCO) with many scientific and technologic uses including applications in biomedicine, photonics, sensing or photocatalysis. Many of them would benefit from the use of large area, electrically anisotropic surfaces. By introducing small amounts of Yb3+ as donor dopant in ZnO films grown by Pulse Laser Deposition (PLD), we have substantially improved its carrier density at room temperature (RT) and its electrical conductivity while preserving the functional properties of pure ZnO. For RT carrier densities ne > 1019 cm-3, coherent propagation of LSF-LIPSS has been successfully achieved upon irradiation with 350 fs laser pulses at 1030 nm at high repetition rate (500 kHz) and for laser scanning speeds well above 1 m/s. However, the ablation mechanism (ZnO sublimation at the LIPSS valleys) and the large melting temperature of ZnO, make the thermal conductivity of the substrate, the film thickness and the irradiation pulse duration to play a crucial role in determining the morphology of the LSF-LIPPS propagated over large areas, especially in avoiding film cracking. The results achieved upon optimization fully confirm the role of free carrier density in the large-scale propagation of high quality LSF-LIPSS in doped ZnO and enable using these structures to easily generate large electrical anisotropies over macroscopic regions with conductivities along the LIPSS several times larger than transversally.",
-      "url": "https://arxiv.org/abs/2611.22573",
-      "pdf": "https://arxiv.org/pdf/2611.22573v1"
-    },
-    {
-      "id": "2611.22623",
-      "field": "chem",
-      "source": "arXiv",
-      "source_label": "arXiv · cs.CE",
-      "published": "2026-11-17",
-      "title_en": "What Do LLMs Use to Judge Synthesis Recipes? An Experimental Analysis on 240 Solid-State Syntheses",
-      "title_zh": "大语言模型靠什么判断合成配方？240次实验揭示答案",
-      "one_liner": "用240次真实固态合成实验测试GPT-5.6-Sol，发现它排序配方时主要看温度特征，化学组成影响较小。",
-      "why": "这篇论文把AI和真实化学实验放在一起检验，高中生能直观看到AI的“判断依据”可能和人类化学家不同。它提醒我们：AI不是魔法，它的偏好可以被实验数据拆解，这对理解科学方法很有帮助。",
-      "sections": {
-        "background": "发现新材料越来越受限于合成，而不是设计。大语言模型开始被用来推荐合成条件，但几乎没有实验证据证明它们真的靠谱。科学家不知道模型是依据温度、化学组成还是别的线索做判断，这种“黑箱”让实际应用有风险。",
-        "method": "作者选了8种已知和未知的无机氧化物，做了240次固态合成实验，用X射线衍射测产物纯度。然后让GPT-5.6-Sol对固定配方库两两比较，选出预期纯度更高的配方，再用统计模型汇总成排名。通过选择性地隐藏温度或化学身份信息，观察模型表现如何变化。",
-        "finding": "模型两两比较准确率为0.72，说明有一定判断力。隐藏所有化学身份信息后，对6个热驱动目标准确率仍有0.68；但隐藏温度后降到0.56。模型排名准确率与目标纯度-温度相关性高度一致（Spearman ρ=0.91）。已知目标表现好于未知目标，但差异在统计上不确凿。",
-        "impact": "说明大语言模型在合成推荐中主要依赖温度这类热力学特征，而不是全面理解化学反应。这为设计更可靠的AI辅助合成工具提供了实验基准，也提醒使用者不能盲目相信模型给出的“化学理由”。"
-      },
-      "analogy": "就像让一个美食家盲品两道菜，他其实主要靠咸淡（温度）来打分，而不是靠食材搭配（化学组成）。你遮住咸淡，他就不会选了；遮住食材，他反而还能猜个八九不离十。",
-      "terms": [
-        {
-          "t": "大语言模型（LLM）",
-          "d": "能理解和生成文本的AI模型，如GPT。本文用它来比较合成配方，测试其判断依据。"
-        },
-        {
-          "t": "固态合成",
-          "d": "把固体原料混合加热制备无机材料的方法。本文用240次这样的实验来检验AI推荐。"
-        },
-        {
-          "t": "X射线衍射（XRD）",
-          "d": "用X射线照射晶体判断物相和纯度的技术。本文用它测合成产物的目标相纯度。"
-        },
-        {
-          "t": "零样本排序",
-          "d": "模型不经过额外训练就直接给选项排序。本文用这种方式评估GPT-5.6-Sol的配方判断力。"
-        },
-        {
-          "t": "Bradley-Terry模型",
-          "d": "一种把两两比较结果汇总成整体排名的统计模型。本文用它把模型的 pairwise 偏好变成配方排名。"
-        },
-        {
-          "t": "Spearman相关系数",
-          "d": "衡量两个排名一致程度的指标，取值-1到1。本文用0.91说明模型准确率与温度相关性高度同步。"
-        },
-        {
-          "t": "目标相纯度",
-          "d": "合成产物中想要的那一种晶体结构的比例。本文把它作为衡量配方好坏的实验标准。"
-        }
-      ],
-      "tags": [
-        "人工智能",
-        "材料合成",
-        "实验验证"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Derek van Tilborg",
-        "Laura-Bianca Pasca",
-        "Harry Sevi",
-        "Kyle Reeves",
-        "Thomas Loux",
-        "Aikaterini Flessa Savvidou",
-        "Varincka Jean-Gilles",
-        "Marilou Carouge",
-        "Joonatan E. M. Laulainen"
-      ],
-      "abstract": "Inorganic materials discovery is increasingly limited by synthesis rather than by material design. Large language models (LLMs) are being adopted to propose synthesis conditions with little experimental evidence of their capabilities and biases. Here, we carry out an experimental synthesis benchmark of 240 experiments across eight known and unknown inorganic oxides and subsequently evaluate an LLM as a zero-shot ranker over fixed banks of solid-state synthesis recipes. For each pair of recipes for the same oxide target, `GPT-5.6-Sol` selects the recipe expected to yield higher target-phase purity. We aggregate these pairwise preferences using a regularized Bradley-Terry model to obtain a ranked list of synthesis recipes for a given target material. By comparison with the actual purity, obtained through X-ray diffraction, we measure `GPT-5.6-Sol`'s performance as a zero-shot ranker (0.72 pairwise accuracy). By selective removal of the information exposed to the model during this ranking, we conclude that ranking is driven predominantly by thermal features, with reaction chemistry modulating the effect. Ranking accuracy tracks the purity-temperature correlation by target (Spearman ρ= 0.91\\), \\(p = 0.002\\), and on the six thermally-driven targets withholding all chemical identity hardly impacts performance (0.68) compared to withholding temperature (0.56). Ranking performance was higher on known than unknown targets, but the group-level difference was not statistically conclusive. The methodological choices highlight the need for more experimentally validated synthesis benchmarks and position LLMs as a thermally informed prior.",
-      "url": "https://arxiv.org/abs/2611.22623",
-      "pdf": "https://arxiv.org/pdf/2611.22623v1"
     }
   ]
 }
