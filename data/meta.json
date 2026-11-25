@@ -7538,5 +7538,323 @@
     "comment": "",
     "url": "https://arxiv.org/abs/2611.30789",
     "pdf": "https://arxiv.org/pdf/2611.30789v1"
+  },
+  "2611.33142": {
+    "id": "2611.33142",
+    "title": "VENUS: A Census of Strong Lensing in a 60-Cluster JWST Survey",
+    "abstract": "We present strong-lensing models for the 57 galaxy clusters observed in Cycle 4 out of the 60 targeted by the JWST Vast Exploration for Nascent, Unexplored Sources (VENUS) program. Models for the remaining three clusters will be incorporated after their observations. The dataset comprises 5013 individual images, corresponding to 1733 multiply-imaged systems, of which 912 have spectroscopic redshift measurements and 227 are newly identified. Using this new wealth of observations, we construct parametric lens models with our $\\mathtt{AstroLensPy}$ software, reproducing the observed image positions with an average image-plane precision $Δ_{\\rm RMS}$ of $0.54''$. With a total imaging area of $576$ arcmin$^2$, VENUS offers the largest homogeneous set of cluster strong-lensing models to date. The clusters yield a combined area of $191$ arcmin$^{2}$ magnified by $|μ|\\geq3$ for a source $z_s=10$, for example, establishing the VENUS fields as a premier survey for high-redshift studies. Among our sample, the clusters MACS J0717.5+3745, RXC J0600.1-2007 and PLCK G287.0+32.9 display the largest Einstein radii ($\\geq 60''$) and magnified areas ($\\mathcal{A}_{z_s=10}^{|μ|\\geq3} \\geq 9$ arcmin$^2$) for a source $z_s=10$, and therefore constitute the most potent gravitational telescopes known to date. Finally, leveraging the statistical power of the sample, we derive scaling relations between various lensing observables (Einstein radius, magnified area, projected mass) and the SZ/X-ray-inferred cluster mass, $M_{500,c}$.",
+    "authors": [
+      "Joseph F. V. Allingham",
+      "Lukas J. Furtak",
+      "Miriam Golubchik",
+      "Ashish K. Meena",
+      "Adi Zitrin",
+      "John Chisholm",
+      "Seiji Fujimoto",
+      "Vasily Kokorev",
+      "Abdurro'uf",
+      "Franz E. Bauer",
+      "Maruša Bradač",
+      "Gabriel Brammer",
+      "Dan Coe",
+      "José M. Diego",
+      "Henry C. Ferguson",
+      "Steven L. Finkelstein",
+      "Tiger Yu-Yang Hsiao",
+      "Yolanda Jiménez-Teja",
+      "José M. Palencia",
+      "Gregor Rihtaršič",
+      "Chris Willott",
+      "Rogier A. Windhorst",
+      "Hollis B. Akins",
+      "Ricardo O. Amorín",
+      "Larry D. Bradley",
+      "Chloe M. Cheng",
+      "Christopher J. Conselice",
+      "David A. Coulter",
+      "Pratika Dayal",
+      "Guillaume Desprez",
+      "Miroslava Dessauges-Zavadsky",
+      "Andreas L. Faisst",
+      "Qinyue Fei",
+      "Brenda Frye",
+      "Yuichi Harikane",
+      "Jeyhan S. Kartaltepe",
+      "Tomokazu Kiyota",
+      "Conor Larison",
+      "Paulo A. A. Lopes",
+      "Ray A. Lucas",
+      "Georgios E. Magdis",
+      "Nicholas S. Martis",
+      "Masami Ouchi",
+      "Richard Pan",
+      "Casey Papovich",
+      "Massimo Pascale",
+      "Justin D. R. Pierel",
+      "Tom Resseguier",
+      "Johan Richard",
+      "Massimo Ricotti",
+      "Luke Robbins",
+      "William Sheu",
+      "Fengwu Sun",
+      "Felix Vecchi",
+      "Brian Welch",
+      "Hiroto Yanagisawa"
+    ],
+    "published": "2026-11-24T18:56:18Z",
+    "primary": "astro-ph.CO",
+    "comment": "51 pages, 16 figures, 2 tables. Submitted to ApJS. Lens models and catalogues will be released at https://jwst-venus.github.io",
+    "url": "https://arxiv.org/abs/2611.33142",
+    "pdf": "https://arxiv.org/pdf/2611.33142v1"
+  },
+  "2611.33112": {
+    "id": "2611.33112",
+    "title": "Robust growth of $α$-tantalum on sapphire at room temperature using atomically thin titanium seed layer",
+    "abstract": "Tantalum (Ta) based superconducting circuits have attracted attention for their low microwave loss. However, reproducible growth of high-quality $α$-phase Ta films remains challenging because film properties are highly sensitive to growth conditions. We present a robust, room-temperature route for $α$-Ta growth on sapphire substrates using an ultrathin Ti seed layer, which significantly widens the accessible deposition parameter space. We compare this approach to Ta films grown at high temperature without a seed layer and at room temperature with a Nb seed. We assess films using structural and surface characterization and quantify microwave loss with coplanar-waveguide (CPW) resonators measured in the quantum regime. We obtain two-level-system (TLS)-limited quality factors comparable to the state of the art for Ta-on-sapphire CPW resonators with similar geometries. In addition, temperature-dependent measurements reveal that high-temperature-grown films and films subjected to extended buffered-oxide etch treatment exhibit additional temperature activated loss, highlighting the role of growth route and post-processing in microwave performance. Our results establish ultrathin seed-layer engineering as a reliable alternative route to reproducible, low-loss $α$-Ta films and motivate closer study of the interfacial mechanisms that govern Ta phase formation.",
+    "authors": [
+      "Anand Kamlapure",
+      "Lucas Hak",
+      "Kishore Kumar Thiyagarajan",
+      "Hozanna Miro",
+      "Marc Beekman",
+      "Matvey Finkel",
+      "Leonardo DiCarlo"
+    ],
+    "published": "2026-11-24T18:44:13Z",
+    "primary": "quant-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.33112",
+    "pdf": "https://arxiv.org/pdf/2611.33112v1"
+  },
+  "2611.33089": {
+    "id": "2611.33089",
+    "title": "Anharmonic enhancement of thermal conductivity in amorphous Ge$_2$Sb$_2$Te$_5$: A consistent picture from molecular dynamics and Wigner transport",
+    "abstract": "Anharmonicity limits heat conduction in crystals, but its role in amorphous solids, where heat is carried mainly by tunneling between quasi-degenerate vibrations, remains unsettled. Here we disentangle the contributions of structural disorder, quantum statistics, and anharmonicity to the thermal conductivity of amorphous Ge$_2$Sb$_2$Te$_5$ (aGST), the prototypical phase-change memory material. Using a single machine-learned potential trained on first-principles data, we compare classical equilibrium and nonequilibrium molecular dynamics (MD), which include anharmonicity to all orders, with harmonic Allen-Feldman theory and the anharmonic Wigner transport equation, both of which include quantum statistics. Four MD approaches agree on a conductivity of 0.171-0.181 W m$^{-1}$ K$^{-1}$ at room temperature, about 16% above the harmonic Allen-Feldman value for the same model, and the Wigner formulation bridges the two: with classical statistics, it agrees with MD to within 5%. We trace this anharmonic enhancement to vibrational couplings that grow with the frequency difference between modes, so that anharmonic broadening opens additional channels for heat conduction. A comparison with silica, alumina, and disordered carbons reveals three regimes, in which anharmonicity reduces, barely affects, or enhances the conductivity. The predicted glass-like increase of the conductivity with temperature is consistent with thermoreflectance measurements. These results show that anharmonicity has no universal effect in disordered solids, and can promote rather than limit heat transport in strongly disordered materials.",
+    "authors": [
+      "Luiz Felipe C. Pereira",
+      "Kamil Iwanowski",
+      "Michele Simoncelli",
+      "Omar Abou El Kheir",
+      "Marco Bernasconi",
+      "Riccardo Mazzarello",
+      "Francesco Mauri"
+    ],
+    "published": "2026-11-24T18:25:21Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "12 pages, 8 figures, 69 references",
+    "url": "https://arxiv.org/abs/2611.33089",
+    "pdf": "https://arxiv.org/pdf/2611.33089v1"
+  },
+  "2611.32662": {
+    "id": "2611.32662",
+    "title": "OpenWoud: Vendor-Unlocked Scalable Adaptive Random Forest Accelerator",
+    "abstract": "Online Machine Learning (ML) enables real-time decision-making on evolving data streams. These dynamic models learn continuously to adapt to new concepts, as previous ones become invalid, but their performance is often limited by throughput. The Adaptive Random Forest (ARF) is a state-of-the-art model for this setting, which naturally exposes parallelism and is therefore well-suited for hardware acceleration. However, prior Field Programmable Gate Array (FPGA)-based accelerators are vendor-locked and rely on resource-hungry Floating-Point (FP) arithmetics, limiting their scalability and portability. We present OpenWoud, a vendor-unlocked ARF framework for FPGAs. Our design replaces FP operators with a flexible FiXed-Point (FxP) arithmetic library and introduces fully transparent, manually scheduled dataflows for training and drift detection. This enables fine-grained time/area trade-offs and predictable behavior across platforms. A comprehensive evaluation on both synthetic and real datasets shows that OpenWoud maintains or increases accuracy (up to +12.89%), compared to a prior FPGA accelerator, while reducing the resource utilization by half. Competitive performance is observed compared to GPU (0.5 - 1.5x speed-up) and an FPGA baseline (0.2 - 0.5x), despite the latter being based on idealized simulation. Crucially, OpenWoud sustains true sample-by-sample inference, unlike GPUs that require batch insertion.",
+    "authors": [
+      "Ewout van Nimwegen",
+      "Elijah Seth Cishugi",
+      "Hendrik Folmer",
+      "Marco Ottavi",
+      "Kuan-Hsun Chen"
+    ],
+    "published": "2026-11-24T14:14:26Z",
+    "primary": "cs.AR",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.32662",
+    "pdf": "https://arxiv.org/pdf/2611.32662v1"
+  },
+  "2611.33128": {
+    "id": "2611.33128",
+    "title": "Classical algorithms for sparse random Hamiltonians via free probability",
+    "abstract": "The search for quantum advantage in average-case problems is a pressing open question in physics and computer science. The widest conjectured example of such an advantage is in simulation of quantum many-body systems, where sign problems and entanglement growth cause the breakdown of many classical methods. Nonetheless, theoretical evidence for or against such an advantage remains scarce. Here, we investigate this in sparse random non-local Hamiltonians. We design a classical algorithm for such Hamiltonians that enables accurate computation of spectral fluctuations, thermal values, and time-ordered and out-of-time-order correlation functions. For any subexponential precision $\\varepsilon$, our algorithm runs in time $(1/\\varepsilon)^{2+o(1)}$, nearly identical to a quantum simulation. Crucially, this applies even at late evolution times, low temperatures, and near critical points, where existing classical methods require exponential time. Rather than directly simulating a quantum state or operator, our algorithm first computes the model's mean behavior and then a short hierarchy of instance-dependent corrections. These corrections predict long-time behavior based on short-time data using free probability theory.",
+    "authors": [
+      "Matthew Ding",
+      "Robbie King",
+      "Thomas Schuster"
+    ],
+    "published": "2026-11-24T18:52:30Z",
+    "primary": "quant-ph",
+    "comment": "15+114 pages, 3+4 figures",
+    "url": "https://arxiv.org/abs/2611.33128",
+    "pdf": "https://arxiv.org/pdf/2611.33128v1"
+  },
+  "2611.33115": {
+    "id": "2611.33115",
+    "title": "Compositionally Tunable Synthesis of High-Entropy Transition Metal Dichalcogenides Exhibiting Above-Room-Temperature Magnetism",
+    "abstract": "As silicon-based electronics approach their physical limits, low-dimensional magnetic materials have attracted increasing attention for next-generation electronic and information technologies. Realizing these opportunities requires two-dimensional (2D) materials with robust and tunable room-temperature magnetism. Here, we report a two-step synthesis strategy for fabricating 2D high-entropy transition metal dichalcogenides (HE-TMDs) incorporating magnetic elements beyond conventional groups 4-6. High-entropy layered double hydroxides (HE-LDHs) are first synthesized via hydrothermal coprecipitation, enabling atomic-level mixing of diverse transition metals across groups 4-12. Subsequent chalcogenization yields 2D HE-TMDs while preserving homogeneous elemental distribution. This approach circumvents the constraints of solid-state reaction, chemical vapor transport methods, enabling the synthesis of compositionally complex and structurally controlled 2D magnets. Representative (VCrFeCoNi)S2-x exhibits robust magnetism above room temperature, demonstrating the potential of this high-entropy design strategy for expanding the compositional and functional diversity of 2D magnetic materials.",
+    "authors": [
+      "Chen Zhang",
+      "Xiahua Zhong",
+      "Dejia Kong",
+      "Wenhu Wang",
+      "Christopher T. Nelson",
+      "Mingfeng Chen",
+      "Xiaoqing He",
+      "Benjamin J. Lawrie",
+      "Hsin-Yun Chao",
+      "Alex L. Melendez",
+      "Peixin Liu",
+      "Benjamin G. Gibson",
+      "Xiaodong Yan",
+      "Xi Wang",
+      "Liangbo Liang",
+      "Zheng Gai",
+      "Huan Zhao",
+      "Yingchao Yang"
+    ],
+    "published": "2026-11-24T18:47:07Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.33115",
+    "pdf": "https://arxiv.org/pdf/2611.33115v1"
+  },
+  "2611.33113": {
+    "id": "2611.33113",
+    "title": "Max-degree filtration, Koszul complexes, and Multicolor Permutation Wordle",
+    "abstract": "We explore the Koszul resolutions of a family of ideals, each generated by multivariate polynomials that split completely into linear factors. The motivating examples come from the game Permutation Wordle of Kutin and Smithline, as analyzed by Kutin, Smithline, and Vatter, and an open question, Conjecture 4.5 in Kutin and Smithline's work on Multicolor Permutation Wordle. For each ideal in this family, with our chosen generators, the Koszul differentials are strict for the max-degree filtration and, more generally, at every multidegree whose coordinates form a set of consecutive integers. The resulting dimension count resolves Kutin and Smithline's conjecture. The proof is an induction in which each inductive step is an iteration. The core argument is human generated. The present proof, developed with AI assistance, separates the iteration of multidegree reductions from the mapping cone induction. This method avoids the need to chase compatibility of lifts up to the top grade of the complex.",
+    "authors": [
+      "Lawren M. Smithline"
+    ],
+    "published": "2026-11-24T18:45:11Z",
+    "primary": "math.AC",
+    "comment": "24 pages, 3 figures",
+    "url": "https://arxiv.org/abs/2611.33113",
+    "pdf": "https://arxiv.org/pdf/2611.33113v1"
+  },
+  "2611.33097": {
+    "id": "2611.33097",
+    "title": "From dispersal to patrol: the extracellular matrix shapes an annealing-like search by Drosophila embryonic macrophages",
+    "abstract": "Hemocytes, the macrophages of Drosophila, disperse through the embryo and then patrol its tissues, moving along basement membranes that they help to build. Because the persistence (H) and amplitude (D) of hemocyte motion vary along each track, it is difficult to describe how movement changes during development and how it depends on basement membrane composition. We analysed trajectories, obtained by selective plane illumination microscopy, of hemocytes in control embryos and in embryos deficient in the basement membrane components laminin (LanB1-deficient) or collagen IV (collagen-deficient). A physics-informed neural network estimates H and D in short windows, each with a calibrated uncertainty. From them we construct an effective diffusivity Deff, defined for any anomalous diffusion as the diffusivity of the unpredictable part of the motion. Its error is uncorrelated with that of H and acts as an effective temperature. Cells decelerate during development by cooling (falling Deff) and forgetting (falling H). Control cells cool gradually while staying persistent. LanB1-deficient cells cool further, forget, lose the coupling between speed and persistence and become nearly Brownian. Collagen-deficient cells cool but keep most of their persistence. Hemocyte movement thus resembles an annealed search, in which laminin, rather than collagen IV, keeps patrolling cells persistent.",
+    "authors": [
+      "Nickolay Korabel",
+      "Tom H. Millard",
+      "Thomas Andrew Waigh"
+    ],
+    "published": "2026-11-24T18:32:45Z",
+    "primary": "q-bio.CB",
+    "comment": "(17 pages, 7 figures)",
+    "url": "https://arxiv.org/abs/2611.33097",
+    "pdf": "https://arxiv.org/pdf/2611.33097v1"
+  },
+  "2611.33154": {
+    "id": "2611.33154",
+    "title": "Dominoes tiling a common figure",
+    "abstract": "Call a two-element subset of $\\mathbb{Z}^2$ a domino. Given finitely many dominoes $D_1,\\ldots,D_k$, we show that there exists a finite non-empty $B\\subset \\mathbb{Z}^2$ such that $B$ can be partitioned into disjoint translates of $D_i$ for all $i$. The proof uses a new absorption mechanism for perfect matchings in algebraically defined hypergraphs.",
+    "authors": [
+      "Peter Keevash",
+      "Jeck Lim"
+    ],
+    "published": "2026-11-24T18:59:23Z",
+    "primary": "math.CO",
+    "comment": "42 pages, 4 figures",
+    "url": "https://arxiv.org/abs/2611.33154",
+    "pdf": "https://arxiv.org/pdf/2611.33154v1"
+  },
+  "2611.33085": {
+    "id": "2611.33085",
+    "title": "Signatures of Kitaev quantum spin liquid states in $α$-RuCl$_3$ revealed by nitrogen-vacancy spin-noise spectroscopy",
+    "abstract": "Bond-dependent magnetic interactions, strong spin-orbit coupling, and quantum fluctuations in $α$-RuCl$_3$ make it an archetypical candidate for exotic Kitaev quantum spin liquid (QSL) states. While electronic transport, neutron scattering, optical and tunneling spectroscopies were used to probe global QSL signatures in large scale $α$-RuCl$_3$ samples, nanoscale evidence of local QSL behavior via a non-invasive experimental probe is still missing. Here, we use diamond nitrogen-vacancy (NV) spin-noise spectroscopy to probe QSL states in α-RuCl3 nanoflakes with thicknesses ranging from 8 to 150 nm over a temperature range of 4.3-250 K. Our measurements reveal a pronounced decrease in the NV spin-lattice relaxation time ($T_{1}$) below ~100 K in proximity to the $α$-RuCl$_3$ flakes, indicating enhanced GHz-frequency magnetic fluctuations. This temperature scale is consistent with the energy scale associated with Kitaev interactions (~8 meV) and the emergence of low-energy fractionalized excitations. Below 50 K, thicker (> 90 nm) flakes exhibit a distinct bi-exponential $T_{1}$ decay, unlike the single-exponential behavior observed for off-flake and thinner (8 nm) flake measurements, suggesting an increasingly heterogeneous magnetic noise environment. These results establish NV spin-noise spectroscopy as a local, non-invasive probe of low-energy spin dynamics in $α$-RuCl$_3$ nanoflakes and open a route to testing predicted noise signatures of fractionalized excitations in atomically thin QSL candidates.",
+    "authors": [
+      "Jitender Kumar",
+      "Sehrish Iqbal",
+      "Himani Saraswat",
+      "Benjamin Hammons",
+      "Tianlin Li",
+      "Ariel Smooha",
+      "Rupak Timalsina",
+      "Arnab K. Pariari",
+      "Sy-Hwang Liou",
+      "Xia Hong",
+      "Markus Hücker",
+      "Amit Finkler",
+      "Abdelghani Laraoui"
+    ],
+    "published": "2026-11-24T18:21:32Z",
+    "primary": "cond-mat.str-el",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.33085",
+    "pdf": "https://arxiv.org/pdf/2611.33085v1"
+  },
+  "2611.32990": {
+    "id": "2611.32990",
+    "title": "Cell and nuclear shapes predict confined motility",
+    "abstract": "Cancer metastasis relies on an enhanced property of cells to migrate efficiently even through constrictions smaller than their nucleus. Both cell and nuclear morphology may influence this process. How these morphologies relate to the likelihood that a cell will transit through a constriction remains unclear. Here we combine microfluidic experiments with machine learning to predict whether MDA-MB-231 breast cancer cells are able to transit through narrow constrictions. Cells migrate within vertically confined boxes, and may migrate into neighboring boxes by transiting through constrictions, requiring a deformation of the nucleus. Defining a set of 12 geometrical features derived from cell and nuclear contours, we find that their average values are not statistically indicative of whether or not a cell will transit. To overcome this limitation, we use trajectories to train classifiers and evaluate their ability to predict future transit events. We find that the cell area and cell circularity carry most of the predictive information and less circular cells are more likely to transit. Without retraining, the models also predict transit through narrower constrictions and in more adhesive substrates. Morphological features of cells about 30 minutes before a transit event proved most informative about future transit events occurring or not. Together, our results show that cell shape, readable from simple contour descriptors, contains a transferable but condition-dependent signature of imminent transit.",
+    "authors": [
+      "Malcolm Mehrabian-Terlexis",
+      "Jacqueline Janssen",
+      "Paul Sitoleux",
+      "Thierry Mora",
+      "Aleksandra M. Walczak",
+      "Cécile Sykes"
+    ],
+    "published": "2026-11-24T17:19:58Z",
+    "primary": "q-bio.QM",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.32990",
+    "pdf": "https://arxiv.org/pdf/2611.32990v1"
+  },
+  "2611.32326": {
+    "id": "2611.32326",
+    "title": "Longitudinal Characterization of Personalized Hydration Dynamics Using a Facial-Video Digital Hydration Biomarker",
+    "abstract": "Background. Hydration is often assessed at a single time point despite continuous changes in body water. A facial-video biomarker has tracked hydration-state transitions, but its longitudinal behavior is unclear. Objective. To assess within-person hydration score changes, individual differences in fluid response, and implications for personal calibration. Methods. Five adults completed water and electrolyte days with an identical 2.0 L fluid schedule, using facial videos every 30 minutes over 12 hours (250 videos). On a separate morning, each completed a 500 mL electrolyte challenge with baseline and four follow-up videos over 2 hours (25 videos). Analyses assessed trajectories, post-drink changes, variability, time at or above score 50, and exploratory effects of starting score and beverage day. Results. The first scan was the day's lowest on 7 of 10 days. Across 50 intakes, the mean post-drink change was +4.0 points, exceeding a shuffled-time comparison (p less than 0.001). For 21 intakes starting below 50, no subsequent score fell; the mean rise was +11.3 points versus +5.7 expected under permutation (p less than 0.001). Intakes starting at 50 or above showed no rise beyond chance. After 500 mL electrolytes, mean change over 2 hours was positive for all five participants, with peak increases of 7.2 to 22.6 points at 30 to 90 minutes. Despite identical fluid schedules, time at or above 50 ranged from 16% to 100%. The electrolyte day showed a greater mean increase from morning baseline than the water day (+7.7 points), although day order was fixed. Conclusion. Facial-video hydration scores showed longitudinal changes associated with drinking and marked individual differences. These exploratory findings support further research on personal calibration and hydration protocols in larger controlled studies.",
+    "authors": [
+      "Janindu Athukorala",
+      "D. M. J. Prathapa",
+      "Thanveer Ahamed",
+      "Yudara Kularathne"
+    ],
+    "published": "2026-11-24T10:16:50Z",
+    "primary": "cs.CV",
+    "comment": "18 pages, 8 figures, 5 tables",
+    "url": "https://arxiv.org/abs/2611.32326",
+    "pdf": "https://arxiv.org/pdf/2611.32326v1"
+  },
+  "2611.32652": {
+    "id": "2611.32652",
+    "title": "Power Side-Channel Evaluation using Multi-FPGA Systems",
+    "abstract": "Complex out-of-order processors are difficult to evaluate for power side-channel leakage before tapeout. A single FPGA often lacks sufficient capacity, whereas conventional CAD-based analysis is too slow to support the large numbers of traces required by practical attacks. Multi-FPGA emulation provides greater capacity, but existing partitioning schemes are not security-aware and thus results in poor attack performance. This work presents Scissors, a security-aware multi-FPGA partitioning approach for pre-silicon power side-channel evaluation of complex out-of-order processors. Scissors uses side-channel vulnerability factor (SVF) analysis to identify signals correlated with the secret key. It then keeps strongly key-correlated signals confined to one FPGA partition (measured) while moving rest of the signals to the other FPGAs (support), improving the observability of the side-channel information. We evaluate Scissors through RTL simulations and physical measurements on a two-U200 FPGA testbed, using frequency-domain CPA with a Hamming-weight leakage model. RTL ablation shows that only 68-71 high-SVF signals dominate key recovery process. For a single-core processor (SingleBOOM), Scissors recovers the key with 12,000 traces, compared with 49,000 for the unpartitioned design and 43,000 for TritonPart, while improving correct-key correlation by $2.83\\times$. For a quad-core processor (QuadBOOM), which exceeds the capacity of the CW340 single-FPGA platform, Scissors reduces the required traces from 111,000 to 66,000 and improves correlation by $1.48\\times$ over TritonPart. Scissors also reduces QuadBOOM RTL-to-bitstream generation from 61 h 39 min to 6 h 40 min, a $9.25\\times$ speedup. These results show that security-aware partitioning improves leakage observability and attack performance while substantially reducing implementation time for complex processors against the baseline method.",
+    "authors": [
+      "Yaswanth Tavva",
+      "Geng Luo",
+      "Trevor E. Carlson",
+      "Li-Shiuan Peh"
+    ],
+    "published": "2026-11-24T14:09:36Z",
+    "primary": "cs.CR",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.32652",
+    "pdf": "https://arxiv.org/pdf/2611.32652v1"
+  },
+  "2611.33127": {
+    "id": "2611.33127",
+    "title": "Winning and losing NoGo is PSPACE-complete",
+    "abstract": "We resolve an open problem of Burke and Hearn and show that the combinatorial game NoGo is PSPACE-complete on grids. This is the usual geometry the game is played on, including at the tournament at a 2011 Banff workshop. In addition to this result, we show that it is also PSPACE-complete under misère play on grids. We prove both of these results using reductions from Bounded Two-Player Constraint Logic. Finally, we show that it is PSPACE-complete under normal play on connected bipartite subcubic graphs.",
+    "authors": [
+      "Kyle Burke",
+      "Alfie Davies",
+      "Craig Tennenhouse"
+    ],
+    "published": "2026-11-24T18:51:59Z",
+    "primary": "cs.DM",
+    "comment": "21 pages, 13 figures",
+    "url": "https://arxiv.org/abs/2611.33127",
+    "pdf": "https://arxiv.org/pdf/2611.33127v1"
+  },
+  "2611.32985": {
+    "id": "2611.32985",
+    "title": "Nanoparticles with a BANG: Detonation-Driven Synthesis of Metals and Metal Oxides",
+    "abstract": "Bristol Accelerated Nanoparticle Generation (BANG) method is a solvent- and capping-agent-free nanoparticle synthesis. Previous work was limited mostly to gold, silver and copper particles. Here, the method is extended to ten further elements, including Pb, Bi, Tl, Mn, Fe, Zn, Pt, Ni, Cd and Pd. Detonation in air favoured metal formation for less oxophilic metals, whereas detonation of silver azide under nitrogen suppressed detectable silver oxide formation while retaining locally identified hexagonal close-packed (HCP) Ag alongside face-centred cubic (FCC) Ag. The outcome of the synthesis can be modified by changing the detonation environment, while the highly non-equilibrium conditions provide access to phases that are difficult to obtain using conventional synthetic routes. BANG is a broadly applicable, highly non-equilibrium nanoparticle synthesis method whose products are governed by precursor chemistry and atmosphere, with potential access to kinetically trapped phases and direct supported-particle deposition.",
+    "authors": [
+      "Jan Maurycy Uszko",
+      "Robert Matyáš",
+      "Naoto Shirahata",
+      "Stephen J. Eichhorn",
+      "Avinash J. Patil",
+      "Simon R. Hall"
+    ],
+    "published": "2026-11-24T17:15:59Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.32985",
+    "pdf": "https://arxiv.org/pdf/2611.32985v1"
   }
 }
