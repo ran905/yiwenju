@@ -7856,5 +7856,239 @@
     "comment": "",
     "url": "https://arxiv.org/abs/2611.32985",
     "pdf": "https://arxiv.org/pdf/2611.32985v1"
+  },
+  "2611.34891": {
+    "id": "2611.34891",
+    "title": "Neural Network Decoders For Qubit Loss",
+    "abstract": "Qubit loss is a significant source of error in many quantum hardware platforms, requiring circuits that periodically replace or reset qubits to maintain fault-tolerance. When the reset process includes loss-resolving measurements, this information can improve decoding and substantially reduce overhead compared to the case where this information is not available. Prior work has demonstrated loss-tolerant circuits for the surface code that show significantly improved thresholds and subthreshold scaling by incorporating loss information. However, the computational complexity of loss simulation and decoding, which falls outside of the usual stabilizer framework, has limited extending these studies to high-rate qLDPC codes, which are already challenging to decode in the absence of loss. In this work, we present a loss-aware convolutional neural-network (CNN) decoder framework that circumvents this challenge. Training is enabled by a novel sampler, \\texttt{slim}, which achieves a throughput for circuits with Pauli noise and loss that is comparable to the state-of-the-art for pure Pauli noise. On the surface code with loss, the decoder matches the accuracy of computationally expensive most-likely error (MLE) decoders at much lower latency. For the $[[144,12,12]]$ bivariate bicycle (Gross) code, we study a walking syndrome extraction circuit with Pauli and loss errors. For physical error rates $p<1\\%$, we observe a more than $10^3$-fold lower logical error rate for a pure loss model, relative to a pure Pauli error model at the same physical error rate, along with significantly enhanced sub-threshold error rate scaling. This demonstrates that loss-dominated error models can also significantly improve performance in a high-rate qLDPC code, and provides a simulation and decoder training platform that can be extended to other codes and algorithmic gadgets.",
+    "authors": [
+      "J. Wilson Staples",
+      "Winston Fu",
+      "Yihe Dong",
+      "Jeff D. Thompson"
+    ],
+    "published": "2026-11-25T18:47:12Z",
+    "primary": "quant-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34891",
+    "pdf": "https://arxiv.org/pdf/2611.34891v1"
+  },
+  "2611.34638": {
+    "id": "2611.34638",
+    "title": "Frozen Phonons on Dense $\\mathbf{q}$-Grids Using Set Covers",
+    "abstract": "Phonon dynamics determine a vast number of properties in the solid state, such as the heat capacity, thermal expansion, and thermal conductivity. Phonons are obtained through the dynamical matrix, which, in the frozen phonon approach, is calculated as a finite difference derivative of the analytical Hellmann-Feynman force. This approach unfortunately typically suffers from requiring very large supercells, even for modest $\\mathbf{q}$-grids. The non-diagonal supercell method remedies this issue by determining the smallest supercell commensurate with a given $\\mathbf{q}$-point, drastically reducing the supercell size, but in turn requiring a new supercell for each $\\mathbf{q}$-point on the grid. This introduces redundancy, however, since a single non-diagonal supercell may be commensurate with several $\\mathbf{q}$-points. In this work I present a method to determine a minimal set of supercells, such that every $\\mathbf{q}$-point on the grid is commensurate with at least one supercell. I present an algorithm to solve the problem and prove that it yields the optimal solution, before summarizing the algorithm using pseudocode. The scaling of the number of supercells with the density of the grid is discussed. Numerical results on a variety of systems show the significant computational advantage of the method, which increases with the density of the grid.",
+    "authors": [
+      "Sebastian Riis Thomsen"
+    ],
+    "published": "2026-11-25T16:20:52Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34638",
+    "pdf": "https://arxiv.org/pdf/2611.34638v1"
+  },
+  "2611.34381": {
+    "id": "2611.34381",
+    "title": "Decoupling the clocks of learning and computing in spiking neural networks",
+    "abstract": "Biological intelligence thrives on minimal power despite its noisy, imperfect components, with neurons that communicate through voltage spikes. Brain-inspired computing seeks to bring such efficiency to real devices, which requires training methods tailored to them. The standard way to train spiking neural networks, backpropagation through time, computes weight updates through every step of a simulated device, so faithful or long simulations can make training costly and unstable. Here we show that spiking networks can learn reliably and efficiently by decoupling the clock of learning from that of computing. Our method, ChronoProp, calculates weight updates from each neuron's spike counts in fixed time bins using its measured input-output function. Compared with backpropagation through time, ChronoProp reaches similar accuracy in image classification, with about 3 times less training time and 20 times less memory at the finest timestep tested, and up to 10 times fewer spikes. On spoken-word benchmarks, ChronoProp is far more accurate in recurrent networks at fine timesteps, and with simple, hardware-compatible techniques it approaches the best published models. These networks also tolerate simulated hardware defects and limitations better than those trained with backpropagation through time. Therefore, ChronoProp enables stable and efficient training in simulations close to the continuous time of analog hardware.",
+    "authors": [
+      "Michalis Pagkalos",
+      "Panayiota Poirazi"
+    ],
+    "published": "2026-11-25T13:45:07Z",
+    "primary": "cs.NE",
+    "comment": "38 pages, 6 figures, 1 table, 10 supplementary figures;",
+    "url": "https://arxiv.org/abs/2611.34381",
+    "pdf": "https://arxiv.org/pdf/2611.34381v1"
+  },
+  "2611.34669": {
+    "id": "2611.34669",
+    "title": "An Embedded Ergonomic Posture Monitoring and AI-Assisted Home Learning System on a Raspberry Pi 3B Edge Platform",
+    "abstract": "During independent home study sessions, students frequently sustain improper sitting postures, accumulate excessive sedentary hours, and experience productivity loss from off-task digital distractions. Furthermore, learners often lack real-time pedagogical scaffolding for demanding self-study curricula. To mitigate these ergonomic and instructional challenges, this paper presents an affordable, privacy-preserving cyber-physical embedded system for domestic study spaces. Engineered on a Raspberry Pi 3 Model B (1 GB RAM) paired with a UVC optical camera and a USB condenser microphone, the system executes on-device computer vision utilizing MediaPipe Pose and OpenCV to monitor upper-body alignment, sagittal head inclination, and coronal shoulder asymmetry in real time without persisting raw video streams. A deterministic finite state machine (FSM) quantifies active study durations, enforces health-compliant rest periods, and detects illicit smartphone usage. Simultaneously, an integrated multimodal AI tutoring agent parses voice and text queries via an encrypted API gateway, synthesizing Socratic conceptual hints rather than direct solutions. A lightweight parental web dashboard delivers encrypted session analytics and scheduling configurations. Empirical benchmarks on the physical prototype confirm an end-to-end inference latency of 244-250 ms at a 352x288 resolution (4.0-4.1 FPS), a trunk-angle estimation error of 4.39 degrees MAE over 5,760 synthetic ground-truth poses, a resident set size of 320 MB, a peak SoC temperature of 58.0 degrees Celsius under sustained load, and a 1.58 s total latency for the offline TTS feedback path, proving high practicality for resource-constrained edge deployment.",
+    "authors": [
+      "Truyen T. Le",
+      "Vinh Dang Ngoc",
+      "Thai Bao Huynh"
+    ],
+    "published": "2026-11-25T16:36:19Z",
+    "primary": "cs.AR",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34669",
+    "pdf": "https://arxiv.org/pdf/2611.34669v1"
+  },
+  "2611.33997": {
+    "id": "2611.33997",
+    "title": "Milk-removal feedback shapes lactation sustainability and daily output in a model of human lactation",
+    "abstract": "Milk production during lactation is dynamically regulated by milk removal, yet quantitative models linking feeding or pumping schedules to subsequent production remain scarce. We develop a minimal model describing milk accumulation and production between removal sessions, and the stimulation of subsequent production through milk removal. We compare different assumptions about how stimulation depends on the amount of milk removed or the duration of removal, and consider two removal protocols: prescribing either the removed amount or the removal duration. When stimulation depends on the removed amount, declining production can reduce subsequent stimulation and reinforce the decline. This leads to a critical wait interval beyond which no repeated constant schedule can sustain lactation. If stimulation is inefficient for small removal amounts but more efficient at intermediate amounts, the model can exhibit bistability: depending on the initial conditions, milk production either persists or ceases. In contrast, duration-dependent stimulation does not permit a zero-production state under continued removal, but can generate non-constant long-term dynamics under certain conditions. We further show that maximizing milk removal per session need not maximize daily output, because increased removal competes with session frequency. The framework provides a basis for testing alternative feedback hypotheses against longitudinal data and for optimizing feeding and pumping schedules.",
+    "authors": [
+      "Angelika Manhart",
+      "Tobias Müller"
+    ],
+    "published": "2026-11-25T08:47:46Z",
+    "primary": "q-bio.QM",
+    "comment": "65 pages (44 main + 21 appendix), 13 figures, 1 Supplementary html file",
+    "url": "https://arxiv.org/abs/2611.33997",
+    "pdf": "https://arxiv.org/pdf/2611.33997v1"
+  },
+  "2611.34913": {
+    "id": "2611.34913",
+    "title": "On the Distribution of Prime Factors of $\\lfloor αn^2 \\rfloor$",
+    "abstract": "Let $α> 0$ be irrational. We show that $ω(\\lfloorαn^2\\rfloor)$ obeys a Gaussian distribution. That is, for $n$ chosen uniformly at random from $\\{1,\\ldots,N\\}$, the random variable $(ω(\\lfloorαn^2\\rfloor) - \\log\\log N)/\\sqrt{\\log\\log N}$ converges in distribution to the standard Gaussian as $N$ tends to infinity. Additionally, we fully describe the distribution of $ω(\\lfloorαn^2\\rfloor)$ for a positive rational $α$.",
+    "authors": [
+      "Cati Alexandru",
+      "Johannes Borgwardt",
+      "Benjamin Faltin",
+      "Giorgos Petritakis"
+    ],
+    "published": "2026-11-25T18:57:23Z",
+    "primary": "math.NT",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34913",
+    "pdf": "https://arxiv.org/pdf/2611.34913v1"
+  },
+  "2611.34855": {
+    "id": "2611.34855",
+    "title": "Real equiangular lines in dimensions 18-20 and sharp fixed-angle bounds",
+    "abstract": "In collaboration with OpenAI's GPT-6, we prove that the maximum numbers of real equiangular lines in dimensions 18, 19, and 20 are $N(18)=57$, $N(19)=72$, and $N(20)=90$, respectively. We reduce the upper bounds to paired lattice points in sections of even unimodular lattices of rank twenty-four. Root-system estimates, exact certificates, and Golay-code arguments bound the sections. In the Leech lattice, generalized Hamming weights of a binary evaluation code give sharp bounds attained by nested sections. At prescribed cosine $1/q$, we also show that $N_{1/q}(d)=d+7$ for explicit intervals of consecutive dimensions for each odd $q\\ge319$, and $N_{1/q}(d)=d+23$ on such intervals for each odd $q\\ge5599$. Regular graphs in repeated Seidel blocks vary the cosine while preserving nullity, and a coherence bound proves optimality. Symmetric conference matrices give a further sharp family at quadratic irrational cosines.",
+    "authors": [
+      "Valjakas Djaljapayan",
+      "Zhen-Qi Liao",
+      "Wei-Hsuan Yu"
+    ],
+    "published": "2026-11-25T18:27:02Z",
+    "primary": "math.CO",
+    "comment": "71 pages. Verification code and certificates are available at https://github.com/Wideep886/Equiangular_Lines_Maxima",
+    "url": "https://arxiv.org/abs/2611.34855",
+    "pdf": "https://arxiv.org/pdf/2611.34855v1"
+  },
+  "2611.34166": {
+    "id": "2611.34166",
+    "title": "Cell-Type-Specific Expression Is Hard to Predict from Bulk, but It Is Still Useful",
+    "abstract": "Single-cell-informed deconvolution provides cell-type-resolved features for clinical bulk RNA cohorts. Most existing methods predict the proportions $π_k$ of the $K$ constituent cell types (CTs). Fewer predict cell-type-specific expression (CTSE) $μ_{kg}$ of gene $g$ in CT $k$, which can capture cell states that proportions miss, but recent benchmarks find it much harder. We explain this gap with closed-form accuracy bounds. For CTSE, we derive an $R^2$ ceiling for per-gene linear estimators. For proportions, the best linear estimator, which pools evidence across genes, has a closed-form $R^2$, and a computable lower bound on it predicts which CTs are learnable. We study targeted deconvolution of 106 biologically curated (CT, gene) pairs, found post hoc to have higher learnability scores. On overall survival in non-small cell lung cancer, estimation difficulty does not predict prognostic value across these targets. Yet a sparse survival model on deconvolved features, mostly CTSE, predicts survival as well as a sparse model on the bulk genes themselves, while attributing its signal to specific cell types. Some deconvolved CTSE features reveal prognostic signal not seen in the corresponding bulk gene.",
+    "authors": [
+      "Gadi Naveh",
+      "Amit Miller",
+      "Gal Keinan"
+    ],
+    "published": "2026-11-25T10:57:38Z",
+    "primary": "cs.LG",
+    "comment": "Accepted at the NeurIPS 2026 Workshop on AI for Drug Discovery (AI4DD). 5 pages main text, 28 pages total",
+    "url": "https://arxiv.org/abs/2611.34166",
+    "pdf": "https://arxiv.org/pdf/2611.34166v1"
+  },
+  "2611.34902": {
+    "id": "2611.34902",
+    "title": "Pairing Powers of Pythagorean Pairs II",
+    "abstract": "Let $(a,b,c)$ be a pythagorean triple, i.e., $a^2+b^2=c^2$. Then $(c,a)$ and $(c,b)$ are hypotenuse-leg pairs (hl-pairs), i.e., pairs $(c,d)$ of positive integers such that $c^2-d^2$ is a non-zero square. An hl-pair $(c,d)$ is called a pythapotent hl-pair of degree $h$ if there is a pythagorean pair $(k,l)$, which is not a multiple of the pythagorean pair $(d,\\sqrt{c^2-d^2})$, such that $(c^hk,d^hl)$ is again an hl-pair. To each hl-pair $(c,d)$ and each $h\\geq 1$ we assign the elliptic curve $Γ_{c^h,d^h}: y^2=x^3+(c^{2h}-d^{2h})x^2-c^{2h}d^{2h}x$ and show that its torsion group is $\\Bbb Z/2\\Bbb Z\\times\\mathbb Z/2\\mathbb Z$ and that $(c,d)$ is a pythapotent hl-pair of degree $h$ if and only if $Γ_{c^h,d^h}$ has positive rank over $\\mathbb Q$. In this case there are infinitely many such pythagorean pairs $(k,l)$, not multiples of each other. Moreover, every hl-pair is a pythapotent hl-pair of degree $1$ and a pythapotent hl-pair of degree $3$, and we give sufficient conditions for degree $2$. The two cases $(c,a)$ and $(c,b)$, where $a=m^2-n^2$ and $b=2mn$, are worked out separately.",
+    "authors": [
+      "Lorenz Halbeisen",
+      "Norbert Hungerbühler",
+      "Arman Shamsi Zargar"
+    ],
+    "published": "2026-11-25T18:52:58Z",
+    "primary": "math.NT",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34902",
+    "pdf": "https://arxiv.org/pdf/2611.34902v1"
+  },
+  "2611.34847": {
+    "id": "2611.34847",
+    "title": "Measuring a buried Bi$_2$Te$_3$ epitaxial film through a protective Te cap: an exact three-layer terahertz analysis",
+    "abstract": "Air-sensitive chalcogenide films are routinely protected by a capping layer, which must then be removed, or contacted through, before electronic transport can be measured, destroying the surface the cap was meant to preserve. Terahertz time-domain spectroscopy requires neither, but using it quantitatively demands a transmission model in which cap, film and substrate are treated on an equal footing. We formulate the cap/film/substrate problem exactly using a transfer matrix with a time-gated substrate, and show that the intuitive construction in which each thin layer contributes an independent Fabry--Pérot factor fails for two adjacent thin films. In the thin-film limit we obtain a closed-form inversion together with a criterion for the error incurred by ignoring the cap. We apply the framework to Bi$_2$Te$_3$ films grown by molecular beam epitaxy on GaAs at three thicknesses, each prepared with and without a 25 nm Te cap. A Te-on-GaAs witness shows the cap to be optically indistinguishable from bare substrate, transmitting 1.00(4) of the substrate amplitude between 0.2 and 1.5 THz, which limits the error from neglecting it to 3.6 % for the 90 nm film, although the same estimate reaches 48 % at 25 nm. In this matched set, the capped films form an ordered series, monotonic in thickness in both conductance magnitude and lineshape, whereas the uncapped films do not. The capping layer therefore presents no obstacle to terahertz characterization, and in this set it coincides with a more reproducible film response.",
+    "authors": [
+      "Guilherme R. Russo",
+      "Laura O. Dias",
+      "Eduardo D. Stefanato",
+      "Nicolas M. Kawahala",
+      "Sukarno O. Ferreira",
+      "Leonarde N. Rodrigues",
+      "Felix G. G. Hernandez"
+    ],
+    "published": "2026-11-25T18:22:25Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34847",
+    "pdf": "https://arxiv.org/pdf/2611.34847v1"
+  },
+  "2611.34732": {
+    "id": "2611.34732",
+    "title": "A general-purpose electron density model for molecular chemistry",
+    "abstract": "Universal machine-learning potentials predict molecular structure and stability at the accuracy of quantum mechanics, for a fraction of the cost. Properties derived instead from knowledge of the electronic structure give profound insights into chemical reactivity, but are not accessible with the same ease or transferability. We train PET-rho-OMol25, a model of the ground-state electron density and spin polarization of molecular systems on four million OMol25 structures in multiple charge and spin states. The model makes predictions for entire proteins in a few seconds on a single GPU, and enables estimation of important diagnostics of molecular structure and reactivity, such as vibrational Stark measurements, halogen $σ$-holes, hydrogen-bond basicities and core-level shifts, as well as spin density for redox chemistry and magnetism. PET-rho-OMol25 has an accuracy close to density-functional theory, with its least reliable predictions flagged by its built-in uncertainty estimator, for most properties and classes of compounds. It can be used as a drop-in replacement for electronic-structure calculations of the density, making insightful analyses available for larger and more complex structures.",
+    "authors": [
+      "Paolo Pegolo",
+      "Joseph W. Abbott",
+      "Michele Ceriotti"
+    ],
+    "published": "2026-11-25T17:15:36Z",
+    "primary": "physics.chem-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34732",
+    "pdf": "https://arxiv.org/pdf/2611.34732v1"
+  },
+  "2611.34593": {
+    "id": "2611.34593",
+    "title": "Tunable Terahertz Bandpass Filter based on the Photonic Emulation of a 2DEG Interferometer through the Geometric Phase of Light",
+    "abstract": "Terahertz frequencies are expected to become a key player in next-generation wireless communications. For this transition to occur seamlessly, tunable bandpass filters for channel selection are essential. However, conventional Fabry-Pérot cavity-based bandpass filters face inherent limitations. Specifically, their tunability is restricted by physical constraints, such as the maximum achievable mirror separation. In this work, drawing inspiration from electronic interferometers, we demonstrate a continuously tunable bandpass filter operating near 0.3 THz by exploiting the geometric phase of light, the Pancharatnam-Berry phase. Our device incorporates intracavity waveplates for polarization control and is described by a mathematical expression analogous to that of the electronic interferometer governed by the Aharonov-Bohm phase, thereby realizing a photonic analogue. Using custom-designed subwavelength waveplates and cavity mirrors, we achieve a finesse of $\\mathcal{F}\\approx17$, a quality factor of $Q\\approx1.5\\times10^{3}$, and a resonance linewidth of $Δf_{\\mathrm{FWHM}}\\approx 200$ MHz. Beyond terahertz communication technology, this system is expected to find applications in fields requiring high frequency resolution, such as spectroscopy.",
+    "authors": [
+      "Victor I. Iwanaga",
+      "Hiroaki Shirasaka",
+      "Shin'ichiro Hayashi",
+      "Katsuhiko Miyamoto",
+      "Yoshiharu Urata",
+      "Kouji Nawata",
+      "Jun-ichi Shikata",
+      "Norihiko Sekine",
+      "Seigo Ohno"
+    ],
+    "published": "2026-11-25T15:52:14Z",
+    "primary": "physics.optics",
+    "comment": "9 pages, 8 figures",
+    "url": "https://arxiv.org/abs/2611.34593",
+    "pdf": "https://arxiv.org/pdf/2611.34593v1"
+  },
+  "2611.34927": {
+    "id": "2611.34927",
+    "title": "KEBBABS: Kilometric Enhanced Balloon-Baseline for Axion Birefringence Search",
+    "abstract": "We propose a broadband search for ultralight axion dark matter through the rotation of laser polarization induced by the axion--photon coupling. Two stratospheric balloons flying at altitudes of 30--40 km form a free-space optical link. One balloon sends a linearly polarized beam to the other, which reflects it back to a polarimeter on the first balloon. The long physical baseline provides an alternative to the repeated reflections used in resonant optical cavities. We target axion masses in the range $4\\times10^{-15}\\,\\mathrm{eV}\\lesssim m_a\\lesssim10^{-11}\\,\\mathrm{eV}$. The lower edge corresponds to a frequency of about $1\\,\\mathrm{Hz}$, below which gondola roll about the line of sight can mimic a polarization signal. At $m_a=10^{-14}\\,\\mathrm{eV}$, a low-cost Pathfinder using flight-demonstrated technology could probe couplings as small as $g_{aγ}\\simeq2.8\\times10^{-11}\\,\\mathrm{GeV}^{-1}$, about a factor of two below the CAST bound. At the same mass, the Feasible today configuration could probe couplings just below the astrophysical bounds considered here, while the Futuristic configuration could reach $g_{aγ}\\simeq6.4\\times10^{-15}\\,\\mathrm{GeV}^{-1}$, roughly two orders of magnitude below those bounds.",
+    "authors": [
+      "Tommaso Feri",
+      "Silvia Gasparotto"
+    ],
+    "published": "2026-11-25T18:59:07Z",
+    "primary": "hep-ph",
+    "comment": "18 pages, 4 figures, comments welcome!",
+    "url": "https://arxiv.org/abs/2611.34927",
+    "pdf": "https://arxiv.org/pdf/2611.34927v1"
+  },
+  "2611.34921": {
+    "id": "2611.34921",
+    "title": "Bound Entanglement with Negative Partial Transpose Exists",
+    "abstract": "We show that the Werner state $ρ= (23 I - 3\\,\\mathrm{SWAP})/1448$ on $\\mathbb{C}^8 \\otimes \\mathbb{C}^8$ has a negative partial transpose and is bound entangled: no LOCC protocol can distill entanglement from any number of copies of $ρ$, and even with separable operations the fidelity of a two-qubit output with a Bell state never exceeds $(1+\\sqrt{2})/4 \\approx 0.604$. It follows that distillable entanglement is neither additive nor convex.",
+    "authors": [
+      "Islam Faisal"
+    ],
+    "published": "2026-11-25T18:58:48Z",
+    "primary": "quant-ph",
+    "comment": "Initial version",
+    "url": "https://arxiv.org/abs/2611.34921",
+    "pdf": "https://arxiv.org/pdf/2611.34921v1"
+  },
+  "2611.34699": {
+    "id": "2611.34699",
+    "title": "Diagnosing internal leakage currents through magnetometry of lithium-ion cells",
+    "abstract": "Internal leakage currents are difficult to detect and to localize through measurements at the terminals of lithium-ion cells. We measured the magnetic fields of pouch cells non-invasively with a magnetometer while a battery cycler set the current and recorded the voltage. A three-axis magnetoresistive sensor remains fixed inside a three-layer magnetic shield, and two linear stages move the cell in two dimensions relative to the sensor to acquire a map of the magnetic field above the cell. The field of an intact cell was linear in current from 10 to 420 mA, and its maps were symmetric between charge and discharge. To create internal leakage currents, two 600 mAh cells were damaged by mechanical indentation. Both cells developed a magnetic field at zero applied current that decayed over hours, while the cell voltage showed a loss of charge by self-discharge. This field breaks the symmetry between the charge and discharge maps, which allows leakage to be detected while the cell is being cycled. At rest, the setup detects leakage currents down to about 1--3 mA. The results highlight opportunities for battery diagnostics and safety, and may help in designing techniques for characterizing soft shorts.",
+    "authors": [
+      "Shaurya Shukla",
+      "Chengtong Zhang",
+      "Yinan Hu",
+      "Stefan Benders",
+      "Mykhailo Flaks",
+      "Dmitry Budker",
+      "Alexej Jerschow"
+    ],
+    "published": "2026-11-25T16:54:34Z",
+    "primary": "physics.app-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34699",
+    "pdf": "https://arxiv.org/pdf/2611.34699v1"
   }
 }
