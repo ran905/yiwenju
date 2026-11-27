@@ -8090,5 +8090,231 @@
     "comment": "",
     "url": "https://arxiv.org/abs/2611.34699",
     "pdf": "https://arxiv.org/pdf/2611.34699v1"
+  },
+  "2611.34551": {
+    "id": "2611.34551",
+    "title": "EGQCA Code: automated high-throughput thermodynamic modeling of solid solutions",
+    "abstract": "Modeling disordered systems from first principles across the full composition range is a long-standing computational challenge. We present a code package implementing the extended generalized quasichemical approximation (EGQCA), which describes solid solutions through the statistics of a finite set of clusters and enables their thermodynamic modeling at arbitrary compositions and temperatures. The package automates the complete workflow and interfaces with both DFT codes and universal machine-learned interatomic potentials (uMLIPs). We show that replacing DFT with uMLIPs reduces the cost of the cluster calculations by up to five orders of magnitude while preserving the thermodynamic predictions. To make computationally demanding properties tractable, we additionally introduce a cluster-selection algorithm that identifies the most relevant configurations. Together, these developments establish EGQCA as a fast and accurate framework for the thermodynamic modeling of solid solutions and a practical route toward high-throughput screening of disordered materials.",
+    "authors": [
+      "Dominik Spath",
+      "Luka Wibmer",
+      "Kieran Bozier",
+      "Ralf Meyer",
+      "Eva Kogler",
+      "Efisio Madeddu",
+      "Chris Pickard",
+      "Markus Aichhorn",
+      "Simone Di Cataldo",
+      "Luiz T. F. Eleno",
+      "Christoph Heil",
+      "Pedro N. Ferreira"
+    ],
+    "published": "2026-11-25T15:27:05Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34551",
+    "pdf": "https://arxiv.org/pdf/2611.34551v1"
+  },
+  "2611.34565": {
+    "id": "2611.34565",
+    "title": "Origin of the anomalous shape of the $γ$-loop in paramagnetic Fe1-xCrx alloys from coupled Atomistic Spin Dynamics and ab initio Molecular Dynamics",
+    "abstract": "The region of fcc stability in Fe-rich Fe-Cr alloys, the $γ$-loop, has an anomalous shape: at low temperatures, Cr addition initially stabilizes fcc, but above 8 at.% Cr it stabilizes bcc. At high temperatures, Cr always stabilizes bcc. This behavior reflects a delicate balance between magnetic, vibrational and configurational free-energy contributions that is challenging to capture from first principles. We investigate phase stability in Fe1-xCrx (x = 0, 0.05, 0.10, 0.15) using coupled atomistic spin dynamics and ab initio molecular dynamics with thermodynamic integration. Gibbs free energy differences between fcc and bcc are calculated from 800 to 1800 K. Our calculations reproduce the experimental $γ$-loop and its compositional dependence, with near-quantitative accuracy for the $γ$-$δ$ transition. The $α$-$γ$ boundary, including its anomalous shape, is reproduced qualitatively, although transition temperatures are underestimated by approximately 200 K. Static calculations of magnetically ordered and disordered states provide an explanation: in ordered states, increasing Cr initially reduces the energetic preference for bcc over fcc, whereas in disordered states, Cr progressively stabilizes bcc at all compositions. Vibrational effects contribute to phase stability, while atomic short-range clustering at higher Cr content ($x \\geq 0.15$) may explain the observed closing of the $γ$-loop from below. The simulations reveal finite Cr moments in the paramagnetic state, whose magnitudes depend on their local magnetic environment. The results demonstrate that the anomalous $γ$-loop arises from the interplay of magnetic energetics, magnetic disorder, lattice vibrations and chemical clustering, which must be treated on equal footing to capture phase stability from first principle",
+    "authors": [
+      "Joakim Stenborg",
+      "Davide Gambino",
+      "Björn Alling"
+    ],
+    "published": "2026-11-25T15:34:16Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34565",
+    "pdf": "https://arxiv.org/pdf/2611.34565v1"
+  },
+  "2611.34909": {
+    "id": "2611.34909",
+    "title": "The thermodynamic budget of objectivity",
+    "abstract": "An event becomes a fact when enough independent records of it exist such that no operation is possible that leaves all observers ignorant of it again. Records are physical, and creating, keeping, and destroying them have thermodynamic costs. We compute these costs exactly in a minimal broadcast model with a driven central qubit writing records into $N$ initially thermal registers, with work sources and baths at temperature $T$. The basic arguments for the operations are outlined here, with full treatment in the text. Creation of one event record at redundancy $R$ and information deficit $δ$ requires work $W \\ge R\\, k_\\mathrm{B}T \\ln 2\\, (1-δ) H(\\varepsilon)$, linear in redundancy at the Landauer coefficient. Recording in a basis misaligned by $θ$ with the einselecting interaction fails at a critical angle, $θ_c = 2\\arcsin\\sqrt{H_2^{-1}(δ)}$, beyond which objectivity is unreachable at any work, and below $θ_c$ the optimal work is a closed form in the pointer basis that minimizes the work of objectivity. Reducing objectivity is impossible at any work with access to fewer than $R - R_{\\min} + 1$ records, while work protects nothing if given access. Inter-record redundancy is extractable free energy and erasing the accessed records yields a net gain of work beyond the first copy. The second law constrains the destruction of the correlation: erasing a fact from a sector an adversary controls dissipates at least the mutual information erased, but a consolidation dissipates nothing. Records in re-thermalizing media are nonequilibrium steady states, and the minimal power to maintain a record at $(R,δ)$ is the known two-state driving bound evaluated at the record-quality boundary.",
+    "authors": [
+      "Wonyong Chung"
+    ],
+    "published": "2026-11-25T18:56:11Z",
+    "primary": "quant-ph",
+    "comment": "9 pages, 1 figure",
+    "url": "https://arxiv.org/abs/2611.34909",
+    "pdf": "https://arxiv.org/pdf/2611.34909v1"
+  },
+  "2611.34784": {
+    "id": "2611.34784",
+    "title": "Territorial Conflict as a Cellular Automaton: Frozen Domains and Active Fronts in a Risk-Derived Local Rule",
+    "abstract": "We formulate the attack and fortification rules of the game Risk as a synchronous cellular automaton on a graph, with battles resolved by exact dice odds. We prove, and verify in Lean, that for the default exchange ratio the rule has radius 6, or 5 for deterministic battles with a positive attack threshold, both attained; that its deterministic form is irreversible except at the highest attack thresholds without growth and with fortification absent or inactive; that without troop growth it freezes in finite time; and that the dynamics near an interface is locally determined. The coupling of the ownership field to a troop field separates frozen domains from active fronts: with a positive attack threshold, saturated domains cannot be conquered, while interfaces with heterogeneous troops keep fighting. In 14252 runs, with attractors classified operationally in Wolfram's scheme, raising the attack threshold takes the system from dominance by one faction to a frozen fragmented partition. The share of the largest faction drops between the same two threshold values at every size up to L=128, in a step about 0.5 wide under a continuous threshold (L=64-96), whereas the probability of complete consolidation is a size-dependent crossover governed by saturated minority domains. Long-period attractors combine spatially fixed local oscillators; apparent class-IV gliders are artefacts of index-ordered tie-breaking. Straight fronts stayed within two cells of their initial position for up to 500,000 steps, over which they are one-dimensional automata with non-recurrent, incompressible dynamics and positive Lyapunov speeds, constant for L>=48. Compared with mean-field and random-regular-graph controls, the lattice lengthens conflicts about twentyfold and clusters conquest: a cell next to a fresh conquest is about five times as likely as average to be conquered next, against 1.1-1.5 in the controls.",
+    "authors": [
+      "Maria Teresa Arias"
+    ],
+    "published": "2026-11-25T17:41:39Z",
+    "primary": "math.DS",
+    "comment": "35 pages, 15 figures, 25 tables. Submitted to Complex Systems. Code, data and Lean formalisation: https://github.com/MaTeArNog/RiskAutomata",
+    "url": "https://arxiv.org/abs/2611.34784",
+    "pdf": "https://arxiv.org/pdf/2611.34784v1"
+  },
+  "2611.34837": {
+    "id": "2611.34837",
+    "title": "The Vinogradov system in finite fields and two-source extractors with arbitrarily small min-entropy rate",
+    "abstract": "Fix $k\\ge2$ and $1/(k+1)<ρ\\le1$. Let $q=p^n$, where the prime $p$ is fixed and sufficiently large in terms of $k,ρ$, and $n$ tends to infinity through prime values. We show that for every $A\\subseteq\\F_q$ with $|A|\\ge q^ρ$, the Vinogradov system of degree $k$ in $2s$ variables has at most $|A|^{2s}q^{-k/2-η}$ solutions in $A$. Here the integer $s$ and the saving $η>0$ depend only on $k,ρ,p$. At $ρ=1/(k+1)$ an example rules out every saving $η>0$ in this moment estimate. For $k=2$ the author previously proved the analogous estimate over prime fields. We deduce a power saving for the double sums of $e(xy+(xy)^2+\\dots+(xy)^k)$ over any two sets of size at least $q^ρ$, where $e$ is any nontrivial additive character of $\\F_q$. Choosing $k$ sufficiently large gives a polynomial two-source extractor with exponentially small error at every fixed positive min-entropy rate. The proof of the moment estimate uses the theorem of Gowers, Green, Manners and Tao on Marton's conjecture and a bound for the intersection of the moment curve with an affine subspace over $\\F_p$.",
+    "authors": [
+      "Mark Lewko"
+    ],
+    "published": "2026-11-25T18:17:48Z",
+    "primary": "math.CO",
+    "comment": "24 pages, no figures",
+    "url": "https://arxiv.org/abs/2611.34837",
+    "pdf": "https://arxiv.org/pdf/2611.34837v1"
+  },
+  "2611.33623": {
+    "id": "2611.33623",
+    "title": "Using waveform types, discrete Sobolev distances, and trend compatibility to cluster short time series of clinical data",
+    "abstract": "Clinical tests, such as the oral glucose tolerance test (OGTT), perturb a physiological system at rest and record its excursion over a fixed protocol window as a short, undersampled time series. Such curves rarely allow parameter identification at the individual level, yet their trends carry physiological information that emerges at the population level as recurrent response patterns. Standard clustering methods aggregate differences globally and average out those trends, losing precisely the information about how the system regains control after the perturbation; identifying response patterns requires a method that preserves them. We present a nonparametric framework that factorizes each curve into unit waveforms, sorts them with a symbolic trend-compatibility filter, and compares compatible shapes using discrete Sobolev-type distances on finite differences up to order $k$. The number of clusters, i.e., distinct response types, equals the number of realizable trend patterns the cohort populates, validated by resampling. Applied to 1283 five-point OGTTs, the method identifies 7 glycemia and 8 insulinemia types. The count holds across a threefold range of resolution. In benchmarks against six classical clustering methods, ours alone never mixes opposite trends, with comparable reconstruction error and stability. Clinical normality, assessed after clustering, is graded, overlapping, and distributed unevenly across response types ($h=0.14$--$0.48$). Overall, our method distinguishes response types among curves too short for alignment-based methods yet too informative for reduction to summary values. It applies to any protocol recording a system's response to a standardized perturbation on a short grid.",
+    "authors": [
+      "Robyn J. N. Kettlitz",
+      "Daniel Cisternas",
+      "Alvaro Olivera-Nappa",
+      "David Medina-Ortiz",
+      "Seba Contreras"
+    ],
+    "published": "2026-11-25T01:54:23Z",
+    "primary": "q-bio.QM",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.33623",
+    "pdf": "https://arxiv.org/pdf/2611.33623v1"
+  },
+  "2611.33615": {
+    "id": "2611.33615",
+    "title": "Learning from Natural Images Untangles Number Sense",
+    "abstract": "Numerical cognition is a simple yet fundamental ability that remains challenging for modern vision-language models. Meanwhile, number sense is already present in numerically naïve animals, suggesting that it can emerge without explicit numerical learning. Deep neural networks provide a related observation, with numerosity-selective units appearing after training on unrelated natural-image tasks and even before any training. However, these findings leave unresolved whether visual learning contributes beyond the spontaneous emergence of numerical selectivity. Human development provides a clue, as children become better at making judgments in which numerosity and proportion conflict. Here, we introduce a geometric framework to trace how representations of these two quantities change across learning. Although untrained and pretrained networks exhibited similar unit-level numerosity selectivity and basic comparison performance, natural-image pretraining increased the angle between numerosity and proportion subspaces while reducing their overlap, supporting more robust readout under conflict. Direct manipulation of these geometric properties further demonstrated their functional contributions to decoding accuracy and functional independence. Importantly, conventional supervised pretraining was not essential for quantity separation, which also emerged through self-supervised learning without category labels and synthetic-image training without natural-image exposure. Together, our findings suggest that structured visual learning can refine spontaneously emerging number sense into robust and functionally independent quantity representations without explicit numerical training.",
+    "authors": [
+      "Yechan Cho",
+      "Hyeonsu Lee",
+      "Emma Deneuville",
+      "Jaeson Jang"
+    ],
+    "published": "2026-11-25T01:41:10Z",
+    "primary": "cs.AI",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.33615",
+    "pdf": "https://arxiv.org/pdf/2611.33615v1"
+  },
+  "2611.34794": {
+    "id": "2611.34794",
+    "title": "Monoid Representation of the Determinants of the Adjacency Matrices of 1-joined Path Graphs",
+    "abstract": "Following previous work by these authors, this paper explores all labeled path graphs joined by 1 edge where the labeling contains the information on how to join that graph. The algebraic structure that this operation has on the determinant of the adjacency matrix of the graph gives a finite monoid of matrices under matrix multiplication. We completely characterize the monoid using the representation theory discussed in Khovanov et al(2024). Finally, we demonstrate how these results can be used to find general formulas for the determinants of chains of 1-joined labeled paths.",
+    "authors": [
+      "Daniel Pinzon",
+      "Daniel Pragel",
+      "Joshua Roberts",
+      "Zack Marshall",
+      "Olivia Strain"
+    ],
+    "published": "2026-11-25T17:48:32Z",
+    "primary": "math.CO",
+    "comment": "9 pages",
+    "url": "https://arxiv.org/abs/2611.34794",
+    "pdf": "https://arxiv.org/pdf/2611.34794v1"
+  },
+  "2611.34889": {
+    "id": "2611.34889",
+    "title": "The Price of Quantum Advantage in Computational Chemistry",
+    "abstract": "As the fault-tolerant era approaches, the question shifts from ``is it possible'' to ``is it worthwhile.'' To assess practical quantum advantage against reliable classical baselines, we examine 26 benchmark instances including FeMoco, iron-sulfur clusters, cytochrome P450, and ruthenium catalysts using two selected configuration interaction solvers, SHCI and TrimCI. Comparing classical workloads with fault-tolerant resource estimates, we calculate the break-even whole-QPU hourly price. Even at an optimistic price of US\\$7{,}000 per whole-QPU hour, and with mid-range CPU clusters, classical computation remains cheaper for six of seven systems. FeMoco alone remains sensitive to the classical method and extrapolation strategy. Wavefunction analysis further reveals how orbital choice affects the determinant support required for target-state overlap in quantum phase estimation (QPE). Our results highlight the importance of reliable classical references and trial-state characterization, and quantify the economic conditions under which quantum computing can become competitive with classical alternatives.",
+    "authors": [
+      "Haejung Koh",
+      "Katerina Gratsea",
+      "Hao Zhang",
+      "Matthew Otten"
+    ],
+    "published": "2026-11-25T18:45:50Z",
+    "primary": "quant-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34889",
+    "pdf": "https://arxiv.org/pdf/2611.34889v1"
+  },
+  "2611.34886": {
+    "id": "2611.34886",
+    "title": "Time-weighted energy correlators are infrared unsafe in gauge theories",
+    "abstract": "Energy correlators are infrared safe because each detector weights a parton by its energy, but a weight in the arrival time makes them infrared unsafe in gauge theories. For the state created by a scalar operator that makes two partons at lowest order in a weakly coupled conformal gauge theory, we show that the correlator of two time-weighted energy detectors (the light-ray operators $\\int\\!du\\,u\\,T_{uu}$) at separated directions diverges at two loops like the logarithm of the time window. The logarithm does not come from a single soft gluon, but from a soft parton pair with comparable energies, one parton in each detector; its coefficient is a closed-form function of the angle for any matter content. In $N=4$ super Yang-Mills theory, we recover this coefficient from the two-gluon Regge term of the known four-point function and derive a simple relation to the logarithm in the charge correlator. In the planar theory the leading logarithms resum to a power of the window, set by the BFKL intercept.",
+    "authors": [
+      "Siqing Yu"
+    ],
+    "published": "2026-11-25T18:43:30Z",
+    "primary": "hep-th",
+    "comment": "36 pages, 1 figure, 1 table",
+    "url": "https://arxiv.org/abs/2611.34886",
+    "pdf": "https://arxiv.org/pdf/2611.34886v1"
+  },
+  "2611.34630": {
+    "id": "2611.34630",
+    "title": "A Differential Computing Accelerator for LLM Inference Leveraging Bit-Slice Transition Sparsity",
+    "abstract": "Large language models (LLMs) have become foundational to modern artificial intelligence. Driven by scaling laws, their rapid growth poses increasing computational and memory challenges for deployment. To accelerate the general matrix multiplication (GEMM) operations that dominate LLM computation, bit-slice architectures decompose quantized operands along the bit dimension, exposing slice-level sparsity and redundancy. However, existing bit-slice designs primarily exploit sparsity in high-order slices, while dense low-order slices still offer substantial untapped reuse opportunities. We observe that bit-slice vectors (BSVs) are highly clustered in Hamming space, with many BSVs lying only a few bit flips away from a small set of representative patterns. Based on this observation, we propose ISTS, an algorithm-hardware co-designed accelerator that leverages representative BSV patterns as shared Steiner points to reuse partial sums across slices, substantially reducing computation. Specifically, the partial sum of each target BSV can be reconstructed from that of its assigned Steiner point using only a few additions or subtractions. On the algorithmic side, we propose Steiner Absorption Table Construction (SATC), which selects a compact set of Steiner points to absorb BSVs with only a few bidirectional bit flips, while FlipPrune selectively prunes flips to further expand the reusable BSV population. On the hardware side, we design a lightweight accelerator that supports Steiner reuse for static linear layer weights and runtime-generated attention K/V tensors. Comprehensive evaluations show that ISTS achieves average speedups of $3.09\\times$, $2.41\\times$, $2.18\\times$, $1.27\\times$, and $1.41\\times$ over the state-of-the-art accelerators ANT, BBS, LUT Tensor Core, Transitive Array, and MCBP-BRCR, respectively.",
+    "authors": [
+      "Yifan Wang",
+      "Zetao Guo",
+      "You Xiao",
+      "Wendi Sun",
+      "Song Chen"
+    ],
+    "published": "2026-11-25T16:16:59Z",
+    "primary": "cs.AR",
+    "comment": "15 pages, 16 figues",
+    "url": "https://arxiv.org/abs/2611.34630",
+    "pdf": "https://arxiv.org/pdf/2611.34630v1"
+  },
+  "2611.34484": {
+    "id": "2611.34484",
+    "title": "Mode-resolved spin-wave spectroscopy by a single paramagnetic center",
+    "abstract": "We demonstrate mode-resolved ferromagnetic resonance (FMR) spectroscopy using optically detected magnetic resonance (ODMR) of a single nitrogen-vacancy (NV) center in (111)-oriented diamond. A two-tone drive couples the magnetization dynamics to the NV spin resonance via the magnon Kerr effect. We show that the NV can detect the static stray field produced by this effect down to precession cone angles $θ\\approx \\SI{1}{\\degree}$, providing a generic scheme to measure the linear FMR spectrum with the spatial resolution of an atomic-size probe. We validate the approach on a normally magnetized yttrium iron garnet (YIG) microdisk, resolving its intrinsic quantized spin-wave modes. Scanning the probe across the surface, we map the spatial profile of the modes and find quantitative agreement with analytical models.",
+    "authors": [
+      "Clément Fourniols",
+      "Maki Umeda",
+      "Eric Clot",
+      "Eyub Yildiz",
+      "Isabelle Joumard",
+      "Benjamin Pigeau",
+      "Olivier Klein"
+    ],
+    "published": "2026-11-25T14:44:42Z",
+    "primary": "cond-mat.mes-hall",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34484",
+    "pdf": "https://arxiv.org/pdf/2611.34484v1"
+  },
+  "2611.34481": {
+    "id": "2611.34481",
+    "title": "High-Throughput GPU Decoding of Quantum Bivariate Bicycle Codes under Circuit-Level Noise",
+    "abstract": "Bivariate bicycle (BB) codes reduce the physical-qubit overhead of quantum error correction compared to other codes such as Surface codes, but circuit-level faults create dependencies across measurement rounds that limit decoding throughput. We present a parallel-window GPU decoder that combines reusable fault patterns, compact shared-memory state, and persistent GPU workers using min-sum with Relay-BP recovery. On an RTX 5090, the proposed decoder keeps pace with one syndrome round every 1 $μ$s across all four evaluated codes, up to [[144,12,12]] with 63-144 $μ$s median commit delays. This rate has not been demonstrated in prior circuit-level GPU decoding studies and it provides $120\\times$ higher decoding throughput than sequential sliding-window decoding. Checking neighboring detector rounds before accepting a decoding result reduces failure rates by up to 65%. For [[144,12,12]] at $p=0.002$, our proposed decoder achieves $7.58\\times 10^{-6}$ failures per round, 36% lower than the published belief propagation (BP) with syndrome flipping (BP-SF) result.",
+    "authors": [
+      "Aditya Sodhani",
+      "Keshab K. Parhi"
+    ],
+    "published": "2026-11-25T14:43:40Z",
+    "primary": "quant-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34481",
+    "pdf": "https://arxiv.org/pdf/2611.34481v1"
+  },
+  "2611.34169": {
+    "id": "2611.34169",
+    "title": "Multi-view fnirs identifies neurophysiological subtypes in post-stroke aphasia",
+    "abstract": "Post-stroke aphasia is clinically heterogeneous, and conventional classifications may not capture differences in brain functional organisation. We tested whether resting-state and task-based functional near-infrared spectroscopy (fNIRS) could identify neurophysiological subgroups alongside clinical assessment.Seventy-nine patients underwent unsupervised clustering using three fNIRS feature views: resting-state activity and connectivity, language-task activation, and rest-to-task connectivity reconfiguration. Similarity network fusion and spectral clustering integrated the views. Clinical and behavioural measures were excluded from clustering.Three clusters (n = 32, 17 and 30) were identified. This solution had the largest eigengap and was the only candidate significant after permutation testing and Holm correction (adjusted P = 0.001). It was stable under subsampling (mean adjusted Rand index, 0.773), but agreement fell to 0.217 when the resting-state view was removed. Clusters differed in most regional intrinsic-activity measures and all resting-state connectivity summaries, with few differences in task activation or connectivity reconfiguration. Their profiles showed higher right anterior prefrontal activity, distributed fronto-sensorimotor and parietal alterations, and reduced interhemispheric connectivity, respectively.Cluster membership was not significantly associated with conventional aphasia subtype (Cramér's V = 0.287), and baseline clinical language scores and task performance did not differ between clusters.These findings identify three neurophysiological subgroups distinguished mainly by intrinsic activity and resting-state functional connectivity, not clearly aligned with conventional aphasia classifications or baseline clinical measures. Multi-view fNIRS analysis may complement clinical characterisation, requiring independent and longitudinal validation.",
+    "authors": [
+      "Zijian Kang",
+      "Bingbing Lin",
+      "Jinglei Ni",
+      "Meifang Tian",
+      "Wai Ting Siok",
+      "Jia Huang",
+      "Nizhuan Wang"
+    ],
+    "published": "2026-11-25T10:59:58Z",
+    "primary": "q-bio.NC",
+    "comment": "30 pages, 4 tables, 7 figures",
+    "url": "https://arxiv.org/abs/2611.34169",
+    "pdf": "https://arxiv.org/pdf/2611.34169v1"
   }
 }
