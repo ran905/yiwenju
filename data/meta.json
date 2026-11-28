@@ -8316,5 +8316,227 @@
     "comment": "30 pages, 4 tables, 7 figures",
     "url": "https://arxiv.org/abs/2611.34169",
     "pdf": "https://arxiv.org/pdf/2611.34169v1"
+  },
+  "2611.34937": {
+    "id": "2611.34937",
+    "title": "A microscopic continuum model for moiré transition metal dichalcogenides",
+    "abstract": "Twisted transition metal dichalcogenides (tTMDs) have emerged as a fascinating platform for many-body phases --- displaying fractional Chern insulators and superconductivity as a function of doping. Here, we give a microscopic derivation of a continuum model which accurately describes their bandstructure across a range of twist angles with angle-independent parameters. This angle-independent description rests on retaining both the monolayer valence and conduction bands, which introduce tunnelling paths through AB-stacked regions; upon downfolding to the valence band, these paths supply a substantial twist-tunable contribution to the interlayer coupling. We show that the model is a perturbation of a chiral model with a magic angle, explaining the near-ideal quantum geometry of the moiré bands. The model further produces a strongly different orbital magnetic moment to the single-orbital theory --- predicting an anomalous Landau level slope --- and a redistribution of charge between the layers, modifying the moiré ferroelectric potential.",
+    "authors": [
+      "Julian Ingham",
+      "Harshitra Mahalingam",
+      "Raquel Queiroz"
+    ],
+    "published": "2026-11-25T18:59:36Z",
+    "primary": "cond-mat.str-el",
+    "comment": "11+20 pages, 8+2 figures",
+    "url": "https://arxiv.org/abs/2611.34937",
+    "pdf": "https://arxiv.org/pdf/2611.34937v1"
+  },
+  "2611.34774": {
+    "id": "2611.34774",
+    "title": "Zero-cycles and holomorphic forms in families",
+    "abstract": "We establish parallel Chow and Hodge-theoretic rigidity theorems for dominant projective morphisms between smooth complex varieties. For instance, if the general fiber satisfies $CH_0(F) = \\mathbb{Z}$, then the same is true of every fiber. Similarly, if the general fiber is connected with $H^0(F, Ω_F^p) = 0$ for $p > 0$, then the same is true of every fiber. This extends the case of rationally connected fibrations from [Bur26]. We further introduce higher Chow-theoretic notions of singularities.",
+    "authors": [
+      "Andrew Burke"
+    ],
+    "published": "2026-11-25T17:36:46Z",
+    "primary": "math.AG",
+    "comment": "39 pages; comments welcome",
+    "url": "https://arxiv.org/abs/2611.34774",
+    "pdf": "https://arxiv.org/pdf/2611.34774v1"
+  },
+  "2611.34835": {
+    "id": "2611.34835",
+    "title": "Full Structure Recovery of Linearized Reed-Solomon Codes",
+    "abstract": "Linearized Reed-Solomon codes (LRS) are optimal sum-rank-metric codes that generalize both Reed-Solomon and Gabidulin codes, and benefit from excellent decoding capabilities, making them potentially interesting candidates for post-quantum code-based cryptography. Previous works have investigated the underlying geometric structure of LRS codes, identifying geometric invariants that distinguish them from random codes. Other works have proposed approaches to recovering the LRS structure from an arbitrary generator matrix, together with additional data. However, both the distinguishers and the recovery techniques proposed so far are either not fully general, or have a prohibitive computational complexity. In this paper, we propose a polynomial-time procedure for the full structure recovery of LRS codes from the sole knowledge of an arbitrary generator matrix. Our results show that, like their Hamming and rank metric counterparts, LRS codes cannot be used as they are for McEliece-like encryption. Our approach combines Overbeck-type attacks with suitable matrix manipulations and shortening techniques to recover the evaluation parameters across different ranges of code dimensions.",
+    "authors": [
+      "Valentina Astore",
+      "Martino Borello",
+      "Alain Couvreur"
+    ],
+    "published": "2026-11-25T18:14:13Z",
+    "primary": "cs.CR",
+    "comment": "32 pages",
+    "url": "https://arxiv.org/abs/2611.34835",
+    "pdf": "https://arxiv.org/pdf/2611.34835v1"
+  },
+  "2611.34482": {
+    "id": "2611.34482",
+    "title": "Seebeck and Hall effects in charge-neutral ballistic graphene as probes of electron-electron interactions",
+    "abstract": "Electron-hole asymmetry of the Coulomb velocity renormalization is responsible for finite Seebeck and Hall coefficients in charge-neutral graphene. In the ballistic regime the thermopower is small, $0.1$--$1~μ$V/K, because the chemical-potential shift required by $n_e{=}n_h$ cancels its leading part. When the electron-electron scattering length falls below the sample length, the thermopower crosses over to a collision-dominated value of $4$--$10~μ$V/K, that is an order of magnitude larger. This crossover is a direct thermoelectric marker of the breakdown of ballistic transport and a baseline for identifying the Dirac fluid.",
+    "authors": [
+      "Z. Z. Alisultanov",
+      "A. V. Kavokin"
+    ],
+    "published": "2026-11-25T14:43:58Z",
+    "primary": "cond-mat.mes-hall",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34482",
+    "pdf": "https://arxiv.org/pdf/2611.34482v1"
+  },
+  "2611.34922": {
+    "id": "2611.34922",
+    "title": "Vacuum correlation measures as CFT partition functions",
+    "abstract": "We show that in any $d$-dimensional CFT, the vacuum sandwiched Rényi mutual information (SRMI) of integer order $n$ between two disjoint balls maps to a CFT partition function on a manifold of topology $\\#^{n-1}(S^1 \\times S^{d-1})$, with moduli fixed by the ball configuration and single-ball modular flow. At $n=2$, it is given by the thermal partition function on $S^{d-1}$, upper-bounding the von Neumann mutual information. For $n>2$, SRMI diverges at finite separation due to a hot-spot limit of the partition function. Explicit CFT evaluations agree well with density matrix computations.",
+    "authors": [
+      "Hewei Frederic Jia"
+    ],
+    "published": "2026-11-25T18:58:51Z",
+    "primary": "hep-th",
+    "comment": "7 pages, 4 figures",
+    "url": "https://arxiv.org/abs/2611.34922",
+    "pdf": "https://arxiv.org/pdf/2611.34922v1"
+  },
+  "2611.34916": {
+    "id": "2611.34916",
+    "title": "Complementary mechanisms of critical quantum metrology",
+    "abstract": "Critical metrology conventionally exploits enhanced susceptibility to a system parameter near a phase transition. Here we identify a complementary mechanism for critically enhanced estimation of intrinsic system parameters via suppressed quantum noise rather than enhanced response. We demonstrate both mechanisms in coherently radiating spin states (CRSS)-correlated states of $N$ spin-$1/2$ particles defined as asymptotic eigenstates of the collective-spin lowering operator with complex eigenvalue $r e^{-i\\varphi}$. At the critical value $r=1$, CRSS exhibit a second-order transition. We show that near criticality, estimation of $r$ benefits from enhanced susceptibility despite increased noise, whereas estimation of $\\varphi$ benefits from suppressed quantum noise without enhanced response. Remarkably, both yield the same estimation error $\\sim N^{-2/3}$, improving over the standard quantum limit $N^{-1/2}$. For $\\varphi$, this establishes quantum-enhanced metrology of phases intrinsic to the critical system, rather than phases externally encoded by interferometry. We demonstrate these results for CRSS realizations in both dissipative (superradiant) and Hamiltonian (Ising) systems relevant to cavity QED and trapped ions, where fast preparation of CRSS is shown possible thanks to gap opening. Applications to metrology of coupling rates and phases or optical lengths are discussed.",
+    "authors": [
+      "Nikita Leppenen",
+      "Shaked Levy",
+      "Ephraim Shahmoon"
+    ],
+    "published": "2026-11-25T18:57:52Z",
+    "primary": "quant-ph",
+    "comment": "9 pages, 5 figures",
+    "url": "https://arxiv.org/abs/2611.34916",
+    "pdf": "https://arxiv.org/pdf/2611.34916v1"
+  },
+  "2611.34552": {
+    "id": "2611.34552",
+    "title": "Arbitrarily Weak Losses Destroy Fractal Bandstructure in Temporal Fibonacci Quasicrystals",
+    "abstract": "Lossless photonic crystals with weak refractive index contrasts block limited frequencies. However, the same materials arranged in a non-periodic Fibonacci quasicrystal block all but infinitely rare fractally-distributed frequencies. Similar analysis shows that weak quasiperiodic refractive index variation in time should achieve infinitely broadband gain. We demonstrate that any small experimental losses immediately destroy this effect. Our methods also provide smoothness and approximation theorems for the localisation lengths central to topology in spatial problems.",
+    "authors": [
+      "Calvin M. Hooper"
+    ],
+    "published": "2026-11-25T15:27:30Z",
+    "primary": "physics.optics",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34552",
+    "pdf": "https://arxiv.org/pdf/2611.34552v1"
+  },
+  "2611.34694": {
+    "id": "2611.34694",
+    "title": "Automatic dual basis sets for self-consistent field calculations",
+    "abstract": "Density functional theory (DFT) has long been the workhorse of electronic structure theory, and it is experiencing a new boom thanks to big data applications and machine learning. A DFT calculation requires the iterative solution of the self-consistent field (SCF) problem, whose cost is the product of (i) the number of SCF steps and (ii) the cost of a single step. The number of SCF steps depends strongly on the initial guess, regardless of the SCF algorithm, and quantitative DFT accuracy is known to require at least a polarized triple-$ζ$ basis set. However, a qualitatively correct solution may often be found already in a smaller \\emph{dual basis} (DB), which can then bootstrap a calculation in the full basis set. Traditionally, the DB is chosen by hand for each application to enable robust convergence to the ground state. In this work, we pursue automatic generation of DBs for SCF calculations. Our generator constructs a pruned orbital basis from the target orbital basis for a predefined precision threshold and a given Fock matrix. As expected, the larger the basis set is, the smaller the fraction of kept basis functions. The DBs produced by our algorithm exhibit similar performance for a wide range of systems from the first 4 periods of the periodic table. Ultimately, we find that presently available initial guesses for the Fock matrix are not accurate enough to unlock the use of adaptive basis sets, and believe that the same limitation may hold for similar attempts for basis compactification.",
+    "authors": [
+      "Joonatan Huhtasalo",
+      "Susi Lehtola"
+    ],
+    "published": "2026-11-25T16:52:51Z",
+    "primary": "physics.chem-ph",
+    "comment": "12 pages, 5 figures",
+    "url": "https://arxiv.org/abs/2611.34694",
+    "pdf": "https://arxiv.org/pdf/2611.34694v1"
+  },
+  "2611.34556": {
+    "id": "2611.34556",
+    "title": "Measuring the Roughness of Quasi-Circular Interfaces at Finite Resolution",
+    "abstract": "Interface roughness characterizes the boundary fluctuations across different length scales, which can reveal information about a material''s pinning landscape and collective interfacial behaviour. Finite sampling and image resolution can bias the measured scaling properties, however. These effects can particularly complicate comparisons between circular domains of different sizes, where the number of resolved boundary points, and the relationship between angular and physical separations vary with the interface radius. Here, we benchmark the recovery of the roughness exponent and amplitude using synthetic self-affine interfaces generated by Fourier synthesis, mapped onto circular contours, and rasterized onto a pixel grid. We first compare displacement-correlation (B(r)) and structure-factor (S(q)) estimates for different interface lengths. To address non-uniform angular and radial spacing in a circular interface, we assess a reconstruction procedure that weights slope minimization against medial interface position. We find that while spectral estimates were most effective in the original interfaces, this advantage did not persist after circular mapping. Moderate smoothing was found to improve parameter recovery, but stronger smoothing can bias both the scaling exponent and roughness amplitude. These results, verified on both synthetic datasets, and an experimental ferroelectric system, identify limitations of circular-interface roughness measurements and provide a basis for further investigations into the evolution of circular domains under finite resolution experiments.",
+    "authors": [
+      "Ralph Bulanadi",
+      "Asraful Haque",
+      "Sumner B. Harris",
+      "Rama Vasudevan",
+      "Yongtao Liu"
+    ],
+    "published": "2026-11-25T15:30:16Z",
+    "primary": "cond-mat.stat-mech",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34556",
+    "pdf": "https://arxiv.org/pdf/2611.34556v1"
+  },
+  "2611.33740": {
+    "id": "2611.33740",
+    "title": "Exclusion and internal structure in the association/dissociation kinetics of DNA-binding proteins in the fast diffusion limit",
+    "abstract": "In many canonical biophysical and biochemical contexts, complex diffusing DNA-binding proteins undergoing nonspecific adsorption and desorption can exist in different conformational states. Equilibrium binding theories and kinetic models of competing ligands provide a basis for describing these systems. Coupling the internal conformational kinetics of bound proteins to exclusion and diffusion requires tracking both protein positions and binding states. Closed-form, tractable mathematical models that accurately describe the stochastic dynamics of structured proteins that bind to and diffuse along DNA are lacking. Here, we develop a new coarse-grained stochastic model of nonspecific DNA-protein binding in the fast diffusion regime, from which we derive an effective Markov model and its corresponding mean-field approximation that incorporates protein footprint size and conformational switching. We fit our new model quantitatively to previously measured dynamics of Replication Protein A (RPA) binding to ssDNA. Finally, by including multisegment binding states, our analysis captures facilitated exchange, revealing how multisegment architecture balances high affinity with rapid remodeling. Our theoretical model applies broadly to many other DNA-binding protein systems, including nucleosomes, ssDNA-binding proteins, and other multisegment complexes, providing accurate predictions and new strategies for evaluating experimental data.",
+    "authors": [
+      "Xiangting Li",
+      "Tom Chou"
+    ],
+    "published": "2026-11-25T04:01:12Z",
+    "primary": "q-bio.BM",
+    "comment": "18pp, 13 figures",
+    "url": "https://arxiv.org/abs/2611.33740",
+    "pdf": "https://arxiv.org/pdf/2611.33740v1"
+  },
+  "2611.34610": {
+    "id": "2611.34610",
+    "title": "Stochastic Failure Dynamics in a Model Peptidoglycan Mesh under Hydrolysis and Mechanical Loading",
+    "abstract": "We develop a minimal stochastic-mechanical model for failure dynamics of the Gram-negative peptidoglycan (PG) cell wall under blocked growth and continued hydrolysis. The cell wall is modelled as a collection of load-bearing cross-sections, with random number of cross-links in each such cross-section, around a fixed degree of cross-linking. To understand failure dynamics of the cell wall under antibacterial agents which prevent insertion of fresh PG material, peptide bonds are progressively excised by hydrolases, while insertion/formation of new bonds is blocked. We compare and contrast rupture dynamics in no-load and load-activated regimes, using extreme value theory and stochastic simulations, deriving limiting laws for system failure in both the long-cell and large crosslinking limits. For a cross-section with many bonds, the mean failure time grows only log- arithmically with bond number, giving diminishing returns from additional cross-linking. In the no-load case, the centered failure time converges to a Gumbel law, though crucially, load changes the centered distribution and accelerates the final stages of collapse. In long cells, failure follows a weakest-link Weibull-type scaling controlled by the least cross-linked regions, with mechanical load reducing the failure-time scale without changing the weakest-link exponent. The fraction of bonds removed before failure tends to zero, showing that collapse can remain highly localized even while the global cross-linking degree stays high. Slowing down growth and other cellular functions is a typical antibiotic escape mechanism for bacteria and in this context, we show that, hydrolase down-regulation uniformly rescales the failure-time distribution and delays collapse, but does not remove the load-induced preference for rupture in weakened regions.",
+    "authors": [
+      "Issan Patri",
+      "Garima Rani"
+    ],
+    "published": "2026-11-25T16:00:29Z",
+    "primary": "physics.bio-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.34610",
+    "pdf": "https://arxiv.org/pdf/2611.34610v1"
+  },
+  "2611.34812": {
+    "id": "2611.34812",
+    "title": "Localization of an Individual Charge Fluctuator in a Si/SiGe Spin Qubit Device",
+    "abstract": "Charge noise from two-level fluctuators (TLFs) limits gate fidelities in semiconductor spin qubits, yet locating individual fluctuators within a device remains challenging. Here, we demonstrate a spatial triangulation method that combines the gate dependence of a TLF's detuning with the chemical potential shifts it induces in a sensing dot. Applying this method to previously reported measurements from a gated Si/SiGe quantum dot device, we use electrostatic simulations to jointly constrain the fluctuator's three-dimensional position and the magnitude of its electric dipole moment. We localize the fluctuator to a region spanning 31 nm by 1 nm laterally and 4 nm vertically within the bulk of the atomic layer deposited aluminum oxide, identifying the material hosting this individual charge-noise source. The measurements are consistent with a vertically oriented TLF with a magnitude of 3 to 4 e$\\mathring{A}$. This approach provides a route to determining which materials and interfaces host active charge fluctuators in semiconductor spin qubit devices.",
+    "authors": [
+      "Leah Tom",
+      "John Nichol",
+      "Chris Anderson",
+      "Mark F. Gyure"
+    ],
+    "published": "2026-11-25T18:01:02Z",
+    "primary": "cond-mat.mes-hall",
+    "comment": "9 pages, 8 figures",
+    "url": "https://arxiv.org/abs/2611.34812",
+    "pdf": "https://arxiv.org/pdf/2611.34812v1"
+  },
+  "2611.34917": {
+    "id": "2611.34917",
+    "title": "Sums of Kloosterman fractions and applications",
+    "abstract": "We obtain improved bounds for bilinear and trilinear forms with Kloosterman fractions, building on the works of Duke-Friedlander-Iwaniec and Bettin-Chandee. Our results use the spectral theory of automorphic forms, and save $N^{1/12} A^{1/3}$ over the trivial bound when $M = N$ and $A$ is small. In the exceptional Maass spectrum, we rely on a new large sieve inequality with averaging over the levels, which may be of independent interest. Applications include an asymptotic for the second moment of the zeta function twisted by a Dirichlet polynomial of length $T^{0.532}$ (improving Bettin-Chandee-Radziwill's $T^{0.515}$ and Dong-Robles-Zeindler's $T^{0.518}$), as well as an improved level of distribution for unbalanced convolutions (improving results of Fouvry-Radziwill, Wright, and Dong-Robles-Zeindler).",
+    "authors": [
+      "Alexandru Pascadi"
+    ],
+    "published": "2026-11-25T18:57:58Z",
+    "primary": "math.NT",
+    "comment": "51 pages, 1 figure. Comments welcome!",
+    "url": "https://arxiv.org/abs/2611.34917",
+    "pdf": "https://arxiv.org/pdf/2611.34917v1"
+  },
+  "2611.34900": {
+    "id": "2611.34900",
+    "title": "Brightening spin- and parity-forbidden interlayer excitons through rhombohedral stacking",
+    "abstract": "Brightened symmetry-forbidden excitons can provide critical information about the electronic structure and many-body interactions in semiconductors. Recently, interlayer atomic registry has emerged as a new way to control atomically thin layered materials in both ground and excited states. Here we show that the rhombohedral stacking in a 3R-MoS_2 homobilayer can brighten two symmetry-forbidden interlayer excitons: one is a spin-unlike 1s exciton and the other is a parity-odd 2p exciton. The nature of these interlayer excitons is revealed by their gfactors as well as the hybridization patterns observed when they are tuned to resonate with intralayer excitons. Surprisingly, the hybridized 2p exciton exhibits a constructive quantum interference between the acquired transition dipoles, revealing a hidden gauge-invariant phase contrast between the constituent electronic states. Our results establish stacking control as a powerful approach for modulating quantum phases of excitons in 2D semiconductors.",
+    "authors": [
+      "Haodong Hu",
+      "Chih-En Hsu",
+      "Kenji Watanabe",
+      "Takashi Taniguchi",
+      "Hung-Chung Hsueh",
+      "Zhenglu Li",
+      "Ziliang Ye"
+    ],
+    "published": "2026-11-25T18:52:12Z",
+    "primary": "cond-mat.mes-hall",
+    "comment": "13 pages, 4 figures",
+    "url": "https://arxiv.org/abs/2611.34900",
+    "pdf": "https://arxiv.org/pdf/2611.34900v1"
+  },
+  "2611.34247": {
+    "id": "2611.34247",
+    "title": "Did the Model Forecast It, or Already Know It? Evaluating Large Language Models for Novel Drug-Target Prioritisation with a Temporal Knowledge-Graph Oracle",
+    "abstract": "AI systems increasingly help decide which drug targets enter costly clinical trials. We recast each target-disease hypothesis as a dated event, the pair's first clinical trial. This lets us test whether a language model can forecast such events after its training cutoff, rather than recall events before it. We rebuild a dated biomedical knowledge graph as it stood at the end of each year from 2020 up to its newest version. We then ask six open language models, with and without this graph, which targets will enter a first trial for a disease the next year. Without retrieval, the models rank about as well as trial history, a count of each target's past trials in the same therapeutic area, also after their training cutoffs. Evidence dated before the decision adds at most a small gain, before or after the models' training cutoffs. The newest graph raises five of six models clearly above that baseline, but its paths usually include the answer: the pair's own trial, dated after the decision. Evaluations of target prioritisation should date both features and labels, with evidence from before the decision and outcomes after it.",
+    "authors": [
+      "Pui Chung Siu",
+      "Yuan Liang",
+      "Claudia Cabrera",
+      "Mani Mudaliar",
+      "Arkaitz Zubiaga"
+    ],
+    "published": "2026-11-25T12:10:57Z",
+    "primary": "cs.AI",
+    "comment": "14 pages, 7 figures, 5 tables. Accepted at the NeurIPS 2026 Workshop on AI for Drug Discovery: Bridging the Translation Gap (AI4DD). Code and data: https://github.com/jackysiupuichung/forecast-or-know",
+    "url": "https://arxiv.org/abs/2611.34247",
+    "pdf": "https://arxiv.org/pdf/2611.34247v1"
   }
 }
