@@ -133,6 +133,69 @@
       "pdf": "https://arxiv.org/pdf/2611.33623v1"
     },
     {
+      "id": "2611.33702",
+      "field": "bio",
+      "source": "arXiv",
+      "source_label": "arXiv · physics.bio-ph",
+      "published": "2026-11-25",
+      "title_en": "Systematic study of the performance of small robots on controlled laboratory substrates",
+      "title_zh": "小机器人如何在硬地和沙地上奔跑",
+      "one_liner": "研究对比了两种 10 厘米、20 克的小型六足机器人 DASH 和 RoACH 在硬地和沙地上的表现，发现地面物理特性显著影响速度、能耗和稳定性。",
+      "why": "这篇论文把物理、生物和机器人结合，你能看到仿生机器人如何应对不同地形，就像动物在自然界中奔跑一样。它贴近生活，能激发对机器人设计和物理原理的兴趣，而且实验现象直观有趣。",
+      "sections": {
+        "background": "设计能在各种地形上有效行走的机器人需要详细的地面相互作用模型，但真实地面（如沙地）在受力时会变形流动，模型很难建立。以前对机器人性能的研究多在硬地上进行，缺乏对复杂地面的系统比较，这限制了仿生机器人的设计。",
+        "method": "研究者使用两种小型六足机器人 DASH 和 RoACH（均约 10 厘米长、20 克重，采用智能复合微结构工艺制造），在刚性地面和流动沙地上进行实验。他们改变地面性质和腿的步频，测量平均速度、平均机械功率、运输成本（移动单位距离消耗的能量）和稳定性。",
+        "finding": "机器人性能和稳定性对地面物理特性很敏感：在硬地上，需要管理动能以防止偏航、俯仰和滚转不稳定，才能保持高性能；在沙地上，流化相互作用导致运输成本增加、奔跑速度降低。两种机器人因腿部形态和运动学不同，穿越地形的能力也有明显差异。",
+        "impact": "这项系统研究是开发腿与复杂地形相互作用模型的第一步，未来可能帮助设计更好的腿部形态和控制策略，让机器人更适应多样地形。对仿生机器人和越野移动技术有潜在推动作用。"
+      },
+      "analogy": "就像你穿不同的鞋跑步：在塑胶跑道上轻松飞快，但在沙滩上每一步都陷下去，费力还跑不快。机器人也一样，地面类型直接决定它们的表现。",
+      "terms": [
+        {
+          "t": "仿生机器人",
+          "d": "模仿生物形态或运动方式的机器人。DASH 和 RoACH 模仿昆虫六足行走，用于研究复杂地形移动。"
+        },
+        {
+          "t": "智能复合微结构",
+          "d": "一种制造轻巧、柔性机器人的工艺，通过折叠和层压材料构建结构。本研究的机器人就是用这种工艺制成的。"
+        },
+        {
+          "t": "运输成本",
+          "d": "机器人移动单位距离消耗的能量，是衡量效率的指标。研究发现沙地上运输成本增加。"
+        },
+        {
+          "t": "流化相互作用",
+          "d": "沙粒在受力时像流体一样流动的现象。这导致机器人在沙地上效率降低、速度变慢。"
+        },
+        {
+          "t": "步频",
+          "d": "腿摆动的频率。研究者改变步频来观察机器人性能的变化。"
+        },
+        {
+          "t": "稳定性",
+          "d": "机器人保持平衡、不翻倒的能力。在硬地上需要控制动能来维持稳定性。"
+        }
+      ],
+      "tags": [
+        "机器人",
+        "仿生学",
+        "地面物理"
+      ],
+      "difficulty": 1,
+      "minutes": 3,
+      "pick": false,
+      "authors": [
+        "Chen Li",
+        "Aaron M. Hoover",
+        "Paul Birkmeyer",
+        "Paul B. Umbanhowar",
+        "Ronald S. Fearing",
+        "Daniel I. Goldman"
+      ],
+      "abstract": "The design of robots able to locomote effectively over a diversity of terrain requires detailed ground interaction models; unfortunately such models are lacking due to the complicated response of real world substrates which can yield and flow in response to loading. To advance our understanding of the relevant modeling and design issues, we conduct a comparative study of the performance of DASH and RoACH, two small, biologically inspired, six legged, lightweight (10 cm, 20 g) robots fabricated using the smart composite microstructure (SCM) process. We systematically examine performance of both robots on rigid and flowing substrates. Varying both ground properties and limb stride frequency, we investigate average speed, mean mechanical power and cost of transport, and stability. We find that robot performance and stability is sensitive to the physics of ground interaction: on hard ground kinetic energy must be managed to prevent yaw, pitch, and roll instability to maintain high performance, while on sand the fluidizing interaction leads to increased cost of transport and lower running speeds. We also observe that the characteristic limb morphology and kinematics of each robot result in distinct differences in their abilities to traverse different terrains. Our systematic studies are the first step toward developing models of interaction of limbs with complex terrain as well as developing improved limb morphologies and control strategies.",
+      "url": "https://arxiv.org/abs/2611.33702",
+      "pdf": "https://arxiv.org/pdf/2611.33702v1"
+    },
+    {
       "id": "2611.33740",
       "field": "bio",
       "source": "arXiv",
@@ -714,6 +777,73 @@
       "pdf": "https://arxiv.org/pdf/2611.34484v1"
     },
     {
+      "id": "2611.34500",
+      "field": "chip",
+      "source": "arXiv",
+      "source_label": "arXiv · cond-mat.mtrl-sci",
+      "published": "2026-11-25",
+      "title_en": "LetzElPhC: an electron-phonon code for efficient exciton-phonon workflows",
+      "title_zh": "新开源软件LetzElPhC：高效计算电子-声子相互作用",
+      "one_liner": "研究人员开发了开源软件LetzElPhC，能高效计算电子-声子矩阵元，并保证规范一致性，用于模拟激子-声子耦合的光谱。",
+      "why": "这篇论文介绍了一个实用的计算工具，它结合了量子力学计算和光谱模拟。对于对计算机和物理都感兴趣的高中生，可以了解科学家如何用软件模拟材料的光学性质，以及开源软件在科研中的作用。虽然内容偏专业，但核心思想——用计算预测材料行为——是容易理解的。",
+      "sections": {
+        "background": "在材料中，电子与原子振动的相互作用（电子-声子耦合）决定了光吸收、发光等性质。然而，计算这种相互作用非常复杂，尤其是当需要考虑激子（电子-空穴对）时。现有的计算工具往往效率低，或者存在规范不一致的问题，导致结果不准确。因此，需要一种高效且准确的方法来模拟激子-声子耦合。",
+        "method": "作者开发了LetzElPhC软件包，它从Quantum ESPRESSO的输出计算电子-声子矩阵元，并与Yambo代码接口。通过利用晶体对称性，它保证了单电子布洛赫态和激子波函数之间的规范一致性，避免了相位模糊。软件还采用了傅里叶插值、多级并行化和高效并行I/O，以处理密集的动量网格。",
+        "finding": "该软件能够高效计算电子-声子矩阵元，并显著减少计算成本和内存需求。作者展示了两个应用：单层WSe2的共振拉曼散射和立方AgBr的声子辅助发光。这些演示表明，该软件可以用于第一性原理模拟声子辅助的光谱。",
+        "impact": "这个开源软件为材料科学家提供了一个强大的工具，可以更高效地研究激子-声子耦合，从而帮助理解材料的光学性质，并可能加速新材料的设计。由于是开源的，它可能促进社区合作和代码改进。"
+      },
+      "analogy": "就像做菜时，你需要一个高效的搅拌机来混合食材，同时保证不溅出来。LetzElPhC就是一个这样的搅拌机，它能把电子和声子的“食材”均匀混合，而且不会弄乱，让你能快速做出美味的“光谱大餐”。",
+      "terms": [
+        {
+          "t": "电子-声子矩阵元",
+          "d": "描述电子与声子相互作用强度的数学量。在这篇论文中，它是软件计算的核心对象。"
+        },
+        {
+          "t": "激子",
+          "d": "电子和空穴通过库仑作用束缚在一起形成的准粒子。论文中，软件用于计算激子与声子的相互作用。"
+        },
+        {
+          "t": "密度泛函微扰理论",
+          "d": "一种计算材料中电子和声子性质的方法。软件从这种计算的结果中提取电子-声子矩阵元。"
+        },
+        {
+          "t": "规范一致性",
+          "d": "指波函数在动量空间中保持相位一致，避免计算错误。软件通过对称性保证这一点。"
+        },
+        {
+          "t": "傅里叶插值",
+          "d": "一种数学方法，用于在密集网格上高效计算。软件用它来减少计算量。"
+        },
+        {
+          "t": "拉曼散射",
+          "d": "光与材料相互作用后频率发生改变的现象。论文中用来演示软件模拟光谱的能力。"
+        },
+        {
+          "t": "声子辅助发光",
+          "d": "发光过程中有声子参与的现象。论文中用来展示软件模拟发光光谱的应用。"
+        },
+        {
+          "t": "第一性原理",
+          "d": "基于量子力学基本定律的计算方法，不依赖经验参数。软件基于第一性原理模拟光谱。"
+        }
+      ],
+      "tags": [
+        "计算材料学",
+        "开源软件",
+        "光谱模拟"
+      ],
+      "difficulty": 3,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Muralidhar Nalabothula",
+        "Ludger Wirtz"
+      ],
+      "abstract": "We present \\texttt{LetzElPhC}, an open-source software package that computes electron-phonon matrix elements from the output of density functional perturbation theory calculations performed with the \\texttt{Quantum ESPRESSO} code. By interfacing directly with the \\texttt{Yambo} code and exploiting crystal symmetries, \\texttt{LetzElPhC} enables a scalable workflow for evaluating exciton-phonon matrix elements while enforcing strict gauge consistency between one-electron Bloch states and Bethe-Salpeter excitonic wave functions across the full Brillouin zone. This symmetry-preserving approach avoids phase ambiguities and significantly reduces both computational costs and memory requirements. To support large-scale simulations on dense momentum grids, the package incorporates Fourier interpolation of dynamical matrices and perturbed Kohn-Sham potentials, accounting for long-range dipole and quadrupole interactions in both two- and three-dimensional materials, combined with multi-level parallelization and efficient parallel I/O. Together, these capabilities seamlessly complement the \\texttt{Yambo} code to enable first-principles simulations of phonon-assisted optical spectroscopies, which we demonstrate through applications to resonant Raman scattering in monolayer $\\text{WSe}_2$ and phonon-assisted luminescence in cubic AgBr.",
+      "url": "https://arxiv.org/abs/2611.34500",
+      "pdf": "https://arxiv.org/pdf/2611.34500v1"
+    },
+    {
       "id": "2611.34551",
       "field": "chem",
       "source": "arXiv",
@@ -1245,6 +1375,70 @@
       "pdf": "https://arxiv.org/pdf/2611.34638v1"
     },
     {
+      "id": "2611.34665",
+      "field": "chem",
+      "source": "arXiv",
+      "source_label": "arXiv · cond-mat.mtrl-sci",
+      "published": "2026-11-25",
+      "title_en": "Transverse Shifts Driven by Geometric Orbital Torque in Altermagnets",
+      "title_zh": "磁序材料中的几何轨道力矩导致横向偏移",
+      "one_liner": "发现一种仅由费米面各向异性产生的几何轨道力矩，能在无自旋-轨道耦合的交变磁体中让不同自旋的波包向相反方向偏转，实现自旋分离。",
+      "why": "这篇论文讲的是电子在材料界面反射时，为什么会莫名其妙地往旁边偏——就像光从空气射入水中会拐弯一样。它把一种新的物理机制讲得很清楚，而且和高中物理的反射、折射、动量、力矩都能扯上关系，能让你看到课本知识在真实科研里怎么用。",
+      "sections": {
+        "background": "在材料界面，电子波包反射时有时会横向偏移，过去人们大多归因于自旋-轨道耦合——一种让电子自旋和运动相互影响的效应。但有些材料没有这种耦合，却也有类似现象，说明还有别的机制没被发现。另外，交变磁体是一类新发现的磁性材料，它的自旋排列很特殊，但人们一直缺少直接探测其磁序的手段。",
+        "method": "作者从理论上分析：当电子波包在界面发生全反射时，会以倏逝波的形式短暂渗入另一侧材料。如果该材料的费米面——可以理解为电子可占据的能量状态在动量空间形成的轮廓——是各向异性的，那么渗入的波包会受到一个轨道力矩。他们计算了这个力矩和波包在界面附近停留时间的乘积，也就是角冲量，从而得到横向偏移的大小，并专门考察了没有自旋-轨道耦合的交变磁体。",
+        "finding": "他们发现，这个轨道力矩对自旋是奇函数：自旋朝上的波包和自旋朝下的波包受到的力矩方向相反，于是分别向入射面的两侧偏转，形成本征的空间自旋分离。这个偏移还继承了交变磁体自旋劈裂的角对称性，并且在接近全反射临界条件时被强烈增强。论文没有给出具体数值，但强调这是一种全新的机制。",
+        "impact": "这项工作提出了横向偏移的一种新机制，并预言了交变磁体中一种新的自旋分离效应。由于偏移对磁序敏感，它可能成为一种直接探测交变磁序的实验手段，帮助人们研究这类新材料。对自旋电子学来说，也许能提供一种不依赖自旋-轨道耦合来分离自旋的思路。"
+      },
+      "analogy": "想象你往一堵墙上扔一个旋转的球，球撞墙后会弹开。如果墙面的纹理是斜的，球不仅会弹回，还会因为旋转和墙面的摩擦往旁边滑一段。这里，各向异性的材料就像有斜纹理的墙，电子的轨道运动就像球的旋转，撞墙后就被“拧”向一侧。",
+      "terms": [
+        {
+          "t": "交变磁体",
+          "d": "一种磁性材料，相邻自旋方向相反但来自不同子晶格，导致净磁化为零却有自旋劈裂。论文用它展示无自旋-轨道耦合时的自旋分离。"
+        },
+        {
+          "t": "自旋-轨道耦合",
+          "d": "电子自旋与其运动轨道之间的相互作用，通常会导致横向偏移。论文指出新机制不依赖它，从而区分新旧机制。"
+        },
+        {
+          "t": "费米面",
+          "d": "在动量空间中，电子占据态与未占据态的分界面。论文中费米面的各向异性是产生轨道力矩的根源。"
+        },
+        {
+          "t": "倏逝波",
+          "d": "全反射时渗入第二介质的波，强度随深度指数衰减。论文中波包以倏逝波形式进入各向异性介质，受到力矩。"
+        },
+        {
+          "t": "轨道力矩",
+          "d": "由波包轨道运动（而非自旋）受到的力矩，源于费米面各向异性。论文的核心机制，导致横向偏移。"
+        },
+        {
+          "t": "角冲量",
+          "d": "力矩乘以作用时间，等于角动量的变化。论文中轨道力矩乘以停留时间给出横向偏移的大小。"
+        },
+        {
+          "t": "自旋劈裂",
+          "d": "不同自旋的电子能量发生分裂的现象。交变磁体中自旋劈裂具有特定角对称性，横向偏移继承此对称性。"
+        }
+      ],
+      "tags": [
+        "凝聚态物理",
+        "磁性材料",
+        "自旋电子学"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": true,
+      "authors": [
+        "Runze Li",
+        "Yugui Yao",
+        "Zhi-Ming Yu"
+      ],
+      "abstract": "Anomalous transverse shifts in interface reflection are conventionally attributed to spin-orbit coupling or its pseudospin analogue. Here, we uncover a distinct geometric mechanism driven solely by an orbital torque arising from Fermi-surface anisotropy. During total reflection, an incident wave packet penetrates the anisotropic transmitted medium as an evanescent wave. There, the broken rotational symmetry about the interface normal exerts an orbital torque, and the accumulated angular impulse---the product of the torque and the dwell time---leads to a transverse spatial shift. Applying this mechanism to altermagnets without spin-orbit coupling, we show that the orbital torque is odd in spin. As a consequence, the two spin channels are deflected to opposite sides of the incident plane, giving an intrinsic spatial spin separation in altermagnets. The shift also inherits the angular symmetry of the altermagnetic spin splitting and is strongly enhanced near the onset of total reflection. Our work thus uncovers a new mechanism for transverse shifts, predicts a novel spin separation effect in altermagnets, and offers a direct probe of the altermagnetic order.",
+      "url": "https://arxiv.org/abs/2611.34665",
+      "pdf": "https://arxiv.org/pdf/2611.34665v1"
+    },
+    {
       "id": "2611.34669",
       "field": "chip",
       "source": "arXiv",
@@ -1570,6 +1764,73 @@
       "pdf": "https://arxiv.org/pdf/2611.34774v1"
     },
     {
+      "id": "2611.34780",
+      "field": "chip",
+      "source": "arXiv",
+      "source_label": "arXiv · cond-mat.str-el",
+      "published": "2026-11-25",
+      "title_en": "Emergent Chern metal in strongly correlated moiré bilayers",
+      "title_zh": "双层材料中的神秘电子态：陈数金属",
+      "one_liner": "理论计算发现，在强关联的扭转双层材料中，电子会自发形成一种新的金属态——陈数金属，它同时具有拓扑性质和导电性。",
+      "why": "这篇论文研究的是当前凝聚态物理的热点——莫尔材料。它把拓扑、强关联和自旋-电荷分离这些深奥概念放在一起，但结论却是一个相对简单的图像：一种特殊的金属态。对于喜欢物理、想知道科学家如何用简单模型理解复杂现象的高中生来说，这是一个很好的例子。",
+      "sections": {
+        "background": "莫尔材料是由两层二维材料堆叠并扭转一个小角度形成的，这种扭转会产生周期性的图案，从而极大地改变电子的行为。近年来，人们在莫尔材料中发现了超导、绝缘体等多种奇特的电子态。然而，当电子之间的相互作用非常强时，它们的行为会变得非常复杂，尤其是当自旋和电荷分离时，理论描述变得困难。此前，人们对于这种强关联莫尔体系中拓扑性质的理解还很有限，不清楚是否存在稳定的拓扑金属态。",
+        "method": "作者构建了一个简化的理论模型，描述无自旋的空穴子在非共面自旋背景中运动。他们计算了这种空穴子的能带结构，发现能带出现了不对称的扭曲。通过计算陈数和态密度，他们分析了系统的拓扑性质，并确定了在哪些参数范围内会出现陈数金属态。",
+        "finding": "计算表明，由于能带扭曲，全局间接带隙在大部分参数空间内关闭，因此真正的拓扑绝缘体只出现在很窄的参数范围内。然而，局域直接带隙仍然存在，这稳定了陈数金属相（陈数 C = ±1）。这种金属态具有可观的、非量子化的反常霍尔响应，同时纵向电导不为零。这为莫尔体系中的耗散性反常霍尔态提供了一种纯电子的强耦合机制。",
+        "impact": "这项研究提出了一种新的金属态，并解释了其形成机制。它可能帮助人们理解在强关联莫尔材料中观察到的反常霍尔效应，并为设计基于拓扑金属的器件提供思路。不过，这目前还是理论预测，需要实验验证。"
+      },
+      "analogy": "想象一群人在一个扭曲的舞池里跳舞，每个人既自转又公转。他们的运动路线变得扭曲，导致整个舞池的“边界”变得模糊，但局部仍然有秩序。这种既混乱又有局部秩序的状态，就像陈数金属。",
+      "terms": [
+        {
+          "t": "莫尔材料",
+          "d": "由两层二维材料堆叠并扭转一个小角度形成的材料，会产生周期性的图案，从而改变电子的行为。在这篇论文中，它是研究的主体。"
+        },
+        {
+          "t": "强关联",
+          "d": "指电子之间的相互作用非常强，不能忽略。在这篇论文中，强关联导致自旋和电荷分离，使得电子行为复杂。"
+        },
+        {
+          "t": "自旋-电荷分离",
+          "d": "在强关联体系中，电子的自旋和电荷属性可以分开，形成独立的激发。论文中，空穴子（带电荷）在自旋子背景中运动。"
+        },
+        {
+          "t": "陈数",
+          "d": "一个拓扑不变量，用来描述能带的拓扑性质。陈数不为零意味着系统具有拓扑非平庸的性质。论文中计算陈数来确认陈数金属态。"
+        },
+        {
+          "t": "拓扑绝缘体",
+          "d": "内部绝缘但表面导电的材料。在这篇论文中，由于能带扭曲，真正的拓扑绝缘体只出现在很窄的参数范围内。"
+        },
+        {
+          "t": "反常霍尔效应",
+          "d": "在没有外加磁场的情况下，材料中出现的霍尔效应。论文中，陈数金属表现出非量子化的反常霍尔响应。"
+        },
+        {
+          "t": "空穴子",
+          "d": "在自旋-电荷分离体系中，携带电荷但没有自旋的准粒子。论文中，空穴子在自旋背景中运动，形成能带。"
+        },
+        {
+          "t": "态密度",
+          "d": "单位能量范围内电子可占据的量子态数目。论文中计算态密度来辅助分析陈数金属的性质。"
+        }
+      ],
+      "tags": [
+        "凝聚态物理",
+        "拓扑材料",
+        "莫尔超晶格"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": true,
+      "authors": [
+        "Kaushal Kumar Kesharpu",
+        "Evgenii A. Kochetov"
+      ],
+      "abstract": "We investigate the topological properties of a strongly correlated moiré transition metal dichalcogenide (TMD) bilayer (such as twisted $\\mathrm{MoTe}_2$ or $\\mathrm{WSe}_2$) hosting a spin-charge separated state coupled to a layer-polarized helical spin texture. Analyzing an effective low-energy Hamiltonian for mobile spinless holons moving through this non-coplanar spinon background, we reveal pronounced asymmetric band warping. This warping closes the global indirect band gap across most of the parameter space, restricting true topological insulators to fine-tuned critical trajectories. However, a finite local direct gap persists, stabilizing broad regions of a topological Chern metal ($C = \\pm 1$). Computing the Chern number and density of states, we demonstrate that this phase naturally yields a sizable, non-quantized anomalous Hall response accompanied by finite longitudinal conduction, providing a purely electronic strong-coupling mechanism for dissipative anomalous Hall states in moiré systems.",
+      "url": "https://arxiv.org/abs/2611.34780",
+      "pdf": "https://arxiv.org/pdf/2611.34780v1"
+    },
+    {
       "id": "2611.34784",
       "field": "math",
       "source": "arXiv",
@@ -1632,6 +1893,73 @@
       "pdf": "https://arxiv.org/pdf/2611.34784v1"
     },
     {
+      "id": "2611.34787",
+      "field": "math",
+      "source": "arXiv",
+      "source_label": "arXiv · math.NT",
+      "published": "2026-11-25",
+      "title_en": "On the Orthogonal Group of Quadratic Modules",
+      "title_zh": "二次模的正交群：等距变换的分类",
+      "one_liner": "论文分类了阿廷局部环上正则二次模的正交群中等距变换的共轭类，并应用于判别式形式。",
+      "why": "这篇论文讨论的是“对称性”的数学，和高中里学的对称、矩阵、同余都有联系。它把有限域上的结果提升到更复杂的环上，展示了数学中“局部到整体”的思想，能让你看到抽象代数如何解决具体分类问题。",
+      "sections": {
+        "background": "在数学中，研究一个对象的对称性往往归结为研究它的自同构群。对于带有二次型的模（可以理解为向量空间加上一个测量长度和角度的规则），其对称群称为正交群。过去，人们已经清楚了有限域上正交群的共轭分类，但对于更一般的环，比如整数模p^l的环，分类还不完整。难点在于环上有零因子，很多线性代数的工具失效。",
+        "method": "作者利用亨泽尔局部环的性质，将有限域上的分类结果“提升”到局部环上。具体来说，先研究剩余域（有限域）上的等距变换，然后利用亨泽尔环的 lifting 性质，逐步将结果提升到整个环。对于判别式形式，则通过应用到整数模p^l的环来得到分类。",
+        "finding": "论文完全分类了当特征为奇数且与等距变换的阶互素时，阿廷局部环上正则二次模的正交群中等距变换的共轭类。对于判别式形式，在阶为奇数且与等距变换的阶互素的条件下，也给出了共轭类的分类。这推广了有限域上的经典结果。",
+        "impact": "这项研究为更一般的环上的二次形式理论提供了基础，可能对数论中的判别式形式分类有应用。它展示了亨泽尔提升技术的威力，为后续研究其他代数群在局部环上的分类铺路。"
+      },
+      "analogy": "就像先在小地图（有限域）上搞清楚所有对称操作，然后利用局部信息（亨泽尔性质）把地图放大到更精细的地图（局部环），从而知道大图上对称操作如何分类。",
+      "terms": [
+        {
+          "t": "二次模",
+          "d": "带有二次型的模，二次型是类似长度平方的函数，用于定义正交性。论文中研究其正交群的对称性。"
+        },
+        {
+          "t": "正交群",
+          "d": "保持二次型不变的可逆线性变换构成的群，描述空间的对称性。论文分类其等距变换的共轭类。"
+        },
+        {
+          "t": "等距变换",
+          "d": "保持二次型不变的线性变换，即正交群中的元素。论文研究它们的共轭分类。"
+        },
+        {
+          "t": "共轭类",
+          "d": "群中元素在共轭作用下的等价类，分类对称操作的基本方式。论文给出等距变换的共轭类。"
+        },
+        {
+          "t": "阿廷局部环",
+          "d": "一种局部环，满足某些链条件，常用于代数几何和数论。论文在其上研究二次模。"
+        },
+        {
+          "t": "亨泽尔环",
+          "d": "满足亨泽尔引理的局部环，允许将有限域上的解提升到环上。论文用此性质提升分类。"
+        },
+        {
+          "t": "判别式形式",
+          "d": "与二次形式相关的有限群，用于分类二次形式。论文分类其等距变换的共轭类。"
+        },
+        {
+          "t": "剩余域",
+          "d": "局部环的极大理想商域，是有限域。论文先在其上分类再提升。"
+        }
+      ],
+      "tags": [
+        "代数",
+        "数论",
+        "对称性"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": true,
+      "authors": [
+        "Hannes Knötzele",
+        "Sven Möller"
+      ],
+      "abstract": "We classify the conjugacy classes of isometries in the orthogonal group of regular quadratic modules over Artinian local rings with finite residue fields, provided that the characteristic is odd and coprime to the order of the isometry. (More generally, the same classification holds over Henselian local rings with finite residue fields, such as the ring of $p$-adic integers.) The main idea is to lift results over finite fields to local rings by using the Henselian property. By applying these results to the residue class rings $\\mathbb{Z}/(p^l)$, we also obtain a classification of the conjugacy classes of isometries of discriminant forms, under the condition that the order of the discriminant form is odd and coprime to the order of the isometry.",
+      "url": "https://arxiv.org/abs/2611.34787",
+      "pdf": "https://arxiv.org/pdf/2611.34787v1"
+    },
+    {
       "id": "2611.34794",
       "field": "math",
       "source": "arXiv",
@@ -1692,6 +2020,70 @@
       "abstract": "Following previous work by these authors, this paper explores all labeled path graphs joined by 1 edge where the labeling contains the information on how to join that graph. The algebraic structure that this operation has on the determinant of the adjacency matrix of the graph gives a finite monoid of matrices under matrix multiplication. We completely characterize the monoid using the representation theory discussed in Khovanov et al(2024). Finally, we demonstrate how these results can be used to find general formulas for the determinants of chains of 1-joined labeled paths.",
       "url": "https://arxiv.org/abs/2611.34794",
       "pdf": "https://arxiv.org/pdf/2611.34794v1"
+    },
+    {
+      "id": "2611.34798",
+      "field": "bio",
+      "source": "arXiv",
+      "source_label": "arXiv · q-bio.QM",
+      "published": "2026-11-25",
+      "title_en": "Resolving cell states in spatial transcriptomics with SCATTER",
+      "title_zh": "SCATTER：从混合数据中分辨细胞状态",
+      "one_liner": "SCATTER 新算法能从空间转录组数据中估计每个位置各类细胞的比例和基因表达，在多项测试中优于现有方法。",
+      "why": "这篇论文和高中生物课本里的基因表达、细胞分化直接相关，还能让你了解科学家如何用数学工具解决生物学问题。它不要求高深背景，却能让你看到课本知识在前沿研究中的样子。",
+      "sections": {
+        "background": "空间转录组技术能测量组织切片中每个小区域（称为 spot）的基因表达，但一个 spot 往往包含多种细胞，测到的数据是混合的。以前很难分清：某个基因表达的变化，是因为细胞类型比例变了，还是同一种细胞内部表达变了？这阻碍了精确研究组织内不同细胞的作用。",
+        "method": "SCATTER 利用空间转录组计数、位置坐标和已注释的单细胞参考数据，先根据局部空间环境给参考细胞类型加权，再联合拟合细胞类型比例和表达谱，以重建每个 spot 的计数。它还用 Cell2location 估计来规范比例，并用基因特异性校准因子把观察到的计数分配给各细胞类型。",
+        "finding": "在五个基于成像数据构建的伪 spot 基准测试中，与 DestVI、PANDA 和 STged 相比，SCATTER 在 82.8% 到 99.8% 的基因-细胞类型对上，与实测表达的跨 spot 相关性更高。在乳腺癌 Xenium 数据中，它恢复了与肿瘤邻域相关的基因表达和调控子得分；在乳腺癌 Visium 数据中，推断的基质和巨噬细胞表达与邻域恶性细胞比例有不同关联；在多发性硬化脑组织中，它恢复了与病变相关的胶质细胞表达程序。",
+        "impact": "SCATTER 能帮助科学家更准确地解析组织内细胞类型的空间分布和功能状态，可能推动对癌症、多发性硬化等疾病的理解。它提供了一种通用框架，未来或可用于更多空间转录组数据集，促进精准医学研究。"
+      },
+      "analogy": "就像一杯混合果汁，你尝到甜味，但不知道是糖放多了，还是水果本身更甜。SCATTER 能告诉你每种水果放了多少，以及每种水果自身的甜度。",
+      "terms": [
+        {
+          "t": "空间转录组",
+          "d": "一种技术，能测量组织切片中每个小区域的基因表达，同时保留位置信息。SCATTER 用它来推断细胞类型和表达。"
+        },
+        {
+          "t": "细胞类型比例",
+          "d": "一个 spot 中不同种类细胞所占的百分比。SCATTER 的核心目标之一就是估计这个比例。"
+        },
+        {
+          "t": "基因表达",
+          "d": "细胞把基因信息转变成蛋白质的过程，通常用 RNA 量来衡量。SCATTER 要推断每种细胞类型的表达水平。"
+        },
+        {
+          "t": "单细胞参考数据",
+          "d": "已标注细胞类型的单细胞测序数据。SCATTER 用它作为模板来识别 spot 中的细胞类型。"
+        },
+        {
+          "t": "伪 spot 基准",
+          "d": "用已知表达的数据模拟出的混合 spot，用于测试算法准确性。SCATTER 在五个这样的基准上表现优异。"
+        },
+        {
+          "t": "调控子得分",
+          "d": "反映基因调控网络活性的分数。SCATTER 在乳腺癌数据中成功恢复了与肿瘤邻域相关的调控子得分。"
+        }
+      ],
+      "tags": [
+        "空间转录组",
+        "算法",
+        "癌症研究"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "Lei Huang",
+        "Yun Gong",
+        "Weiqiang Lin",
+        "Lindong Jiang",
+        "Hui Shen",
+        "Chaoyang Zhang",
+        "Hong-Wen Deng"
+      ],
+      "abstract": "A capture spot can contain transcripts from multiple cell types. Differences between spots may reflect changes in cell-type proportions, expression within a cell type, or both, making local cell-type expression difficult to infer from mixed counts. We developed SCATTER to estimate cell-type proportions and relative expression profiles for each cell type at each spot from spatial transcriptomic counts, coordinates, and annotated single-cell reference data. SCATTER weights reference cell profiles using local spatial context, then jointly fits the resulting profiles and cell-type proportions to reconstruct spot counts. Cell2location estimates regularize the proportions. After fitting, SCATTER uses learned gene-specific calibration factors and fitted proportions to allocate observed counts among cell types. In five pseudo-spot benchmarks constructed from imaging data, SCATTER achieved higher cross-spot correlations with measured expression for 82.8-99.8% of evaluated gene-cell type pairs in pairwise comparisons with DestVI, PANDA, and STged. In breast cancer Xenium data, it recovered gene expression associated with the tumor neighborhood and regulon scores. In breast cancer Visium data, inferred stromal and macrophage expression showed distinct associations with neighborhood malignant cell proportions. In multiple sclerosis brain tissue, SCATTER recovered lesion-associated glial expression programs. In colorectal cancer Visium HD data, it mapped cell-type-specific programs at the invasive front and ranked candidate ligand-receptor pairs. SCATTER enables analysis of spatial expression variation within cell types from mixed tissue measurements.",
+      "url": "https://arxiv.org/abs/2611.34798",
+      "pdf": "https://arxiv.org/pdf/2611.34798v1"
     },
     {
       "id": "2611.34812",
@@ -2213,6 +2605,132 @@
       "pdf": "https://arxiv.org/pdf/2611.34891v1"
     },
     {
+      "id": "2611.34892",
+      "field": "physics",
+      "source": "arXiv",
+      "source_label": "arXiv · hep-th",
+      "published": "2026-11-25",
+      "title_en": "Massive Triangle in Cosmological Correlator beyond Conformal Coupling",
+      "title_zh": "宇宙学关联函数中的大质量三角",
+      "one_liner": "计算了暴胀期间大质量标量场产生的原初双谱的一圈修正，给出任意动量下的解析表达式，并验证了结果。",
+      "why": "这篇论文研究宇宙学中的原初非高斯性，即宇宙早期密度涨落的统计性质。它计算了重质量粒子对双谱的贡献，给出了精确的解析公式。高中生可以从中了解宇宙学如何通过观测统计规律来探索超高能物理，以及数学在物理中的威力。",
+      "sections": {
+        "background": "暴胀理论认为宇宙早期经历加速膨胀，量子涨落被拉伸成宏观密度扰动。这些扰动的统计性质（如双谱）包含新物理的信息。但计算大质量粒子的一圈贡献一直很难，因为涉及复杂的费曼积分，通常只能数值计算或近似。",
+        "method": "作者考虑一个与暴胀子成对耦合的大质量标量场，计算它产生的单圈原初双谱。他们用多重多对数函数表示任意外部动量下的质量修正，并引入辅助能量修饰以保持有理时间积分。最后通过独立的全圈计算验证结果。",
+        "finding": "他们得到了两个领先的质量修正的闭合解析表达式，用权重为3和4的多重多对数函数表示。尽管中间几何涉及椭圆积分，但最终结果出奇简单。他们还确定了次领先的轻场奇异性，并恢复了重质量有效理论。独立的全圈计算验证了这些公式。",
+        "impact": "这项研究提供了精确的解析工具，使宇宙学家能更准确地预言原初双谱，从而利用未来观测（如星系巡天）检验暴胀模型和寻找新粒子。它也可能简化其他类似计算。"
+      },
+      "analogy": "就像预测天气，以前只能靠数值模拟，现在有了精确的公式，可以快速计算不同条件下的结果。这里他们找到了计算宇宙早期密度涨落统计的“公式”，让理论预测更准确。",
+      "terms": [
+        {
+          "t": "暴胀",
+          "d": "宇宙早期极短时间内的加速膨胀阶段。论文研究暴胀期间产生的原初扰动。"
+        },
+        {
+          "t": "双谱",
+          "d": "描述三点关联函数的统计量，反映非高斯性。论文计算了原初双谱的一圈修正。"
+        },
+        {
+          "t": "一圈修正",
+          "d": "量子场论中圈图的一阶贡献。论文计算了大质量标量场的一圈修正。"
+        },
+        {
+          "t": "多重多对数函数",
+          "d": "一类特殊函数，常用于表示费曼积分结果。论文用它们表示质量修正的解析表达式。"
+        },
+        {
+          "t": "有效理论",
+          "d": "在低能下近似描述高能物理的理论。论文恢复了重质量有效理论，以检验结果。"
+        },
+        {
+          "t": "非高斯性",
+          "d": "统计分布偏离高斯分布的性质。原初双谱是探测非高斯性的主要工具。"
+        },
+        {
+          "t": "费曼积分",
+          "d": "量子场论中计算散射振幅的积分。论文涉及复杂的费曼积分计算。"
+        }
+      ],
+      "tags": [
+        "宇宙学",
+        "暴胀",
+        "量子场论"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": false,
+      "authors": [
+        "Taushif Ahmed",
+        "Syed Mehedi Hasan"
+      ],
+      "abstract": "A massive scalar coupled in pairs to the inflaton generates a one-loop primordial bispectrum whose mass corrections at generic momenta have lacked closed analytic expressions beyond conformal coupling. We obtain two leading mass corrections at arbitrary external momenta in terms of multiple polylogarithms of uniform weights three and four. Auxiliary-energy dressings preserve rational time integrals, revealing unexpected simplicity despite elliptic intermediate geometry. Independent full-loop evaluations, including blinded predictions, validate the closed forms. We also determine a subleading light-field singularity and recover the heavy-mass effective theory.",
+      "url": "https://arxiv.org/abs/2611.34892",
+      "pdf": "https://arxiv.org/pdf/2611.34892v1"
+    },
+    {
+      "id": "2611.34895",
+      "field": "physics",
+      "source": "arXiv",
+      "source_label": "arXiv · physics.hist-ph",
+      "published": "2026-11-25",
+      "title_en": "Schrödinger's Legacy: The Wave Function and Quantum Reality",
+      "title_zh": "薛定谔的遗产：波函数与量子实在",
+      "one_liner": "回顾薛定谔对波函数的实在论解释，指出它虽被哥本哈根诠释取代，但仍在现代量子化学和实在论方法中延续。",
+      "why": "这篇论文讨论量子力学中最核心的哲学问题：波函数到底代表什么？薛定谔曾认为它是电子电荷密度，虽然后来被Born的概率解释取代，但这种实在论思想在现代量子化学和多重场解释中仍有影响。高中生可以了解科学理论如何演变，以及哲学思考对科学的影响。",
+      "sections": {
+        "background": "量子力学中，波函数通常被理解为概率幅，但它的本质一直有争议。哥本哈根诠释强调观测和概率，而薛定谔等人坚持实在论，认为波函数描述客观实在。这种分歧至今未完全解决，影响了量子力学的基础理解。",
+        "method": "作者通过历史梳理和哲学分析，考察薛定谔如何提出波函数作为电荷密度的解释，以及它为何被放弃。然后追踪这种实在论思想在现代量子化学（如密度泛函理论）和实在论解释（如质量密度方法、多重场解释）中的延续。",
+        "finding": "论文发现，薛定谔的电荷密度解释虽然不再被主流接受，但其核心思想——波函数描述某种真实物理场——在现代量子化学计算原子分子形状时非常有用，并且在质量密度方法和多重场解释中得以复活。这表明薛定谔的遗产比通常认为的更深远。",
+        "impact": "这项研究提醒我们，科学理论的发展不是简单的取代，旧思想可能在新形式下延续。它也可能促进对量子力学基础的重新思考，特别是关于波函数本体论的地位。"
+      },
+      "analogy": "就像一条河，主流河道改了，但旧河道的某些支流还在流淌。薛定谔的实在论思想虽然不再是主航道，但它的支流仍滋润着现代量子化学和哲学。",
+      "terms": [
+        {
+          "t": "波函数",
+          "d": "量子力学中描述量子态的数学函数，通常包含概率信息。论文讨论薛定谔对它的实在论解释。"
+        },
+        {
+          "t": "实在论",
+          "d": "哲学观点，认为物理理论描述的是独立于观察者的客观实在。薛定谔持实在论立场，认为波函数代表真实物理场。"
+        },
+        {
+          "t": "哥本哈根诠释",
+          "d": "量子力学的主流解释，强调观测导致波函数坍缩，概率是基本的。论文对比了薛定谔解释与哥本哈根诠释。"
+        },
+        {
+          "t": "Born统计解释",
+          "d": "玻恩提出的波函数概率解释，认为波函数模方给出粒子出现的概率密度。它取代了薛定谔的电荷密度解释。"
+        },
+        {
+          "t": "量子化学",
+          "d": "用量子力学方法研究化学问题的学科。论文指出薛定谔的实在论思想在量子化学计算中仍有应用。"
+        },
+        {
+          "t": "质量密度方法",
+          "d": "一种实在论解释，认为波函数描述质量密度而非电荷密度。它是薛定谔思想的现代延续。"
+        },
+        {
+          "t": "多重场解释",
+          "d": "一种量子力学解释，认为波函数对应多个场。它体现了薛定谔实在论传统的现代发展。"
+        }
+      ],
+      "tags": [
+        "量子力学",
+        "科学哲学",
+        "波函数"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Davide Romano",
+        "Massimiliano Badino"
+      ],
+      "abstract": "The article discusses how Schrödinger arrived at the formulation of wave mechanics and his legacy on the philosophy of quantum mechanics, focusing in particular on the metaphysics of the wave function. Schrödinger's interpretation of the wave function as electron charge density is generally dismissed or presented only as a curious historical example in the literature. On a closer look, however, while this interpretation was eventually abandoned in favor of Born's statistical interpretation, Schrödinger's idea survived in modern realist approaches to the wave function, such as the mass-density approach and the multi-field interpretation. It also proved to be of great utility in modern techniques and approximations in quantum chemistry to compute the shape of atoms and molecules. Overall, Schrödinger's interpretation of the wave function and his realist understanding of quantum mechanics paved the way to modern attempts to define a clear ontology of the microscopic world, a tradition that survived the Copenhagen interpretation of Bohr and Heisenberg and that is still present today.",
+      "url": "https://arxiv.org/abs/2611.34895",
+      "pdf": "https://arxiv.org/pdf/2611.34895v1"
+    },
+    {
       "id": "2611.34900",
       "field": "chip",
       "source": "arXiv",
@@ -2716,6 +3234,72 @@
       "abstract": "We show that in any $d$-dimensional CFT, the vacuum sandwiched Rényi mutual information (SRMI) of integer order $n$ between two disjoint balls maps to a CFT partition function on a manifold of topology $\\#^{n-1}(S^1 \\times S^{d-1})$, with moduli fixed by the ball configuration and single-ball modular flow. At $n=2$, it is given by the thermal partition function on $S^{d-1}$, upper-bounding the von Neumann mutual information. For $n>2$, SRMI diverges at finite separation due to a hot-spot limit of the partition function. Explicit CFT evaluations agree well with density matrix computations.",
       "url": "https://arxiv.org/abs/2611.34922",
       "pdf": "https://arxiv.org/pdf/2611.34922v1"
+    },
+    {
+      "id": "2611.34924",
+      "field": "physics",
+      "source": "arXiv",
+      "source_label": "arXiv · hep-th",
+      "published": "2026-11-25",
+      "title_en": "An algebraic quantization of gravity from the null cone",
+      "title_zh": "从零锥出发的引力代数量子化",
+      "one_liner": "提出一种不依赖背景的真空广义相对论量子化方案，在有限牛顿常数下得到可观测量代数，并算出黑洞熵的对数修正。",
+      "why": "这篇论文试图解决物理学最大难题之一：如何把引力量子化。它从零锥这种具体几何出发，避开了一些技术困难，还得到了和霍金辐射相关的黑洞熵结果。高中生可以从中看到，量子引力不是空谈，而是有具体计算和可检验的结论，比如黑洞熵的修正项。",
+      "sections": {
+        "background": "引力量子化一直很难，因为广义相对论是背景独立的，而常用量子场论需要固定背景。以往方法要么微扰展开时出现无穷大，要么无法处理强引力。另外，黑洞熵的微观起源也不清楚。这篇论文想在不依赖背景的情况下，直接构造量子理论，并计算黑洞熵的修正。",
+        "method": "他们从一阶引力出发，在相交的零锥上解约束，得到约化相空间。然后把泊松括号提升为对易关系，用高斯波函数构造希尔伯特空间，并定义可观测量代数。通过组合零锥上的振幅，得到路径积分，并计算引力子对产生振幅。最后用微分同胚不变性证明因果钻石的希尔伯特空间是有限维的。",
+        "finding": "他们发现，尽管微扰展开有对数发散，但非微扰计算给出有限的闭合表达式。对于大史瓦西黑洞，他们从洛伦兹迹得到贝肯斯坦-霍金熵，并算出一圈对数修正，系数与森（Sen）用欧几里得方法得到的一致。这表明他们的方法能重现已知结果，并可能推广到其他情况。",
+        "impact": "这项研究提供了一种新的量子引力方案，可能帮助理解黑洞熵的微观起源。如果正确，它能为量子引力提供更严格的数学基础，并可能用于研究早期宇宙。不过，目前还只是初步结果，需要更多检验。"
+      },
+      "analogy": "就像用乐高积木搭房子，以往的方法要求先有地基（背景），但引力本身是地基的一部分。他们改用一种特殊的积木（零锥），直接搭出房子，还发现房子的某个属性（熵）和已知的测量结果吻合。",
+      "terms": [
+        {
+          "t": "量子化",
+          "d": "把经典物理理论改写成量子力学描述的过程。这篇论文试图把广义相对论量子化，以统一引力和量子力学。"
+        },
+        {
+          "t": "广义相对论",
+          "d": "爱因斯坦的引力理论，认为引力是时空弯曲的表现。这篇论文研究的是真空广义相对论，即没有物质的情况。"
+        },
+        {
+          "t": "零锥",
+          "d": "时空中光信号传播的曲面，由所有从一点出发的光线路径组成。论文在零锥上解约束，作为构造量子理论的起点。"
+        },
+        {
+          "t": "泊松括号",
+          "d": "经典力学中描述物理量之间关系的一种运算。论文将其提升为量子对易关系，实现从经典到量子的过渡。"
+        },
+        {
+          "t": "希尔伯特空间",
+          "d": "量子力学中描述量子态的数学空间。论文构造了一个非微扰的希尔伯特空间表示，用于定义量子态。"
+        },
+        {
+          "t": "路径积分",
+          "d": "量子力学中计算概率振幅的方法，对所有可能路径求和。论文得到洛伦兹路径积分，并证明求和绝对收敛。"
+        },
+        {
+          "t": "贝肯斯坦-霍金熵",
+          "d": "黑洞的熵，与黑洞视界面积成正比。论文从洛伦兹迹推导出这个熵，并计算其对数修正。"
+        },
+        {
+          "t": "微分同胚不变性",
+          "d": "广义相对论的基本对称性，指坐标变换不影响物理。论文利用它证明因果钻石的希尔伯特空间是有限维的。"
+        }
+      ],
+      "tags": [
+        "量子引力",
+        "黑洞熵",
+        "广义相对论"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": true,
+      "authors": [
+        "Venkatesa Chandrasekaran"
+      ],
+      "abstract": "We propose a background independent quantization of vacuum general relativity on four dimensional Lorentzian spacetimes. Starting from first order gravity, we solve the gravitational constraints on intersecting null cones of a bulk subregion and obtain the reduced phase space at finite $G_N$. We promote its canonical Poisson brackets to commutation relations and use deformations of the reduced action to define an algebra of observables. Equipped with this, we use Gaussian wavefunctions of canonical pairs to construct a nonperturbative Hilbert space representation, for which this algebra generates a type I factor. By composing amplitudes between states prepared on null cones, we then obtain a Lorentzian path integral in which each sum over intermediate states converges absolutely. As a check, we compute the amplitude for graviton pair creation and annihilation on a null cone nonperturbatively in $G_N$ and find a finite closed form expression, even though expanding first in $G_N$ yields a logarithmic divergence. We next use diffeomorphism invariance of the path integral to show that a macroscopic causal diamond with a given maximum size has a finite dimensional Hilbert space. From the Lorentzian trace we obtain the Bekenstein Hawking entropy for marginally trapped surfaces and calculate its logarithmic correction for large Schwarzschild black holes, recovering at one loop the coefficient Sen obtained through Euclidean methods. We end by deriving the semiclassical Einstein equations to one loop as the low energy limit of this theory.",
+      "url": "https://arxiv.org/abs/2611.34924",
+      "pdf": "https://arxiv.org/pdf/2611.34924v1"
     },
     {
       "id": "2611.34927",
@@ -4673,599 +5257,6 @@
       "abstract": "While quantum technologies promise to revolutionise how we observe the physical world, achieving substantial advantages with minimal overhead remains a central pursuit. Here, we show that augmenting a quantum machine with just one extra qubit yields an exponential advantage in probing quantum many-body dynamics. We propose an algorithm that uses this qubit to coherently interfere dynamical trajectories, simultaneously estimating exponentially many multi-time correlators with exponentially fewer evolutions than any ancilla-free scheme. Remarkably, this advantage holds even when the ancilla-free machine has unrestricted coherence time and arbitrary adaptive control, and persists even for a single correlator. We further prove that extending coherence time exponentially enhances observational power, establishing our protocol's optimality in both space and time. Finally, we numerically demonstrate our approach by predicting higher-order probe signals in a many-body system with orders-of-magnitude fewer experimental runs than previous methods. These results highlight the broad utility of our framework across quantum learning, sensing, and simulation.",
       "url": "https://arxiv.org/abs/2611.30876",
       "pdf": "https://arxiv.org/pdf/2611.30876v1"
-    },
-    {
-      "id": "2611.30885",
-      "field": "math",
-      "source": "arXiv",
-      "source_label": "arXiv · math.NT",
-      "published": "2026-11-23",
-      "title_en": "The Exact Value of the Rankin Number gamma_{5,2}",
-      "title_zh": "Rankin 数 γ_{5,2} 的精确值",
-      "one_liner": "证明 5 维格中二维子格的最大行列式平方的精确上界是 16^{1/5}，由 D*_5 格达到。",
-      "why": "格（lattice）是离散的网格点，在密码学和编码中都有应用。这个问题问的是：在 5 维空间里，一个体积为 1 的格，它的二维“切片”最大能有多“胖”？结论是一个漂亮的精确值，而且和正多面体有关，适合喜欢几何的同学。",
-      "sections": {
-        "background": "Rankin 数 γ_{n,k} 是格理论中的一个经典常数，它衡量 n 维格中 k 维子格的最大可能行列式。对于给定的 n 和 k，找到精确值通常非常困难。此前，γ_{5,2} 的精确值未知，只有上下界。这个问题与球填充和编码理论有关，因为子格的行列式反映了其“密度”。",
-        "method": "作者使用了格理论中的经典工具，如约化理论和二次型。他们通过分析 5 维格中二维子格的结构，构造了一个上界，并证明 D*_5 格（一种特殊的 5 维格）达到这个上界。证明可能涉及枚举和不等式估计。",
-        "finding": "论文证明 γ_{5,2} = 16^{1/5} ≈ 1.741，并且这个上界由 D*_5 格达到。这意味着对于任何 5 维格（行列式为 1），其二维子格的行列式平方不超过 16^{1/5}，且这个界是精确的。",
-        "impact": "这个结果解决了格理论中一个长期未决的精确值问题，可能为其他维度的 Rankin 数计算提供思路。对于高中生，它展示了如何用几何直观和代数工具解决一个具体的优化问题，并连接了格与正多面体。"
-      },
-      "analogy": "想象你有一个 5 维的网格（格），你想从中切出一个 2 维的平面网格（子格），使得这个平面网格的“面积”尽可能大。论文告诉你，这个最大面积有一个精确的上限，而且有一种特殊的 5 维网格（D*_5）能达到这个上限。",
-      "terms": [
-        {
-          "t": "格",
-          "d": "n 维空间中由一组基向量整数线性组合得到的离散点集。论文研究 5 维格中的二维子格。"
-        },
-        {
-          "t": "子格",
-          "d": "格的一个子集，本身也是格。论文关注二维子格的最大行列式。"
-        },
-        {
-          "t": "行列式",
-          "d": "衡量格的基本区域体积的量。论文中格的行列式固定为 1，子格的行列式反映其“面积”大小。"
-        },
-        {
-          "t": "Rankin 数",
-          "d": "γ_{n,k} 是 n 维格中 k 维子格行列式平方的最大值。论文确定 γ_{5,2} 的精确值。"
-        },
-        {
-          "t": "D*_5 格",
-          "d": "一种特殊的 5 维格，与正多面体有关。论文证明它达到 γ_{5,2} 的上界。"
-        },
-        {
-          "t": "二次型",
-          "d": "格可以用二次型表示。论文可能用二次型理论分析子格的行列式。"
-        }
-      ],
-      "tags": [
-        "数论",
-        "格理论",
-        "几何"
-      ],
-      "difficulty": 3,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Zhixing Li"
-      ],
-      "abstract": "The Rankin number gamma_{5,2} measures the exact upper bound for the squared determinant of the densest 2-dimensional sublattice of any 5-dimensional lattice of determinant one. We prove that gamma_{5,2}=16^{1/5}, attained by D*_5.",
-      "url": "https://arxiv.org/abs/2611.30885",
-      "pdf": "https://arxiv.org/pdf/2611.30885v1"
-    },
-    {
-      "id": "2611.30890",
-      "field": "math",
-      "source": "arXiv",
-      "source_label": "arXiv · math.NT",
-      "published": "2026-11-23",
-      "title_en": "The optimal exponent in the Erdős--Fuchs theorem for $k$-fold sums",
-      "title_zh": "Erdős–Fuchs 定理中 k 重和的最优指数",
-      "one_liner": "证明对于 k≥2，r_k(A,x)=cx+o(x^{(1-1/k)^2}) 不可能，且指数 (1-1/k)^2 对 k≥3 是最优的。",
-      "why": "这是一个关于整数集合加法表示数的问题，属于数论中的加性组合。它讨论的是：一个整数集合 A 中，k 个元素的和不超过 x 的表示数，能否近似线性增长？结论说不能，而且给出了误差项的最优指数。适合对数字规律感兴趣的同学。",
-      "sections": {
-        "background": "Erdős–Fuchs 定理是加性数论中的一个经典结果，它研究一个整数集合 A 的表示函数 r(A,x)（A 中两个元素和不超过 x 的表示数）能否等于 cx+o(x) 的形式。对于 k 重和，类似的问题被称为 k 重 Erdős–Fuchs 问题。此前，对于 k≥3，最优指数未知，只有一些上下界。",
-        "method": "作者使用了傅里叶分析和圆法，这是数论中处理加性问题的标准工具。他们通过分析 r_k(A,x) 的均方误差，并利用指数和的估计，证明了 r_k(A,x)=cx+o(x^{(1-1/k)^2}) 不可能。对于最优性，他们引用了 Guo 和 Yan 的近期结果。",
-        "finding": "论文证明：对于任何实数 c>0，r_k(A,x)=cx+o(x^{(1-1/k)^2}) 不可能成立。并且，对于 k≥3，指数 (1-1/k)^2 是最优的，即存在集合 A 使得 r_k(A,x)=cx+o(x^{(1-1/k)^2}) 成立。此外，他们还得到了均方估计并确认了 Chen 和 Tang 的猜想。",
-        "impact": "这个结果解决了 k 重 Erdős–Fuchs 问题中的最优指数问题，完善了加性数论中的经典定理。它展示了傅里叶分析在数论中的强大作用，并可能激发对其他加性问题的研究。对于高中生，它提供了一个理解“误差项”和“最优性”概念的窗口。"
-      },
-      "analogy": "想象你有一个数字集合 A，你想知道用 k 个 A 中的数相加，和不超过 x 的方式有多少种。Erdős–Fuchs 问题问的是：这个数量能否非常接近一条直线（线性增长）？论文说不能，而且给出了偏离直线的最小幅度，这个幅度由指数 (1-1/k)^2 控制。",
-      "terms": [
-        {
-          "t": "k 重和",
-          "d": "从集合 A 中取 k 个元素（可重复）相加。论文研究这些和不超过 x 的表示数。"
-        },
-        {
-          "t": "表示函数",
-          "d": "r_k(A,x) 表示 k 个 A 中元素和不超过 x 的有序元组数。论文研究其渐近行为。"
-        },
-        {
-          "t": "Erdős–Fuchs 定理",
-          "d": "关于表示函数不能近似线性的经典定理。论文将其推广到 k 重和并确定最优误差指数。"
-        },
-        {
-          "t": "傅里叶分析",
-          "d": "用三角函数分解函数的方法。论文用傅里叶分析估计表示函数的误差项。"
-        },
-        {
-          "t": "圆法",
-          "d": "数论中处理加性问题的技术，通过积分表示计数。论文可能用圆法分析 r_k(A,x)。"
-        },
-        {
-          "t": "均方估计",
-          "d": "对误差平方的平均估计。论文得到 r_k(A,x)-cx 的均方估计以证明结论。"
-        },
-        {
-          "t": "最优指数",
-          "d": "误差项 x^θ 中 θ 的最小可能值。论文证明 θ=(1-1/k)^2 对 k≥3 是最优的。"
-        }
-      ],
-      "tags": [
-        "数论",
-        "加性组合",
-        "傅里叶分析"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Xiao-Hui Yan"
-      ],
-      "abstract": "Let $k\\ge 2$ be an integer. For an infinite set $A$ of nonnegative integers and a real number $x\\ge0$, let $r_k(A,x)$ be the number of $k$-tuples $(a_1,\\ldots,a_k)\\in A^k$ satisfying $a_1+\\cdots +a_k\\le x$. In this paper, we prove that $r_k(A,x)=cx+o(x^{(1-1/k)^2})$ is impossible for any real number $c>0$. The exponent $(1-1/k)^2$ is best possible for $k\\ge3$ by a recent result of Guo and Yan. Moreover, we obtain a mean-square estimate of $r_k(A,x)-cx$ and confirm a conjecture of Chen and Tang for every $k\\ge3$.",
-      "url": "https://arxiv.org/abs/2611.30890",
-      "pdf": "https://arxiv.org/pdf/2611.30890v1"
-    },
-    {
-      "id": "2611.30899",
-      "field": "math",
-      "source": "arXiv",
-      "source_label": "arXiv · math.CO",
-      "published": "2026-11-23",
-      "title_en": "The number of non-isomorphic spanning trees in regular graphs",
-      "title_zh": "正则图中不同构生成树的数量",
-      "one_liner": "证明每个连通 d-正则图都含有约 α^n 个不同构的生成树，其中 α≈2.956 是 Otter 常数。",
-      "why": "生成树是图论里最基础的对象之一，高中生可能听过“树”的概念。这篇论文把“不同形状的树有多少”和“一个图里能长出多少种树”联系起来，结论简洁漂亮，能让你感受到组合数学中“计数”的魅力。",
-      "sections": {
-        "background": "在图论中，生成树是一个连通图的极小连通子图。一个图可能有很多生成树，但其中有些树的形状相同（同构）。Otter 在 1948 年证明，n 个顶点的不同构树的数量约为 α^n，其中 α≈2.956。一个自然的问题是：一个给定的图里，能包含多少种不同形状的生成树？对于正则图（每个顶点度数相同），之前人们只知道一些粗略的估计，不清楚是否也能达到指数级。",
-        "method": "作者使用了一种称为“随机游走”或“概率方法”的技巧。他们考虑在图中随机游走，并记录访问顶点的顺序，从而构造生成树。通过精细分析随机游走的性质，他们证明了每个连通的 d-正则图都包含至少 α^n 个不同构的生成树，其中 n 是顶点数，α 是 Otter 常数。证明的关键是构造一个从树到生成树的映射，并证明这个映射是几乎满射的。",
-        "finding": "论文证明：对于每个连通的 d-正则图 G（n 个顶点），它包含至少 α^n exp(-o_d(n)) 个不同构的生成树，其中 o_d(n)/n 当 d 趋于无穷时趋于 0。这意味着当度数 d 很大时，生成树的数量几乎达到理论最大值 α^n。换句话说，正则图“几乎”包含了所有可能的树形状。",
-        "impact": "这个结果解决了组合数学中一个自然的问题，并展示了概率方法在计数问题中的威力。它可能激发更多关于图与树之间关系的研究，比如其他类型的图是否也有类似性质。对于高中生来说，它提供了一个理解“指数增长”和“同构”概念的具体例子。"
-      },
-      "analogy": "想象你有一盒乐高积木（图），你想用它们拼出各种形状的树。Otter 常数告诉你总共有多少种不同的树形。这篇论文说，只要你的积木盒足够“规整”（正则图），你几乎能拼出所有可能的树形，而且数量随积木块数指数增长。",
-      "terms": [
-        {
-          "t": "生成树",
-          "d": "一个连通图的生成树是包含所有顶点且没有环的连通子图。论文研究一个图能包含多少种不同形状的生成树。"
-        },
-        {
-          "t": "正则图",
-          "d": "每个顶点都有相同度数的图。论文证明对 d-正则图，生成树的数量几乎达到最大可能。"
-        },
-        {
-          "t": "同构",
-          "d": "两个图结构相同，只是顶点标号不同。论文计数的是不同构的生成树，即形状不同的树。"
-        },
-        {
-          "t": "Otter 常数",
-          "d": "约等于 2.956 的常数，使得 n 个顶点的不同构树的数量约为 α^n。论文证明生成树数量也以这个常数为底指数增长。"
-        },
-        {
-          "t": "指数增长",
-          "d": "数量随 n 按 a^n 增长。论文表明生成树数量随顶点数指数增长，底数接近 Otter 常数。"
-        },
-        {
-          "t": "概率方法",
-          "d": "通过随机过程（如随机游走）构造对象并分析其性质。论文用随机游走构造生成树并估计数量。"
-        }
-      ],
-      "tags": [
-        "图论",
-        "组合数学",
-        "生成树"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Csongor Beke"
-      ],
-      "abstract": "By a classical theorem of Otter, the number of non-isomorphic trees on $n$ vertices is $α^n\\exp(-o(n))$, where $α\\approx 2.956$ is Otter's constant. We prove that every connected $d$-regular graph $G$ on $n$ vertices contains $α^n\\exp(-o_d(n))$ non-isomorphic spanning trees, where $o_d(n)/n\\to0$ as $d\\to\\infty$.",
-      "url": "https://arxiv.org/abs/2611.30899",
-      "pdf": "https://arxiv.org/pdf/2611.30899v1"
-    },
-    {
-      "id": "2611.26949",
-      "field": "bio",
-      "source": "arXiv",
-      "source_label": "arXiv · q-bio.NC",
-      "published": "2026-11-20",
-      "title_en": "Serial Dependence Emerges from Optimizing Vision for Noise Robustness",
-      "title_zh": "大脑的“连续依赖”可能是为了抗噪",
-      "one_liner": "训练循环神经网络去噪重建视频，模型自发出现类似人类的“连续依赖”现象：当前感知会被刚才看到的刺激吸引，且噪声越大效应越强。",
-      "why": "我们都有这样的体验：刚才看到的东西会影响现在看到的东西，比如连续看几张脸会觉得它们越来越像。这种“连续依赖”现象是心理学热门话题，但为什么大脑要这样？这项研究用AI模型证明，它可能是大脑为了在噪声中看清世界而演化出的策略。高中生能从中理解“大脑是预测机器”的思想。",
-      "sections": {
-        "background": "人类视觉不是照相机，而是会被最近看到的刺激影响，这叫“连续依赖”。比如先看一个稍微倾斜的线条，再看一个垂直线条，会觉得它向相反方向倾斜。此前研究知道这现象存在，但不知道为什么大脑要这样设计——记住过去的信息似乎对看清现在没好处。",
-        "method": "研究者训练循环自编码器（一种带记忆的神经网络）去重建被高斯噪声破坏的自然视频。网络包括编码器、记忆模块和解码器，训练目标只是去噪，没有任何关于“连续依赖”的指令。然后他们用Gabor（条纹）和点序列探测训练好的模型，看是否出现类似人类的连续依赖。",
-        "finding": "使用记忆的模型去噪效果更好，且训练噪声越大优势越明显，说明整合过去信息是一种自适应去噪策略。探测发现，模型自发出现了连续依赖：对先前朝向的吸引性偏差，以及朝向最近位置的“连续性场”，两者都随训练噪声增强。模型效应在时间延迟上最强于前一个刺激，然后单调衰减，这与人类朝向判断的数据定量匹配。",
-        "impact": "这项研究为“连续依赖为什么存在”提供了一个功能性解释：它是视觉系统为了抗噪声而优化出的策略。这可能帮助理解大脑计算原理，也可能启发更鲁棒的AI视觉系统设计。"
-      },
-      "analogy": "就像在雾天开车，你会参考刚才看到的路况来猜测现在模糊的路标。大脑记住刚才看到的，是为了在噪声中更准确地判断现在看到的东西。",
-      "terms": [
-        {
-          "t": "连续依赖",
-          "d": "当前感知被最近看到的刺激吸引的现象。比如连续看几张脸会觉得它们越来越像。论文研究它为什么存在。"
-        },
-        {
-          "t": "循环自编码器",
-          "d": "一种带记忆的神经网络，能利用过去的信息重建当前输入。论文用它模拟视觉系统去噪。"
-        },
-        {
-          "t": "高斯噪声",
-          "d": "一种常见的随机噪声，像电视雪花。论文在视频中加入这种噪声来模拟视觉环境的不确定性。"
-        },
-        {
-          "t": "Gabor",
-          "d": "一种条纹图案，常用于研究视觉朝向。论文用Gabor序列测试模型的朝向判断。"
-        },
-        {
-          "t": "连续性场",
-          "d": "对最近看到的位置的吸引性偏差。论文发现模型也出现了这种空间上的连续依赖。"
-        },
-        {
-          "t": "时间延迟",
-          "d": "当前刺激与先前刺激之间的时间间隔。论文发现延迟越长，连续依赖越弱。"
-        },
-        {
-          "t": "响应自相关",
-          "d": "反应之间的相关性，可能混淆连续依赖的测量。论文控制了这一因素。"
-        }
-      ],
-      "tags": [
-        "神经科学",
-        "视觉感知",
-        "人工智能"
-      ],
-      "difficulty": 2,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Hiroshi Higashi",
-        "Keigo Sugihara",
-        "Yuichi Tanaka"
-      ],
-      "abstract": "Human visual perception is dynamically shaped by the recent past, a phenomenon known as serial dependence. Mechanistic models show that a residual memory trace can generate this dependency, yet its functional purpose (why the visual system should carry information forward in time at all) remains debated. We tested the hypothesis that serial dependence emerges as a normative consequence of optimizing vision for robustness against sensory noise. We trained recurrent autoencoders (a CNN encoder, a ConvGRU memory module, and a CNN decoder) to reconstruct natural videos corrupted by Gaussian noise, with no objective referring to perceptual history. Models that used their temporal memory achieved lower reconstruction error than memory-free counterparts, and this advantage widened as training noise increased, indicating that integrating past context is an adaptive denoising strategy. Probing the trained models with Gabor and dot sequences, we found that memory gave rise to serial dependence spontaneously: an attractive bias toward previous orientations and a spatial \"continuity field\" toward recently seen locations, both strengthening with training noise. Across temporal delays, the model's serial dependence was strongest for the immediately preceding stimulus and decayed monotonically. This profile quantitatively matched human orientation judgments, including an independent public dataset, once a known response-autocorrelation confound was controlled: an apparent non-monotonicity in one dataset reflected this measurement artifact rather than a genuine model-human mismatch. These findings suggest that serial dependence need not be an idiosyncratic quirk but can arise as a byproduct of optimizing for noise robustness, offering a normative account of perceptual history-dependence that complements existing mechanistic explanations and links behavior to an underlying computational objective.",
-      "url": "https://arxiv.org/abs/2611.26949",
-      "pdf": "https://arxiv.org/pdf/2611.26949v1"
-    },
-    {
-      "id": "2611.27242",
-      "field": "bio",
-      "source": "arXiv",
-      "source_label": "arXiv · q-bio.NC",
-      "published": "2026-11-20",
-      "title_en": "Classical visual illusions in vision-language models under an instruction ladder",
-      "title_zh": "视觉语言模型也会被经典视错觉骗到",
-      "one_liner": "用300张新视错觉图测试两个AI模型，发现它们被问“物理事实”时几乎不被骗，但被问“看起来怎样”时仍会给出错觉答案，且受图像本身影响。",
-      "why": "视错觉是高中生物课和物理课都爱讲的例子，而AI模型是否“看”得懂图也是热门话题。这项研究设计巧妙，用指令阶梯区分“知道答案”和“真正感知”，能让学生思考：AI的“看”和人的“看”差在哪里？",
-      "sections": {
-        "background": "视觉语言模型（能同时处理图像和文字的AI）常能说出经典视错觉的“错误”答案，但没人知道它是真被图像骗了，还是因为记住了这些著名图片的名字。此前研究难以区分“图像驱动”和“知识驱动”，因为模型可能只是认出了图片并背出答案。",
-        "method": "研究者绘制了25种经典视错觉的300张新图，每种错觉有三种条件：原图、诱导元素反转图、去掉诱导元素的控制图。然后设计8级“指令阶梯”，从给假事实、中性提问、要求报告物理真相，到告诉模型错觉名称和真实答案。测试了Claude Sonnet 5.5和Haiku 5.5，思考模式开/关，共得到46.08万个回答。",
-        "finding": "当被要求报告物理事实时，四种设置几乎从不给出错觉答案，还能分辨同一显示中10%的真实差异。但当被问“图片看起来怎样”时，错觉答案回来了，且即使告知真实答案也不消失。在侧向答案中，Sonnet思考模式在被告知真相后仍有85%选择错觉侧（95%置信区间74-96%），25种错觉中有16种表现出图像驱动效应。",
-        "impact": "这说明AI模型可能同时存在“知识”和“感知”两条路径，且感知层面的错觉不易被纠正。这对评估AI的视觉理解能力提出了新要求，也提醒我们：AI说对答案不等于真“看”对了。"
-      },
-      "analogy": "就像一个人知道魔术是假的，但眼睛还是会被骗。AI模型被问“事实”时能说出真相，被问“看起来怎样”时却仍被图像骗，说明它的“看”和“知道”是两套系统。",
-      "terms": [
-        {
-          "t": "视觉语言模型",
-          "d": "能同时理解图像和文字的AI模型，比如Claude。这篇论文测试它们是否真的被视错觉欺骗。"
-        },
-        {
-          "t": "视错觉",
-          "d": "眼睛看到的和实际物理情况不符的现象，比如两条一样长的线看起来不一样长。论文用25种经典错觉做测试。"
-        },
-        {
-          "t": "指令阶梯",
-          "d": "从给假事实到告诉真实答案的8级提问方式。用来区分模型是凭知识回答还是凭图像感知回答。"
-        },
-        {
-          "t": "诱导元素",
-          "d": "视错觉中用来干扰感知的图案部分。论文通过反转或移除诱导元素，看模型答案是否改变。"
-        },
-        {
-          "t": "控制条件",
-          "d": "去掉诱导元素后的图像，作为对照。用来判断模型是否真的受图像影响。"
-        },
-        {
-          "t": "置信区间",
-          "d": "统计上估计真实值可能落在的范围。论文用95%置信区间表示85%这个比例的不确定性。"
-        },
-        {
-          "t": "侧向答案",
-          "d": "在二选一问题中，模型选择某一侧答案。论文用侧向答案比例衡量错觉效应的强弱。"
-        }
-      ],
-      "tags": [
-        "人工智能",
-        "视觉感知",
-        "认知科学"
-      ],
-      "difficulty": 2,
-      "minutes": 5,
-      "pick": true,
-      "authors": [
-        "Eiji Watanabe"
-      ],
-      "abstract": "Vision-language models (VLMs) often name the \"illusory\" answer when shown a classical visual illusion, but it is unclear whether that answer comes from the picture or from knowledge about famous figures. We drew 300 new stimuli of 25 classical illusions in three conditions--the illusion, the illusion with its inducing elements reversed, and a control with the inducing elements removed--and asked about each image at eight rungs of an instruction ladder that runs from a false fact, through a neutral question and an instruction to report the physical truth, to telling the model the name of the illusion and finally the true answer. Claude Sonnet 5.5 and Claude Haiku 5.5, with thinking off and on, gave 460,800 answers. When asked for the physical fact, all four settings almost never gave the illusion answer, and they resolved real 10% differences in the same displays. When asked how the picture looks, the illusion answers returned, and they did not vanish after the true answer was stated. Two measures that cancel position preferences and recognition of the figure suggest that much of this depends on the stimulus: among side answers, Sonnet with thinking chose the illusion side in 85% of cases after being told the truth (95% CI 74--96%), with 16 of the 25 illusions showing a stimulus-driven effect. Yet for five figures--the Fraser spiral, Kanizsa triangle, Pinna--Brelstaff rings, Ouchi pattern and, for Haiku, the rotating snakes--the models gave the illusion answer to the control images as well, which suggests that they answered from the figure rather than from the effect. A false fact was mostly followed on control images but not on illusion images. The stimuli, prompts, all responses and the code are released for testing further models; the Python code that draws the stimuli is parametric and can generate new illusion images for other studies with models or human observers.",
-      "url": "https://arxiv.org/abs/2611.27242",
-      "pdf": "https://arxiv.org/pdf/2611.27242v1"
-    },
-    {
-      "id": "2611.27422",
-      "field": "chem",
-      "source": "arXiv",
-      "source_label": "arXiv · q-bio.QM",
-      "published": "2026-11-20",
-      "title_en": "One-Step Self-Assembling Lipopolymer Coatings Enable Direct Longitudinal Biosensing in Native Biological Matrices",
-      "title_zh": "一步自组装涂层，让生物检测不再怕脏",
-      "one_liner": "用脂质纳米载体在微流道内自组装成防污涂层，10 分钟内在未稀释血清中直接检测外泌体。",
-      "why": "高中生学过脂质、蛋白质和免疫反应，这篇论文把‘防污’和‘检测’结合，展示化学涂层如何解决真实生物样本的干扰问题，和医学诊断、微流控芯片这些前沿应用直接挂钩。",
-      "sections": {
-        "background": "在血液等复杂生物液体中做检测，最大的麻烦是样本里的蛋白质、脂质等会非特异性粘在传感器表面，造成假信号。微流道表面积与体积比大，这个问题更严重。传统方法需要稀释样本或纯化目标物，步骤多、耗时长，难以直接用于原始样本。",
-        "method": "研究团队设计了一种基于脂质的纳米载体，它能在几分钟内自组装到微流道表面，形成一层仿生防污膜。这层膜一边用聚乙二醇化脂质排斥非特异性吸附，一边用生物正交化学把识别探针定点接上去。整个修饰一步完成，不依赖共价表面改性，因此玻璃和 PDMS 两种材料都能涂，且与器件制造解耦。",
-        "finding": "该涂层在未稀释血清中仍能抑制样本特异的交叉反应。把它集成到光流控平台（数字全息+微流控）后，只需 50 微升样本、10 分钟内就能定量检测二维和三维肺癌细胞模型分泌的四跨膜蛋白阳性细胞外囊泡，无需分离纯化。",
-        "impact": "这种方法可能让生物检测更接近‘直接测原样’，减少样本处理步骤，为临床快速诊断和微流控芯片的通用化提供新思路。不过目前展示的是细胞模型，临床样本还需验证。"
-      },
-      "analogy": "就像给不粘锅刷一层涂层，脏东西不容易粘上去，锅里的菜（目标分子）却能被轻松盛出来，而且这层涂层一喷就好，不用换锅。",
-      "terms": [
-        {
-          "t": "非特异性吸附",
-          "d": "样本中无关分子随机粘在表面的现象，本文要解决的核心干扰问题。"
-        },
-        {
-          "t": "脂质纳米载体",
-          "d": "由脂质分子组装成的纳米级运载结构，本文用它自组装形成防污涂层。"
-        },
-        {
-          "t": "聚乙二醇化脂质",
-          "d": "接上聚乙二醇链的脂质，能排斥蛋白质吸附，本文中负责防污。"
-        },
-        {
-          "t": "生物正交化学",
-          "d": "在生物环境中不干扰天然反应的化学连接方法，本文用它把探针定点接上。"
-        },
-        {
-          "t": "微流控",
-          "d": "在微米尺度通道中操控少量液体的技术，本文的检测平台基础。"
-        },
-        {
-          "t": "细胞外囊泡",
-          "d": "细胞分泌的纳米级膜泡，携带蛋白质等信号，本文检测的四跨膜蛋白阳性囊泡是癌症相关标志物。"
-        },
-        {
-          "t": "数字全息",
-          "d": "用光波干涉记录并重建物体三维信息的技术，本文用它做无标记成像检测。"
-        }
-      ],
-      "tags": [
-        "生物传感",
-        "自组装",
-        "微流控"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Pascal Rüedi",
-        "Sarina Seiter",
-        "Stephan Handschin",
-        "Chiara Lombardo",
-        "Jaime Ortega Arroyo",
-        "Romain Quidant"
-      ],
-      "abstract": "Sample-driven cross-reactivity remains a fundamental bottleneck for sensitive and selective biosensing in complex biological environments, particularly in microfluidic systems where high surface-to-volumes ratios amplify non-specific interactions. Here, we address this challenge with a one-step, biomimetic surface functionalization strategy based on engineered lipid-based nanocarriers that self-assemble within minutes into immunoassay-ready, antifouling interfaces that couple pegylated-lipid passivation with biorthogonal, site-specific probe conjugation. This approach enables rapid, tuneable, and reproducible surface functionalization, which suppresses sample-specific cross-reactivity even in undiluted serum, and supports direct, label-free digital biosensing assays directly in native biological environments. When integrated into an optofluidic platform combining digital in-line holography and microfluidics, this approach allows time-resolved quantification of tetraspanin-positive extracellular vesicle secretion dynamics from two-dimensional and three-dimensional lung cancer cell models using 50 μL of sample within 10 min, without isolation or purification. Because the presented surface functionalization proceeds via self-assembly rather than covalent surface modification, this one-step modular-approach is intrinsically decoupled from device fabrication and applies to both glass and PDMS, coating the entire microfluidic channel, thereby establishing a general route for integrating biomimetic nanostructures into robust, high-performance immunoassays, advancing biosensing beyond end-point measurements, and towards rapid and continuous real-time monitoring.",
-      "url": "https://arxiv.org/abs/2611.27422",
-      "pdf": "https://arxiv.org/pdf/2611.27422v1"
-    },
-    {
-      "id": "2611.27479",
-      "field": "chip",
-      "source": "arXiv",
-      "source_label": "arXiv · cs.ET",
-      "published": "2026-11-20",
-      "title_en": "3D-NAND-CIM: A Hybrid-Bonded 3D-NAND-Flash-based Analog In-Memory-Compute macro offering 4.8M weights/mm$^2$",
-      "title_zh": "3D 闪存也能算 AI：新型存算一体芯片",
-      "one_liner": "将逻辑芯片与 3D NAND 闪存混合键合，实现每平方毫米 480 万个权重的模拟存算一体，能效达 4.2 TOPS/W。",
-      "why": "存算一体是芯片领域的热门方向，把计算和存储放在一起，省去搬运数据的时间和能耗。这篇论文用常见的 3D 闪存实现，和手机存储芯片技术相关，容易理解。",
-      "sections": {
-        "background": "传统芯片计算和存储分开，数据来回搬运耗能又慢。存算一体让存储单元直接参与计算，但模拟计算精度有限，且如何高密度集成是难题。3D NAND 闪存便宜、密度高，但通常只用来存数据。",
-        "method": "作者把 14 纳米逻辑芯片和 3D NAND 闪存晶圆混合键合，将权重编程为 16 种电导态之一，用电流控制振荡器做模数转换，完成模拟乘加运算。还加入电荷保持电路提高精度。",
-        "finding": "权重密度达 4.8M weights/mm²，在 8 位输入下等效精度 3 到 4 比特，能效最高 4.2 TOPS/W。在 CIFAR-10 和 CIFAR-100 上，WideResNet 精度下降仅约 0.4% 和 3.23%。",
-        "impact": "展示了 3D 闪存在 AI 计算中的潜力，可能推动低成本、高密度的存算一体芯片发展，让边缘设备也能跑复杂模型。"
-      },
-      "analogy": "就像把仓库和加工厂建在一起，货物不用来回运输，直接在货架上加工。3D 闪存原本只是仓库，现在货架本身就能完成一部分计算。",
-      "terms": [
-        {
-          "t": "存算一体",
-          "d": "让存储单元直接参与计算，减少数据搬运。本文用 3D 闪存实现模拟存算一体。"
-        },
-        {
-          "t": "3D NAND 闪存",
-          "d": "垂直堆叠的闪存结构，密度高、成本低。本文用它存储权重并直接计算。"
-        },
-        {
-          "t": "混合键合",
-          "d": "将两片芯片直接键合互连的技术。本文把逻辑芯片和闪存晶圆键合在一起。"
-        },
-        {
-          "t": "电导态",
-          "d": "存储单元的不同电阻状态，代表不同权重值。本文用 16 种电导态表示权重。"
-        },
-        {
-          "t": "模数转换器（ADC）",
-          "d": "把模拟信号转成数字信号的电路。本文用电流控制振荡器实现 ADC，读取计算结果。"
-        },
-        {
-          "t": "TOPS/W",
-          "d": "每瓦功耗能完成多少万亿次操作，衡量能效。本文达到 4.2 TOPS/W。"
-        },
-        {
-          "t": "权重",
-          "d": "神经网络中需要学习的参数。本文把权重编程到闪存单元的电导态中。"
-        }
-      ],
-      "tags": [
-        "存算一体",
-        "3D 闪存",
-        "AI 芯片"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Pritish Narayanan",
-        "Athanasios Vasilopoulos",
-        "Geoffrey W. Burr",
-        "Manuel Le Gallo",
-        "Bill Filipiak",
-        "Hernan Castro",
-        "Jeremy Binfet",
-        "Jeremy Hirst",
-        "Henry Utomo",
-        "Kunal Parekh",
-        "Bharat Bhushan",
-        "Rajasekhar Venigalla",
-        "Kyle Kirby",
-        "Urs Egger",
-        "Jose Luquin",
-        "Vara Prasad Jonnalagadda",
-        "Athanasios Siampakos",
-        "Theodore Antonakopoulos",
-        "Kohji Hosokawa",
-        "Masatoshi Ishii",
-        "Yasuteru Kohda",
-        "Seiji Munetoh",
-        "Abhairaj Singh",
-        "Alexander Friz",
-        "Julian Büchel",
-        "Iason Chalas",
-        "Charles Mackin",
-        "Akul Malhotra",
-        "Akira Goda",
-        "Duane Mills",
-        "Gregory Atwood",
-        "Mark Helm",
-        "Jeffrey Burns",
-        "Vijay Narayanan",
-        "Hsinyu Tsai",
-        "Abu Sebastian"
-      ],
-      "abstract": "We describe an analog-in-memory-compute macro hybrid-bonding a 14nm logic die onto a 3D NAND Flash memory wafer, achieving weight density of 4.8M weights/mm$^2$. Weights are programmed to 1-of-16 conductances. MACs with current-controlled oscillator ADCs show weight-equivalent precision between 3 and 4 bits for 8-bit inputs on multiple NAND tiers at energy efficiencies up to 4.2 TOPS/W. A charge-retention circuit improves accuracy, with $\\sim$0.4% (3.23%) accuracy drop on a WideResNet for CIFAR-10 (100).",
-      "url": "https://arxiv.org/abs/2611.27479",
-      "pdf": "https://arxiv.org/pdf/2611.27479v1"
-    },
-    {
-      "id": "2611.27559",
-      "field": "chip",
-      "source": "arXiv",
-      "source_label": "arXiv · cs.AI",
-      "published": "2026-11-20",
-      "title_en": "Can Language Models See the Circuit in Pixelated RFIC Passives?",
-      "title_zh": "语言模型能看懂射频芯片的版图吗？",
-      "one_liner": "测试前沿语言模型预测和调试像素化射频无源器件的能力，发现它能较准预测阻抗和损耗，并能改进七成失败设计。",
-      "why": "AI 辅助芯片设计是热点，这篇论文用语言模型直接“看”芯片版图，像看图说话一样预测性能，展示了 AI 在工程中的新角色，和计算机、电子学都相关。",
-      "sections": {
-        "background": "射频芯片中的无源器件常被设计成像素化结构，像二维码，性能好但人类难以直观理解。一旦性能不达标，调试很困难。传统上依赖电磁仿真，但耗时且需要经验。",
-        "method": "作者让语言模型读取 18x18 和 27x27 的像素网格版图，直接预测 20-100 GHz 的输入阻抗和损耗。然后给模型七个失败设计，允许它修改最多十二个像素、做五次仿真，看能否改进。",
-        "finding": "模型预测的史密斯圆图轨迹与全波仿真接近，但频率系统性偏低约 16%。在调试任务中，模型改进了全部七个设计，其中五个达到规格。说明语言模型有潜力辅助芯片设计调试。",
-        "impact": "可能让 AI 成为芯片设计者的助手，快速排查问题，降低对专家经验的依赖。但频率偏差说明还需改进，目前是辅助而非替代。"
-      },
-      "analogy": "就像让一个没学过射频但很会看图的人看芯片版图，他能猜出大概性能，还能动手改几个像素让电路工作，虽然猜的频率有点偏。",
-      "terms": [
-        {
-          "t": "射频集成电路（RFIC）",
-          "d": "处理高频信号的芯片，用于通信。本文研究其中的像素化无源器件。"
-        },
-        {
-          "t": "无源器件",
-          "d": "不需要电源的电路元件，如电阻、电容、电感。本文指像素化设计的无源结构。"
-        },
-        {
-          "t": "像素化结构",
-          "d": "由小方块像素组成的版图，像二维码。本文中语言模型需要读懂这种结构。"
-        },
-        {
-          "t": "输入阻抗",
-          "d": "电路输入端对信号的阻碍程度，随频率变化。本文让模型预测这个参数。"
-        },
-        {
-          "t": "史密斯圆图",
-          "d": "表示阻抗随频率变化的图。本文用模型预测的轨迹与仿真对比。"
-        },
-        {
-          "t": "全波仿真",
-          "d": "精确计算电磁场的数值方法，耗时但准确。本文作为参考答案。"
-        },
-        {
-          "t": "语言模型",
-          "d": "处理文本的 AI 模型，本文测试它能否理解芯片版图图像。"
-        }
-      ],
-      "tags": [
-        "AI 辅助设计",
-        "射频芯片",
-        "语言模型"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Jonathan Zhou",
-        "Kaushik Sengupta"
-      ],
-      "abstract": "The emergence of inverse-designed, pixelated passives for microwave and millimeter-wave applications has been a major development in the field of RFIC design. These devices, which appear to be QR-code-like in structure, exist in a generalizable, high-dimensional design space that includes conventional passive topologies. However, these structures are naturally unintuitive for designers, and failures or deviations in performance are difficult to debug. In this work, we ask whether a frontier language model can understand, predict, and edit the responses and layout structure of pixelated passives. The agent, run with all tools disabled, is first asked to read layouts on 18x18 and 27x27 tile grids and, in a single reply, predict the input impedance and loss of the structure from 20-100 GHz. On eight GA-synthesized layouts and five random fills, the predicted Smith-chart locus follows full-wave simulation results closely, with a systematic shift that places features about 16% lower in frequency than EM. On multipath loop structures it identifies notches successfully but shows a smaller frequency bias, about half that of an ideal transmission-line model that ignores bends. The agent is then asked to debug seven designs that fail their specification, and given a budget of five EM simulations and at most twelve changed tiles, it is able to improve all seven and bring five designs within specification. These experiments suggest language models can serve as an interpretability and debugging tool for traditionally non-intuitive inverse-designed passives.",
-      "url": "https://arxiv.org/abs/2611.27559",
-      "pdf": "https://arxiv.org/pdf/2611.27559v1"
-    },
-    {
-      "id": "2611.27561",
-      "field": "chip",
-      "source": "arXiv",
-      "source_label": "arXiv · cs.AR",
-      "published": "2026-11-20",
-      "title_en": "Exploring the Potential of Ultra-Low-Bit Inference on LLM Accelerators",
-      "title_zh": "让大模型跑得更省：超低比特推理新方法",
-      "one_liner": "提出 VQACC 架构，让现有 GPU 加速器高效支持超低比特压缩的大模型推理，速度提升 2.63 倍，硬件开销仅 0.17%。",
-      "why": "大模型越来越火，但跑起来很费电、很贵。这篇论文讲怎么用更少的数据表示模型权重，让现有芯片也能高效运行，和手机、电脑里的芯片设计直接相关。",
-      "sections": {
-        "background": "大模型参数动辄几十亿，推理时要把权重从内存搬到计算单元，带宽和能耗是瓶颈。向量量化（VQ）能把一组数压成一个索引，大幅减少存储和传输，但解压时要频繁查表，和传统加速器的数据流冲突，之前只能专门设计芯片，代价大。",
-        "method": "作者发现现有脉动阵列加速器其实有足够硬件资源，只是没用好。他们重新设计操作数缓冲区的访问逻辑和数据映射，让查表操作复用缓冲区的存储和端口，把解压无缝融入正常的数据流，不需要额外大量硬件。",
-        "finding": "在 EVA 基线上，VQACC 实现 2.63 倍加速，额外硬件只占计算阵列面积的 0.17%。这意味着不用专门造新芯片，改改现有设计就能让超低比特推理更实用。",
-        "impact": "可能让大模型在更多设备上高效运行，降低推理成本。对芯片设计者来说，提供了一条低成本升级路径，而不是推翻重来。"
-      },
-      "analogy": "就像快递站原本用大货车运货，现在货物被压缩成小包裹，但拆包需要额外人手。VQACC 相当于改造了传送带，让拆包和分拣同时进行，不增加场地，速度却快了两倍多。",
-      "terms": [
-        {
-          "t": "向量量化（VQ）",
-          "d": "把一组数值压缩成码本索引，大幅减少存储和传输量。本文用它压缩大模型权重，实现超低比特推理。"
-        },
-        {
-          "t": "脉动阵列",
-          "d": "一种芯片上规则排列的计算单元阵列，数据像波浪一样流过。本文利用其现有资源实现查表操作。"
-        },
-        {
-          "t": "操作数缓冲区",
-          "d": "芯片中临时存放参与计算数据的存储区。本文重新设计其访问逻辑，让它兼做查表用的码本存储。"
-        },
-        {
-          "t": "数据流",
-          "d": "数据在芯片计算单元间流动和处理的顺序。本文把解压融入正常数据流，避免冲突。"
-        },
-        {
-          "t": "解量化",
-          "d": "把压缩后的索引还原成数值的过程。本文让解量化在数据流中自然完成，不额外停顿。"
-        },
-        {
-          "t": "加速器",
-          "d": "专门为某类计算设计的硬件，比通用 CPU 更高效。本文针对大模型推理加速器进行改进。"
-        }
-      ],
-      "tags": [
-        "芯片架构",
-        "大模型推理",
-        "数据压缩"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Hao Wang",
-        "Yang Shi",
-        "Jiageng Shi",
-        "Qiuran Li",
-        "Yaohua Wang"
-      ],
-      "abstract": "Vector quantization (VQ) enables ultra-low-bit compression of large language models (LLMs) by encoding groups of values as compact codebook indexes. However, reconstructing these values for computation requires frequent codebook lookups, which conflict with the dataflows of conventional LLM accelerators and limit the performance gains from VQ compression. Consequently, prior work has resorted to VQ-specific accelerator designs, which either incur substantial additional hardware overhead or support only a limited range of inference scenarios. In this work, we argue that existing systolic-array-based LLM accelerators already possess the essential hardware resources for efficient VQ inference, but lack the mechanisms to effectively exploit them. To bridge this gap, we present VQACC, an architectural enhancement that jointly redesigns the existing operand buffer's access logic and data mapping to reuse its storage and port resources for codebook lookups, seamlessly integrating dequantization into the normal operand-addressing dataflow. Evaluation shows that VQACC achieves a 2.63$\\times$ speedup over the EVA baseline, with additional hardware occupying only 0.17\\% of the compute array's area.",
-      "url": "https://arxiv.org/abs/2611.27561",
-      "pdf": "https://arxiv.org/pdf/2611.27561v1"
     }
   ]
 }
