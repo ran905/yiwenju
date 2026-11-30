@@ -8673,5 +8673,249 @@
     "comment": "6 pages,3 figures",
     "url": "https://arxiv.org/abs/2611.34665",
     "pdf": "https://arxiv.org/pdf/2611.34665v1"
+  },
+  "2611.35992": {
+    "id": "2611.35992",
+    "title": "Hamilton Cycles In Graphs of Rank 3 (classical group cases (I))",
+    "abstract": "This paper contributes to a long standing Lovász problem regarding existence of Hamilton paths (Hamilton cycles, asked by Alspach) in vertex-transitive graphs. A connected simple graph is said to be of rank $r$ if its automorphism group is a transitive group of rank $r$ on vertices. Since every graph of rank 2 is complete, a basic step is to determine the Hamiltonicity of graphs of rank 3. It is easy to see that every graph of rank 3 whose automorphism group is imprimitive must contain a Hamilton cycle. In this paper, it will be shown that with the exception of the Petersen graph, every connected graph of rank 3 contains a Hamilton cycle, provided its automorphism group $G$ is a primitive group of rank 3, whose socle $\\soc(G)$ is a linear group, symplectic group or unitary group. The remaining primitive groups of rank 3 will be discussed in our other papers.",
+    "authors": [
+      "Shaofei Du",
+      "Chen Yao"
+    ],
+    "published": "2026-11-26T12:15:48Z",
+    "primary": "math.CO",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.35992",
+    "pdf": "https://arxiv.org/pdf/2611.35992v1"
+  },
+  "2611.35797": {
+    "id": "2611.35797",
+    "title": "Quantum Refrigeration via Valley-Selective Bright-Dark Excitonic Dynamics",
+    "abstract": "We establish valley excitons as a thermodynamic working medium for continuous quantum refrigeration. {We develop a microscopically grounded five-level open-system framework for monolayer MoS$_2$, where opposite magnetic-field shifts of the bright--dark exciton splittings in the $K$ and $K'$ valleys render the corresponding transitions spectrally distinguishable, enabling selective coupling to \\emph{externally} controlled hot and cold thermal photonic reservoirs.} We further incorporate \\emph{intrinsic} phonon-assisted bright--dark relaxation and show that its competition with engineered photonic heat exchange leads to two distinct thermodynamic regimes: strict refrigeration, where heat is extracted from the cold photonic reservoir and released to the hot one, and a phonon-dissipative regime, where both photonic reservoirs \\emph{feed} the excitonic system while energy is dissipated into the lattice. Coherent intervalley electron--hole exchange within the dark-exciton sector redistributes the extracted energy between valleys, while magnetic field and optical polarization provide direct control of the refrigeration response. Our results uncover a distinct thermodynamic functionality of valley excitons and establish a direct connection between valley excitonics and quantum thermodynamics in two-dimensional semiconductors.",
+    "authors": [
+      "Zhichu Chen",
+      "Kang Lan",
+      "Yingtong Zhu",
+      "Zhongxiao Man",
+      "Ning Hao",
+      "Ping Zhang",
+      "Jiyong Fu"
+    ],
+    "published": "2026-11-26T09:19:07Z",
+    "primary": "cond-mat.mes-hall",
+    "comment": "7 pages, 4 figures",
+    "url": "https://arxiv.org/abs/2611.35797",
+    "pdf": "https://arxiv.org/pdf/2611.35797v1"
+  },
+  "2611.36029": {
+    "id": "2611.36029",
+    "title": "Topological metamaterial platform for bosonic qubits",
+    "abstract": "Topologically protected qubits promise easier scaling of quantum devices through lower error rates and resilience to specific types of disorder. At the same time, they are currently harder to engineer in comparison to unprotected qubits. Here, we propose a quantum chip design solution that builds the topological protection bottom up from building blocks that are more accessible to engineer. Specifically, we encode the qubit into the chiral edge modes of a Chern insulator. We propose a quantum-spin-Hall analog built from two complex-conjugate copies of the Hofstadter model in an array of superconducting resonators, encode the logical states in counter-circulating wave packets in the two arrays, and construct a universal gate set -- $X$, $T$, $Z$, Hadamard and a controlled phase -- by optimizing the couplings at the scale of the lattice. The single-qubit gates reach process fidelities of $98.8\\%$ to $99.99\\%$ and the two-qubit controlled-phase gate $82.0\\%$. In each case the error is dominated by leakage out of the computational subspace: conditioned on the excitation remaining in the computational subspace, the gates are accurate to better than $99.99\\%$ for single-qubit gates and to $98.6\\%$ for the two-qubit gate, respectively. We analyze behavior of these gates under disorder and outline pathways for mitigating it in an experimental setting.",
+    "authors": [
+      "D. O. Oriekhov",
+      "Mykola Luhanko",
+      "Genya Crossman",
+      "Guliuxin Jin",
+      "Radoica Draskic",
+      "Eliska Greplova"
+    ],
+    "published": "2026-11-26T12:50:36Z",
+    "primary": "quant-ph",
+    "comment": "22 pages, 8 figures",
+    "url": "https://arxiv.org/abs/2611.36029",
+    "pdf": "https://arxiv.org/pdf/2611.36029v1"
+  },
+  "2611.35988": {
+    "id": "2611.35988",
+    "title": "A $d$-Degree Erdős--Ko--Rado Theorem for Cross-Intersecting Families in Finite Vector Spaces",
+    "abstract": "Fix integers $1\\le k\\le n$. Let $q$ be a prime power, let $V$ be an $n$-dimensional vector space over $\\mathbb F_q$, and let $\\gbinom{V}{k}$ denote the family of all $k$-dimensional subspaces of $V$. For a family $\\mathcal F$ of $k$-dimensional subspaces of $V$ and $1\\leq d<k$, define the minimum $d$-degree of $\\mathcal F$ by $ δ_d(\\mathcal F) = \\min_{S\\in \\gbinom{V}{d}}|\\{F\\in \\mathcal F:S\\le F\\}|$. We prove that if $1\\le d<k$, $n\\ge 2k$, and $\\mathcal F,\\mathcal G\\subseteq \\gbinom{V}{k}$ are cross-intersecting, then \\[ δ_d(\\mathcal F)δ_d(\\mathcal G) \\le \\gbinom{n-d-1}{k-d-1}^2. \\] The result holds uniformly for all \\(1\\le d<k\\), with the sharp threshold \\(n\\ge 2k\\) independent of \\(d\\).",
+    "authors": [
+      "Zhen Jia",
+      "Qing Xiang",
+      "Jimeng Xiao"
+    ],
+    "published": "2026-11-26T12:11:48Z",
+    "primary": "math.CO",
+    "comment": "17 pages",
+    "url": "https://arxiv.org/abs/2611.35988",
+    "pdf": "https://arxiv.org/pdf/2611.35988v1"
+  },
+  "2611.36046": {
+    "id": "2611.36046",
+    "title": "So Happy Together: Einstein Telescope and Cosmic Explorer can search for both compact binary and stochastic background signals",
+    "abstract": "A proposal for the Einstein Telescope (ET) gravitational-wave detector is to construct two L-shaped detectors in Europe, separated by $\\sim 1000$ km. The relative orientation of these detectors is critical for their ability to observe a stochastic gravitational-wave background. Aligned detectors, corresponding to a relative orientation of $0^\\circ$, offer the best stochastic background sensitivity, whereas a relative orientation of $45^\\circ$ improves the measurement of the two gravitational-wave polarizations, and yields a slightly better detection probability and estimate of the luminosity distance for compact binary coalescence; the sky-localization is similar for the two cases. We show that intermediate orientations provide a good compromise between stochastic background and compact binary coalescence searches. The addition of a single Cosmic Explorer (CE) detector in the US considerably improves compact-binary-coalescence observations, in particular localization through triangulation. With CE, the network can measure both polarizations, regardless of the orientation of the two ET Ls. For stochastic background searches, however, the two ET Ls still require a good relative alignment, as the large distance to CE causes its contribution to fall off quickly with frequency. The planning for the global network of next generation gravitational-wave detectors must carefully consider detector orientation to ensure that both compact binary coalescence and stochastic gravitational-wave background searches are effective. Compromise orientations are possible.",
+    "authors": [
+      "Michael Ebersold",
+      "Tania Regimbau",
+      "Nelson Christensen"
+    ],
+    "published": "2026-11-26T13:05:54Z",
+    "primary": "gr-qc",
+    "comment": "14 pages, 10 figures",
+    "url": "https://arxiv.org/abs/2611.36046",
+    "pdf": "https://arxiv.org/pdf/2611.36046v1"
+  },
+  "2611.36028": {
+    "id": "2611.36028",
+    "title": "qSink: Hiding QEC Decoder Latency through Conditional-Correction Sinking",
+    "abstract": "Parallel window decoding is a leading approach to scalable quantum error correction because it increases decoder throughput by processing decoding windows concurrently. However, dependencies between decoding windows can delay the decoder feedback required for measurement-dependent execution. In fault-tolerant Clifford+T circuits, for example, the decoded outcome of a T-gate teleportation determines whether a conditional S correction is required, forcing dependent execution to wait until this result becomes available. Across our evaluation of QASMBench circuits spanning diverse algorithms, gate compositions, and circuit scales, these decoding-induced stalls account for up to 55% of total execution time. To address this bottleneck, we propose qSink, a scheduling methodology that hides decoding latency by moving conditional corrections past compatible subsequent Clifford+T operations, allowing these operations to execute earlier while decoding proceeds. We integrate qSink into the Lattice Surgery Compiler to build qSink-compiler, a quantum-error-correction-aware compiler that applies these transformations and annotates the resulting schedule with decoder-dependency metadata. We also implement qSink-fetcher, a lightweight FPGA-based schedule preprocessor that consumes qSink-compiler-generated schedules and uses their dependency metadata together with decoder feedback to correctly resolve conditional operations at runtime. Across the evaluated workloads, qSink reduces decoding-induced idle time by up to 79% and achieves an end-to-end speedup of up to 1.18x. Its idle-time reduction is comparable to speculative window decoding, the most closely related state-of-the-art decoder-side optimization. Because qSink delays when decoder feedback is required while speculative window decoding produces that feedback earlier, combining the two achieves up to 1.32x end-to-end speedup.",
+    "authors": [
+      "Alessio Cicero",
+      "Luigi Altamura",
+      "Mats Granath",
+      "Pedro Trancoso"
+    ],
+    "published": "2026-11-26T12:48:31Z",
+    "primary": "quant-ph",
+    "comment": "Accepted for publication at DATE 2027 (Design, Automation and Test in Europe Conference)",
+    "url": "https://arxiv.org/abs/2611.36028",
+    "pdf": "https://arxiv.org/pdf/2611.36028v1"
+  },
+  "2611.36015": {
+    "id": "2611.36015",
+    "title": "Magnetic phase evolution and Hall effect modulation in Cr-doped stoichiometric Mn$_{3}$Sn",
+    "abstract": "The antiferromagnet Mn$_{3}$Sn is a well-established candidate for spintronics, showing a very large anomalous Hall effect at room temperature. The origin of this effect stems from its topological nature, which in turn originates from the underlying 120° inverse-triangular antiferromagnetic structure. Here, we present Cr-doping as a direct tool to tune the anomalous Hall effect, via distortions in the magnetic structure. By synthesising a series of (Cr$_{x}$Mn$_{1-x}$)$_{3}$Sn with varying $x$ and perfect 3:1 stoichiometry of the transition metals to Sn, and performing SQUID magnetometry and electrical transport measurements, we find that Cr-doped Mn$_{3}$Sn exhibits a rich phase diagram. Small doping levels of $x \\approx 0.04$ completely suppress the incommensurate magnetic phase of the undoped parent compound, and greatly reduce the coercive field for switching the anomalous Hall effect by an order of magnitude, to a record value for this family of compounds. Higher doping levels, on the other hand, give rise to ferromagnetic behaviour. Supported by single-crystal neutron diffraction, we show that (Cr$_{0.08}$Mn$_{0.92}$)$_{3}$Sn has a magnetic phase transition near 170 K with a reduction in symmetry from $Cmc'm'$ to $C2'/c'$, allowing for the magnetometry-observed ferromagnetic canting of the spins out of the $ab$-plane. Moreover, this concentration yields strong temperature-dependent transport behaviour. Our results highlight the complex coupling between doping and anomalous Hall response, allowing for vastly tunable spintronic properties of this topological Weyl semimetal through Cr doping, while maintaining stoichiometry.",
+    "authors": [
+      "Padraig Maderson",
+      "Zhiyuan Cheng",
+      "Iris Serra",
+      "Romain Sibille",
+      "Jiacheng Zhang",
+      "Yangfeng Guo",
+      "Navid Qureshi",
+      "Semonti Bhattacharyya",
+      "Henrik Jacobsen",
+      "Machteld E. Kamminga"
+    ],
+    "published": "2026-11-26T12:37:18Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.36015",
+    "pdf": "https://arxiv.org/pdf/2611.36015v1"
+  },
+  "2611.35958": {
+    "id": "2611.35958",
+    "title": "Band edges and d levels approaching GW accuracy at semilocal cost",
+    "abstract": "Band gaps and band-edge positions determine how a material absorbs light and exchanges charge, but accurate methods are prohibitively expensive for large, disordered or finite-temperature systems. We introduce a band correction from a simple physical model with few global parameters, none fitted to measured gaps. A screened spectral term, evaluated once after a self-consistent calculation with a semilocal exchange-correlation functional at integer occupation, shifts only one-electron levels and typically adds 20-40% to the cost of our meta-generalized-gradient base functional; a shell term corrects localized d levels. On several hundred solids excluded from the fits, corrected gaps are more accurate than those of the HSE06 hybrid, markedly so for wide gaps, and approach GW accuracy; surface ionization potentials are placed correctly on the vacuum scale. Applied directly to molecular-dynamics snapshots, our correction reproduces the measured room-temperature gaps of halide perovskites with a single protocol, extending this accuracy to large, disordered systems.",
+    "authors": [
+      "Ryo Nagai",
+      "Shigeru Iwase",
+      "Chikashi Shinagawa"
+    ],
+    "published": "2026-11-26T11:47:55Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "20 pages, 5 figures, 1 table; Supplementary Information (38 pages) included. Code: https://github.com/pfnet-research/locus-es",
+    "url": "https://arxiv.org/abs/2611.35958",
+    "pdf": "https://arxiv.org/pdf/2611.35958v1"
+  },
+  "2611.35924": {
+    "id": "2611.35924",
+    "title": "Discovery of $5d$ transition metal ferromagnet $\\mathrm{EuTaO}_3$ epitaxial films",
+    "abstract": "We fabricated epitaxial thin films of $\\mathrm{EuTaO}_3$, which is a new $5d$ transition metal oxide with a cubic perovskite structure. Magnetization and electrical transport measurements revealed that $\\mathrm{EuTaO}_3$ is a ferromagnetic metal with a Curie temperature of approximately $3\\ \\mathrm{K}$. X-ray photoelectron spectroscopy indicated that Eu is stabilized in the divalent state, whereas Ta exhibits mixed-valence states ranging from $2+$ to $5+$ in the metallic films. Owing to improved crystallinity, the resistivity of the films grown on $\\mathrm{GdScO}_3$ substrates was reduced to approximately one-fifth of that of the films grown on $(\\mathrm{LaAlO}_3)_{0.3}(\\mathrm{Sr}_2\\mathrm{TaAlO}_6)_{0.7}$ substrates. Furthermore, a sharp drop in resistivity was observed near the Curie temperature for the films on $\\mathrm{GdScO}_3$. At low temperatures and high magnetic fields, the magnetization originating from the localized $\\mathrm{Eu}^{2+}$ $4f$ spins was found to saturate. A pronounced anomalous Hall effect was observed in the temperature range where the magnetization saturation occurs. These results demonstrate the presence of a ferromagnetic interaction between the localized Eu $4f$ spins and the Ta $5d$ conduction electrons, as detected through electrical transport measurements.",
+    "authors": [
+      "Hikaru Okuma",
+      "Yusuke Terada",
+      "Kazunori Ueno"
+    ],
+    "published": "2026-11-26T11:17:13Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "20 pages, 13 figures",
+    "url": "https://arxiv.org/abs/2611.35924",
+    "pdf": "https://arxiv.org/pdf/2611.35924v1"
+  },
+  "2611.35330": {
+    "id": "2611.35330",
+    "title": "Diagnosing source-nested label confounding in pooled biological data",
+    "abstract": "Scientific collections increasingly pool data from independent studies, giving machine learning far more samples than any single study provides. Pooling, however, introduces a hazard. Contributing studies differ in many experimental or observational factors, including genetic background and acquisition protocol, and each typically examines only one or a few conditions, such as a gene mutation, a disease, or a treatment. A model that learns to recognize where a sample came from can then predict what it is without learning the biology. Accuracy and other metrics may suggest strong performance, and the model's errors can masquerade as biological insight. We demonstrate this with deep-learning classifiers trained on thousands of pooled micro-CT scans of mouse skulls. Landmark-based shape analysis shows the same pattern, indicating that the problem is inherent to how the data were collected and combined rather than to any particular method. We call this hazard source-nested label confounding. Changing the model alone cannot resolve it, because where labels are nested within sources, the data cannot show whether a prediction reflects the biology or the source. Instead, we recommend six diagnostic checks as an audit that requires only provenance metadata and model predictions. Together, these checks show when apparent performance reflects a sample's source and how much remains once the source is held fixed. The same nesting of labels within sites, cohorts, or batches can arise in other pooled data, such as radiographs, multi-site neuroimaging, and genomics. Beyond diagnosis, we encourage curators of pooled collections to publish provenance summary tables alongside their data, making source-label overlap visible before further analysis.",
+    "authors": [
+      "Robert Schuler",
+      "Carol Schuler"
+    ],
+    "published": "2026-11-25T23:48:12Z",
+    "primary": "q-bio.QM",
+    "comment": "46 pages, 6 figures, 1 table. Includes supplemental information with 6 supplemental figures. Supplemental Tables S1-S7 are provided as ancillary files",
+    "url": "https://arxiv.org/abs/2611.35330",
+    "pdf": "https://arxiv.org/pdf/2611.35330v1"
+  },
+  "2611.36045": {
+    "id": "2611.36045",
+    "title": "An elementary proof that the space of modular forms is spanned by products of at most two Eisenstein series",
+    "abstract": "We give an elementary proof that every product of three Eisenstein series of level one is a linear combination of products of two, so that in every weight the space of modular forms is spanned by products of at most two Eisenstein series. The proof uses only the quadratic recurrence for the Eisenstein series, and hence also applies to formal Eisenstein series. Its main ingredient is that the Laurent coefficients of the Weierstrass $\\wp$-function, suitably normalized, reduce modulo 2 to the power sums of the roots of the associated cubic.",
+    "authors": [
+      "Henrik Bachmann",
+      "Jan-Willem M. van Ittersum"
+    ],
+    "published": "2026-11-26T13:05:49Z",
+    "primary": "math.NT",
+    "comment": "8 pages",
+    "url": "https://arxiv.org/abs/2611.36045",
+    "pdf": "https://arxiv.org/pdf/2611.36045v1"
+  },
+  "2611.35946": {
+    "id": "2611.35946",
+    "title": "Beyond the Well-Mixed Smoluchowski Kinetics: Patterns Set Cluster Size in Mixtures of Attracting Particles",
+    "abstract": "The Smoluchowski equations for coagulation and fragmentation are usually solved for a well-mixed system, in which every cluster sees the mean concentration. Particles that attract each other break this assumption: they gather into dense regions and leave the rest of the space almost empty. Here we ask how much this changes the cluster population at the same composition and rates. Extending the Keller-Segel model of chemotactic aggregation, we follow the concentration of clusters of each size at every point in space, instead of a single density, and let clusters diffuse, drift toward denser regions up to a packing limit, coagulate and fragment. Depending on the volume fraction, the mixture forms isolated droplets, a bicontinuous labyrinth or inverted bubbles, morphologies also seen in nanocrystal films, chemically attracting colloids and cell networks. Fragmentation changes the cluster size but not the pattern. The pattern, instead, changes the cluster population: by packing mass into dense regions, it raises the mean cluster size in dilute mixtures by 38% at a volume fraction of 0.30 over a well-mixed system, and makes it almost independent of composition.",
+    "authors": [
+      "Manuel Dedola",
+      "Ludovico Cademartiri",
+      "Lara Righi"
+    ],
+    "published": "2026-11-26T11:36:17Z",
+    "primary": "cond-mat.soft",
+    "comment": "17 pages, 4 figures",
+    "url": "https://arxiv.org/abs/2611.35946",
+    "pdf": "https://arxiv.org/pdf/2611.35946v1"
+  },
+  "2611.35686": {
+    "id": "2611.35686",
+    "title": "Neural strategy of cognitive map representation informs position encoding in visual transformer",
+    "abstract": "Background. Band cells and grid cells coexist in the cognitive map of both biological navigation circuits and optimization-based artificial intelligence (AI) models, yet their distinct computational functions and division of labour in spatial cognition remain unclear. Methods. We combine numerical circuit simulations, theoretical analysis and neural network optimization to dissect this division of labour and to carry the resulting spatial metric into transformer position encoding. Results. Band cells perform neuron-efficient path integration, whereas grid cells form an isotropic metric representation of two-dimensional Euclidean space. Projecting two-dimensional velocity onto one-dimensional band attractors avoids the quadratic neuronal cost of tiling a two-dimensional manifold, whereas preserving isotropic Euclidean (L2) rather than axis-aligned Manhattan (L1) distances between locations requires the hexagonal symmetry of grid cells. Viewed from this cognitive-map perspective, standard positional encodings in visual transformers adopt a band-cell-like axial factorization that distorts Euclidean distances. Introducing grid-cell Euclidean metric representation into positional encoding reduces directional anisotropy more than eightfold and consistently improves recognition across five visual tasks. Conclusions. These results distill a general neural encoding principle for spatial cognition that directly advances AI vision models.",
+    "authors": [
+      "Tianhao Chu",
+      "Sichao He",
+      "Yuling Wu",
+      "Shutian Liang",
+      "Si Wu"
+    ],
+    "published": "2026-11-26T07:34:09Z",
+    "primary": "cs.CV",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2611.35686",
+    "pdf": "https://arxiv.org/pdf/2611.35686v1"
+  },
+  "2611.35294": {
+    "id": "2611.35294",
+    "title": "Minimal Absent Words Ten Years Later: Old Computers, New Algorithms, and a Frontier Large Language Model",
+    "abstract": "We designed a new algorithm for computing the minimal absent words (MAWs) of genomes with a large language model, Claude, and the result outperforms every published program we could obtain and run by one to two orders of magnitude. Claude designed the algorithm, implemented it for the unified-memory GPU of Apple Silicon computers, optimized, validated and benchmarked it, and wrote this paper, from a short web chat and 49 prompts totalling 1,629 words and 4 to 8 hours of the author's time, on a $20 monthly subscription. The length distribution of the MAWs of the 12-gigabase Norway spruce genome and its reverse complement, which took several days on a 1-terabyte supercomputer in our 2015 study, now takes under four minutes on a laptop with 32 GB of memory, and the list of all of them seven; no other program we tested can do this on that laptop. On the human genome the new program reproduces our 2015 distribution exactly, all 8,377,095,148 MAWs, in 29 seconds. On the largest genome the earlier programs can still process, it is 49 times faster than the fastest of them and 186 times faster than the software we used in 2015. We review the algorithms published since 2009, describe the new one and what it owes to them, and benchmark every program we could run on four laptops from 2012 to 2023. Ten years of hardware bought a factor of 2 to 7, and asymptotically better algorithms little more. What made the difference was fitting the algorithm to the architecture, optimization work that used to be too time-consuming to attempt by hand and that a language model now does in hours.",
+    "authors": [
+      "Nicolas Innocenti"
+    ],
+    "published": "2026-11-25T22:57:02Z",
+    "primary": "q-bio.GN",
+    "comment": "11 pages, 6 figures, 8 tables, including an appendix with every prompt used. Source code: https://github.com/tralhavet/mawmetal",
+    "url": "https://arxiv.org/abs/2611.35294",
+    "pdf": "https://arxiv.org/pdf/2611.35294v1"
+  },
+  "2611.36053": {
+    "id": "2611.36053",
+    "title": "Violation of Bell Inequality with Time-Energy Entangled Photons over a 10.2 km Free-Space Link",
+    "abstract": "We report a statistically significant violation of the Bell--CHSH inequality using time--energy entangled photons distributed over a 10.2~km urban free-space link. Unlike previous field implementations, our setup employs active interferometric phase scanning without coincidence-frame binning, maintaining phase stability throughout the measurement. The raw interference visibility reaches 78\\%, and we obtain an $S$-parameter of $S = 2.26 \\pm 0.06$, exceeding the local-realistic bound by 4.3 standard deviations. Our results demonstrate the robustness of time--energy entanglement under atmospheric turbulence and mark a step towards more device-independent protocols over metropolitan distances, with link parameters emulating satellite-based quantum communication networks using phase--time encoding.",
+    "authors": [
+      "Lukas Bulla",
+      "Robert Kindler",
+      "Oskar Kohout",
+      "Kristian Hjorth",
+      "Sebastian Ecker",
+      "Sebastian P. Neumann",
+      "Julius Bittermann",
+      "Martin Bohmann",
+      "Rupert Ursin",
+      "Marcus Huber"
+    ],
+    "published": "2026-11-26T13:09:44Z",
+    "primary": "quant-ph",
+    "comment": "4+1 pages, 2 figures",
+    "url": "https://arxiv.org/abs/2611.36053",
+    "pdf": "https://arxiv.org/pdf/2611.36053v1"
   }
 }
