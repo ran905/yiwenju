@@ -2,6 +2,994 @@
   "count": 80,
   "papers": [
     {
+      "id": "2611.40391",
+      "field": "bio",
+      "source": "arXiv",
+      "source_label": "arXiv · q-bio.QM",
+      "published": "2026-11-30",
+      "title_en": "Ovarian cancer dissemination reveals a convergent immune ecosystem",
+      "title_zh": "卵巢癌扩散方式与免疫逃逸有关，术前MRI可预测",
+      "one_liner": "分析5587名患者发现，一种弥漫性扩散模式与更短生存期相关，且原发肿瘤免疫反应减弱，术前MRI可预测。",
+      "why": "癌症为什么有的扩散得快、有的慢？这篇论文把“扩散的宏观图案”和“肿瘤内部的免疫状态”联系了起来。它用大量患者数据说明，癌细胞扩散的方式不只是位置问题，还反映了肿瘤逃避免疫系统的能力。对生物感兴趣的同学，能看到宏观影像和微观分子机制如何被串在一起。",
+      "sections": {
+        "background": "晚期卵巢癌会在腹腔内广泛扩散，形成许多病灶。医生早就注意到，有的患者病灶是局限的，有的却像撒芝麻一样弥漫分布，但一直不清楚这种扩散图案背后有没有共同的生物学基础。如果能提前知道扩散模式，就可能帮助制定手术和治疗方案。此前缺乏大规模的系统性 mapping，也不清楚扩散图案与肿瘤免疫微环境的关系。",
+        "method": "研究者系统记录了5587名患者的转移部位和病灶形态，定义出一种“粟粒弥漫型扩散模式”（MDP）。他们对比了MDP高和低的原发肿瘤的分子特征，包括基因表达、免疫细胞浸润和空间分布。还分析了全基因组倍增（WGD，一种染色体整体翻倍的现象）与HLA-I等位基因拷贝丢失的关系。最后，他们用原发肿瘤的MRI影像训练模型，在四个中心做外部验证，看能否术前预测MDP。",
+        "finding": "MDP与更短的生存期相关，即使手术完全切除了肉眼可见的肿瘤，风险比（hazard ratio）仍为1.96。MDP高的原发肿瘤中，干扰素反应和HLA抗原呈递程序减弱，但基因组背景却很多样。WGD阴性的肿瘤中推断出HLA-I等位基因拷贝丢失，而WGD阳性的肿瘤则通过表观遗传改变，可能是两条不同的路通向同一个免疫减弱表型。空间分析显示，这种减弱集中在恶性细胞，同时肿瘤内CD8+ T细胞浸润减少。术前MRI预测MDP的 pooled AUC 为0.814。",
+        "impact": "这项研究把癌症扩散的“宏观图案”和“免疫逃逸”联系起来，提示MDP可能是一个有预后意义的指标。如果术前MRI能预测MDP，医生或许能更早判断肿瘤的侵袭性，调整治疗策略。不过，MRI预测模型还需要在前瞻性研究中验证，而且MDP与免疫减弱的因果关系还不清楚。"
+      },
+      "analogy": "把肿瘤扩散比作墨水在纸上晕开：有的墨水滴成一团，有的则渗成一片模糊的印迹。这篇论文发现，晕得越开的那种，肿瘤细胞越会“隐身”，让免疫细胞找不到它们。而看原发肿瘤的MRI，就像看墨水最初滴下时的纸面纹理，能提前猜出它会怎么晕。",
+      "terms": [
+        {
+          "t": "卵巢癌",
+          "d": "发生在卵巢的恶性肿瘤，晚期常在腹腔内广泛扩散；本文研究其扩散模式与免疫的关系。"
+        },
+        {
+          "t": "粟粒弥漫型扩散模式",
+          "d": "像小米粒一样散布的多个小病灶，而不是单个大肿块；本文发现它与更短生存期相关。"
+        },
+        {
+          "t": "干扰素反应",
+          "d": "细胞受到干扰素信号后启动的一套抗病毒和免疫调节程序；本文中MDP高的肿瘤这套程序减弱。"
+        },
+        {
+          "t": "HLA抗原呈递",
+          "d": "细胞把内部蛋白质片段展示在表面的过程，让免疫细胞识别；本文中MDP高的肿瘤展示能力下降，可能帮助逃避免疫。"
+        },
+        {
+          "t": "全基因组倍增",
+          "d": "细胞染色体整体翻倍的现象，常见于癌症；本文用它区分通往免疫减弱的可能不同路径。"
+        },
+        {
+          "t": "CD8+ T细胞",
+          "d": "一种能杀死被感染或癌变细胞的免疫细胞；本文发现MDP高的肿瘤内这类细胞浸润减少。"
+        },
+        {
+          "t": "MRI",
+          "d": "磁共振成像，用磁场和射频波给身体内部拍片；本文用原发肿瘤的MRI影像来术前预测扩散模式。"
+        },
+        {
+          "t": "AUC",
+          "d": "衡量预测模型区分能力的指标，0.5是随机猜，1是完美；本文MRI预测MDP的AUC为0.814，说明有一定区分能力。"
+        }
+      ],
+      "tags": [
+        "癌症",
+        "免疫学",
+        "医学影像"
+      ],
+      "difficulty": 2,
+      "minutes": 5,
+      "pick": false,
+      "authors": [
+        "Yangyang Zhang",
+        "Zilong Wang",
+        "Stéphanie Nougaret",
+        "Zhihao Zhang",
+        "Yongqi Chen",
+        "Chu Han",
+        "Ya Zhang",
+        "Xiang Zhang",
+        "Xuxia Zhang",
+        "Xingfa Chen",
+        "Xiaochun Wan",
+        "Zijing Lin",
+        "Shuai Liu",
+        "Hui Li",
+        "Jun Zhu",
+        "Zheng Feng",
+        "Hao Wen",
+        "Yanping Zhong",
+        "Yunqiu Zhang",
+        "Jie Duan",
+        "Jun Li",
+        "Haiyan Zhu",
+        "Wei Jiang",
+        "Xingzhu Ju",
+        "Xiaohua Wu",
+        "Shuo Wang",
+        "Haiming Li",
+        "Qinhao Guo"
+      ],
+      "abstract": "Advanced ovarian cancer disseminates extensively across diverse anatomical sites, forming lesions with varied morphologies. However, the organisation of this dissemination remains poorly understood. Here we systematically mapped metastatic sites and lesion morphologies in 5,587 patients, identifying a miliary-diffuse dissemination pattern (MDP) associated with shorter survival even after complete macroscopic resection (adjusted overall-survival hazard ratio, 1.96). Molecular profiling revealed that MDP-high primary tumours exhibited attenuated interferon-response and HLA antigen-presentation programmes despite heterogeneous genomic backgrounds. Inferred HLA-I allele-copy loss in whole-genome doubling (WGD)-negative tumours and WGD-associated epigenetic alterations suggest potentially distinct routes to this shared immune phenotype. Single-cell and spatial analyses localised this attenuation to malignant cells within a tumour microenvironment characterised by vascular-stromal remodelling and reduced intratumoural CD8+ T-cell infiltration. Although defined by multisite dissemination, MDP could be predicted preoperatively from primary-tumour MRI, with external validation across four centres (pooled AUC, 0.814). Together, these findings link the macroscopic architecture of ovarian cancer dissemination to convergent immune attenuation in primary tumours, with prognostic significance beyond complete resection.",
+      "url": "https://arxiv.org/abs/2611.40391",
+      "pdf": "https://arxiv.org/pdf/2611.40391v1"
+    },
+    {
+      "id": "2611.40991",
+      "field": "bio",
+      "source": "arXiv",
+      "source_label": "arXiv · q-bio.QM",
+      "published": "2026-11-30",
+      "title_en": "GlycoGen: Glycan Structure Prediction with Crystallizing Flows",
+      "title_zh": "AI读糖链：17步预测结构，快14到61倍",
+      "one_liner": "新模型GlycoGen用并行生成方法从质谱数据预测糖链结构，准确率92.67%，比之前最好的模型快14到61倍。",
+      "why": "糖链是细胞表面的“身份证”，和免疫、病毒识别都有关。但糖链不像DNA那样能直接测序，只能靠质谱碎片来推断结构。这篇论文用AI把预测速度提高了几十倍，让实时、大规模读取糖链成为可能。对喜欢生物和计算机交叉的同学来说，这是一个很好的例子：算法进步如何直接推动实验科学。",
+      "sections": {
+        "background": "糖链（聚糖）是蛋白质和细胞表面常见的修饰，参与信号传递和免疫识别。但糖链的合成不像DNA那样有模板，所以不能直接“测序”。实验上常用串联质谱（MS/MS）把糖链打碎，得到碎片谱图，再反推完整结构。现代仪器每秒能产生100到200张谱图，但之前最好的开源模型GlycoBART是2.07亿参数的自回归模型，必须一个字符一个字符地生成结构，速度跟不上仪器，也无法大规模分析。",
+        "method": "研究者提出GlycoGen，一个5000万参数的离散流匹配模型。它不按顺序生成，而是并行地一次性生成所有位置的符号。配合一种叫“结晶流”的确定性采样器：每个位置先保留一个概率分布，当某个位置最可能的符号确定后，就把它“冻结”成固定值，所有位置都冻结后提前结束。这样只需要17步就能完成预测，单步也能给出结果。他们在包含76774张谱图的CandyCrunch v2基准上训练和测试。",
+        "finding": "GlycoGen在17步内达到92.67%的top-1准确率，单步也有90.19%。这比之前的GlycoBART高出11.7个百分点，速度快14到61倍。也就是说，它用更小的模型（5000万参数对2.07亿）和更少的计算步骤，同时做到了更准和更快。作者称这创造了开放词汇糖链结构预测的新最好成绩。",
+        "impact": "速度提升意味着糖链分析可以从“事后离线”变成“实时在线”，在质谱仪采集数据的同时就给出结构预测。这可能帮助大规模糖组学研究，比如寻找疾病相关的糖链标志物。不过，模型目前只在特定基准上验证，实际生物样本的复杂性还需要进一步测试。"
+      },
+      "analogy": "以前的模型像逐字打字：看完一个字母再想下一个，速度慢。GlycoGen像用印章：一次性把所有位置盖好，哪个位置先确定就先固定，全部确定就停。所以它又快又准。",
+      "terms": [
+        {
+          "t": "糖链",
+          "d": "由糖分子连成的链状结构，常附着在蛋白质或细胞表面，参与免疫和信号传递；本文要预测的就是它的结构。"
+        },
+        {
+          "t": "质谱",
+          "d": "把分子打碎并测量碎片质量的分析技术；本文用串联质谱的碎片谱图来推断糖链结构。"
+        },
+        {
+          "t": "自回归模型",
+          "d": "按顺序一个接一个生成输出的模型，比如逐字写句子；之前的GlycoBART就是这种，速度受限于顺序生成。"
+        },
+        {
+          "t": "离散流匹配",
+          "d": "一种生成模型，学习把噪声逐步变成目标离散符号；本文用它并行生成糖链结构的所有位置。"
+        },
+        {
+          "t": "结晶流",
+          "d": "本文提出的确定性采样器，当某个位置最可能的符号确定后就冻结它，全部冻结后提前结束，从而减少步数。"
+        },
+        {
+          "t": "top-1准确率",
+          "d": "模型给出的最可能答案正好正确的比例；本文用92.67%说明GlycoGen预测糖链结构的准确程度。"
+        },
+        {
+          "t": "开放词汇",
+          "d": "模型能处理训练时没见过的符号组合；本文指能预测各种糖链结构，而不限于固定列表。"
+        }
+      ],
+      "tags": [
+        "AI",
+        "糖生物学",
+        "质谱"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Romain Lacombe"
+      ],
+      "abstract": "Glycosylation is among the most abundant post-translational modifications in biology, governing cellular signaling and the foundational mechanisms of immunity. Because glycans cannot be sequenced from a genetic template, their structure must be inferred directly from tandem mass spectrometry (MS/MS). Modern instruments acquire 100 to 200 spectra per second, yet the prior open-vocabulary state of the art, GlycoBART, is a 207M autoregressive transformer whose sequential decoding precludes live acquisition and large-scale glycomics. Discrete Flow Matching and masked diffusion remove this sequential bottleneck by generating all token positions in parallel, provided a low-step sampler preserves structural accuracy. We introduce GlycoGen, a 50M-parameter Discrete Flow Matching model over fragment spectra, paired with Crystallizing Flows, a deterministic sampler that runs out-of-the-box via mixture embeddings with no retraining. Crystallizing Flows integrate per-token distributions on the simplex, snap each position to a one-hot vector once its argmax leaves the mask, and exit early once all positions crystallize. On the 76,774-spectrum CandyCrunch v2 benchmark, GlycoGen reaches 92.67% top-1 accuracy in 17 passes and 90.19% in a single pass, surpassing GlycoBART by 11.7 percentage points with a 14x to 61x speedup. Setting a new state of the art in open-vocabulary glycan structure prediction, GlycoGen makes the glycome readable in real time and at scale.",
+      "url": "https://arxiv.org/abs/2611.40991",
+      "pdf": "https://arxiv.org/pdf/2611.40991v1"
+    },
+    {
+      "id": "2611.41080",
+      "field": "bio",
+      "source": "arXiv",
+      "source_label": "arXiv · q-bio.NC",
+      "published": "2026-11-30",
+      "title_en": "Local credit assignment through short-term synaptic states in spiking networks",
+      "title_zh": "脉冲神经网络如何用短时记忆学会延迟任务",
+      "one_liner": "科学家提出一种新学习规则，让脉冲神经网络能利用突触的短时记忆完成需要延迟回忆的任务，准确率接近0.95。",
+      "why": "这篇论文和“大脑如何记住刚刚发生的事”直接相关。你上课记笔记、背单词，都依赖神经细胞之间连接强度的短暂变化。论文用计算机模拟展示了这种短时记忆如何被用来学习，能帮你理解“记忆”不只是存在一个地方，而是分布在连接的状态里。",
+      "sections": {
+        "background": "大脑里的神经元通过突触（神经元之间的连接点）传递信号。突触不是一成不变的：刚传递过信号后，它接下来一段时间会变强或变弱，这叫短时突触可塑性（STP）。这种短暂变化像一个小本子，记着“刚才发生了什么”。但机器学习里常用的脉冲神经网络（用离散脉冲传递信息的网络）要利用这个“小本子”来学习有延迟的任务时，却遇到了困难：标准的局部学习规则（e-prop）只能读取这个记忆，不能把新信息写进去。",
+        "method": "研究者从数学上把梯度（学习时该往哪个方向调整参数）精确分解，找出被现有局部规则漏掉的那条路径——通过突触短时状态传递误差的路径。他们给这条路径单独加了一个“资格迹”（eligibility trace，一种记录近期活动、决定哪些连接该改的局部信号），并只用输出误差的符号做反馈，不需要把误差精确传回每个突触。这样得到的新规则叫STPx e-prop，计算上仍然是局部的，适合在神经形态芯片上实现。",
+        "finding": "在“延迟关联”任务中（先给一个刺激，隔一段时间再要求回忆并关联），新规则测试准确率达到0.95，而标准反向传播（BPTT）是0.96，原来的e-prop和去掉该路径的BPTT都只有随机水平（约0.5）。在“延迟异或”任务中，新规则达到0.96，BPTT为0.99，e-prop仍停留在随机水平。在“证据累积”任务中，它比e-prop高出0.12到0.13。这说明脉冲网络确实能通过局部信号把任务相关信息写入突触的短时记忆。",
+        "impact": "这项研究为在神经形态芯片上实现“边学边记”提供了可能的算法基础。这类芯片模仿大脑的脉冲工作方式，功耗很低，如果能在芯片上直接用局部规则学习，就可能让可穿戴设备、机器人等实时适应环境，而不必把数据传到云端。当然，目前还只是模拟结果，离实际芯片应用还有距离。"
+      },
+      "analogy": "想象你在电话里向朋友复述一串数字，但朋友要过几秒才回应。你需要在脑子里短暂记住这串数字（突触短时记忆），还要根据朋友的反馈调整复述方式（学习）。原来的方法只能读脑子里的数字，不能根据反馈修改记忆；新方法让你既能读又能写，所以能学会延迟任务。",
+      "terms": [
+        {
+          "t": "脉冲神经网络",
+          "d": "用离散电脉冲传递信息的神经网络，比传统网络更接近大脑的工作方式；本文用它模拟神经元群体如何学习延迟任务。"
+        },
+        {
+          "t": "突触可塑性",
+          "d": "神经元连接强度随活动而改变的能力；本文特指短时程可塑性，即连接强度在几秒内的短暂变化，充当临时记忆。"
+        },
+        {
+          "t": "资格迹",
+          "d": "一种局部信号，记录每个突触最近的活动，决定它该不该被修改；本文用它把输出误差和突触状态联系起来。"
+        },
+        {
+          "t": "反向传播",
+          "d": "训练神经网络的标准方法，从输出误差往回逐层计算每个参数该怎么调；本文用它作为准确率的上限参照。"
+        },
+        {
+          "t": "e-prop",
+          "d": "一种局部近似反向传播的学习规则，不需要把误差精确传回每个突触；本文指出它漏掉了通过突触短时状态传递误差的路径。"
+        },
+        {
+          "t": "延迟关联任务",
+          "d": "先呈现一个刺激，隔一段时间再要求回忆并关联另一个刺激的任务；本文用它测试网络能否利用短时记忆。"
+        },
+        {
+          "t": "神经形态芯片",
+          "d": "模仿大脑脉冲工作方式的低功耗计算芯片；本文的动机之一是让这类芯片能在线学习。"
+        }
+      ],
+      "tags": [
+        "神经科学",
+        "机器学习",
+        "记忆"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": true,
+      "authors": [
+        "Mauricio A. Diaz",
+        "Janina Hesse"
+      ],
+      "abstract": "Short-term synaptic plasticity (STP) gives spiking networks a memory, because the transient state of a synapse retains a trace of past spikes. To use this memory for a task with delayed outcomes, learning must propagate errors through these synaptic states. The gradient computed by backpropagation through time (BPTT) includes this path, whereas eligibility propagation (e-prop), a local approximation of it, omits it. E-prop can learn to read a synaptic memory, through the synaptic release in its eligibility trace, but not to write it. From an exact factorisation of the gradient, we derive STP-extended e-prop (STPx e-prop), which preserves the sensitivity of outgoing synaptic states exactly, as a second eligibility trace, and approximates the associated credit as e-prop does, with random feedback of which the new trace uses only the sign. The resulting rule combines locally computed traces with broadcast output errors and requires no weight transport. On delayed association without an initial cue preference, STPx e-prop achieves a test accuracy of 0.95 (BPTT 0.96), whereas e-prop and BPTT without this path remain at chance. On delayed XOR, it achieves 0.96 (BPTT 0.99), where e-prop also remains at chance, and on evidence accumulation it outperforms e-prop by 0.12-0.13. These results show that spiking networks can learn to write task-relevant information into short-term synaptic memory using local signals, as neuromorphic on-chip learning requires.",
+      "url": "https://arxiv.org/abs/2611.41080",
+      "pdf": "https://arxiv.org/pdf/2611.41080v1"
+    },
+    {
+      "id": "2611.41490",
+      "field": "chip",
+      "source": "arXiv",
+      "source_label": "arXiv · cs.AR",
+      "published": "2026-11-30",
+      "title_en": "RTLuminate: Illuminating RTL Code Generation with Assertion Feedback",
+      "title_zh": "RTLuminate：用断言反馈让小型语言模型生成更好的芯片代码",
+      "one_liner": "利用断言验证反馈迭代优化小型语言模型生成的RTL代码，通过率提升最多34.6个百分点。",
+      "why": "高中生能了解AI如何辅助芯片设计——用类似“自动检查作业”的方式让AI写代码更靠谱。这结合了编程、AI和硬件，而且“断言”就像给代码立规矩，容易理解。适合对计算机和芯片感兴趣的同学。",
+      "sections": {
+        "background": "芯片设计需要写RTL代码（描述电路行为）。大语言模型能生成代码，但开源小模型常出错。传统方法需微调模型，成本高。有没有办法不微调，只靠反馈就让小模型自我改进？",
+        "method": "他们提出RTLuminate：先用参考仿真提取断言（代码应满足的性质），然后让生成RTL的小模型自己解释断言失败的原因，总结行为差异，并生成改进建议，再修改代码。如此迭代，无需训练。",
+        "finding": "在VerilogEval-Human v2和RTLLM v2.1两个基准上，使用1.3B到14B参数的开源模型，迭代优化后通过率分别提升最多34.6和22.0个百分点。说明反馈机制有效缩小了与小模型与大模型的差距。",
+        "impact": "这可能降低芯片设计门槛，让小团队用开源小模型也能生成可靠RTL，同时保护设计隐私。也展示了“自我反思”式AI在硬件设计中的潜力。"
+      },
+      "analogy": "就像让一个学生写作文，老师不直接改，而是给他一份检查清单（断言），让他自己对照清单找问题并修改，多改几遍作文质量就上去了。",
+      "terms": [
+        {
+          "t": "RTL",
+          "d": "寄存器传输级，用硬件描述语言（如Verilog）描述电路行为。本文要生成的就是RTL代码。"
+        },
+        {
+          "t": "断言",
+          "d": "对电路行为必须满足的性质的描述，如“信号A为高时B不能为低”。本文用断言失败来指导代码修改。"
+        },
+        {
+          "t": "语言模型",
+          "d": "用大量文本训练的AI模型，能生成代码或文字。本文用开源小语言模型生成RTL。"
+        },
+        {
+          "t": "微调",
+          "d": "在预训练模型基础上用特定数据继续训练，使其适应任务。本文方法无需微调，降低成本。"
+        },
+        {
+          "t": "基准",
+          "d": "标准测试集，用于公平比较不同方法。本文用VerilogEval-Human v2和RTLLM v2.1评估。"
+        },
+        {
+          "t": "仿真",
+          "d": "用软件模拟电路行为，检查是否正确。本文用参考仿真提取断言。"
+        },
+        {
+          "t": "参数",
+          "d": "指模型的大小，如1.3B表示13亿个参数。本文测试了不同参数量的模型。"
+        }
+      ],
+      "tags": [
+        "芯片设计",
+        "语言模型",
+        "断言验证"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Arash Ardakani",
+        "Yujing Wang",
+        "Ryan Eun",
+        "John Wawrzynek"
+      ],
+      "abstract": "Open-source small language models (SLMs) enable local deployment, customization, and cost-effective RTL generation while preserving the confidentiality of sensitive hardware designs. Despite these advantages, open-source SLMs generally lag behind frontier proprietary large language models (LLMs) in generating functionally correct RTL. To narrow this performance gap, we introduce RTLuminate, a reference-assisted framework that leverages assertion-based verification feedback to iteratively refine SLM-generated RTL without fine-tuning. RTLuminate employs an open-source assertion mining tool to extract behavioral properties from trusted reference simulation traces. However, the mined assertions and their failure reports are often difficult to interpret and provide limited actionable guidance for RTL refinement. To address this challenge, RTLuminate uses the same open-source SLM employed for RTL generation to interpret assertion failures, summarize the underlying behavioral discrepancies, and then generate actionable feedback for subsequent refinement iterations. We evaluate RTLuminate on two established RTL generation benchmarks, VerilogEval-Human v2 and RTLLM v2.1 using open-source SLMs ranging from 1.3B to 14B parameters. With the proposed iterative refinement approach, RTLuminate improves problem pass rates by up 34.6 percentage points on VerilogEval-Human v2 and by up to 22.0 percentage points on RTLLM v2.1 across various open-source SLMs. These results demonstrate the potential of assertion-guided feedback to improve the functional correctness of RTL generated by open-source SLMs.",
+      "url": "https://arxiv.org/abs/2611.41490",
+      "pdf": "https://arxiv.org/pdf/2611.41490v1"
+    },
+    {
+      "id": "2611.41545",
+      "field": "chem",
+      "source": "arXiv",
+      "source_label": "arXiv · cs.CV",
+      "published": "2026-11-30",
+      "title_en": "Deep Learning Quantification of Bainite Fractions from Optical Micrographs of Bearing Steel",
+      "title_zh": "深度学习从轴承钢光学显微照片中量化贝氏体含量",
+      "one_liner": "训练一个深度神经网络，直接从不经分割的光学显微图像预测轴承钢中的贝氏体体积分数，并与膨胀仪参考值对比验证。",
+      "why": "这篇论文把人工智能和传统材料表征结合起来，解决一个工厂质检中的实际难题。高中生可以从中看到，深度学习不只是识别猫狗，还能帮工程师判断钢材质量。而且它涉及的金相组织、显微图像等概念，和化学、物理课本里的晶体结构、相变知识有联系。",
+      "sections": {
+        "background": "轴承钢中贝氏体和马氏体混合组织的比例直接影响轴承寿命，但两者在光学显微镜下看起来非常相似，有经验的金相师也难准确区分，人工评估不可靠。传统方法需要先对图像进行分割再测量，过程繁琐且容易出错。因此，需要一种能直接、快速、准确预测贝氏体含量的方法。",
+        "method": "研究人员在贝氏体相变过程中断，用膨胀仪记录长度变化来标定贝氏体分数，并拍摄对应样品的光学显微照片。然后用这些照片和参考分数训练一个深度神经网络，让它直接回归预测贝氏体含量。验证时使用了同一显微镜下的留出样品、重复制样的样品以及另外两台显微镜拍摄的图像。",
+        "finding": "在原始显微镜数据上预测误差最低，重复制样后仍保持很好的一致性，但用其他显微镜拍摄的图像误差较大。对图像做迭代均值滤波后，另外两台显微镜的预测误差有所降低。这表明直接从不分割的光学图像预测贝氏体分数是可行的，但跨设备应用需要额外处理。",
+        "impact": "该方法有望用于轴承钢生产中的在线质量控制和工艺优化，减少对人工经验的依赖，提高检测效率和一致性。它也展示了深度学习在材料显微组织定量分析中的潜力，可能推广到其他钢种或组织。"
+      },
+      "analogy": "就像有经验的老师傅能一眼看出米饭熟没熟，但不同师傅标准不一。这篇论文训练了一个“AI老师傅”，直接看照片就能给出米饭的“生熟度”分数，而且还能校准不同锅拍出来的照片差异。",
+      "terms": [
+        {
+          "t": "贝氏体",
+          "d": "钢在特定温度下转变形成的一种显微组织，硬度和韧性介于珠光体和马氏体之间。论文要量化它在混合组织中的比例。"
+        },
+        {
+          "t": "马氏体",
+          "d": "钢快速冷却时形成的高硬度组织。它与贝氏体在光学显微镜下特征重叠，导致难以区分。"
+        },
+        {
+          "t": "膨胀仪",
+          "d": "测量材料在加热或冷却过程中长度变化的仪器。论文用它的长度变化来标定贝氏体分数作为参考值。"
+        },
+        {
+          "t": "光学显微照片",
+          "d": "用光学显微镜拍摄的材料表面图像。论文的输入数据就是这类未经分割的原始照片。"
+        },
+        {
+          "t": "深度学习回归",
+          "d": "一种用多层神经网络从输入预测连续数值的机器学习方法。论文用它从图像直接预测贝氏体分数。"
+        },
+        {
+          "t": "图像分割",
+          "d": "把图像中不同组织区域划分开的过程。传统方法需要先分割再测量，而论文的方法不需要这一步。"
+        },
+        {
+          "t": "留出样品",
+          "d": "训练时未使用、专门用于测试模型性能的样品。论文用它们来评估预测的准确性。"
+        }
+      ],
+      "tags": [
+        "材料表征",
+        "深度学习",
+        "钢铁"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "Sebastián Echeverri Restrepo",
+        "Stephan Baggeröhr",
+        "Hanzheng Huang",
+        "Diana Airas Prol",
+        "Sandra Bonjer",
+        "Stefan Geerts",
+        "Boris Minov",
+        "Cees Taal",
+        "Pei Yan"
+      ],
+      "abstract": "Quantifying the bainite fraction in mixed bainite-martensite microstructures in bearing steels is important for process and quality control in bearing manufacture. In such steels, bainite and martensite exhibit strongly overlapping features in light-optical micrographs, often precluding reliable manual assessment. We present a deep learning regression method that predicts a dilatometry-derived reference bainite fraction directly from unsegmented optical images. Reference bainite fractions spanning the transformation range were generated by interrupting the bainitic transformation at points identified from the dilatometer length-change response. A deep neural network was trained using the captured optical micrographs and corresponding dilatometry-derived bainite fractions. The validation of the trained network covered held-out specimens within the same microscope domain, repeated metallographic preparation, and images from two additional microscopes. The lowest prediction errors were obtained within the original microscope domain while maintaining strong agreement after repeated metallographic preparation. Larger errors were observed for images acquired with the additional microscopes. The iterated mean filter reduced prediction errors for the two additional imaging workflows. These results demonstrate the feasibility of predicting reference bainite fractions directly from unsegmented optical images of high-carbon bearing steel. The approach requires neither image segmentation nor manual phase annotation.",
+      "url": "https://arxiv.org/abs/2611.41545",
+      "pdf": "https://arxiv.org/pdf/2611.41545v1"
+    },
+    {
+      "id": "2611.41613",
+      "field": "chem",
+      "source": "arXiv",
+      "source_label": "arXiv · cond-mat.mtrl-sci",
+      "published": "2026-11-30",
+      "title_en": "CrysViz: A Portable, Browser-Based Tool for Crystal Structure Visualisation and Analysis",
+      "title_zh": "CrysViz：浏览器里就能用的晶体结构可视化工具",
+      "one_liner": "发布了一个轻量开源、完全在浏览器本地运行的晶体结构可视化与分析工具，支持对称性分析、轨迹播放和机器学习势计算。",
+      "why": "这篇论文介绍的是一个免费、免安装的在线工具，高中生可以立刻打开网页，亲手旋转、测量、分析晶体结构，把课本上的抽象概念变成看得见摸得着的东西。它还能播放分子动力学轨迹，让学生直观感受原子如何运动，非常适合激发对材料科学的兴趣。",
+      "sections": {
+        "background": "研究晶体和分子结构需要可视化软件，但很多专业软件安装复杂、收费昂贵，或者必须联网上传数据，对初学者和资源有限的学校不友好。此外，现有工具往往功能单一，要么只能看，要么只能算，切换麻烦。因此，需要一个轻便、跨平台、功能集成且保护隐私的解决方案。",
+        "method": "作者开发了CrysViz，一个基于网页的开源工具，利用WebAssembly技术让计算在用户设备本地执行，无需后端服务器。它支持读取CIF等标准结构文件，提供快速和高保真两种渲染模式，还能进行对称性分析、距离角度测量、键长直方图绘制，以及播放弛豫和分子动力学轨迹，甚至可以用机器学习势在本地计算新轨迹。",
+        "finding": "CrysViz在几乎任何设备的浏览器上都能流畅运行，无需安装，数据不出本地。它提供了出版级质量的渲染效果，并集成了多种分析功能，还能作为小部件嵌入其他网站。论文描述了其设计选择，并展示了它如何补充现有可视化工具。",
+        "impact": "这个工具降低了晶体结构可视化的门槛，可能成为教学和科研中的常用助手。它也让更多人能方便地探索材料结构，促进开放科学。未来可能集成更多分析功能，成为材料科学领域的“瑞士军刀”。"
+      },
+      "analogy": "就像以前看房子要专门跑售楼处，现在用手机上的VR看房软件就能360度无死角地看，还能量尺寸、看采光。CrysViz就是晶体世界的“手机看房软件”，打开浏览器就能用。",
+      "terms": [
+        {
+          "t": "晶体结构",
+          "d": "原子在空间中按周期性规律排列的方式。论文的工具就是用来可视化和分析这种结构。"
+        },
+        {
+          "t": "CIF文件",
+          "d": "一种标准的晶体结构数据文件格式，记录晶胞参数和原子位置。CrysViz可以读取它来显示结构。"
+        },
+        {
+          "t": "WebAssembly",
+          "d": "一种能在网页浏览器中高效运行的程序格式。它让CrysViz无需服务器就能在本地完成计算。"
+        },
+        {
+          "t": "对称性分析",
+          "d": "找出晶体结构中重复的对称操作，如旋转、镜像。论文的工具能自动完成这一分析。"
+        },
+        {
+          "t": "分子动力学轨迹",
+          "d": "记录原子随时间运动的一系列结构快照。CrysViz可以播放这种轨迹，展示原子如何移动。"
+        },
+        {
+          "t": "机器学习势",
+          "d": "用机器学习方法拟合原子间相互作用势能，能快速预测原子受力。论文的工具可以在本地用它计算轨迹。"
+        },
+        {
+          "t": "渲染",
+          "d": "把三维结构画成图像的过程。CrysViz提供快速和高保真两种渲染模式，后者用于出版级图片。"
+        }
+      ],
+      "tags": [
+        "科学可视化",
+        "开源工具",
+        "材料科学"
+      ],
+      "difficulty": 1,
+      "minutes": 3,
+      "pick": true,
+      "authors": [
+        "Abhijith S. Parackal",
+        "Oscar Bulancea-Lindvall",
+        "Henricus R. A. ten Eikelder",
+        "Rickard Armiento",
+        "Florian Trybel"
+      ],
+      "abstract": "Visualisation, modification and analysis of crystal and molecular structures is essential in materials science, physics, and chemistry. We present CrysViz (crysviz.org), a lightweight, open-source (AGPL-3.0-or-later, https://github.com/CrysViz/crysviz) crystal structure visualisation and analysis tool that runs entirely on the user's device in a standard web browser, requiring neither a backend server nor an installation step. Structures are read as CIF files or from input/output files of popular computational software, e.g., VASP and Quantum~ESPRESSO, or retrieved from OPTIMADE-compatible databases. Beyond an extensive set of visualisation features with both fast and high-fidelity modes (including ray tracing and path tracing for publication-quality figures), CrysViz allows symmetry analysis and refinement, distance/angle measurement, bond-length histograms, and the playback of relaxation and molecular dynamics trajectories, which can also be computed on the device with different machine-learned interatomic potentials, all executed locally via WebAssembly. It can also be embedded as a widget in other websites. We describe the design choices that make CrysViz portable across essentially any device and browser, its customisability (per-species colour schemes, user-defined bond cutoffs, selectable rendering pipelines, etc.), and how it complements existing visualisation tools.",
+      "url": "https://arxiv.org/abs/2611.41613",
+      "pdf": "https://arxiv.org/pdf/2611.41613v1"
+    },
+    {
+      "id": "2611.41751",
+      "field": "chem",
+      "source": "arXiv",
+      "source_label": "arXiv · quant-ph",
+      "published": "2026-11-30",
+      "title_en": "Optimizing the performances of quantum sensing foils based on boron vacancy centers in hexagonal boron nitride",
+      "title_zh": "优化六方氮化硼量子传感箔的中子辐照条件",
+      "one_liner": "通过系统研究中子辐照剂量对六方氮化硼中硼空位中心光学和自旋性质的影响，找到了使磁场传感灵敏度最优的辐照条件。",
+      "why": "这篇论文把量子传感这个听起来很玄的概念，变成了一个可以优化参数的具体材料问题。高中生可以从中看到，材料性能不是碰运气，而是可以通过控制制备条件来系统提升的。而且它涉及的二维材料、自旋、荧光等概念，和课本里的原子结构、光与物质相互作用都能挂上钩。",
+      "sections": {
+        "background": "量子传感需要材料中有能对磁场等外界信号敏感响应的“缺陷”。六方氮化硼（hBN）中的硼空位中心就是一种有前途的候选，它能在室温下工作，还能做成超薄的二维传感器。但问题是，怎么在材料里制造出足够多、又足够好的这种缺陷？中子辐照可以制造缺陷，但辐照剂量太大会破坏材料，太小又不够敏感，之前没有人系统找出最佳剂量。",
+        "method": "研究人员用中子辐照同位素纯的h10B15N晶体，制备了一系列不同辐照剂量的样品，并挑选厚度相同（约20纳米）的薄片进行对比。他们测量了光致发光强度、零场分裂参数、光学检测磁共振响应和自旋弛豫时间等，从而评估不同剂量下硼空位中心的光学质量和自旋相干性。",
+        "finding": "他们发现存在一个辐照剂量阈值，超过后光致发光强度下降，说明缺陷量子效率降低且密度饱和。在优化剂量下，直流磁场灵敏度达到约10微特斯拉每根号赫兹，同时自旋相干时间接近由hBN中核自旋涨落所限制的极限。这给出了制备高性能量子传感箔的明确辐照条件。",
+        "impact": "这项工作为基于二维材料的量子传感技术提供了可操作的工艺指南，可能推动这种超薄磁场传感器走向实际应用，比如用于生物磁成像或集成电路无损检测。它也说明，材料缺陷工程在量子技术中扮演着关键角色。"
+      },
+      "analogy": "就像做菜时加盐，加少了没味道，加多了齁得慌。中子辐照就是给材料“加盐”，剂量太少缺陷不够，剂量太多材料变差，这篇论文找到了那个刚刚好的咸淡。",
+      "terms": [
+        {
+          "t": "六方氮化硼（hBN）",
+          "d": "一种二维层状材料，结构类似石墨烯但原子是硼和氮。在这篇论文里，它是承载量子传感中心的主体材料。"
+        },
+        {
+          "t": "硼空位中心（V_B^-）",
+          "d": "hBN晶格中缺少一个硼原子形成的缺陷，带负电，能吸收和发射光，并对磁场敏感。它是论文研究的量子传感单元。"
+        },
+        {
+          "t": "中子辐照",
+          "d": "用中子轰击材料，把原子撞出原位，从而制造缺陷。论文用它来在hBN中可控地生成硼空位中心。"
+        },
+        {
+          "t": "光致发光",
+          "d": "材料吸收光后再发出光的过程。论文测量其强度来判断缺陷的量子效率和密度。"
+        },
+        {
+          "t": "自旋相干时间",
+          "d": "量子自旋保持确定相位的时间，越长越能灵敏地探测弱磁场。论文用它衡量传感性能。"
+        },
+        {
+          "t": "光学检测磁共振（ODMR）",
+          "d": "用光来读取自旋共振信号的技术。论文通过它测量零场分裂和磁场响应。"
+        },
+        {
+          "t": "灵敏度",
+          "d": "传感器能探测到的最小磁场变化，单位是微特斯拉每根号赫兹。论文追求的是数值越小越好。"
+        }
+      ],
+      "tags": [
+        "量子传感",
+        "二维材料",
+        "缺陷工程"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "J. Lacaze",
+        "T. Clua-Provost",
+        "T. Poirier",
+        "L. Houzelle",
+        "C. Crunteanu-Stanescu",
+        "C. Robert",
+        "T. Michel",
+        "B. Gil",
+        "G. Cassabois",
+        "J. H. Edgar",
+        "V. Jacques"
+      ],
+      "abstract": "Boron vacancy (V$_\\text{B}^-$) centers in hexagonal boron nitride (hBN) offer a promising route toward quantum sensing and imaging technologies based on a two-dimensional material platform. In this work, we investigate the optical and spin properties of V$_\\text{B}^-$ center ensembles generated by neutron irradiation of monoisotopic h$^{10}$B$^{15}$N crystals over a broad range of irradiation doses, with the aim of identifying the irradiation conditions that optimize magnetic field sensing performance. By systematically comparing measurements performed on hBN flakes of identical thickness ($\\sim 20$ nm), we first identify an irradiation threshold beyond which the photoluminescence intensity decreases, reflecting both a reduction in the quantum efficiency of V$_\\text{B}^-$ centers and a saturation of their density at high doses. We then study the dependence of the spin properties on neutron irradiation dose, focusing on the zero-field splitting parameters, the optically detected magnetic resonance (ODMR) response, and spin relaxation dynamics. These measurements identify an optimal neutron irradiation regime yielding a DC magnetic field sensitivity of $η_{\\rm opt}\\sim 10~μ$T/$\\sqrt{\\rm Hz}$ under diffraction-limited laser excitation, while maintaining spin coherence times close to the limit imposed by fluctuations of the intrinsic nuclear spin bath in hBN. Our results provide important guidelines for optimizing V$_\\text{B}^-$ center ensembles in hBN for two-dimensional quantum sensing applications",
+      "url": "https://arxiv.org/abs/2611.41751",
+      "pdf": "https://arxiv.org/pdf/2611.41751v1"
+    },
+    {
+      "id": "2611.41770",
+      "field": "math",
+      "source": "arXiv",
+      "source_label": "arXiv · math.CO",
+      "published": "2026-11-30",
+      "title_en": "Divisible additive codes",
+      "title_zh": "可除加法码的基长度与分拆",
+      "one_liner": "研究了Δ-可除加法码的可能长度，确定了当Δ整除q^h等情形下的基长度，并在F2和F3上给出了p^r-可除多重集存在的充要条件。",
+      "why": "编码理论中的“可除码”概念直观：所有码字的重量都是某个数的倍数。这篇论文用几何语言（射影空间中的子空间多重集）研究其长度，结论具体，还涉及数位和条件，能让学生看到抽象代数与组合几何的联系。",
+      "sections": {
+        "background": "加法码是一类线性码，其码字重量都整除某个Δ。之前人们知道一些构造，但哪些长度是可能的并不清楚。论文用射影空间的几何描述：将加法码看作(h-1)-子空间的多重集，从而将问题转化为组合几何中的基长度问题。",
+        "method": "作者将Δ-可除加法码表示为射影空间PG(h-1,q)中(h-1)-子空间的多重集，码长就是多重集的基数。他们确定基长度（即最小长度集合，使得所有可能长度都是这些长度的和）对于所有整除q^h的Δ，以及Δ=q^{h+1}（h≥2）和某些Δ=q^{h+2}、q^{h+3}的参数。还处理了非特征幂的整除常数。在F2和F3上，证明p^r-可除多重集存在且能分拆为p^i重(r-i)-子空间当且仅当基数在某个数制下的数字满足显式条件。最后分类了小基数下8-可除二进制点集的分拆类型。",
+        "finding": "论文确定了多种情形下的基长度，例如当Δ整除q^h时，基长度是哪些数。在F2和F3上，给出了p^r-可除多重集存在且可分解为p^i重(r-i)-子空间的充要条件：基数在某个数制下的数字满足一个显式条件。此外，分类了8-可除二进制点集的小基数分拆类型。",
+        "impact": "这些结果推进了加法码长度问题的理解，为构造可除码提供了组合工具。数位和条件的出现可能连接数论与编码理论。"
+      },
+      "analogy": "就像用不同大小的积木（子空间）拼出各种总长度（码长），论文找出了哪些总长度是可能拼成的，并给出了判断规则：看总长度在某种进制下的数字是否满足条件。",
+      "terms": [
+        {
+          "t": "加法码",
+          "d": "一个向量空间中的加法子群，可看作线性码的推广。论文研究其可除性。"
+        },
+        {
+          "t": "Δ-可除",
+          "d": "所有码字的重量（非零坐标个数）都是Δ的倍数。论文研究这类码的可能长度。"
+        },
+        {
+          "t": "射影空间",
+          "d": "由向量空间的一维子空间组成的几何空间。论文将加法码表示为高维子空间的多重集。"
+        },
+        {
+          "t": "多重集",
+          "d": "允许元素重复出现的集合。论文中码对应子空间的多重集。"
+        },
+        {
+          "t": "基长度",
+          "d": "一组最小的长度，使得所有可能的码长都可以表示为这些长度的和。论文确定了多种情形下的基长度。"
+        },
+        {
+          "t": "数位和条件",
+          "d": "一个整数在某个数制下的各位数字之和满足的条件。论文用这种条件刻画p^r-可除多重集的存在性。"
+        },
+        {
+          "t": "分拆",
+          "d": "将一个多重集分解为若干特定类型子空间的多重集之和。论文分类了8-可除二进制点集的分拆类型。"
+        }
+      ],
+      "tags": [
+        "组合数学",
+        "编码理论",
+        "有限几何"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Sascha Kurz"
+      ],
+      "abstract": "A code is $Δ$-divisible if all its codeword weights are divisible by $Δ$. We study the possible lengths of $Δ$-divisible additive codes, i.e., $\\mathbb{F}_q$-linear codes over $\\mathbb{F}_{q^h}$, in their geometric description as multisets of $(h-1)$-spaces of a projective space over $\\mathbb{F}_q$. We determine the base lengths, i.e., a minimal set of lengths from which all possible lengths arise as sums, for all $Δ$ dividing $q^h$, for $Δ=q^{h+1}$ with $h\\ge 2$, and for several parameters with $Δ=q^{h+2}$ and $Δ=q^{h+3}$. We also treat divisibility constants that are not powers of the characteristic. Over $\\mathbb{F}_2$ and $\\mathbb{F}_3$ we show that $p^r$-divisible multisets of points of a given cardinality exist and are all sums of $p^i$-fold $(r-i)$-spaces if and only if the cardinality satisfies an explicit condition on its digits in a suitable number system. Finally, we classify the types of partitions of $8$-divisible binary point sets into points, lines, and planes for small cardinalities.",
+      "url": "https://arxiv.org/abs/2611.41770",
+      "pdf": "https://arxiv.org/pdf/2611.41770v1"
+    },
+    {
+      "id": "2611.41802",
+      "field": "chip",
+      "source": "arXiv",
+      "source_label": "arXiv · cond-mat.stat-mech",
+      "published": "2026-11-30",
+      "title_en": "Piezoelectric energy harvesting from ambient vibrations",
+      "title_zh": "从环境振动中收集电能：压电能量采集的奥秘",
+      "one_liner": "分析环境振动特性并设计压电悬臂梁采集器，发现非线性可提升或降低效率。",
+      "why": "这篇论文讨论如何把机器或车辆的振动变成电，给传感器供电，摆脱电池。内容贴近生活（比如汽车振动），涉及物理中的振动和压电效应，能帮高中生理解能量转换和共振，还能看到非线性带来的有趣现象。",
+      "sections": {
+        "background": "无线传感器遍布各处，但换电池很麻烦。环境振动无处不在，用压电材料（受力产生电）收集振动能量是个好办法。但过去常忽略振动本身的特点，而且采集器设计简单，效率不高。",
+        "method": "作者先测量机器和车辆振动的特征（频率、幅度等），然后设计一个悬臂梁式压电采集器：悬臂梁感受振动而弯曲，上面的压电层把弯曲变成电荷。他们特别关注悬臂梁的非线性（大弯曲时刚度变化），用不同振动信号测试。",
+        "finding": "振动特征和采集器非线性之间的相互作用会显著影响效率，有时降低有时提高。比如，非线性可能让采集器在更宽频率范围内有效，但也可能失谐。论文没有给出统一最优设计，但指出利用非线性需要准确建模振动。",
+        "impact": "这项研究提醒工程师：设计振动能量采集器时，必须先了解实际振动的特性，并考虑非线性。未来可能造出更高效、免维护的自供电传感器，用于桥梁监测、车辆传感等。"
+      },
+      "analogy": "就像荡秋千：如果你推的节奏和秋千自然频率匹配，越荡越高；但秋千绳有弹性（非线性），推的节奏不对反而会乱。采集器也要和振动“合拍”才能高效发电。",
+      "terms": [
+        {
+          "t": "压电效应",
+          "d": "某些材料受力变形时会产生电荷，反之通电会变形。本文用压电层把悬臂梁的振动变成电能。"
+        },
+        {
+          "t": "悬臂梁",
+          "d": "一端固定、一端自由的梁，受力会弯曲。本文用它感受环境振动并产生振荡。"
+        },
+        {
+          "t": "非线性",
+          "d": "系统响应不再与输入成正比，比如大振幅时刚度变化。本文讨论非线性对采集效率的影响。"
+        },
+        {
+          "t": "环境振动",
+          "d": "周围环境中的机械振动，如机器运转、车辆行驶。本文分析其特征并用作能量来源。"
+        },
+        {
+          "t": "能量采集",
+          "d": "从环境中收集微小能量（如振动、光、热）并转换成电能。本文目标是给传感器供电。"
+        },
+        {
+          "t": "共振",
+          "d": "当驱动频率接近系统自然频率时振幅最大。采集器通常设计在共振附近以提高效率。"
+        }
+      ],
+      "tags": [
+        "压电",
+        "能量采集",
+        "振动"
+      ],
+      "difficulty": 1,
+      "minutes": 3,
+      "pick": false,
+      "authors": [
+        "Igor A. Khovanov"
+      ],
+      "abstract": "Converting the mechanical power of ambient environmental vibrations into electrical form allows us to avoid batteries for remote sensors. Understanding and describing the properties of ambient vibration is the first, often-missed step toward efficient power conversion. We consider examples of machinery and vehicle vibrations to demonstrate how their properties can be characterised and to illustrate the key features of ambient vibrations. Another step is to design the corresponding harvester. A piezoelectric harvester consisting of a cantilever that converts ambient vibration into cantilever oscillations and a piezoelectric layer that converts the oscillations into electric charge is considered. The importance of the cantilever's nonlinearity to harvester performance is discussed. Then, by considering several signals representing ambient vibration, it was shown that the interaction between ambient vibration features and the harvester's nonlinearity affects harvester performance. This interaction can degrade or improve the harvester's conversion efficiency. Some open questions related to exploring the nonlinearity for maximising harvester efficiency and to developing adequate models of ambient vibration are outlined.",
+      "url": "https://arxiv.org/abs/2611.41802",
+      "pdf": "https://arxiv.org/pdf/2611.41802v1"
+    },
+    {
+      "id": "2611.41847",
+      "field": "physics",
+      "source": "arXiv",
+      "source_label": "arXiv · astro-ph.GA",
+      "published": "2026-11-30",
+      "title_en": "New Methods of Cosmic Chronometer Identification Using Anomaly Detection",
+      "title_zh": "用机器学习寻找宇宙时钟",
+      "one_liner": "研究者用机器学习方法从星系图像中筛选出“宇宙时钟”候选体，精度约82%，并发现误分类会增大哈勃常数测量的不确定性。",
+      "why": "宇宙时钟是测量宇宙膨胀速度的重要工具，但找起来很费劲。这篇论文把人工智能用在天文筛选上，像给天文学家配了一个智能助手。你可以看到机器学习如何帮助解决宇宙学中的实际问题，也能理解哈勃常数为什么重要。",
+      "sections": {
+        "background": "宇宙时钟是指一类特殊星系，它们年龄已知，通过比较不同红移处的年龄差可以测量宇宙膨胀历史，进而得到哈勃常数——描述宇宙膨胀快慢的关键参数。但这类星系数量少，从海量天文图像中挑出来需要大量光谱观测，成本很高。之前主要靠人工或简单颜色筛选，效率低且容易漏掉。",
+        "method": "作者用斯隆数字巡天（SDSS）的图像数据，结合GAMA巡天中已确认的宇宙时钟样本，训练了一个机器学习流水线。他们同时使用卷积自编码器做异常检测和K均值聚类分类器，利用宇宙时钟在u波段以及u-g、g-r颜色上的特征来区分。然后他们评估了误分类样本，并用差分年龄-红移方法计算哈勃常数，比较了有无污染的情况。",
+        "finding": "该流水线在0.03<z<0.34的范围内识别宇宙时钟的准确率、精确率和召回率分别为0.819、0.816和0.824。误分类的样本主要是中等类型星系，它们的性质介于宇宙时钟和非宇宙时钟之间。当把误分类的非宇宙时钟混入样本时，哈勃常数的不确定性会增大。",
+        "impact": "这项研究提供了一种自动筛选宇宙时钟的方法，可以用于未来光谱观测的候选体选择，节省观测时间。它也提醒我们，机器学习分类的污染会影响宇宙学参数测量，需要谨慎处理。这可能加速宇宙膨胀历史的精确测量。"
+      },
+      "analogy": "就像在一大堆水果里挑出特定品种的苹果，以前要靠人一个个看，又慢又容易看走眼。现在训练一个AI，它通过颜色和形状快速筛出候选，虽然偶尔会把长得像的梨也混进来，但大大提高了效率，只要后续再人工确认一下就行。",
+      "terms": [
+        {
+          "t": "宇宙时钟",
+          "d": "一类年龄已知的星系，通过比较不同红移处的年龄差来测量宇宙膨胀历史。本文用机器学习筛选这类星系。"
+        },
+        {
+          "t": "哈勃常数",
+          "d": "描述宇宙当前膨胀快慢的常数，单位是km/s/Mpc。本文用宇宙时钟样本计算它并评估不确定性。"
+        },
+        {
+          "t": "红移",
+          "d": "星系远离我们时光谱向红端移动的量，可用来表示距离。本文在0.03<z<0.34范围内寻找宇宙时钟。"
+        },
+        {
+          "t": "卷积自编码器",
+          "d": "一种神经网络，能学习图像的压缩表示并检测异常。本文用它来找出与普通星系不同的宇宙时钟候选体。"
+        },
+        {
+          "t": "K均值聚类",
+          "d": "一种无监督机器学习方法，把数据分成K个簇。本文用它把候选体分类为宇宙时钟或非宇宙时钟。"
+        },
+        {
+          "t": "SDSS",
+          "d": "斯隆数字巡天，一个大规模天文观测项目，提供星系图像。本文用它的图像数据来筛选候选体。"
+        },
+        {
+          "t": "GAMA",
+          "d": "星系与质量组装巡天，提供已确认的宇宙时钟样本。本文用它的数据来训练和评估机器学习模型。"
+        }
+      ],
+      "tags": [
+        "机器学习",
+        "宇宙学",
+        "星系"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Laura J. Hunt",
+        "Kevin A. Pimbblet",
+        "David M. Benoit"
+      ],
+      "abstract": "We present a machine learning based pipeline to flag cosmic chronometer candidates based on SDSS imaging for future spectroscopic observation so their CC status can be confirmed. Our method utilises outlier detection with a convolutional autoencoder concurrently with a K-means clustering classifier to identify CC candidates between 0.03<z<0.34 from the Galaxy and Mass Assembly (GAMA) survey with an accuracy, precision and recall of 0.819, 0.816, and 0.824 respectively. This method takes advantage of the difference between CCs and non-CCs when observed in the u-band and with the u-g and g-r colours. We evaluate the performance of the pipeline by assessing the misclassified samples, which we find to be intermediate-type galaxies that have properties similar to that of the correctly classified CC and non-CC samples. Finally, we compare the results of the H0 calculations, calculated with the differential age-redshift method, with parameter estimation performed using MCMC sampling. When using ML classified CCs with and without contamination of misclassified non-CCs, we find that the effect of contamination increases the uncertainty on H0.",
+      "url": "https://arxiv.org/abs/2611.41847",
+      "pdf": "https://arxiv.org/pdf/2611.41847v1"
+    },
+    {
+      "id": "2611.41850",
+      "field": "math",
+      "source": "arXiv",
+      "source_label": "arXiv · math.CO",
+      "published": "2026-11-30",
+      "title_en": "Fixed-point-free involution factorizations (and the permutations that admit them)",
+      "title_zh": "无不动点对合分解与acme置换",
+      "one_liner": "刻画了能分解为两个无不动点对合乘积的置换（称为acme置换），并研究了其分解个数，发现分解数的中位数总是n（除n=3外），且各阶矩有不同渐近行为。",
+      "why": "置换、对合、循环分解都是课本里出现过的概念，这篇论文把“一个置换能否写成两个无不动点对合的乘积”讲得很清楚，还给出了分解个数的精确中位数和极限分布，能让学生看到组合计数和概率的有趣结合。",
+      "sections": {
+        "background": "置换的分解是组合数学的经典问题。一个自然的问题是：哪些置换可以写成两个无不动点对合的乘积？之前人们知道这等价于所有循环长度的重数都是偶数，但这样的置换有多少个？分解方式有多少种？其计数和渐近行为并不清楚。",
+        "method": "作者首先证明一个置换能写成两个无不动点对合乘积当且仅当它的所有循环重数都是偶数，称这样的置换为acme。然后通过显式的系数展开计算acme置换在对称群中的比例。对于均匀随机的acme置换，去掉两个长度超过n/2的循环（如果存在），剩余各长度循环数除以2后联合收敛到独立随机变量。作者用循环配对、Shepp–Lloyd模型、混合Darboux–奇点分析和鞍点估计，得到了分解数除以n的显式离散极限律，并研究了各阶矩。",
+        "finding": "主要发现：acme置换的分解数除以n有显式的离散极限分布；分解数的中位数对于所有正整数n（除n=3外）都是n，而n=3时中位数是2；矩的行为分多个区域：低于1阶的分数矩在典型尺度上收敛，一阶矩的阶为n^{3/2}，1到2之间的固定阶有完整的鞍点等价，二阶矩包含分拆型指数因子，高于2阶的固定矩渐近地由恒等置换承载。",
+        "impact": "这项工作精确刻画了一类置换的分解计数，给出了中位数和极限分布，丰富了组合概率和渐近分析的工具箱。其方法可能用于其他分解计数问题。"
+      },
+      "analogy": "就像把一堆拼图（置换）拆成两半（两个对合），论文研究了哪些拼图能这样拆，以及拆法有多少种。结果发现，平均来说拆法数量的中位数恰好等于拼图块数n，而且不同大小的矩行为差异很大，就像不同天气下的海浪高度分布不同。",
+      "terms": [
+        {
+          "t": "置换",
+          "d": "一个集合到自身的双射，可看作重新排列。论文研究置换的分解。"
+        },
+        {
+          "t": "对合",
+          "d": "满足自己等于逆的置换，即交换一些元素对。无不动点对合就是没有固定点的对换乘积。"
+        },
+        {
+          "t": "循环分解",
+          "d": "将置换写成若干个不相交循环的乘积。论文用循环长度重数刻画acme置换。"
+        },
+        {
+          "t": "acme置换",
+          "d": "所有循环长度的重数都是偶数的置换。论文证明它恰好是能分解为两个无不动点对合乘积的置换。"
+        },
+        {
+          "t": "对称群",
+          "d": "所有n个元素的置换组成的群。论文计算acme置换在其中的比例。"
+        },
+        {
+          "t": "总变差收敛",
+          "d": "一种衡量概率分布之间距离的收敛方式。论文得到了分解数除以n的尖锐总变差展开。"
+        },
+        {
+          "t": "鞍点估计",
+          "d": "一种用于估计积分或系数渐近行为的方法。论文用它研究分解数的矩。"
+        }
+      ],
+      "tags": [
+        "组合数学",
+        "概率",
+        "置换群"
+      ],
+      "difficulty": 2,
+      "minutes": 5,
+      "pick": false,
+      "authors": [
+        "Charles Burnette"
+      ],
+      "abstract": "A permutation is a product of two fixed-point-free involutions if and only if all its cycle multiplicities are even. We call such permutations \\emph{acme} and study their number of fixed-point-free involution factorizations. An explicit coefficient expansion gives the proportion of the class of acme permutations within the symmetric group. For an acme permutation chosen uniformly at random from the permutations of degree $2n$, we remove the two cycles whose common length exceeds $n/2$, when such cycles are present. The numbers of cycles of each length that remain, divided by two, converge jointly to independent random variables. We obtain a sharp total variation expansion for the convergence rate. This yields an explicit discrete limit law for the factorization count divided by $n$. The factorization count has unique median $n$ for every positive $n$ except $n=3$, whose median is $2$. Its moments display several distinct regimes: fractional moments below order 1 converge on the typical scale, the first moment has order $n^{3/2}$, each fixed order between 1 and 2 admits a full saddle-point equivalent, the second contains a partition-type exponential factor, and every fixed moment above order 2 is asymptotically carried by the identity permutation. The proofs combine cycle pairing, the Shepp--Lloyd model, hybrid Darboux--singularity analysis, and saddle-point estimates with explicit control of the complementary arcs.",
+      "url": "https://arxiv.org/abs/2611.41850",
+      "pdf": "https://arxiv.org/pdf/2611.41850v1"
+    },
+    {
+      "id": "2611.41853",
+      "field": "math",
+      "source": "arXiv",
+      "source_label": "arXiv · math.CO",
+      "published": "2026-11-30",
+      "title_en": "Proper edge-weightings of bipartite multigraphs",
+      "title_zh": "二部多重图的边权赋值与奇仙人掌",
+      "one_liner": "证明了对于任意两个不同实数a、b（满足ab(a+b)≠0），一个连通二部多重图没有正常{a,b}-边权赋值当且仅当它是奇多重仙人掌，并推出任意三元素实数集W都能给至少三个顶点的连通二部多重图正常W-边权赋值。",
+      "why": "这个问题从简单的“给边标数，让相邻顶点边权和不同”出发，结论清晰，还能和课本里的图论、奇偶性联系。证明用到了奇偶完成引理和生成树，高中生能理解思路，感受组合数学的巧妙。",
+      "sections": {
+        "background": "图的边权赋值问题研究如何给边标数，使得相邻顶点的边权和不同。之前Thomassen、Wu和Zhang研究了正整数a、b（a奇b偶）的情形，发现没有正常赋值的图恰好是奇多重仙人掌。但对于一般的实数a、b，甚至三个权值，人们不知道是否总能赋值，这成为公开问题。",
+        "method": "作者先推广二权值情形的刻画：对任意不同实数a、b（ab(a+b)≠0），证明没有正常{a,b}-边权赋值的连通二部多重图恰好是奇多重仙人掌。证明结合奇偶完成引理和度约束生成树论证，让选定的顶点在邻居中成为严格加权局部极值。然后利用这个刻画，证明任意三元素实数集W都能给至少三个顶点的连通二部多重图正常W-边权赋值，从而解决Deng和Qiu的猜想。还给出多项式时间算法。",
+        "finding": "主要结果有两个：第一，对于任意不同实数a、b（ab(a+b)≠0），连通二部多重图没有正常{a,b}-边权赋值当且仅当它是奇多重仙人掌，这完全推广了之前a奇b偶的结果。第二，每个至少三个顶点的连通二部多重图对于任意三元素实数集W都有正常W-边权赋值，证实了Deng和Qiu的通用3-边权赋值猜想。算法方面，对固定a、b可在多项式时间内构造赋值或证明图是奇多重仙人掌。",
+        "impact": "这项工作彻底解决了二部图边权赋值中二权值情形的刻画问题，并肯定了三权值通用猜想，为后续研究更一般权值集合的赋值问题奠定基础。多项式时间算法也使得这些结果有实际计算意义。"
+      },
+      "analogy": "就像给一张关系网中的每条边贴标签，要求每个节点周围所有标签的和互不相同。论文找到了唯一无法完成这种贴标签的“顽固”网络结构——奇仙人掌，并证明只要网络不是这种结构，随便给三个标签值就一定能贴成功。",
+      "terms": [
+        {
+          "t": "二部多重图",
+          "d": "顶点可分成两组，边只连接不同组的图，且允许两点间有多条边。论文研究这类图的边权赋值。"
+        },
+        {
+          "t": "正常W-边权赋值",
+          "d": "给每条边赋一个来自集合W的权，使得任意相邻两个顶点的所有邻边权之和不同。是论文的核心概念。"
+        },
+        {
+          "t": "奇多重仙人掌",
+          "d": "一种特殊的图，由若干个奇圈组成，每个圈至多共享一个顶点，且边可以重复。论文证明它是唯一不能正常赋二权值的连通二部多重图。"
+        },
+        {
+          "t": "生成树",
+          "d": "包含图中所有顶点的一个树形子图。论文用度约束的生成树论证来构造赋值。"
+        },
+        {
+          "t": "多项式时间算法",
+          "d": "计算时间随输入规模多项式增长的算法。论文给出了构造赋值或判定奇仙人掌的多项式时间算法。"
+        },
+        {
+          "t": "奇偶完成引理",
+          "d": "论文中用来处理奇偶性的辅助命题，帮助完成赋值的构造。"
+        },
+        {
+          "t": "加权局部极值",
+          "d": "指某个顶点的邻边权和在邻居中严格最大或最小。论文在构造中让选定顶点成为这样的极值点。"
+        }
+      ],
+      "tags": [
+        "组合数学",
+        "图论",
+        "边权赋值"
+      ],
+      "difficulty": 2,
+      "minutes": 5,
+      "pick": true,
+      "authors": [
+        "Péter Madarasi",
+        "Márton Szeidemann"
+      ],
+      "abstract": "Given a finite set $W$ of real numbers, a proper $W$-edge-weighting of a graph is an assignment of weights from $W$ to its edges such that adjacent vertices have distinct sums of incident edge weights. Thomassen, Wu, and Zhang showed that for positive integers $a<b$ with $a$ odd and $b$ even, the connected bipartite multigraphs without a proper $\\{a,b\\}$-edge-weighting are precisely the odd multi-cacti. We extend this characterization to all distinct real weights $a,b$ satisfying $ab(a+b)\\neq0$. Using this characterization, we also prove that every connected bipartite multigraph with at least three vertices admits a proper $W$-edge-weighting for every three-element set $W\\subseteq\\mathbb{R}$, confirming the universal $3$-edge-weightability conjecture of Deng and Qiu for bipartite graphs. The proof of the two-weight characterization combines parity-based completion lemmas with a degree-constrained spanning-tree argument that makes a selected vertex a strict weighted local extremum among certain neighbors. For each fixed pair $a,b$ as above, it yields a polynomial-time algorithm constructing a proper $\\{a,b\\}$-edge-weighting or certifying that the graph is an odd multi-cactus. Both problems admit polynomial-time algorithms for rational weights, even when the edge multiplicities are encoded in binary.",
+      "url": "https://arxiv.org/abs/2611.41853",
+      "pdf": "https://arxiv.org/pdf/2611.41853v1"
+    },
+    {
+      "id": "2611.41854",
+      "field": "physics",
+      "source": "arXiv",
+      "source_label": "arXiv · gr-qc",
+      "published": "2026-11-30",
+      "title_en": "Encoding Gravitational Waves on Quantum Computers",
+      "title_zh": "把引力波波形编码进量子计算机",
+      "one_liner": "科学家首次把完整的引力波波形压缩后编码到量子计算机上，用不到10个量子比特就高保真地表示出包含上亿个频率点的波形。",
+      "why": "引力波是近年最热的天文发现，而量子计算机是未来计算的方向。这篇论文把两者结合，用很具体的方式展示了如何把庞大的数据“瘦身”后塞进量子计算机，并且真的在硬件上跑出了结果。读完后你能明白量子计算机在引力波分析中能做什么、现在做到了哪一步。",
+      "sections": {
+        "background": "引力波是时空的涟漪，由黑洞或中子星碰撞产生。探测器记录下的信号非常复杂，用传统计算机分析时，需要处理从十万到上亿个频率点，计算量巨大。量子计算机理论上能加速某些计算，但把如此庞大的波形数据“装进”量子计算机是个难题，因为量子比特数量有限，且容易出错。此前还没有人把完整的引力波波形编码到量子硬件上。",
+        "method": "研究团队先用一种叫“降阶求积”的数学技巧，把原本包含数十万到上亿个频率点的波形，压缩成只有一百多个“经验频率点”的简化表示。然后他们对波形的振幅和相位做可逆的经典预处理，把量子线路中需要的纠缠程度降到最低，使制备量子态所需的纠缠门数量减少了30多倍。最后，他们在IBM的Heron量子处理器上运行了包含13个CNOT门的线路，制备出对应两个真实引力波事件的量子态。",
+        "finding": "对于第一个被探测到的双中子星合并事件GW170817，波形原本有257,025个频率点，压缩后只用135个点表示，在量子硬件上制备出的量子态保真度达到0.915；对于另一个亚太阳质量的双星合并事件，波形有36,782,082个频率点，压缩后478个点，保真度0.911。波形本身的平均精度分别达到0.989和0.996。这意味着量子计算机可以用很少的资源高精度地表示复杂的引力波信号。",
+        "impact": "这项工作是首次在量子硬件上编码完整的引力波波形，为未来用量子计算机分析引力波数据铺路。虽然目前还只是制备波形，离实际分析还有距离，但它证明了压缩和编码的可行性，可能推动量子算法在引力波天文学中的应用。"
+      },
+      "analogy": "就像要把一部超长电影装进一个很小的U盘，直接拷贝肯定装不下。科学家先找出电影里最关键的一百多个“关键帧”，再用一种聪明的压缩方法，让U盘里只存这些关键帧，播放时能还原出几乎一样的电影。量子计算机就是那个U盘，而关键帧就是那些经验频率点。",
+      "terms": [
+        {
+          "t": "量子比特",
+          "d": "量子计算机的基本信息单元，可以同时处于0和1的叠加态。本文用最多9个量子比特来编码引力波波形。"
+        },
+        {
+          "t": "保真度",
+          "d": "衡量量子态制备得有多准的指标，1表示完全准确。本文用保真度0.915和0.911说明量子态与目标态很接近。"
+        },
+        {
+          "t": "CNOT门",
+          "d": "量子计算中的一种基本操作，能让两个量子比特产生纠缠。本文的线路只用了13个CNOT门。"
+        },
+        {
+          "t": "降阶求积",
+          "d": "一种数学压缩方法，用少量代表性数据点近似整个函数。本文用它把上亿个频率点压缩到几百个。"
+        },
+        {
+          "t": "经验频率点",
+          "d": "降阶求积选出的代表性频率点，用来重建完整波形。本文用135和478个点表示完整波形。"
+        },
+        {
+          "t": "矩阵乘积态",
+          "d": "一种表示量子态的高效方式，特别适合一维纠缠不高的系统。本文用它来制备量子态，并降低了纠缠要求。"
+        },
+        {
+          "t": "双中子星合并",
+          "d": "两颗中子星互相绕转并最终碰撞的天文事件，会发出引力波。GW170817是第一个被探测到的此类事件。"
+        }
+      ],
+      "tags": [
+        "量子计算",
+        "引力波",
+        "天文"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "Hong Qi"
+      ],
+      "abstract": "State preparation is a bottleneck for analyzing gravitational-wave detections on quantum computers, as gravitational waves generated by colliding neutron stars comprise $\\mathcal{O}(10^{5})$ to $\\mathcal{O}(10^{7})$ frequency nodes. We report the first encoding of complete gravitational waveforms on quantum hardware. Using reduced order quadrature, we can accurately represent these waveforms with only $\\mathcal{O}(10^{2})$ empirical frequency nodes encoded on at most 9 qubits. Invertible classical preconditioning of waveform amplitude and phase reduces the maximum bond dimension to 2, lowering the entangling gate count for matrix product state preparation by over 30 folds. On IBM Heron processor \\(\\texttt{ibm\\_boston}\\), experiments of circuits containing 13 CNOT gates achieve mean quantum state fidelity of 0.915 for the first detected binary neutron star merger GW170817 ($\\mathcal{M}_c=1.2\\,M_{\\odot}$) and 0.911 for a subsolar-mass binary merger ($\\mathcal{M}_c=0.2\\,M_{\\odot}$). The corresponding waveforms comprise 257,025 and 36,782,082 frequency nodes and are represented through 135 and 478 empirical frequency nodes, achieving average waveform accuracy of 0.989 and 0.996, respectively. This method applies to arbitrary gravitational waveforms.",
+      "url": "https://arxiv.org/abs/2611.41854",
+      "pdf": "https://arxiv.org/pdf/2611.41854v1"
+    },
+    {
+      "id": "2611.41866",
+      "field": "chip",
+      "source": "arXiv",
+      "source_label": "arXiv · cs.AR",
+      "published": "2026-11-30",
+      "title_en": "StreamHD: A Streaming FPGA Architecture for Graph Classification with Hyperdimensional Computing",
+      "title_zh": "StreamHD：让边缘设备实时分类图的FPGA流式架构",
+      "one_liner": "提出一种流式FPGA架构，用超维计算加速图分类，比CPU快14.3倍、能效高199.7倍。",
+      "why": "高中生能接触到一个很酷的交叉领域：用大脑启发的计算方式（超维计算）在芯片上做图分类。它把抽象算法和实际硬件加速联系起来，还能看到FPGA如何解决内存不够的问题，适合对计算机和电子感兴趣的同学。",
+      "sections": {
+        "background": "图分类在社交网络、分子分析等场景很常见，但边缘设备（如传感器）计算和电量都有限。超维计算把数据变成高维向量，用简单运算就能分类，很适合低功耗场景。之前有人用FPGA实现，但只能处理小图，且步骤串行，延迟高。",
+        "method": "他们设计了StreamHD，把整个处理流程改成流式：数据像流水线一样流过芯片，不用等全部存下再算。这样即使图大到芯片内存装不下，也能边读边算。在AMD Zynq UltraScale+ FPGA上实现，并与非流式版本、CPU、GPU对比。",
+        "finding": "相比非流式FPGA实现，平均加速3.1倍；相比优化的CPU和GPU，分别快14.3倍和8.4倍，能效分别高199.7倍和273.8倍。这意味着在同样电量下，它能完成更多分类任务。",
+        "impact": "这种架构可能让智能传感器、可穿戴设备在本地实时处理复杂图数据，不用把数据传到云端，既省电又保护隐私。也为FPGA在边缘AI中的应用提供了新思路。"
+      },
+      "analogy": "就像用流水线包饺子：以前是等所有馅和皮准备好再一个个包，现在是一边擀皮一边包，速度更快，而且面团再多也能边做边用，不用一次全堆在桌上。",
+      "terms": [
+        {
+          "t": "FPGA",
+          "d": "现场可编程门阵列，一种硬件芯片，用户可编程改变内部电路，常用于加速特定计算。本文用它实现流式图分类加速器。"
+        },
+        {
+          "t": "超维计算",
+          "d": "一种模仿大脑的计算方法，把数据编码成高维向量（比如一万维），用简单运算做分类，适合低功耗设备。本文用它做图分类。"
+        },
+        {
+          "t": "图分类",
+          "d": "给整个图（如分子结构、社交网络）打标签的任务，比如判断分子是否有毒。本文要加速的就是这个任务。"
+        },
+        {
+          "t": "流式架构",
+          "d": "数据像水流一样连续处理，不用等全部数据到齐再算，适合大数据和低延迟场景。本文用它解决大图内存不够的问题。"
+        },
+        {
+          "t": "Nyström核近似",
+          "d": "一种用部分数据近似整个核矩阵的方法，能提高超维计算分类准确率。本文用它增强图分类性能。"
+        },
+        {
+          "t": "边缘设备",
+          "d": "指离数据源近的计算设备，如传感器、手机，通常电量有限。本文目标是在这类设备上实时分类图。"
+        },
+        {
+          "t": "能效",
+          "d": "每消耗一单位能量能完成多少计算，常用每瓦性能衡量。本文强调StreamHD的能效比CPU和GPU高数百倍。"
+        }
+      ],
+      "tags": [
+        "FPGA",
+        "边缘计算",
+        "超维计算"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "Jebacyril Arockiaraj",
+        "Dhruv Parikh",
+        "Viktor Prasanna"
+      ],
+      "abstract": "Real-time, energy-efficient inference on edge devices is essential for graph classification across a range of applications. Hyperdimensional Computing (HDC) is a brain-inspired computing paradigm that encodes input features into low-precision, high-dimensional vectors with simple element-wise operations, making it well-suited for resource-constrained edge platforms. Recent work enhances HDC accuracy for graph classification via Nyström kernel approximations. Existing FPGA implementations of Nyström-based HDC, however, primarily target small graph benchmarks and execute processing stages sequentially. This limits support for large graphs and increases end-to-end inference latency. To address these challenges, we propose StreamHD, a streaming FPGA architecture for Nyström based HDC graph classification at the edge that supports graphs exceeding on-chip storage capacity while reducing end-to-end inference latency. Implemented on an AMD Zynq UltraScale+ (ZCU104) FPGA, StreamHD achieves an average 3.1x speedup over the non-streaming implementation. Compared with optimized CPU and GPU baselines, StreamHD achieves 14.3x (8.4x) speedup and 199.7x (273.8x) better energy efficiency, respectively.",
+      "url": "https://arxiv.org/abs/2611.41866",
+      "pdf": "https://arxiv.org/pdf/2611.41866v1"
+    },
+    {
+      "id": "2611.41890",
+      "field": "physics",
+      "source": "arXiv",
+      "source_label": "arXiv · quant-ph",
+      "published": "2026-11-30",
+      "title_en": "Dicke superradiance without entanglement: an exact spin-coherent-state diffusion",
+      "title_zh": "超辐射发光不产生纠缠",
+      "one_liner": "理论证明，在经典的迪克超辐射模型中，原子从完全激发态衰减时，原子之间并不会产生量子纠缠，而是保持一种可分离的混合态。",
+      "why": "量子纠缠是量子技术中的核心资源，很多人以为超辐射这种集体发光现象一定需要纠缠。这篇论文用严格的数学证明打破了这一直觉，说明超辐射过程中原子可以完全不纠缠。这能帮助你理解量子纠缠并不是“越多越好”，也展示了物理直觉有时需要数学来纠正。",
+      "sections": {
+        "background": "迪克超辐射是指大量原子集体发光时，发光强度比单个原子强得多，且脉冲很短。长期以来，人们猜测这种集体行为可能源于原子间的量子纠缠。但纠缠是一种难以直接观测的资源，之前没有人严格证明超辐射过程中到底有没有纠缠。这个问题关系到我们对量子多体系统的基本理解，也影响量子技术的设计。",
+        "method": "作者从完全激发的原子初态出发，研究迪克模型的密度矩阵演化。他们用相空间方法，把描述原子状态的林德布拉德方程映射成自旋相干态上的P函数方程。由于系统具有相位对称性，这个方程可以简化成一维的福克-普朗克方程，其中的扩散系数非负。这保证了P函数始终是一个真正的概率分布，从而可以构造出密度矩阵的显式可分离分解。",
+        "finding": "他们证明，对于任意原子数N，任意时刻的原子密度矩阵都可以写成自旋相干态的统计混合，而每个自旋相干态又是所有原子处于相同单原子态的乘积。这意味着整个超辐射衰减过程中，原子之间没有产生任何纠缠。这个结果不依赖于近似，是精确的。",
+        "impact": "这项研究澄清了超辐射与纠缠的关系，说明集体发光并不必然产生纠缠。这可能影响人们对量子多体系统退相干的理解，也为量子态制备和量子资源理论提供了新视角。未来可能需要重新审视那些假设超辐射产生纠缠的量子协议。"
+      },
+      "analogy": "想象一群人在合唱，声音很洪亮，听起来像是一个整体。但仔细看，每个人其实都在按自己的乐谱唱，只是乐谱恰好一样，所以他们并没有真正“心有灵犀”。超辐射就是这样，原子们步调一致地发光，但彼此之间并没有量子纠缠这种“心灵感应”。",
+      "terms": [
+        {
+          "t": "超辐射",
+          "d": "大量原子集体发光时，发光强度比单个原子强得多且脉冲很短的现象。本文研究其过程中是否产生纠缠。"
+        },
+        {
+          "t": "量子纠缠",
+          "d": "两个或多个粒子之间存在的一种关联，测量一个会瞬间影响另一个。本文证明超辐射不产生这种关联。"
+        },
+        {
+          "t": "密度矩阵",
+          "d": "描述量子系统统计状态的数学工具，能表示混合态。本文证明密度矩阵可分解为相干态的混合。"
+        },
+        {
+          "t": "自旋相干态",
+          "d": "一种量子态，所有自旋指向同一方向，可看作经典自旋的量子对应。本文用它来构造可分离分解。"
+        },
+        {
+          "t": "林德布拉德方程",
+          "d": "描述开放量子系统演化的主方程，包含耗散和退相干。本文用它来建模超辐射衰减。"
+        },
+        {
+          "t": "P函数",
+          "d": "一种相空间分布函数，用于表示量子态的统计性质。本文证明它在演化中始终保持非负。"
+        },
+        {
+          "t": "福克-普朗克方程",
+          "d": "描述概率分布随时间演化的偏微分方程。本文用它来简化P函数的演化。"
+        }
+      ],
+      "tags": [
+        "量子物理",
+        "超辐射",
+        "纠缠"
+      ],
+      "difficulty": 3,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Darius Bostan"
+      ],
+      "abstract": "We give an alternative, constructive proof that, starting from the fully excited state, the atomic density matrix of the Dicke superradiance model is, at all times and for an arbitrary number of atoms $N=2j$, a statistical mixture of spin-$j$ coherent states, each a product of identical spin-$1/2$ coherent states: all atoms share the same single-atom state. This provides an explicit, fully separable decomposition and shows that the Dicke cascade does not generate entanglement among the atoms. The proof builds on an exact phase-space description of superradiance, in which the Lindblad equation is mapped onto a second-order equation for the Glauber-Sudarshan $P$ function over spin coherent states. Owing to the phase invariance of the problem, this equation reduces to a one-dimensional Fokker-Planck equation with non-negative diffusion, which ensures that the phase-averaged $P$ function remains a genuine probability distribution throughout the decay.",
+      "url": "https://arxiv.org/abs/2611.41890",
+      "pdf": "https://arxiv.org/pdf/2611.41890v1"
+    },
+    {
       "id": "2611.35686",
       "field": "bio",
       "source": "arXiv",
@@ -4221,992 +5209,6 @@
       "abstract": "We propose a broadband search for ultralight axion dark matter through the rotation of laser polarization induced by the axion--photon coupling. Two stratospheric balloons flying at altitudes of 30--40 km form a free-space optical link. One balloon sends a linearly polarized beam to the other, which reflects it back to a polarimeter on the first balloon. The long physical baseline provides an alternative to the repeated reflections used in resonant optical cavities. We target axion masses in the range $4\\times10^{-15}\\,\\mathrm{eV}\\lesssim m_a\\lesssim10^{-11}\\,\\mathrm{eV}$. The lower edge corresponds to a frequency of about $1\\,\\mathrm{Hz}$, below which gondola roll about the line of sight can mimic a polarization signal. At $m_a=10^{-14}\\,\\mathrm{eV}$, a low-cost Pathfinder using flight-demonstrated technology could probe couplings as small as $g_{aγ}\\simeq2.8\\times10^{-11}\\,\\mathrm{GeV}^{-1}$, about a factor of two below the CAST bound. At the same mass, the Feasible today configuration could probe couplings just below the astrophysical bounds considered here, while the Futuristic configuration could reach $g_{aγ}\\simeq6.4\\times10^{-15}\\,\\mathrm{GeV}^{-1}$, roughly two orders of magnitude below those bounds.",
       "url": "https://arxiv.org/abs/2611.34927",
       "pdf": "https://arxiv.org/pdf/2611.34927v1"
-    },
-    {
-      "id": "2611.34937",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · cond-mat.str-el",
-      "published": "2026-11-25",
-      "title_en": "A microscopic continuum model for moiré transition metal dichalcogenides",
-      "title_zh": "魔角材料的新模型：转角如何调控电子性质",
-      "one_liner": "提出一个微观连续模型，能准确描述不同转角下扭转过渡金属二硫族化物的能带结构，并解释魔角附近的量子几何和磁性。",
-      "why": "魔角石墨烯等扭转材料是近年凝聚态物理的热点，这个模型把能带、量子几何和磁性联系起来，能让你看到理论如何解释实验现象，适合对材料科学和量子物理感兴趣的同学。",
-      "sections": {
-        "background": "扭转过渡金属二硫族化物（tTMDs）是一类将两层二维材料旋转一定角度堆叠起来的体系。当转角接近“魔角”时，电子能带变得平坦，出现分数量子陈绝缘体、超导等奇特性质。但之前的理论模型大多只能描述特定转角，参数随转角变化，缺乏一个统一的微观图像。",
-        "method": "作者从单层材料的价带和导带出发，考虑电子在层间通过AB堆叠区域的隧穿，推导出一个连续模型。他们保留两个能带，然后通过“降维”到价带，得到层间耦合的转角依赖项。模型还计算了轨道磁矩和层间电荷分布。",
-        "finding": "新模型在多个转角下都能准确描述能带，且参数不随转角改变。它显示魔角附近的能带具有近乎理想的量子几何，并预测轨道磁矩与单带理论差异很大，导致朗道能级斜率异常。此外，层间电荷重新分布会改变铁电极化势。",
-        "impact": "这个模型为理解扭转材料中的多体相提供了更可靠的微观基础，可能帮助预测新现象和设计新材料。对高中生来说，它展示了如何用简化模型抓住复杂系统的关键物理。"
-      },
-      "analogy": "就像调整两把梳子齿的夹角，齿间耦合会变化，新模型给出了一个不随夹角变形的公式，能预测不同夹角下的梳齿互动。",
-      "terms": [
-        {
-          "t": "扭转过渡金属二硫族化物（tTMDs）",
-          "d": "将两层二维材料旋转一定角度堆叠的体系，在魔角附近出现超导等奇特性质，是本文研究的对象。"
-        },
-        {
-          "t": "能带结构",
-          "d": "电子在材料中允许占据的能量范围，决定了材料的导电性等，本文模型要准确描述它。"
-        },
-        {
-          "t": "魔角",
-          "d": "特定转角使能带变得平坦，电子强关联效应显现，本文模型解释了魔角附近的量子几何。"
-        },
-        {
-          "t": "量子几何",
-          "d": "描述电子波函数在动量空间中形状变化的几何性质，影响材料的拓扑和磁性，本文模型显示魔角能带具有近乎理想的量子几何。"
-        },
-        {
-          "t": "轨道磁矩",
-          "d": "电子轨道运动产生的磁矩，本文预测其与单带理论不同，导致朗道能级斜率异常。"
-        },
-        {
-          "t": "朗道能级",
-          "d": "电子在磁场中运动形成的离散能级，其斜率反映有效质量，本文预测了异常斜率。"
-        },
-        {
-          "t": "铁电极化势",
-          "d": "由层间电荷分布不均产生的电势，本文发现电荷重新分布会改变它。"
-        }
-      ],
-      "tags": [
-        "凝聚态物理",
-        "二维材料",
-        "魔角"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Julian Ingham",
-        "Harshitra Mahalingam",
-        "Raquel Queiroz"
-      ],
-      "abstract": "Twisted transition metal dichalcogenides (tTMDs) have emerged as a fascinating platform for many-body phases --- displaying fractional Chern insulators and superconductivity as a function of doping. Here, we give a microscopic derivation of a continuum model which accurately describes their bandstructure across a range of twist angles with angle-independent parameters. This angle-independent description rests on retaining both the monolayer valence and conduction bands, which introduce tunnelling paths through AB-stacked regions; upon downfolding to the valence band, these paths supply a substantial twist-tunable contribution to the interlayer coupling. We show that the model is a perturbation of a chiral model with a magic angle, explaining the near-ideal quantum geometry of the moiré bands. The model further produces a strongly different orbital magnetic moment to the single-orbital theory --- predicting an anomalous Landau level slope --- and a redistribution of charge between the layers, modifying the moiré ferroelectric potential.",
-      "url": "https://arxiv.org/abs/2611.34937",
-      "pdf": "https://arxiv.org/pdf/2611.34937v1"
-    },
-    {
-      "id": "2611.35294",
-      "field": "bio",
-      "source": "arXiv",
-      "source_label": "arXiv · q-bio.GN",
-      "published": "2026-11-25",
-      "title_en": "Minimal Absent Words Ten Years Later: Old Computers, New Algorithms, and a Frontier Large Language Model",
-      "title_zh": "AI设计新算法，基因组分析快百倍",
-      "one_liner": "研究者用大语言模型Claude设计出计算基因组最小缺失词的新算法，速度比旧程序快1到2个数量级，几小时缩短到几分钟。",
-      "why": "这篇论文展示了AI如何帮助科学家写算法，而且结果实实在在：以前要超级计算机算几天的任务，现在笔记本几分钟搞定。高中生能从中看到AI不只是聊天工具，还能解决硬核科学问题。",
-      "sections": {
-        "background": "最小缺失词是基因组中没出现过的短序列，对理解基因组结构和进化有重要意义。但计算它很费劲，尤其对大型基因组，传统算法要跑很久。2015年时，用超级计算机算挪威云杉基因组需要好几天。",
-        "method": "作者通过49条提示词与Claude对话，让Claude设计算法、用苹果芯片的GPU实现、优化并测试。新算法专门适配苹果的统一内存架构，充分利用硬件特性，然后与多个已有程序在四台笔记本上对比速度。",
-        "finding": "新程序处理12GB的挪威云杉基因组只需不到4分钟，而2015年用超级计算机要几天。对人类基因组，它29秒就复现了2015年算出的全部83.77亿个最小缺失词。在旧程序能处理的最大基因组上，它比最快的旧程序快49倍，比2015年的软件快186倍。",
-        "impact": "这说明大语言模型可以成为算法设计的得力助手，降低科研工具开发的门槛。未来更多生物信息学任务可能由AI辅助优化，让普通实验室也能处理海量基因组数据。"
-      },
-      "analogy": "就像以前用老式打字机写书，现在用AI帮你设计了一台高速印刷机，同样的书几分钟印完，而且AI还自己写了说明书。",
-      "terms": [
-        {
-          "t": "最小缺失词（MAW）",
-          "d": "基因组中未出现的短DNA序列，用于研究基因组特征。论文中它是被计算的目标，新算法大幅提升了计算速度。"
-        },
-        {
-          "t": "基因组",
-          "d": "一个生物的全部DNA序列。论文处理了挪威云杉和人类基因组，展示算法在大数据上的效率。"
-        },
-        {
-          "t": "GPU",
-          "d": "图形处理器，擅长并行计算。论文用苹果芯片的GPU加速算法，实现快速计算。"
-        },
-        {
-          "t": "统一内存",
-          "d": "苹果芯片的一种设计，CPU和GPU共享内存。论文算法针对此优化，减少数据搬运。"
-        },
-        {
-          "t": "大语言模型",
-          "d": "如Claude，能理解和生成文本的AI。论文中它被用来设计算法和撰写论文。"
-        },
-        {
-          "t": "反向互补",
-          "d": "DNA双链中另一条链的序列。论文计算了挪威云杉基因组及其反向互补的最小缺失词。"
-        }
-      ],
-      "tags": [
-        "AI辅助科研",
-        "基因组学",
-        "算法优化"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Nicolas Innocenti"
-      ],
-      "abstract": "We designed a new algorithm for computing the minimal absent words (MAWs) of genomes with a large language model, Claude, and the result outperforms every published program we could obtain and run by one to two orders of magnitude. Claude designed the algorithm, implemented it for the unified-memory GPU of Apple Silicon computers, optimized, validated and benchmarked it, and wrote this paper, from a short web chat and 49 prompts totalling 1,629 words and 4 to 8 hours of the author's time, on a $20 monthly subscription. The length distribution of the MAWs of the 12-gigabase Norway spruce genome and its reverse complement, which took several days on a 1-terabyte supercomputer in our 2015 study, now takes under four minutes on a laptop with 32 GB of memory, and the list of all of them seven; no other program we tested can do this on that laptop. On the human genome the new program reproduces our 2015 distribution exactly, all 8,377,095,148 MAWs, in 29 seconds. On the largest genome the earlier programs can still process, it is 49 times faster than the fastest of them and 186 times faster than the software we used in 2015. We review the algorithms published since 2009, describe the new one and what it owes to them, and benchmark every program we could run on four laptops from 2012 to 2023. Ten years of hardware bought a factor of 2 to 7, and asymptotically better algorithms little more. What made the difference was fitting the algorithm to the architecture, optimization work that used to be too time-consuming to attempt by hand and that a language model now does in hours.",
-      "url": "https://arxiv.org/abs/2611.35294",
-      "pdf": "https://arxiv.org/pdf/2611.35294v1"
-    },
-    {
-      "id": "2611.35330",
-      "field": "bio",
-      "source": "arXiv",
-      "source_label": "arXiv · q-bio.QM",
-      "published": "2026-11-25",
-      "title_en": "Diagnosing source-nested label confounding in pooled biological data",
-      "title_zh": "混合生物数据中的标签混淆陷阱",
-      "one_liner": "研究发现合并不同来源的生物数据训练AI时，模型可能靠识别来源而非生物学特征来预测标签，导致准确率虚高，并提出六项检查来诊断。",
-      "why": "这篇论文提醒我们，AI在生物数据上的高准确率不一定可靠，可能只是记住了数据来源。高中生能学到数据科学中的一个重要陷阱，对理解AI的局限性很有帮助。",
-      "sections": {
-        "background": "科学数据集常合并多个研究的数据，样本量大了，但不同研究在遗传背景、实验条件上差异很大。如果每个研究只研究一种条件，标签就和来源嵌套在一起，模型可能学会识别来源而非生物学。",
-        "method": "用数千个小鼠头骨的微型CT扫描训练深度学习分类器，并用基于标志点的形状分析验证。提出六项诊断检查，只需数据来源信息和模型预测，就能判断性能是否反映来源。",
-        "finding": "模型能高准确率预测标签，但实际是在识别样本来源。形状分析显示同样模式，说明问题源于数据收集和合并方式，而非模型本身。六项检查能揭示表面性能中有多少来自来源，多少来自生物学。",
-        "impact": "提醒科研人员合并数据时要警惕标签混淆，否则AI的“高准确率”可能是假象。提出的检查方法简单实用，有助于提高生物医学AI研究的可靠性。"
-      },
-      "analogy": "就像用不同学校的学生照片训练AI识别“优秀学生”，但每个学校只拍优秀学生，AI其实学会了认校服，而不是认优秀。",
-      "terms": [
-        {
-          "t": "源嵌套标签混淆",
-          "d": "标签嵌套在数据来源中，模型靠识别来源预测标签。论文定义并演示了这一陷阱。"
-        },
-        {
-          "t": "深度学习",
-          "d": "多层神经网络机器学习方法。论文用其训练分类器，展示混淆问题。"
-        },
-        {
-          "t": "微型CT",
-          "d": "一种高分辨率三维成像技术。论文用小鼠头骨扫描数据训练模型。"
-        },
-        {
-          "t": "形状分析",
-          "d": "基于标志点分析形状差异的方法。论文用它验证混淆模式不依赖于特定模型。"
-        },
-        {
-          "t": "来源元数据",
-          "d": "描述数据来源的信息，如研究编号。论文的检查只需此信息和模型预测。"
-        },
-        {
-          "t": "线性探针",
-          "d": "在固定特征上训练简单分类器评估表示质量。论文未直接使用，但相关概念在AI评估中常见。"
-        }
-      ],
-      "tags": [
-        "数据科学",
-        "AI可靠性",
-        "生物信息学"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Robert Schuler",
-        "Carol Schuler"
-      ],
-      "abstract": "Scientific collections increasingly pool data from independent studies, giving machine learning far more samples than any single study provides. Pooling, however, introduces a hazard. Contributing studies differ in many experimental or observational factors, including genetic background and acquisition protocol, and each typically examines only one or a few conditions, such as a gene mutation, a disease, or a treatment. A model that learns to recognize where a sample came from can then predict what it is without learning the biology. Accuracy and other metrics may suggest strong performance, and the model's errors can masquerade as biological insight. We demonstrate this with deep-learning classifiers trained on thousands of pooled micro-CT scans of mouse skulls. Landmark-based shape analysis shows the same pattern, indicating that the problem is inherent to how the data were collected and combined rather than to any particular method. We call this hazard source-nested label confounding. Changing the model alone cannot resolve it, because where labels are nested within sources, the data cannot show whether a prediction reflects the biology or the source. Instead, we recommend six diagnostic checks as an audit that requires only provenance metadata and model predictions. Together, these checks show when apparent performance reflects a sample's source and how much remains once the source is held fixed. The same nesting of labels within sites, cohorts, or batches can arise in other pooled data, such as radiographs, multi-site neuroimaging, and genomics. Beyond diagnosis, we encourage curators of pooled collections to publish provenance summary tables alongside their data, making source-label overlap visible before further analysis.",
-      "url": "https://arxiv.org/abs/2611.35330",
-      "pdf": "https://arxiv.org/pdf/2611.35330v1"
-    },
-    {
-      "id": "2611.32326",
-      "field": "bio",
-      "source": "arXiv",
-      "source_label": "arXiv · cs.CV",
-      "published": "2026-11-24",
-      "title_en": "Longitudinal Characterization of Personalized Hydration Dynamics Using a Facial-Video Digital Hydration Biomarker",
-      "title_zh": "用面部视频追踪个人喝水后的水合变化",
-      "one_liner": "通过面部视频计算水合分数，发现即使喝同样多的水，每个人水合状态的变化也大不相同。",
-      "why": "喝水是日常小事，但这项研究用手机视频就能追踪身体水分变化，还发现人和人差异巨大。高中生能从中看到科技如何把生活问题变成可测量的数据，也能联系到水平衡、肾脏调节等课本知识。",
-      "sections": {
-        "background": "水合状态就是身体里水分的多少，它一直在变，但通常只在某个时间点测一次，比如体检时。之前有研究用面部视频开发了一个水合分数，能反映身体水分的变化，但不知道这个分数在一天中怎么波动，也不知道每个人是不是一样。",
-        "method": "他们请了5个成年人，在两天里分别按相同时间表喝2升水（一天纯水，一天电解质水），每30分钟拍一次面部视频，共250个视频。另外一天早上，每人喝500毫升电解质水，之后2小时内再拍4次视频。然后分析水合分数的变化轨迹、喝水后的反应、以及个体差异。",
-        "finding": "第一天第一次扫描的分数在10天中有7天是一天中最低的。50次喝水后，分数平均上升4.0分，比随机打乱时间的结果显著。对于开始分数低于50的21次喝水，之后没有一次分数下降，平均上升11.3分，而随机预期只有5.7分。但开始分数已经高于50的，喝水后没有明显上升。尽管喝水时间表相同，每个人分数在50以上的时间比例从16%到100%不等。",
-        "impact": "这项研究说明，面部视频可以无创地追踪水合状态，而且个体差异很大，未来可能需要为每个人定制喝水建议。不过样本只有5人，时间也只有几天，还需要更大规模的研究来验证。"
-      },
-      "analogy": "就像给植物浇水，同样的水量，有的植物叶子很快挺起来，有的却变化不大——每株植物的‘喝水反应’不一样。人也是这样，同样的喝水计划，身体水分的变化却因人而异。",
-      "terms": [
-        {
-          "t": "水合状态",
-          "d": "身体内水分的多少和分布情况。在这项研究中，用水合分数来量化，分数越高表示水分越充足。"
-        },
-        {
-          "t": "面部视频生物标志物",
-          "d": "从面部视频中提取的、能反映身体状态的指标。在这项研究中，用它来计算水合分数，追踪喝水后的变化。"
-        },
-        {
-          "t": "电解质",
-          "d": "溶于水后能导电的矿物质，如钠、钾。在这项研究中，电解质水被用来比较纯水对水合状态的影响。"
-        },
-        {
-          "t": "水合分数",
-          "d": "一个由面部视频计算出的数值，范围大概0-100，用来表示身体水合状态。分数低于50可能表示水分不足。"
-        },
-        {
-          "t": "随机置换检验",
-          "d": "一种统计方法，把数据顺序打乱后比较，看真实效果是否比随机情况更显著。在这项研究中，用来验证喝水后分数上升不是偶然。"
-        },
-        {
-          "t": "个体差异",
-          "d": "不同人之间在同一条件下的反应不同。在这项研究中，即使喝水计划相同，各人的水合分数变化范围也差别很大。"
-        }
-      ],
-      "tags": [
-        "水合状态",
-        "面部视频",
-        "个体差异"
-      ],
-      "difficulty": 1,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Janindu Athukorala",
-        "D. M. J. Prathapa",
-        "Thanveer Ahamed",
-        "Yudara Kularathne"
-      ],
-      "abstract": "Background. Hydration is often assessed at a single time point despite continuous changes in body water. A facial-video biomarker has tracked hydration-state transitions, but its longitudinal behavior is unclear. Objective. To assess within-person hydration score changes, individual differences in fluid response, and implications for personal calibration. Methods. Five adults completed water and electrolyte days with an identical 2.0 L fluid schedule, using facial videos every 30 minutes over 12 hours (250 videos). On a separate morning, each completed a 500 mL electrolyte challenge with baseline and four follow-up videos over 2 hours (25 videos). Analyses assessed trajectories, post-drink changes, variability, time at or above score 50, and exploratory effects of starting score and beverage day. Results. The first scan was the day's lowest on 7 of 10 days. Across 50 intakes, the mean post-drink change was +4.0 points, exceeding a shuffled-time comparison (p less than 0.001). For 21 intakes starting below 50, no subsequent score fell; the mean rise was +11.3 points versus +5.7 expected under permutation (p less than 0.001). Intakes starting at 50 or above showed no rise beyond chance. After 500 mL electrolytes, mean change over 2 hours was positive for all five participants, with peak increases of 7.2 to 22.6 points at 30 to 90 minutes. Despite identical fluid schedules, time at or above 50 ranged from 16% to 100%. The electrolyte day showed a greater mean increase from morning baseline than the water day (+7.7 points), although day order was fixed. Conclusion. Facial-video hydration scores showed longitudinal changes associated with drinking and marked individual differences. These exploratory findings support further research on personal calibration and hydration protocols in larger controlled studies.",
-      "url": "https://arxiv.org/abs/2611.32326",
-      "pdf": "https://arxiv.org/pdf/2611.32326v1"
-    },
-    {
-      "id": "2611.32652",
-      "field": "chip",
-      "source": "arXiv",
-      "source_label": "arXiv · cs.CR",
-      "published": "2026-11-24",
-      "title_en": "Power Side-Channel Evaluation using Multi-FPGA Systems",
-      "title_zh": "用多块FPGA提前发现芯片的功耗侧信道漏洞",
-      "one_liner": "提出Scissors方法，用多块FPGA分区仿真复杂处理器，仅需12000条功耗曲线就能恢复密钥，比不分区的49000条少4倍。",
-      "why": "芯片设计中的安全漏洞很难在制造前发现，这篇论文用巧妙的硬件仿真方法解决实际问题，涉及密码学、硬件安全和FPGA，能让你看到课本里的电路知识如何用于保护信息安全。",
-      "sections": {
-        "background": "现代处理器设计复杂，流片前很难评估功耗侧信道泄漏——攻击者通过分析芯片运行时的功耗波动来窃取密钥。单块FPGA容量不够，传统软件仿真又太慢，无法生成足够多的功耗曲线来测试攻击。多FPGA仿真容量大，但现有分区方法不考虑安全相关性，导致攻击效果差。",
-        "method": "作者提出Scissors，一种安全感知的多FPGA分区方法。先用侧信道脆弱性因子（SVF）分析找出与密钥强相关的信号，把这些信号集中在一个FPGA分区（测量区），其余信号移到其他FPGA（支撑区），从而提高侧信道信息的可观测性。在两个U200 FPGA测试台上，用频域CPA和汉明重量泄漏模型评估。",
-        "finding": "对于单核处理器SingleBOOM，Scissors仅用12000条曲线就恢复密钥，而不分区需要49000条，另一种分区方法TritonPart需要43000条，正确密钥相关性提升2.83倍。对于四核处理器QuadBOOM，单块FPGA装不下，Scissors也能有效减少所需曲线数。RTL消融实验表明，仅68-71个高SVF信号主导密钥恢复过程。",
-        "impact": "这种方法能在芯片制造前更高效地评估侧信道安全性，帮助设计者提前修复漏洞，可能降低安全芯片的研发成本和风险。它也展示了如何把安全分析融入硬件仿真流程，对硬件安全领域有实用价值。"
-      },
-      "analogy": "就像测试一栋大楼的隔音效果，但大楼太大，一个麦克风录不全。Scissors把最可能漏音的房间集中到一个录音棚，其他房间用别的方式模拟，这样只用少量录音就能找到漏音点。",
-      "terms": [
-        {
-          "t": "FPGA",
-          "d": "现场可编程门阵列，一种可通过编程配置的芯片。论文用它来仿真处理器，因为比软件仿真快且比流片便宜。"
-        },
-        {
-          "t": "功耗侧信道攻击",
-          "d": "通过测量芯片运行时的功耗波动来推断密钥等秘密信息。论文的目标就是提前评估这种攻击的难易。"
-        },
-        {
-          "t": "侧信道脆弱性因子（SVF）",
-          "d": "衡量电路中某个信号与密钥相关程度的指标。论文用它找出需要重点保护的信号。"
-        },
-        {
-          "t": "CPA",
-          "d": "相关功耗分析，一种侧信道攻击方法，通过计算功耗与猜测密钥的相关性来恢复密钥。论文用频域CPA评估分区效果。"
-        },
-        {
-          "t": "汉明重量泄漏模型",
-          "d": "假设功耗与数据中1的个数成正比。论文用它模拟功耗泄漏，是侧信道分析中的常用模型。"
-        },
-        {
-          "t": "RTL仿真",
-          "d": "寄存器传输级仿真，在逻辑设计阶段模拟电路行为。论文用RTL仿真做消融实验验证方法。"
-        },
-        {
-          "t": "流片",
-          "d": "把芯片设计交给工厂制造出实物。流片前评估侧信道泄漏可以避免昂贵的安全缺陷。"
-        }
-      ],
-      "tags": [
-        "硬件安全",
-        "FPGA",
-        "侧信道攻击"
-      ],
-      "difficulty": 2,
-      "minutes": 5,
-      "pick": true,
-      "authors": [
-        "Yaswanth Tavva",
-        "Geng Luo",
-        "Trevor E. Carlson",
-        "Li-Shiuan Peh"
-      ],
-      "abstract": "Complex out-of-order processors are difficult to evaluate for power side-channel leakage before tapeout. A single FPGA often lacks sufficient capacity, whereas conventional CAD-based analysis is too slow to support the large numbers of traces required by practical attacks. Multi-FPGA emulation provides greater capacity, but existing partitioning schemes are not security-aware and thus results in poor attack performance. This work presents Scissors, a security-aware multi-FPGA partitioning approach for pre-silicon power side-channel evaluation of complex out-of-order processors. Scissors uses side-channel vulnerability factor (SVF) analysis to identify signals correlated with the secret key. It then keeps strongly key-correlated signals confined to one FPGA partition (measured) while moving rest of the signals to the other FPGAs (support), improving the observability of the side-channel information. We evaluate Scissors through RTL simulations and physical measurements on a two-U200 FPGA testbed, using frequency-domain CPA with a Hamming-weight leakage model. RTL ablation shows that only 68-71 high-SVF signals dominate key recovery process. For a single-core processor (SingleBOOM), Scissors recovers the key with 12,000 traces, compared with 49,000 for the unpartitioned design and 43,000 for TritonPart, while improving correct-key correlation by $2.83\\times$. For a quad-core processor (QuadBOOM), which exceeds the capacity of the CW340 single-FPGA platform, Scissors reduces the required traces from 111,000 to 66,000 and improves correlation by $1.48\\times$ over TritonPart. Scissors also reduces QuadBOOM RTL-to-bitstream generation from 61 h 39 min to 6 h 40 min, a $9.25\\times$ speedup. These results show that security-aware partitioning improves leakage observability and attack performance while substantially reducing implementation time for complex processors against the baseline method.",
-      "url": "https://arxiv.org/abs/2611.32652",
-      "pdf": "https://arxiv.org/pdf/2611.32652v1"
-    },
-    {
-      "id": "2611.32662",
-      "field": "chip",
-      "source": "arXiv",
-      "source_label": "arXiv · cs.AR",
-      "published": "2026-11-24",
-      "title_en": "OpenWoud: Vendor-Unlocked Scalable Adaptive Random Forest Accelerator",
-      "title_zh": "OpenWoud：不绑厂商的FPGA自适应随机森林加速器",
-      "one_liner": "用定点运算和透明数据流在FPGA上实现自适应随机森林，精度不降反升12.89%，资源减半，且不绑定特定厂商。",
-      "why": "在线机器学习需要实时处理数据流，但传统FPGA加速器依赖厂商专用工具且资源消耗大。这篇论文用开源思路和定点数替代浮点数，让硬件加速更便携、更高效，适合对计算机架构和机器学习感兴趣的同学。",
-      "sections": {
-        "background": "在线机器学习模型（如自适应随机森林ARF）能持续学习新数据，但吞吐量常受限。FPGA加速有潜力，但现有设计绑定特定厂商（如Xilinx），且用浮点运算消耗大量资源，难以扩展和移植。",
-        "method": "作者设计OpenWoud框架，用灵活的定点算术库替换浮点算子，并引入全透明、手动调度的数据流用于训练和漂移检测。这样可以在时间和面积之间精细权衡，且行为可预测。在合成和真实数据集上评估，与之前FPGA加速器、GPU和FPGA基线对比。",
-        "finding": "OpenWoud保持或提高精度（最高提升12.89%），资源使用减半。与GPU相比速度是0.5-1.5倍，与理想化仿真的FPGA基线相比是0.2-0.5倍。关键是它能真正逐样本推理，而GPU需要批量插入。",
-        "impact": "这项工作降低了FPGA加速在线机器学习的门槛，使不同厂商的FPGA都能使用，可能推动边缘设备上的实时自适应学习应用，如传感器网络中的异常检测。"
-      },
-      "analogy": "就像把一家只收金币的商店改成支持各种货币，还降低了商品价格。OpenWoud让FPGA加速器不再挑厂商，用更少的资源做同样的事。",
-      "terms": [
-        {
-          "t": "自适应随机森林（ARF）",
-          "d": "一种在线机器学习模型，由多棵决策树组成，能随数据流更新。论文对它进行硬件加速。"
-        },
-        {
-          "t": "FPGA",
-          "d": "现场可编程门阵列，可通过编程配置的芯片。论文用FPGA实现加速器，因为其并行性和能效。"
-        },
-        {
-          "t": "定点运算",
-          "d": "用固定小数点位置的数表示实数，比浮点运算省资源。论文用定点库替换浮点，减少资源消耗。"
-        },
-        {
-          "t": "数据流",
-          "d": "数据在硬件模块间的流动方式。论文设计手动调度的数据流，使训练和漂移检测更高效。"
-        },
-        {
-          "t": "漂移检测",
-          "d": "监测数据分布是否发生变化，以触发模型更新。论文在硬件中实现了这一功能。"
-        },
-        {
-          "t": "GPU",
-          "d": "图形处理器，常用于机器学习加速。论文将OpenWoud与GPU对比速度。"
-        },
-        {
-          "t": "逐样本推理",
-          "d": "每次只处理一个样本，而不是一批。论文强调OpenWoud支持真正的逐样本推理，适合流式数据。"
-        }
-      ],
-      "tags": [
-        "FPGA",
-        "在线机器学习",
-        "硬件加速"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Ewout van Nimwegen",
-        "Elijah Seth Cishugi",
-        "Hendrik Folmer",
-        "Marco Ottavi",
-        "Kuan-Hsun Chen"
-      ],
-      "abstract": "Online Machine Learning (ML) enables real-time decision-making on evolving data streams. These dynamic models learn continuously to adapt to new concepts, as previous ones become invalid, but their performance is often limited by throughput. The Adaptive Random Forest (ARF) is a state-of-the-art model for this setting, which naturally exposes parallelism and is therefore well-suited for hardware acceleration. However, prior Field Programmable Gate Array (FPGA)-based accelerators are vendor-locked and rely on resource-hungry Floating-Point (FP) arithmetics, limiting their scalability and portability. We present OpenWoud, a vendor-unlocked ARF framework for FPGAs. Our design replaces FP operators with a flexible FiXed-Point (FxP) arithmetic library and introduces fully transparent, manually scheduled dataflows for training and drift detection. This enables fine-grained time/area trade-offs and predictable behavior across platforms. A comprehensive evaluation on both synthetic and real datasets shows that OpenWoud maintains or increases accuracy (up to +12.89%), compared to a prior FPGA accelerator, while reducing the resource utilization by half. Competitive performance is observed compared to GPU (0.5 - 1.5x speed-up) and an FPGA baseline (0.2 - 0.5x), despite the latter being based on idealized simulation. Crucially, OpenWoud sustains true sample-by-sample inference, unlike GPUs that require batch insertion.",
-      "url": "https://arxiv.org/abs/2611.32662",
-      "pdf": "https://arxiv.org/pdf/2611.32662v1"
-    },
-    {
-      "id": "2611.32985",
-      "field": "chem",
-      "source": "arXiv",
-      "source_label": "arXiv · cond-mat.mtrl-sci",
-      "published": "2026-11-24",
-      "title_en": "Nanoparticles with a BANG: Detonation-Driven Synthesis of Metals and Metal Oxides",
-      "title_zh": "用炸药合成纳米金属颗粒",
-      "one_liner": "英国布里斯托尔团队用炸药爆炸法合成十种金属和金属氧化物纳米颗粒，产物取决于金属活泼性和爆炸气氛。",
-      "why": "炸药和纳米材料都是高中生感兴趣的话题，这篇论文把两者结合，展示了一种简单粗暴但有效的合成方法，能让你直观理解化学合成中的‘动力学控制’和‘气氛影响’。",
-      "sections": {
-        "background": "传统纳米颗粒合成通常需要溶剂和表面活性剂来防止颗粒团聚，步骤多、成本高，而且有些金属很难用常规方法制成纳米颗粒。之前这种爆炸法只成功用于金、银、铜，其他金属能不能用、产物是什么，还不清楚。",
-        "method": "他们把金属盐和叠氮化物混合制成前驱体，在空气中或氮气中引爆。爆炸产生高温高压，金属原子迅速聚集形成纳米颗粒。通过改变金属种类和爆炸气氛，观察产物是金属还是氧化物，以及晶体结构。",
-        "finding": "在空气中爆炸时，较不活泼的金属（如铅、铋）倾向于形成金属颗粒，而较活泼的金属（如锰、铁）容易氧化。在氮气中爆炸银叠氮化物，几乎不生成氧化银，同时得到六方密堆积和面心立方两种银颗粒。这说明爆炸环境可以调控产物。",
-        "impact": "这种方法不需要溶剂和表面活性剂，步骤简单，可能用于快速制备多种金属纳米颗粒，甚至得到常规方法难以获得的亚稳相。未来或许能用于催化剂或电子材料的直接沉积。"
-      },
-      "analogy": "就像用鞭炮炸开一个装满金属原子的气球，爆炸的瞬间原子被抛射出来，来不及氧化就抱团成颗粒；如果周围有氧气，活泼的原子就会被抢走。",
-      "terms": [
-        {
-          "t": "纳米颗粒",
-          "d": "尺寸在1到100纳米之间的颗粒，表面原子比例高，性质与块体材料不同。本文用它作为合成目标。"
-        },
-        {
-          "t": "前驱体",
-          "d": "能通过化学反应转化为目标产物的起始原料。本文指金属盐和叠氮化物的混合物。"
-        },
-        {
-          "t": "叠氮化物",
-          "d": "含N3-基团的化合物，不稳定易爆炸。本文用叠氮化银等作为爆炸源。"
-        },
-        {
-          "t": "六方密堆积(HCP)",
-          "d": "一种原子排列方式，层内原子密排，层间交错。本文在银颗粒中观察到HCP结构。"
-        },
-        {
-          "t": "面心立方(FCC)",
-          "d": "另一种原子排列方式，常见于金属。本文中银的常规结构是FCC。"
-        },
-        {
-          "t": "动力学捕获",
-          "d": "快速过程得到的不稳定产物，因来不及转变为更稳定结构而被保留。本文爆炸法可能获得此类亚稳相。"
-        },
-        {
-          "t": "氧化倾向",
-          "d": "金属与氧结合的难易程度。本文用亲氧性解释不同金属在空气中爆炸的产物差异。"
-        }
-      ],
-      "tags": [
-        "纳米材料",
-        "爆炸合成",
-        "金属氧化物"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Jan Maurycy Uszko",
-        "Robert Matyáš",
-        "Naoto Shirahata",
-        "Stephen J. Eichhorn",
-        "Avinash J. Patil",
-        "Simon R. Hall"
-      ],
-      "abstract": "Bristol Accelerated Nanoparticle Generation (BANG) method is a solvent- and capping-agent-free nanoparticle synthesis. Previous work was limited mostly to gold, silver and copper particles. Here, the method is extended to ten further elements, including Pb, Bi, Tl, Mn, Fe, Zn, Pt, Ni, Cd and Pd. Detonation in air favoured metal formation for less oxophilic metals, whereas detonation of silver azide under nitrogen suppressed detectable silver oxide formation while retaining locally identified hexagonal close-packed (HCP) Ag alongside face-centred cubic (FCC) Ag. The outcome of the synthesis can be modified by changing the detonation environment, while the highly non-equilibrium conditions provide access to phases that are difficult to obtain using conventional synthetic routes. BANG is a broadly applicable, highly non-equilibrium nanoparticle synthesis method whose products are governed by precursor chemistry and atmosphere, with potential access to kinetically trapped phases and direct supported-particle deposition.",
-      "url": "https://arxiv.org/abs/2611.32985",
-      "pdf": "https://arxiv.org/pdf/2611.32985v1"
-    },
-    {
-      "id": "2611.32990",
-      "field": "bio",
-      "source": "arXiv",
-      "source_label": "arXiv · q-bio.QM",
-      "published": "2026-11-24",
-      "title_en": "Cell and nuclear shapes predict confined motility",
-      "title_zh": "癌细胞形状能预测它能否挤过窄缝",
-      "one_liner": "用机器学习分析乳腺癌细胞的形状，发现细胞越不圆，越容易挤过比细胞核还窄的缝隙。",
-      "why": "癌症转移是高中生熟悉又害怕的话题，这项研究把‘细胞长什么样’和‘能不能转移’用数据连起来，不需要高深背景就能看懂，还能联系到课本里的细胞形态和细胞膜变形。",
-      "sections": {
-        "background": "癌症之所以致命，一个重要原因是癌细胞能离开原发肿瘤，挤过组织间的狭窄缝隙，跑到身体其他地方安家。这些缝隙往往比细胞核还小，细胞必须变形才能通过。但到底什么样的细胞更容易挤过去？以前不清楚，因为细胞形状千差万别，单看平均值看不出规律。",
-        "method": "研究者把乳腺癌细胞放在微流控芯片里——一种刻有细小通道的塑料小室，细胞只能通过挤过窄缝才能从一个小室移到另一个。他们用显微镜拍下细胞移动的轨迹，并从细胞和细胞核的轮廓中提取了12个几何特征，比如面积、圆度。然后用机器学习分类器，根据细胞在通过窄缝前30分钟的形状，预测它接下来能不能成功挤过去。",
-        "finding": "他们发现，细胞面积和细胞圆度携带的预测信息最多，而且越不圆的细胞越容易通过窄缝。这些模型不用重新训练，就能预测细胞通过更窄缝隙的情况，也能在更黏的基底上工作。特别的是，细胞在通过前约30分钟的形状，对预测是否成功最有帮助。",
-        "impact": "这项研究说明，从显微镜下简单的细胞轮廓就能读出细胞‘挤缝能力’的线索，而且这种线索可以迁移到不同条件。未来可能帮助医生判断肿瘤细胞转移风险，或者设计阻止癌细胞变形的药物。不过目前只在实验室细胞上验证，离临床应用还有距离。"
-      },
-      "analogy": "就像判断一个胖子能不能挤过旋转门，不用看他体重，而是看他侧身时的姿势——越会‘缩’的人越容易过去。细胞也一样，越不圆、越会变形的，越容易挤过窄缝。",
-      "terms": [
-        {
-          "t": "微流控芯片",
-          "d": "一种在塑料或硅胶上刻出微小通道的装置，可以精确控制细胞移动。在这项研究中，用它制造比细胞核还窄的缝隙，观察细胞能否挤过去。"
-        },
-        {
-          "t": "细胞核",
-          "d": "细胞里存放遗传物质的大结构，通常很难变形。在这项研究中，缝隙比细胞核还小，细胞必须扭曲细胞核才能通过。"
-        },
-        {
-          "t": "机器学习分类器",
-          "d": "一种从数据中学习规律、然后对新数据做判断的计算机程序。在这项研究中，它根据细胞形状特征预测细胞能否通过窄缝。"
-        },
-        {
-          "t": "几何特征",
-          "d": "描述形状的数值，比如面积、圆度、长宽比。在这项研究中，他们从细胞和细胞核的轮廓中提取了12个这样的特征。"
-        },
-        {
-          "t": "细胞圆度",
-          "d": "衡量细胞形状接近圆的程度，越圆值越高。在这项研究中，圆度越低（越不圆）的细胞越容易通过窄缝。"
-        },
-        {
-          "t": "基底黏附",
-          "d": "细胞附着在表面上的强弱程度。在这项研究中，更黏的基底上，模型也能预测细胞能否通过窄缝。"
-        }
-      ],
-      "tags": [
-        "癌症转移",
-        "细胞形态",
-        "机器学习"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Malcolm Mehrabian-Terlexis",
-        "Jacqueline Janssen",
-        "Paul Sitoleux",
-        "Thierry Mora",
-        "Aleksandra M. Walczak",
-        "Cécile Sykes"
-      ],
-      "abstract": "Cancer metastasis relies on an enhanced property of cells to migrate efficiently even through constrictions smaller than their nucleus. Both cell and nuclear morphology may influence this process. How these morphologies relate to the likelihood that a cell will transit through a constriction remains unclear. Here we combine microfluidic experiments with machine learning to predict whether MDA-MB-231 breast cancer cells are able to transit through narrow constrictions. Cells migrate within vertically confined boxes, and may migrate into neighboring boxes by transiting through constrictions, requiring a deformation of the nucleus. Defining a set of 12 geometrical features derived from cell and nuclear contours, we find that their average values are not statistically indicative of whether or not a cell will transit. To overcome this limitation, we use trajectories to train classifiers and evaluate their ability to predict future transit events. We find that the cell area and cell circularity carry most of the predictive information and less circular cells are more likely to transit. Without retraining, the models also predict transit through narrower constrictions and in more adhesive substrates. Morphological features of cells about 30 minutes before a transit event proved most informative about future transit events occurring or not. Together, our results show that cell shape, readable from simple contour descriptors, contains a transferable but condition-dependent signature of imminent transit.",
-      "url": "https://arxiv.org/abs/2611.32990",
-      "pdf": "https://arxiv.org/pdf/2611.32990v1"
-    },
-    {
-      "id": "2611.33085",
-      "field": "chip",
-      "source": "arXiv",
-      "source_label": "arXiv · cond-mat.str-el",
-      "published": "2026-11-24",
-      "title_en": "Signatures of Kitaev quantum spin liquid states in $α$-RuCl$_3$ revealed by nitrogen-vacancy spin-noise spectroscopy",
-      "title_zh": "用金刚石氮空位探针窥探α-RuCl3中的量子自旋液体迹象",
-      "one_liner": "利用氮空位自旋噪声谱在纳米尺度探测α-RuCl3，发现100K以下磁涨落增强，50K以下厚样品出现双指数弛豫，暗示分数化激发。",
-      "why": "量子自旋液体是一种奇特的物质状态，电子自旋即使冷却也不冻结，可能用于拓扑量子计算。这篇论文用金刚石中的原子级缺陷做探针，在纳米尺度观察这种状态，把量子材料与精密测量技术结合，非常前沿。",
-      "sections": {
-        "background": "α-RuCl3是候选的Kitaev量子自旋液体材料，但此前探测手段（如中子散射）只能看大块样品的平均信号，缺乏纳米尺度的局部证据。量子自旋液体中的分数化激发（如马约拉纳费米子）需要局部探针来验证。",
-        "method": "作者用金刚石中的氮空位（NV）色心做自旋噪声谱。NV色心的自旋弛豫时间T1对周围磁涨落敏感。他们把NV放在α-RuCl3纳米片附近，测量T1随温度和厚度的变化，温度范围4.3-250K，厚度8-150nm。",
-        "finding": "在约100K以下，NV的T1明显缩短，表明GHz频率的磁涨落增强，这个温度尺度与Kitaev相互作用能量（约8meV）一致。在50K以下，厚度大于90nm的样品出现双指数T1衰减，而薄样品（8nm）和远离样品的测量是单指数，说明厚样品中磁噪声环境更不均匀。",
-        "impact": "这项工作确立了NV自旋噪声谱作为局部、非侵入的探针，可用于研究α-RuCl3等材料中的低能自旋动力学，为验证分数化激发的噪声特征开辟道路，可能推动量子自旋液体的实验研究。"
-      },
-      "analogy": "就像用一根极细的温度计靠近一杯水，不搅动水就能测出局部温度变化。NV色心就是这样的纳米温度计，能感知材料内部微小的磁涨落。",
-      "terms": [
-        {
-          "t": "量子自旋液体（QSL）",
-          "d": "一种物质状态，电子自旋即使在极低温下也不有序排列，而是保持涨落，可能支持分数化激发。论文寻找α-RuCl3中的QSL迹象。"
-        },
-        {
-          "t": "氮空位（NV）色心",
-          "d": "金刚石晶格中一个氮原子替代碳并伴随一个空位，其电子自旋对磁场敏感。论文用NV色心做纳米尺度磁探针。"
-        },
-        {
-          "t": "自旋噪声谱",
-          "d": "通过测量探针自旋的弛豫时间来推断周围磁涨落的技术。论文用NV色心的T1来探测α-RuCl3的磁噪声。"
-        },
-        {
-          "t": "自旋-晶格弛豫时间（T1）",
-          "d": "自旋从激发态回到平衡态所需的时间，对磁涨落敏感。论文测量NV的T1变化来推断α-RuCl3的磁涨落。"
-        },
-        {
-          "t": "分数化激发",
-          "d": "在强关联系统中，基本激发表现为分数化的准粒子（如自旋子）。论文观测到的磁涨落可能源于此类激发。"
-        },
-        {
-          "t": "Kitaev相互作用",
-          "d": "一种键依赖的磁性相互作用，可能导致量子自旋液体。论文中α-RuCl3的Kitaev能量尺度约8meV。"
-        },
-        {
-          "t": "双指数衰减",
-          "d": "信号衰减曲线需要用两个指数函数拟合，表明存在两种不同的弛豫过程。论文在厚样品中观察到，说明磁噪声环境不均匀。"
-        }
-      ],
-      "tags": [
-        "量子自旋液体",
-        "NV色心",
-        "二维材料"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Jitender Kumar",
-        "Sehrish Iqbal",
-        "Himani Saraswat",
-        "Benjamin Hammons",
-        "Tianlin Li",
-        "Ariel Smooha",
-        "Rupak Timalsina",
-        "Arnab K. Pariari",
-        "Sy-Hwang Liou",
-        "Xia Hong",
-        "Markus Hücker",
-        "Amit Finkler",
-        "Abdelghani Laraoui"
-      ],
-      "abstract": "Bond-dependent magnetic interactions, strong spin-orbit coupling, and quantum fluctuations in $α$-RuCl$_3$ make it an archetypical candidate for exotic Kitaev quantum spin liquid (QSL) states. While electronic transport, neutron scattering, optical and tunneling spectroscopies were used to probe global QSL signatures in large scale $α$-RuCl$_3$ samples, nanoscale evidence of local QSL behavior via a non-invasive experimental probe is still missing. Here, we use diamond nitrogen-vacancy (NV) spin-noise spectroscopy to probe QSL states in α-RuCl3 nanoflakes with thicknesses ranging from 8 to 150 nm over a temperature range of 4.3-250 K. Our measurements reveal a pronounced decrease in the NV spin-lattice relaxation time ($T_{1}$) below ~100 K in proximity to the $α$-RuCl$_3$ flakes, indicating enhanced GHz-frequency magnetic fluctuations. This temperature scale is consistent with the energy scale associated with Kitaev interactions (~8 meV) and the emergence of low-energy fractionalized excitations. Below 50 K, thicker (> 90 nm) flakes exhibit a distinct bi-exponential $T_{1}$ decay, unlike the single-exponential behavior observed for off-flake and thinner (8 nm) flake measurements, suggesting an increasingly heterogeneous magnetic noise environment. These results establish NV spin-noise spectroscopy as a local, non-invasive probe of low-energy spin dynamics in $α$-RuCl$_3$ nanoflakes and open a route to testing predicted noise signatures of fractionalized excitations in atomically thin QSL candidates.",
-      "url": "https://arxiv.org/abs/2611.33085",
-      "pdf": "https://arxiv.org/pdf/2611.33085v1"
-    },
-    {
-      "id": "2611.33089",
-      "field": "chem",
-      "source": "arXiv",
-      "source_label": "arXiv · cond-mat.mtrl-sci",
-      "published": "2026-11-24",
-      "title_en": "Anharmonic enhancement of thermal conductivity in amorphous Ge$_2$Sb$_2$Te$_5$: A consistent picture from molecular dynamics and Wigner transport",
-      "title_zh": "非晶相变材料热导率的反常增强",
-      "one_liner": "分子动力学模拟发现，非晶Ge2Sb2Te5中原子振动非谐性会增强热导率，而不是像晶体中那样降低。",
-      "why": "相变存储材料就在你身边的光盘和存储芯片里，这篇论文挑战了‘非谐性总是降低热导’的直觉，展示了计算材料学如何揭示微观机制。",
-      "sections": {
-        "background": "在晶体中，原子振动偏离简谐会散射声子，降低热导率。但在非晶材料中，热主要通过局部振动模式传递，非谐性的作用一直不清楚。非晶Ge2Sb2Te5是相变存储器的关键材料，理解其热导率对器件设计很重要。",
-        "method": "他们用机器学习势函数进行分子动力学模拟，同时用谐波理论和非谐Wigner输运方程计算热导率，比较不同方法的结果，并分析振动耦合如何影响热传导。",
-        "finding": "四种分子动力学方法给出的室温热导率在0.171-0.181 W/(m·K)之间，比谐波理论值高约16%。Wigner方程在经典统计下与分子动力学结果相差不到5%。非谐性增强热导的原因是振动耦合随频率差增大，打开了额外的热传导通道。",
-        "impact": "这改变了我们对非晶材料热传导的理解，说明非谐性不一定降低热导。对相变存储器而言，可能需要重新考虑热管理设计。"
-      },
-      "analogy": "就像在一个嘈杂的房间里，通常噪音会干扰你听清对话，但在这里，不同频率的噪音反而帮你把信息传得更远。",
-      "terms": [
-        {
-          "t": "非谐性",
-          "d": "原子振动偏离理想简谐振动的程度。本文发现它增强非晶热导。"
-        },
-        {
-          "t": "分子动力学",
-          "d": "用计算机模拟原子运动的方法。本文用机器学习势函数加速模拟。"
-        },
-        {
-          "t": "热导率",
-          "d": "材料传导热量的能力。本文计算了非晶GST的热导率。"
-        },
-        {
-          "t": "声子",
-          "d": "晶格振动的量子化描述。在非晶中，热传导机制更复杂。"
-        },
-        {
-          "t": "Wigner输运方程",
-          "d": "一种考虑量子统计和部分非谐性的热输运理论。本文用它桥接模拟与理论。"
-        },
-        {
-          "t": "机器学习势函数",
-          "d": "用机器学习拟合第一性原理数据得到的原子间相互作用。本文用它做大规模模拟。"
-        },
-        {
-          "t": "相变存储器",
-          "d": "利用材料晶态和非晶态电阻差异存储数据的器件。本文材料是其典型代表。"
-        }
-      ],
-      "tags": [
-        "非晶材料",
-        "热传导",
-        "计算模拟"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": true,
-      "authors": [
-        "Luiz Felipe C. Pereira",
-        "Kamil Iwanowski",
-        "Michele Simoncelli",
-        "Omar Abou El Kheir",
-        "Marco Bernasconi",
-        "Riccardo Mazzarello",
-        "Francesco Mauri"
-      ],
-      "abstract": "Anharmonicity limits heat conduction in crystals, but its role in amorphous solids, where heat is carried mainly by tunneling between quasi-degenerate vibrations, remains unsettled. Here we disentangle the contributions of structural disorder, quantum statistics, and anharmonicity to the thermal conductivity of amorphous Ge$_2$Sb$_2$Te$_5$ (aGST), the prototypical phase-change memory material. Using a single machine-learned potential trained on first-principles data, we compare classical equilibrium and nonequilibrium molecular dynamics (MD), which include anharmonicity to all orders, with harmonic Allen-Feldman theory and the anharmonic Wigner transport equation, both of which include quantum statistics. Four MD approaches agree on a conductivity of 0.171-0.181 W m$^{-1}$ K$^{-1}$ at room temperature, about 16% above the harmonic Allen-Feldman value for the same model, and the Wigner formulation bridges the two: with classical statistics, it agrees with MD to within 5%. We trace this anharmonic enhancement to vibrational couplings that grow with the frequency difference between modes, so that anharmonic broadening opens additional channels for heat conduction. A comparison with silica, alumina, and disordered carbons reveals three regimes, in which anharmonicity reduces, barely affects, or enhances the conductivity. The predicted glass-like increase of the conductivity with temperature is consistent with thermoreflectance measurements. These results show that anharmonicity has no universal effect in disordered solids, and can promote rather than limit heat transport in strongly disordered materials.",
-      "url": "https://arxiv.org/abs/2611.33089",
-      "pdf": "https://arxiv.org/pdf/2611.33089v1"
-    },
-    {
-      "id": "2611.33097",
-      "field": "bio",
-      "source": "arXiv",
-      "source_label": "arXiv · q-bio.CB",
-      "published": "2026-11-24",
-      "title_en": "From dispersal to patrol: the extracellular matrix shapes an annealing-like search by Drosophila embryonic macrophages",
-      "title_zh": "果蝇免疫细胞巡逻像‘退火搜索’，层粘连蛋白让它们保持方向",
-      "one_liner": "果蝇胚胎里的免疫细胞先扩散后巡逻，层粘连蛋白（而不是胶原蛋白）让它们保持方向感，像退火搜索一样逐渐冷却。",
-      "why": "免疫细胞如何巡逻身体是个有趣的问题，这项研究用物理模型描述细胞运动，把‘冷却’‘遗忘’这种比喻变成可测量的参数。高中生能从中看到物理和生物的交汇，也能理解细胞外基质对细胞行为的影响。",
-      "sections": {
-        "background": "果蝇的免疫细胞（血细胞）在胚胎里先扩散，然后沿着基底膜巡逻。基底膜是细胞外的一层‘地基’，由层粘连蛋白、胶原蛋白等组成。以前很难描述血细胞运动如何随发育变化，因为运动的持续性和幅度都在变，而且不知道基底膜成分起什么作用。",
-        "method": "他们用选择性平面照明显微镜拍摄血细胞在正常胚胎、缺乏层粘连蛋白的胚胎、缺乏胶原蛋白的胚胎中的运动轨迹。然后用一种物理信息神经网络，在短时间窗口内估计运动的持续性H和幅度D，并计算有效扩散系数Deff。Deff被定义为运动不可预测部分的扩散率，误差与H不相关，起类似‘温度’的作用。",
-        "finding": "正常细胞在发育中逐渐‘冷却’（Deff下降）但保持持续性。缺乏层粘连蛋白的细胞冷却得更厉害，并且‘遗忘’（H下降），速度和持续性之间的耦合丢失，运动接近布朗运动。缺乏胶原蛋白的细胞也会冷却，但大部分持续性保留。这说明层粘连蛋白，而不是胶原蛋白，让巡逻细胞保持方向。",
-        "impact": "这项研究把细胞巡逻比作‘退火搜索’——就像金属慢慢冷却时原子找到更稳定的排列，细胞通过降低随机性来更有效地巡逻。这有助于理解免疫细胞如何导航，也可能启发设计人工免疫细胞或药物递送系统。不过这是果蝇胚胎的研究，人类免疫细胞是否类似还需验证。"
-      },
-      "analogy": "就像你在陌生城市找一家店：一开始到处乱转（扩散），后来有了地图（基底膜），你开始沿着街道有方向地走（巡逻）。层粘连蛋白就像地图上的主干道，没有它，你就容易迷路、乱走。",
-      "terms": [
-        {
-          "t": "血细胞",
-          "d": "果蝇的免疫细胞，相当于人类的巨噬细胞。在这项研究中，它们负责在胚胎里扩散和巡逻组织。"
-        },
-        {
-          "t": "基底膜",
-          "d": "细胞外的一层薄薄的蛋白质网络，像地基一样支撑组织。在这项研究中，血细胞沿着基底膜移动，它的成分影响细胞运动。"
-        },
-        {
-          "t": "层粘连蛋白",
-          "d": "基底膜中的一种蛋白质，帮助细胞附着和移动。在这项研究中，缺乏它会导致血细胞失去方向持续性。"
-        },
-        {
-          "t": "胶原蛋白",
-          "d": "基底膜中的另一种主要蛋白质，提供结构支撑。在这项研究中，缺乏它时血细胞仍能保持大部分持续性。"
-        },
-        {
-          "t": "物理信息神经网络",
-          "d": "一种结合物理规律和神经网络的算法，能从数据中估计参数。在这项研究中，用来从运动轨迹中估计持续性和幅度。"
-        },
-        {
-          "t": "有效扩散系数",
-          "d": "描述粒子随机运动快慢的物理量，这里指运动不可预测部分的扩散率。在这项研究中，Deff下降表示细胞运动更‘冷’、更可预测。"
-        },
-        {
-          "t": "退火搜索",
-          "d": "一种优化方法，先高温随机探索，再慢慢降温变得有方向。在这项研究中，比喻血细胞从随机扩散逐渐变为有方向巡逻。"
-        },
-        {
-          "t": "布朗运动",
-          "d": "悬浮微粒因随机碰撞而做的无规则运动。在这项研究中，缺乏层粘连蛋白的血细胞运动接近布朗运动，失去方向性。"
-        }
-      ],
-      "tags": [
-        "免疫细胞",
-        "细胞运动",
-        "基底膜"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Nickolay Korabel",
-        "Tom H. Millard",
-        "Thomas Andrew Waigh"
-      ],
-      "abstract": "Hemocytes, the macrophages of Drosophila, disperse through the embryo and then patrol its tissues, moving along basement membranes that they help to build. Because the persistence (H) and amplitude (D) of hemocyte motion vary along each track, it is difficult to describe how movement changes during development and how it depends on basement membrane composition. We analysed trajectories, obtained by selective plane illumination microscopy, of hemocytes in control embryos and in embryos deficient in the basement membrane components laminin (LanB1-deficient) or collagen IV (collagen-deficient). A physics-informed neural network estimates H and D in short windows, each with a calibrated uncertainty. From them we construct an effective diffusivity Deff, defined for any anomalous diffusion as the diffusivity of the unpredictable part of the motion. Its error is uncorrelated with that of H and acts as an effective temperature. Cells decelerate during development by cooling (falling Deff) and forgetting (falling H). Control cells cool gradually while staying persistent. LanB1-deficient cells cool further, forget, lose the coupling between speed and persistence and become nearly Brownian. Collagen-deficient cells cool but keep most of their persistence. Hemocyte movement thus resembles an annealed search, in which laminin, rather than collagen IV, keeps patrolling cells persistent.",
-      "url": "https://arxiv.org/abs/2611.33097",
-      "pdf": "https://arxiv.org/pdf/2611.33097v1"
-    },
-    {
-      "id": "2611.33112",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · quant-ph",
-      "published": "2026-11-24",
-      "title_en": "Robust growth of $α$-tantalum on sapphire at room temperature using atomically thin titanium seed layer",
-      "title_zh": "室温长出高质量超导钽膜，量子电路更省损耗",
-      "one_liner": "在蓝宝石上铺一层极薄钛“种子”，室温下就能稳定长出α相钽薄膜，微波损耗与顶尖水平相当。",
-      "why": "超导量子电路是当前量子计算机的主流硬件，而材料损耗直接决定量子比特能“活”多久。这篇论文用一层不到几纳米厚的钛，把原本需要高温、极难重复的工艺变成室温下就能稳定复现的流程，和高中物理里的超导、薄膜、谐振电路都能挂上钩。",
-      "sections": {
-        "background": "钽（Ta）有两种晶体结构：α相超导性能好、微波损耗低，是造超导量子电路的理想材料；β相则损耗大。但α相钽对生长条件极其敏感，通常要在高温下长在蓝宝石上，稍不留神就长成β相，重复性很差。如何在较低温度下稳定拿到纯α相，一直是超导量子器件制造中的卡点。",
-        "method": "研究者在蓝宝石衬底上先铺一层原子级薄的钛（Ti）作为种子层，再在室温下沉积钽。他们用结构表征和表面形貌检查薄膜质量，并把薄膜做成共面波导谐振器——一种微波电路结构——在接近绝对零度的量子条件下测量其微波损耗，与高温无种子层、室温铌种子层等不同路线对比。",
-        "finding": "用钛种子层在室温长出的α相钽，其共面波导谐振器的品质因子——衡量微波损耗的指标，越高越省——达到由两能级系统限制的当前同类器件先进水平。对比还发现，高温生长的薄膜和经过长时间缓冲氧化物刻蚀处理的薄膜，会出现额外的随温度激活的损耗，说明生长路线和后处理都会影响微波性能。",
-        "impact": "这提供了一条可重复、低损耗的α相钽薄膜制备路线，降低了超导量子电路对高温工艺的依赖，可能让大规模制造量子芯片时材料一致性更好。论文也提醒，界面处的微观机制仍值得进一步研究。"
-      },
-      "analogy": "就像在粗糙的墙面上先刷一层很薄的底漆，再刷面漆，面漆就能均匀牢固地附着；这层钛“底漆”让钽在室温下也能长成想要的α相，而不是乱七八糟的β相。",
-      "terms": [
-        {
-          "t": "α相钽",
-          "d": "钽的一种晶体结构，超导转变温度较高、微波损耗低，是这篇论文想稳定生长的目标材料。"
-        },
-        {
-          "t": "种子层",
-          "d": "沉积主薄膜前先铺的一层极薄材料，用来引导上层薄膜的晶体取向；这里用钛引导钽长成α相。"
-        },
-        {
-          "t": "共面波导谐振器",
-          "d": "一种平面微波电路结构，能储存微波能量；论文用它测量薄膜的微波损耗。"
-        },
-        {
-          "t": "品质因子",
-          "d": "衡量谐振器储存能量与损耗能量之比的指标，数值越高表示微波损耗越小。"
-        },
-        {
-          "t": "两能级系统",
-          "d": "材料中随机分布、会吸收微波能量的微观缺陷；它限制了当前超导器件的损耗下限。"
-        },
-        {
-          "t": "蓝宝石衬底",
-          "d": "一种晶体材料，常作为生长超导薄膜的基底；论文中的钽膜就长在它上面。"
-        },
-        {
-          "t": "缓冲氧化物刻蚀",
-          "d": "用化学方法去除衬底表面氧化层的处理；论文发现处理过度会引入额外损耗。"
-        }
-      ],
-      "tags": [
-        "超导",
-        "量子计算",
-        "材料"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Anand Kamlapure",
-        "Lucas Hak",
-        "Kishore Kumar Thiyagarajan",
-        "Hozanna Miro",
-        "Marc Beekman",
-        "Matvey Finkel",
-        "Leonardo DiCarlo"
-      ],
-      "abstract": "Tantalum (Ta) based superconducting circuits have attracted attention for their low microwave loss. However, reproducible growth of high-quality $α$-phase Ta films remains challenging because film properties are highly sensitive to growth conditions. We present a robust, room-temperature route for $α$-Ta growth on sapphire substrates using an ultrathin Ti seed layer, which significantly widens the accessible deposition parameter space. We compare this approach to Ta films grown at high temperature without a seed layer and at room temperature with a Nb seed. We assess films using structural and surface characterization and quantify microwave loss with coplanar-waveguide (CPW) resonators measured in the quantum regime. We obtain two-level-system (TLS)-limited quality factors comparable to the state of the art for Ta-on-sapphire CPW resonators with similar geometries. In addition, temperature-dependent measurements reveal that high-temperature-grown films and films subjected to extended buffered-oxide etch treatment exhibit additional temperature activated loss, highlighting the role of growth route and post-processing in microwave performance. Our results establish ultrathin seed-layer engineering as a reliable alternative route to reproducible, low-loss $α$-Ta films and motivate closer study of the interfacial mechanisms that govern Ta phase formation.",
-      "url": "https://arxiv.org/abs/2611.33112",
-      "pdf": "https://arxiv.org/pdf/2611.33112v1"
-    },
-    {
-      "id": "2611.33113",
-      "field": "math",
-      "source": "arXiv",
-      "source_label": "arXiv · math.AC",
-      "published": "2026-11-24",
-      "title_en": "Max-degree filtration, Koszul complexes, and Multicolor Permutation Wordle",
-      "title_zh": "用代数方法解决多色排列Wordle猜想",
-      "one_liner": "通过研究Koszul复形和最大度过滤，证明了Kutin和Smithline关于多色排列Wordle的猜想。",
-      "why": "Wordle是流行猜词游戏，其数学推广‘排列Wordle’涉及排列和颜色。这篇论文用代数工具（Koszul复形）解决了一个具体猜想，展示了代数与组合的联系，适合对游戏和代数好奇的同学。",
-      "sections": {
-        "background": "Kutin和Smithline分析排列Wordle时提出猜想4.5，关于多色版本中某些理想生成的Koszul复形的维数计数。此前没有证明，因为Koszul微分在过滤下的严格性难以验证。",
-        "method": "作者研究一族由完全分裂为线性因子的多项式生成的理想，证明在最大度过滤下Koszul微分是严格的，并且在多度坐标连续整数时也严格。由此得到维数计数，从而证明猜想。证明用归纳法，每一步迭代多度约化，核心论证由人类生成，AI辅助分离了迭代和映射锥归纳。",
-        "finding": "主要结果：证明了Kutin和Smithline的猜想4.5，即多色排列Wordle中相关理想的Koszul复形维数计数成立。方法避免了追踪提升的兼容性到复形顶层。",
-        "impact": "解决了具体猜想，展示了代数工具在游戏分析中的威力。方法可能用于其他类似理想，但应用范围尚待探索。"
-      },
-      "analogy": "就像用高级工具拆解一个复杂玩具，发现内部齿轮的咬合规律，从而证明玩具能按预期方式运转。",
-      "terms": [
-        {
-          "t": "Koszul复形",
-          "d": "一种由环中元素生成的复形，用于研究理想的结构。论文用其维数计数来证明猜想。"
-        },
-        {
-          "t": "理想",
-          "d": "环中一类特殊子集，对加法和乘法封闭。论文研究由多项式生成的理想。"
-        },
-        {
-          "t": "最大度过滤",
-          "d": "按多项式次数给复形元素分层。论文证明Koszul微分保持此过滤的严格性。"
-        },
-        {
-          "t": "多度",
-          "d": "多元多项式中每个变量的次数组成的向量。论文考虑多度坐标连续整数时的严格性。"
-        },
-        {
-          "t": "排列Wordle",
-          "d": "Wordle的数学推广，猜排列而非单词。论文解决其多色版本的猜想。"
-        },
-        {
-          "t": "映射锥",
-          "d": "复形的一种构造，用于归纳证明。论文用映射锥归纳分离迭代步骤。"
-        },
-        {
-          "t": "线性因子",
-          "d": "一次多项式，如x-a。论文中生成理想的多项式完全分裂为线性因子。"
-        }
-      ],
-      "tags": [
-        "代数组合",
-        "Koszul复形",
-        "游戏数学"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Lawren M. Smithline"
-      ],
-      "abstract": "We explore the Koszul resolutions of a family of ideals, each generated by multivariate polynomials that split completely into linear factors. The motivating examples come from the game Permutation Wordle of Kutin and Smithline, as analyzed by Kutin, Smithline, and Vatter, and an open question, Conjecture 4.5 in Kutin and Smithline's work on Multicolor Permutation Wordle. For each ideal in this family, with our chosen generators, the Koszul differentials are strict for the max-degree filtration and, more generally, at every multidegree whose coordinates form a set of consecutive integers. The resulting dimension count resolves Kutin and Smithline's conjecture. The proof is an induction in which each inductive step is an iteration. The core argument is human generated. The present proof, developed with AI assistance, separates the iteration of multidegree reductions from the mapping cone induction. This method avoids the need to chase compatibility of lifts up to the top grade of the complex.",
-      "url": "https://arxiv.org/abs/2611.33113",
-      "pdf": "https://arxiv.org/pdf/2611.33113v1"
-    },
-    {
-      "id": "2611.33115",
-      "field": "chem",
-      "source": "arXiv",
-      "source_label": "arXiv · cond-mat.mtrl-sci",
-      "published": "2026-11-24",
-      "title_en": "Compositionally Tunable Synthesis of High-Entropy Transition Metal Dichalcogenides Exhibiting Above-Room-Temperature Magnetism",
-      "title_zh": "高熵二硫化物实现室温以上磁性",
-      "one_liner": "用两步法合成含多种金属的高熵二硫化物，其中一种在室温以上仍保持磁性。",
-      "why": "高熵材料是近年热点，这篇论文把高熵概念和二维磁性材料结合，展示了如何通过混合多种金属来调控磁性，与课本中合金和材料设计的内容相关。",
-      "sections": {
-        "background": "二维磁性材料有望用于下一代电子器件，但多数只在低温下有磁性，室温磁性很难实现。传统合成方法受限于金属种类和固相反应，难以均匀混合多种元素。",
-        "method": "先用水热共沉淀法合成含多种金属的高熵层状双氢氧化物，使金属原子在原子尺度均匀混合，再通过硫化处理转化为二维高熵二硫化物。这种方法避免了固相反应和化学气相传输的限制。",
-        "finding": "他们成功将第4到12族的多种过渡金属（包括钒、铬、铁、钴、镍）混合，得到(VCrFeCoNi)S2-x等材料。其中代表性样品在室温以上仍表现出磁性，说明高熵设计可以扩展二维磁性材料的成分范围。",
-        "impact": "这为设计室温二维磁体提供了新思路，可能推动低功耗自旋电子器件的发展。不过目前只是材料合成和磁性表征，实际器件应用还有距离。"
-      },
-      "analogy": "就像做一道菜，传统方法只能放一两种调料，而高熵方法允许你把十几种调料均匀混在一起，意外发现味道（磁性）在常温下也能保持。",
-      "terms": [
-        {
-          "t": "高熵材料",
-          "d": "含多种主要元素且均匀混合的材料，熵高稳定。本文指含多种金属的二硫化物。"
-        },
-        {
-          "t": "二维材料",
-          "d": "厚度仅几个原子层的材料，性质受表面影响大。本文指层状二硫化物。"
-        },
-        {
-          "t": "过渡金属二硫化物",
-          "d": "化学式MX2，M为过渡金属，X为硫族元素。本文合成了含多种金属的此类材料。"
-        },
-        {
-          "t": "层状双氢氧化物",
-          "d": "由带正电的金属氢氧化物层和层间阴离子组成。本文用作前驱体。"
-        },
-        {
-          "t": "水热共沉淀",
-          "d": "在水溶液中加热使多种金属离子同时沉淀。本文用此实现原子级混合。"
-        },
-        {
-          "t": "硫化",
-          "d": "将材料与硫源反应引入硫元素。本文把氢氧化物转化为二硫化物。"
-        },
-        {
-          "t": "室温磁性",
-          "d": "在室温（约300K）下仍保持磁有序。本文目标就是实现这一点。"
-        }
-      ],
-      "tags": [
-        "二维材料",
-        "磁性",
-        "高熵合金"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Chen Zhang",
-        "Xiahua Zhong",
-        "Dejia Kong",
-        "Wenhu Wang",
-        "Christopher T. Nelson",
-        "Mingfeng Chen",
-        "Xiaoqing He",
-        "Benjamin J. Lawrie",
-        "Hsin-Yun Chao",
-        "Alex L. Melendez",
-        "Peixin Liu",
-        "Benjamin G. Gibson",
-        "Xiaodong Yan",
-        "Xi Wang",
-        "Liangbo Liang",
-        "Zheng Gai",
-        "Huan Zhao",
-        "Yingchao Yang"
-      ],
-      "abstract": "As silicon-based electronics approach their physical limits, low-dimensional magnetic materials have attracted increasing attention for next-generation electronic and information technologies. Realizing these opportunities requires two-dimensional (2D) materials with robust and tunable room-temperature magnetism. Here, we report a two-step synthesis strategy for fabricating 2D high-entropy transition metal dichalcogenides (HE-TMDs) incorporating magnetic elements beyond conventional groups 4-6. High-entropy layered double hydroxides (HE-LDHs) are first synthesized via hydrothermal coprecipitation, enabling atomic-level mixing of diverse transition metals across groups 4-12. Subsequent chalcogenization yields 2D HE-TMDs while preserving homogeneous elemental distribution. This approach circumvents the constraints of solid-state reaction, chemical vapor transport methods, enabling the synthesis of compositionally complex and structurally controlled 2D magnets. Representative (VCrFeCoNi)S2-x exhibits robust magnetism above room temperature, demonstrating the potential of this high-entropy design strategy for expanding the compositional and functional diversity of 2D magnetic materials.",
-      "url": "https://arxiv.org/abs/2611.33115",
-      "pdf": "https://arxiv.org/pdf/2611.33115v1"
-    },
-    {
-      "id": "2611.33127",
-      "field": "math",
-      "source": "arXiv",
-      "source_label": "arXiv · cs.DM",
-      "published": "2026-11-24",
-      "title_en": "Winning and losing NoGo is PSPACE-complete",
-      "title_zh": "NoGo游戏赢输判断是PSPACE完全的",
-      "one_liner": "证明NoGo游戏在网格上判断胜负是PSPACE完全的，即计算上极难，并解决了悬而未决的问题。",
-      "why": "NoGo是类似围棋的两人游戏，规则简单但策略复杂。这篇论文证明：判断NoGo的必胜策略在计算上属于PSPACE完全，意味着没有高效算法（除非P=PSPACE）。适合对游戏、算法复杂度感兴趣的同学。",
-      "sections": {
-        "background": "NoGo游戏在网格上进行，玩家轮流放子，不能放在与对方棋子相邻的空格。此前已知许多棋类游戏是PSPACE完全的，但NoGo的复杂度一直未定，是Burke和Hearn提出的开放问题。",
-        "method": "作者从‘有界两人约束逻辑’（Bounded Two-Player Constraint Logic）问题归约到NoGo，构造网格上的棋局模拟逻辑门和线路，证明判断胜负与解决PSPACE完全问题等价。还考虑了误着（misère）玩法和连通二部子立方图上的正常玩法。",
-        "finding": "主要结果：NoGo在网格上（包括2011年Banff研讨会使用的标准几何）是PSPACE完全的；在误着玩法下也是PSPACE完全的；在连通二部子立方图上正常玩法下仍是PSPACE完全的。这解决了Burke和Hearn的开放问题。",
-        "impact": "确认了NoGo的计算难度，为游戏复杂度分类添砖加瓦。也可能启发其他棋类游戏复杂度的研究，但对实际下棋策略无直接帮助。"
-      },
-      "analogy": "就像证明一个迷宫问题没有捷径可走，必须一步步尝试所有可能路径。NoGo的胜负判断也是如此，没有通用快速算法。",
-      "terms": [
-        {
-          "t": "PSPACE完全",
-          "d": "计算复杂度类，指问题可在多项式空间内解决，且所有PSPACE问题都可归约到它。论文证明NoGo胜负判断属于此类，意味着极难。"
-        },
-        {
-          "t": "归约",
-          "d": "把一个问题转化为另一个问题的方法。论文用归约证明NoGo至少和已知难问题一样难。"
-        },
-        {
-          "t": "网格",
-          "d": "由方格组成的棋盘，如围棋盘。论文研究在标准网格上的NoGo游戏。"
-        },
-        {
-          "t": "误着玩法",
-          "d": "一种游戏规则：无法移动者获胜（与正常玩法相反）。论文证明误着NoGo也是PSPACE完全的。"
-        },
-        {
-          "t": "有界两人约束逻辑",
-          "d": "一种已知的PSPACE完全问题，常用作归约的起点。论文从它归约到NoGo。"
-        },
-        {
-          "t": "连通二部子立方图",
-          "d": "一种图结构，每个顶点度数不超过3，可二染色且连通。论文在此类图上证明NoGo的复杂度。"
-        },
-        {
-          "t": "多项式空间",
-          "d": "算法使用的内存随输入规模多项式增长。PSPACE指这类问题，论文用此衡量NoGo的难度。"
-        }
-      ],
-      "tags": [
-        "组合游戏",
-        "计算复杂度",
-        "PSPACE"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Kyle Burke",
-        "Alfie Davies",
-        "Craig Tennenhouse"
-      ],
-      "abstract": "We resolve an open problem of Burke and Hearn and show that the combinatorial game NoGo is PSPACE-complete on grids. This is the usual geometry the game is played on, including at the tournament at a 2011 Banff workshop. In addition to this result, we show that it is also PSPACE-complete under misère play on grids. We prove both of these results using reductions from Bounded Two-Player Constraint Logic. Finally, we show that it is PSPACE-complete under normal play on connected bipartite subcubic graphs.",
-      "url": "https://arxiv.org/abs/2611.33127",
-      "pdf": "https://arxiv.org/pdf/2611.33127v1"
     }
   ]
 }
