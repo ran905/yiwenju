@@ -9170,5 +9170,251 @@
     "comment": "21 pages, 11 figures. Original manuscript of an article published in Contemporary Physics as \"Piezoelectric energy harvesting from ambient vibrations\"",
     "url": "https://arxiv.org/abs/2611.41802",
     "pdf": "https://arxiv.org/pdf/2611.41802v1"
+  },
+  "2612.00592": {
+    "id": "2612.00592",
+    "title": "Modeling Human Highway-Merging Decisions as Gaze-Dependent Evidence Accumulation",
+    "abstract": "Models of human driver behavior support the development and testing of advanced driver assistance and automated driving systems, from interaction-aware planning to safety validation in simulation. Drift-diffusion models (DDMs), which describe decision-making as the accumulation of noisy evidence, are a promising tool for modeling human drivers' decisions and response times across a variety of safety-critical traffic scenarios. However, existing driving DDMs typically derive evidence from a single source and assume that drivers continuously perceive all relevant information. This limits the application of DDMs to scenarios such as highway merging, where drivers must switch their gaze between the side mirror (which conveys the kinematics of the target-lane vehicle) and the front view (which conveys the remaining time in the merging lane). This paper presents a novel DDM that incorporates gaze as an input to the driver's decision-making process. In our model, the drift rate is jointly determined by two evidence sources, with a gaze-gating mechanism that weights each source according to whether it is currently attended. We evaluate the model on the Now-or-Never dataset, which contains over 8,600 human highway merging decisions from a video-based eye-tracking experiment. The proposed model outperforms simpler variants in capturing the joint distributions of decisions and response times, and explains the empirical observation that, under time pressure, reduced mirror glancing is associated with more assertive merging decisions. These findings highlight the importance of accounting for visual attention in models of driver decision-making, and pave the way for gaze-aware driver models that support the development and testing of ADAS and ADS in scenarios with divided attention.",
+    "authors": [
+      "Muhammad Akmal Mohammed Zaffir",
+      "Takahiro Wada",
+      "Arkady Zgonnikov"
+    ],
+    "published": "2026-12-01T00:11:30Z",
+    "primary": "q-bio.NC",
+    "comment": "7 pages, 4 figures, 2 tables. Submitted to the 2027 IEEE Intelligent Vehicles Symposium (IV)",
+    "url": "https://arxiv.org/abs/2612.00592",
+    "pdf": "https://arxiv.org/pdf/2612.00592v1"
+  },
+  "2612.02384": {
+    "id": "2612.02384",
+    "title": "Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial Engineering and Thermal Budget Optimization",
+    "abstract": "Diamond has attracted significant attention for high-performance electronic devices owing to its exceptional electrical and thermal properties. However, integrating diamond with other wide-bandgap semiconductors remains challenging due to lattice and thermal-expansion mismatches. Although diamond/GaN p-n diodes have previously been demonstrated through semiconductor grafting using an ultrathin Al2O3 interfacial layer, their performance was limited by significant elemental interdiffusion at the heterointerface and high on-resistance associated with a non-optimized p-type contact, accompanied by relatively low forward current density and pronounced J-V hysteresis. Here, we demonstrate enhanced diamond/GaN p-n diode performance through interfacial engineering using an ultrathin Al2O3/SiNx bilayer and a reduced bonding thermal budget. Compared with our previous work, the fabricated diodes exhibit a higher (22 times) rectification ratio, increased (29 times) forward current density, reduced (40 times) specific on-resistance, and negligible J-V hysteresis. Structural characterization further reveals a more clearly defined diamond/GaN interface with reduced elemental interdiffusion. These results demonstrate the importance of interfacial engineering for improving the performance of grafted diamond/GaN heterojunction devices.",
+    "authors": [
+      "Tsung-Han Tsai",
+      "Xuanyu Zhou",
+      "Qingxiao Wang",
+      "Luke Suter",
+      "Chenyu Wang",
+      "Aaron Hardy",
+      "Tien Khee Ng",
+      "Yang Liu",
+      "Michael Eller",
+      "Stephanie Liu",
+      "Connor S. Bailey",
+      "Chunbo Zhang",
+      "Matthias Muehle",
+      "Jung-Hun Seo",
+      "Boon S. Ooi",
+      "Katherine Fountaine",
+      "Vincent Gambin",
+      "Zhenqiang Ma"
+    ],
+    "published": "2026-12-01T18:35:09Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "22 pages, 3 figures",
+    "url": "https://arxiv.org/abs/2612.02384",
+    "pdf": "https://arxiv.org/pdf/2612.02384v1"
+  },
+  "2612.02416": {
+    "id": "2612.02416",
+    "title": "Thermodynamic limits of a quasi-polynomial quantum algorithm for module lattices",
+    "abstract": "Recently, Anthropic released a quantum algorithm with quasi-polynomial running time for integral and module lattices, which underlie several post-quantum cryptography schemes, including ML-KEM. However, asymptotic complexity does not settle whether an algorithm can be executed physically. The authors, and independent experts, acknowledge that the algorithm is not practical, does not impact the security of ML-KEM or ML-DSA, and would require galactic resources. Here, we quantify its cost using computational speed limits, and find that the algorithm is thermodynamically impossible to evaluate within $10^{14}$ years for relevant problem sizes. Each class state, the central resource of the algorithm, is prepared on an initialized register that evolves into an orthogonal state, subject to the Landauer limit and the Margolus--Levitin bound. Due to the large number of class states required, the algorithm requires more action than all matter inside the cosmic event horizon can supply until star formation ceases, for lattices of rank $m\\gtrsim250$. The entropy of the consumed states exceeds the corresponding erasure and memory budgets even earlier. Therefore, the algorithm cannot be executed in our universe within this time at any scale where it provides an advantage. Its cost is not just galactic, but beyond cosmological.",
+    "authors": [
+      "Ralf Riedinger"
+    ],
+    "published": "2026-12-01T18:51:41Z",
+    "primary": "quant-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.02416",
+    "pdf": "https://arxiv.org/pdf/2612.02416v1"
+  },
+  "2612.02414": {
+    "id": "2612.02414",
+    "title": "Optopiezo-anomalous Hall effect: Diagnosing altermagnets",
+    "abstract": "Beyond ARPES, distinguishing a two-dimensional $d$-wave altermagnet from a collinear antiferromagnet remains a challenge: both have zero net magnetization, and with an out-of-plane Néel vector neither shows an anomalous Hall effect, so transport alone cannot separate them. We propose here a new optically switched, piezo-electrically read-out fingerprint of altermagnetism, termed optopiezo-anomalous Hall effect (OPAHE). We show that in a Rashba film pumped by phase-locked light at frequencies $ω$ and $2ω$, a shear strain changes the Hall voltage of a current-carrying sample. In a continuum model, at leading order in $1/ω$, the two-frequency light switches on the OPAHE in the $d$-wave altermagnet and leaves it zero in the antiferromagnet; in planar $g$- and $i$-wave altermagnets a single beam suffices. In an exact lattice model of the $d$-wave altermagnet, a single linearly polarized beam tilted from the crystal axes is enough, and the antiferromagnetic response vanishes exactly; under two frequencies the antiferromagnetic response is finite but smaller than the altermagnetic one by about the ratio of photon energy to bandwidth. Unlike the nonlinear Hall signal of a Berry-curvature dipole, the OPAHE is linear in the current and locked to the strain and to the optical pumping.",
+    "authors": [
+      "Mohsen Yarmohammadi",
+      "James K. Freericks",
+      "Jairo Sinova"
+    ],
+    "published": "2026-12-01T18:51:16Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "21 (15 + 6) pages, 9 (5 + 4) figures, 3 (1 + 2) tables",
+    "url": "https://arxiv.org/abs/2612.02414",
+    "pdf": "https://arxiv.org/pdf/2612.02414v1"
+  },
+  "2612.02083": {
+    "id": "2612.02083",
+    "title": "High-density, conformable temporary tattoo electrodes enable decoding hand gestures from intrinsic hand muscles",
+    "abstract": "The coordinated activation of the intrinsic hand muscles enables the precise force control required for fine manipulation. However, recording their electrophysiological activity non-invasively remains challenging because of their small size, anatomical depth, and close spatial arrangement. The difficulty is further amplified during hand movements, when the skin undergoes substantial bending, stretching, and wrinkling, causing conventional surface electrodes to shift, lose contact, or bridge multiple muscles. Consequently, the bulk, rigidity, and limited conformability of traditional electrode arrays make them poorly suited for stable, muscle-specific recordings during dynamic hand movements, despite recent advances in flexible sensor technologies. Here, we present dry temporary tattoo electrode (TTE) arrays for high-density surface electromyography (HD-sEMG) that enable recording from the intrinsic hand musculature. We further show the decoding of 12 hand gestures under both dynamic and isometric conditions based on these recordings. Designed for both the palmar and dorsal surfaces of the hand, the arrays have a thickness of approximately 5 $μ$m, enabling conformal skin contact with minimal obtrusiveness. Using palmar and dorsal TTE arrays, we acquired a dataset from 17 participants and achieved median gesture classification accuracies of up to 97.5% and 99.9% under dynamic and isometric conditions, respectively. In one participant, HD-sEMG recordings enabled the reconstruction of 15 joint angles, with a median normalised mean absolute error (NMAE) of approximately 5.3%. These results open new avenues for studying hand biomechanics and neuromechanical control, and support the development of unobtrusive human-machine interfaces and control systems for assistive devices.",
+    "authors": [
+      "Valentina Giannotti",
+      "Leonardo Magnolfi",
+      "Marina Galliani",
+      "Dario Farina",
+      "Francesco Greco",
+      "Deren Y. Barsakcioglu",
+      "Laura M. Ferrari"
+    ],
+    "published": "2026-12-01T15:47:03Z",
+    "primary": "cs.HC",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.02083",
+    "pdf": "https://arxiv.org/pdf/2612.02083v1"
+  },
+  "2612.01160": {
+    "id": "2612.01160",
+    "title": "Communicative goals shape the survival of linguistic diversity under social contact",
+    "abstract": "When communities come into contact, their ways of speaking often become more similar. Yet sometimes, differences between groups persist. Why does this happen? These contrasting outcomes may reflect two basic motivations for using language: to be understood, and to express social identity. Yet how these motivations shape the trajectory of linguistic change remains unclear, because speakers' motivations are intertwined with patterns of social interaction in natural communities. Here we independently manipulated communicative goals and patterns of interaction in a large-scale, preregistered experiment (n = 1080 participants across 120 nine-person populations). Groups of three first developed their own names for unfamiliar shapes while communicating only with one another. We then manipulated whether groups remained separate or mixed, and whether speakers were rewarded solely for being understood or also for being recognized as members of their original group. Even without explicit incentives to express social identity, groups developed distinct linguistic conventions that allowed listeners to identify group membership. When groups mixed, these differences rapidly diminished when speakers sought only to be understood. By contrast, the goal of expressing social identity helped sustain (but not amplify) existing differences, at a cost to communicative efficiency. Anticipating this social goal did not detectably alter the initial formation of conventions. Linguistic differences can thus emerge and acquire social meaning through ordinary efforts to communicate, and subsequently be sustained by speakers' motivations to express their social identity.",
+    "authors": [
+      "Alicia M. Chen",
+      "Rebecca Saxe",
+      "Robert D. Hawkins"
+    ],
+    "published": "2026-12-01T07:17:11Z",
+    "primary": "q-bio.NC",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.01160",
+    "pdf": "https://arxiv.org/pdf/2612.01160v1"
+  },
+  "2612.02430": {
+    "id": "2612.02430",
+    "title": "Ramsey Numbers of Sparse Graphs: The Power of Many Cliques",
+    "abstract": "We develop an elementary and powerful method for embedding sparse graphs. It shows that a graph containing many cliques of order $4Δ$ contains every graph on $n$ vertices with maximum degree $Δ$. Using it, we resolve several longstanding problems in Ramsey theory. We prove that the $k$-colour Ramsey number of every graph with $n$ vertices and maximum degree $Δ$ is at most $2^{c_kΔ}n$. This completes a long line of research initiated by Burr and Erdős in the 1970s and confirms a conjecture of Conlon, Fox and Sudakov. We also prove that the $k$-colour Ramsey number of every graph with $m$ edges and no isolated vertices is at most $2^{c_k\\sqrt m}$, resolving the multicolour extension of a conjecture of Erdős from the 1980s. Both bounds are best possible up to the constants in the exponents. With little additional work, the same method resolves several further problems concerning off-diagonal Ramsey numbers, hypergraphs of bounded degree, Ramsey multiplicity and unbalanced colourings.",
+    "authors": [
+      "Nemanja Draganić",
+      "Benny Sudakov"
+    ],
+    "published": "2026-12-01T18:57:56Z",
+    "primary": "math.CO",
+    "comment": "16 pages",
+    "url": "https://arxiv.org/abs/2612.02430",
+    "pdf": "https://arxiv.org/pdf/2612.02430v1"
+  },
+  "2612.02317": {
+    "id": "2612.02317",
+    "title": "GPU-parallel flicker spectroscopy of red blood cell populations",
+    "abstract": "The spontaneous membrane fluctuations of red blood cells (RBCs), known as flickering, provide access to membrane mechanics within Helfrich's curvature-elasticity framework. However, contour-based flicker spectroscopy has remained predominantly a single-cell technique, limiting its applicability to population-scale studies. Here, we introduce GPU-parallel flicker spectroscopy to interrogate simultaneously all eligible RBCs within a conventional brightfield recording. Combining deep-learning-based cell selection with GPU-batched sub-pixel contour tracking and motion correction, the method preserves the spatial, temporal and modal structure of individual membrane fluctuations. Increasing the number of tracked cells from one to seven increases the tracking time by only 11%. An instrument-corrected, confined Helfrich model yields cell-resolved estimates of effective bending rigidity, tension and cytoskeletal confinement, complemented by spatially resolved descriptors of membrane dynamics. This multiscale representation transforms conventional videomicroscopy into mechanical maps of cell populations. We demonstrate the method on 4,729 RBCs from six healthy donors, resolving donor-dependent mechanical heterogeneity and detecting the response to a controlled membrane perturbation by quercetin. By extending Helfrich-based membrane fluctuation spectroscopy to the population scale, this technology provides a framework for fluctuation-based mechano-cytometry.",
+    "authors": [
+      "Jorge Barcenilla González",
+      "Sandra Montalvo-Quirós",
+      "Claudia Varela-Guisasola",
+      "Carlos del Pozo-Rojas",
+      "Lorena Álvarez Pérez",
+      "Jose M. Sánchez Velázquez",
+      "Fernando Díaz de María",
+      "Francisco Monroy",
+      "Diego Herráez-Aguilar"
+    ],
+    "published": "2026-12-01T17:51:53Z",
+    "primary": "physics.bio-ph",
+    "comment": "33 pages, 6 figures, 2 tables. Includes Supporting Material (5 figures, 3 tables)",
+    "url": "https://arxiv.org/abs/2612.02317",
+    "pdf": "https://arxiv.org/pdf/2612.02317v1"
+  },
+  "2612.02393": {
+    "id": "2612.02393",
+    "title": "The planar Gates of Hell problem via recursive matrix sparsification",
+    "abstract": "We prove that every Borel probability measure on the unit square admits an equal-weight $n$-point approximation with star discrepancy at most $(\\frac12\\lceil\\log_2 n\\rceil+1)/n$. Together with Schmidt's classical planar lower bound for Lebesgue measure, this answers the planar Gates of Hell problem positively. Our proof relies on a recursive sparsification algorithm which, for every doubly stochastic $n\\times n$ matrix $A$, produces a permutation matrix $P$ with prefix-sum error at most $\\frac12\\lceil\\log_2 n\\rceil$, using $O(n^2)$ arithmetic operations and comparisons.",
+    "authors": [
+      "Balázs Maga"
+    ],
+    "published": "2026-12-01T18:40:14Z",
+    "primary": "math.CO",
+    "comment": "9 pages, 1 figure. Original proof by ChatGPT (GPT-6.2), simplified by the author",
+    "url": "https://arxiv.org/abs/2612.02393",
+    "pdf": "https://arxiv.org/pdf/2612.02393v1"
+  },
+  "2612.02180": {
+    "id": "2612.02180",
+    "title": "Shape-Engineered Field-Free Voltage-Controlled Magnetic Tunnel Junction Entropy Source",
+    "abstract": "Compact physical random number generators are important for hardware security, probabilistic algorithms, and emerging unconventional computing systems. Voltage-controlled magnetic tunnel junctions (V-MTJs) offer a route to low-energy, time-gated entropy generation, but previous implementations required externally applied magnetic fields, limiting integration into scalable on-chip arrays. Here we demonstrate that V-MTJ nanopillar shape can replace external magnetic biasing, enabling a magnetic-field-free V-MTJ entropy source through engineered in-plane shape-induced anisotropy. By patterning perpendicularly magnetized V-MTJs into an 80 x 40 nm elliptical geometry, we introduce a uniaxial in-plane anisotropy that modifies the voltage-driven relaxation pathway during energy barrier suppression. Simulations show that the elliptical geometry reaches symmetric stochastic switching faster and at lower voltage than circular devices, while supporting field-free precessional dynamics that are absent in the circular geometry. Experimentally, 20 pairs of elliptical and circular devices, fabricated in close proximity on the same wafer, show that elliptical devices produce lower bitstream bias under identical field-free pulsing conditions. Combined with a lightweight linear-feedback shift-register-inspired conditioning circuit, the elliptical devices achieve 97% accuracy on the NIST SP 800-22 statistical test suite. The measured bitstreams provide probabilistic computing performance comparable to pseudorandom generators while substantially reducing the estimated transistor count.",
+    "authors": [
+      "Jordan Athas",
+      "Eleonora Raimondo",
+      "Christian Duffee",
+      "Noraica Davila Melendez",
+      "Jordan A. Katine",
+      "Giovanni Finocchio",
+      "Pedram Khalili Amiri"
+    ],
+    "published": "2026-12-01T16:35:58Z",
+    "primary": "physics.app-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.02180",
+    "pdf": "https://arxiv.org/pdf/2612.02180v1"
+  },
+  "2612.02449": {
+    "id": "2612.02449",
+    "title": "Towards a quantum ruby lattice antiferromagnet",
+    "abstract": "The ruby lattice, an Archimedean tiling of triangles, squares, and hexagons, is predicted to host exotic phases such as quantum spin liquids, valence-bond crystals, and magnetization plateaus. Its topologically ordered phases have also made it prominent in the context of quantum computing. While some of us recently identified two chromium and iron fluorides as classical antiferromagnets on the ruby lattice, a quantum analogue has so far been missing. Here, we synthesize CsBaTi$_3$F$_{12}$, in which Ti$^{3+}$ ions with $S=1/2$ form a nearly perfect ruby lattice. Thermodynamic and high-field magnetization measurements show no signature of magnetic order down to 2 K. Using density functional theory based energy mapping, we find all nearest-neighbour couplings of the Heisenberg Hamiltonian to be antiferromagnetic. However, the distortions of the ruby lattice result in a Hamiltonian characterized by unusual spin chains of alternating squares and triangles. Using a combination of tensor network techniques we show that CsBaTi$_3$F$_{12}$ has a gapped ground state and features a sequence of quantum plateaus at 1/3 and 2/3 of the saturation magnetization.",
+    "authors": [
+      "Pratyay Ghosh",
+      "Daniel Guterding",
+      "Akira Matsuo",
+      "Koichi Kindo",
+      "Taketo Nakatani",
+      "Chishiro Michioka",
+      "Harald O. Jeschke",
+      "Hiroaki Ueda"
+    ],
+    "published": "2026-12-01T18:59:33Z",
+    "primary": "cond-mat.str-el",
+    "comment": "8+10 pages, 5+7 figures",
+    "url": "https://arxiv.org/abs/2612.02449",
+    "pdf": "https://arxiv.org/pdf/2612.02449v1"
+  },
+  "2612.02415": {
+    "id": "2612.02415",
+    "title": "The Nikodym Set problem over finite fields",
+    "abstract": "A Nikodym set over finite fields is a set of points $N \\subseteq \\mathbb{F}_q^d$ such that for each point $p$ in $\\mathbb{F}_q^d$, there is a line $\\ell$ passing $p$ such that $\\ell \\backslash \\{p\\} \\subseteq N$. We show that for all prime $q$, the smallest Nikodym set in $\\mathbb{F}_q^d$ has size $q^d - q^{d - 2^{1 - d} - o(1)}$.",
+    "authors": [
+      "Ting-Wei Chao",
+      "Zach Hunter",
+      "Cosmin Pohoata",
+      "Hung-Hsun Hans Yu",
+      "Shengtong Zhang"
+    ],
+    "published": "2026-12-01T18:51:27Z",
+    "primary": "math.CO",
+    "comment": "21 pages. A Lean proof of the main theorem was registered on Palomar as PALOMAR-2026-09-06-000002 v1",
+    "url": "https://arxiv.org/abs/2612.02415",
+    "pdf": "https://arxiv.org/pdf/2612.02415v1"
+  },
+  "2612.02339": {
+    "id": "2612.02339",
+    "title": "Direct tracking finds no light-induced slowing of carbon nanotube diffusion in water",
+    "abstract": "Light has been reported to slow the diffusion of single-walled carbon nanotubes in water by up to 50%, an effect attributed to quantum friction between excitons and water. The main evidence came from fluorescence correlation spectroscopy. Here we track nanotubes of the same product directly, both shorter nanotubes (ca. 1 micrometer long, whose orientations are blurred at our frame rate) and longer nanotubes (ca. 2 micrometers long, whose orientations are resolvable). For the shorter nanotubes, after removing the bias from intensity-dependent detection, the diffusion coefficient changes over a twentyfold range of intensity are zero within the statistical uncertainty, 0.2 plus/minus 0.5% per kW cm-2 (estimate plus/minus SE). This is inconsistent with the decrease of at least 1.6% per kW cm-2 implied by the reported dependence. For the longer nanotubes, tracked over a two-fold range of intensity, we find no significant change in translational or rotational diffusion when the intensity is increased or decreased.",
+    "authors": [
+      "Yining Gan",
+      "Qi Pan",
+      "Steve Granick"
+    ],
+    "published": "2026-12-01T18:04:51Z",
+    "primary": "cond-mat.soft",
+    "comment": "9 pages, 3 figures",
+    "url": "https://arxiv.org/abs/2612.02339",
+    "pdf": "https://arxiv.org/pdf/2612.02339v1"
+  },
+  "2612.02177": {
+    "id": "2612.02177",
+    "title": "Interfacial water solvates electrons in narrow-band 2D materials",
+    "abstract": "Interfaces between liquids and 2D materials are central to energy storage, nanofluidic and electrochemical systems. A liquid is usually assumed to act on a material's electrons only through static screening. Yet polar liquids such as water are far from static, hosting charge fluctuations at terahertz frequencies. Here, we show that water can solvate the frontier-orbital electrons of 2D materials, turning coherent band transport into correlated dynamics of \"hydropolarons\". Combining a field theory of the liquid-electron system with quantum embedding, we establish two solvation regimes. At strong coupling, electrons self-trap and hop between sites following Marcus electron-transfer theory; at much weaker coupling, a transient form of solvation persists, characterized by slow and correlated charge dynamics. Integrating molecular dynamics and first-principles downfolding into this framework, we predict transient solvation at the water-$\\rm Nb_3Br_8$ interface, and strong solvation in moiré transition-metal dichalcogenides: in a $\\rm WSe_2/WS_2$ heterobilayer at room temperature, water turns bad-metallic transport into hopping of solvated electrons. Our results establish liquids as a dynamic handle on the correlated electronic properties of 2D materials, and bridge correlated electron physics with electrochemistry and nanofluidics.",
+    "authors": [
+      "Hao Lu",
+      "Jacques Mandriota",
+      "Mikołaj J. Gawkowski",
+      "Benjamin X. Shi",
+      "Venkat Kapil",
+      "Erik G. C. P. van Loon",
+      "Malte Rösner",
+      "Nikita Kavokine"
+    ],
+    "published": "2026-12-01T16:35:28Z",
+    "primary": "cond-mat.mes-hall",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.02177",
+    "pdf": "https://arxiv.org/pdf/2612.02177v1"
   }
 }

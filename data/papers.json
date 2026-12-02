@@ -2,6 +2,930 @@
   "count": 80,
   "papers": [
     {
+      "id": "2612.00592",
+      "field": "bio",
+      "source": "arXiv",
+      "source_label": "arXiv · q-bio.NC",
+      "published": "2026-12-01",
+      "title_en": "Modeling Human Highway-Merging Decisions as Gaze-Dependent Evidence Accumulation",
+      "title_zh": "司机并线时看哪儿？眼动决定决策",
+      "one_liner": "把司机并线决策建模成“看哪里就积累哪里的证据”，能更好解释并线决定和反应时间。",
+      "why": "并线是学车和坐车都常遇到的事，高中生能直观理解“看一眼后视镜再决定”。论文把“看”和“想”连起来，涉及反应时间、证据积累，和心理学、物理里的“随机过程”都能搭上边。",
+      "sections": {
+        "background": "以前用“漂移扩散模型”模拟司机决策时，通常假设司机同时感知所有信息，证据只来自一个来源。但并线时司机必须在后视镜（看目标车道来车）和前窗（看还剩多少并线距离）之间切换视线，旧模型解释不了这种“看哪儿才用哪儿”的情况。",
+        "method": "研究者提出一个新模型：决策的证据来自两个来源，漂移率（证据积累速度）由两者共同决定，但有一个“视线门控”机制，只给当前正在看的那一路证据加权。他们用“Now-or-Never”数据集检验，里面包含8600多次真实人类并线决策和眼动记录。",
+        "finding": "新模型比简单变体更好地同时拟合“决定”和“反应时间”的联合分布。它还解释了一个实际观察：时间紧迫时，司机减少看后视镜的次数，但决策表现并不像旧模型预测的那么差，因为看前窗的信息被更重地加权了。",
+        "impact": "对设计辅助驾驶和自动驾驶系统有用：机器要理解人什么时候看哪里、信息如何进入决策。也可能帮助评估驾驶安全。不过论文基于视频实验，真实道路更复杂，结论需要进一步验证。"
+      },
+      "analogy": "就像考试时你只有一支笔，翻到哪页才能用哪页的公式。并线时眼睛就是那支笔：看后视镜时用“来车速度”这条证据，看前窗时用“剩余距离”这条证据，最后综合成一个“并还是等”的决定。",
+      "terms": [
+        {
+          "t": "漂移扩散模型",
+          "d": "把决策看成噪声中证据逐渐累积，累积到阈值就做决定。论文用它模拟司机并线决策和反应时间。"
+        },
+        {
+          "t": "漂移率",
+          "d": "证据累积的平均速度，越大越容易快速做决定。论文里由后视镜和前窗两路证据共同决定。"
+        },
+        {
+          "t": "视线门控",
+          "d": "只让当前注视的信息进入决策的机制。论文用它解释司机切换视线时证据权重的变化。"
+        },
+        {
+          "t": "反应时间",
+          "d": "从出现情况到做出决定的时间。论文用它和决定一起检验模型。"
+        },
+        {
+          "t": "证据积累",
+          "d": "把零散信息一点点加总成倾向的过程。论文里指司机综合来车速度和剩余距离形成并线倾向。"
+        },
+        {
+          "t": "眼动追踪",
+          "d": "用设备记录眼睛看哪里、看多久。论文用视频眼动实验收集司机并线时的注视数据。"
+        }
+      ],
+      "tags": [
+        "驾驶",
+        "决策",
+        "眼动"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Muhammad Akmal Mohammed Zaffir",
+        "Takahiro Wada",
+        "Arkady Zgonnikov"
+      ],
+      "abstract": "Models of human driver behavior support the development and testing of advanced driver assistance and automated driving systems, from interaction-aware planning to safety validation in simulation. Drift-diffusion models (DDMs), which describe decision-making as the accumulation of noisy evidence, are a promising tool for modeling human drivers' decisions and response times across a variety of safety-critical traffic scenarios. However, existing driving DDMs typically derive evidence from a single source and assume that drivers continuously perceive all relevant information. This limits the application of DDMs to scenarios such as highway merging, where drivers must switch their gaze between the side mirror (which conveys the kinematics of the target-lane vehicle) and the front view (which conveys the remaining time in the merging lane). This paper presents a novel DDM that incorporates gaze as an input to the driver's decision-making process. In our model, the drift rate is jointly determined by two evidence sources, with a gaze-gating mechanism that weights each source according to whether it is currently attended. We evaluate the model on the Now-or-Never dataset, which contains over 8,600 human highway merging decisions from a video-based eye-tracking experiment. The proposed model outperforms simpler variants in capturing the joint distributions of decisions and response times, and explains the empirical observation that, under time pressure, reduced mirror glancing is associated with more assertive merging decisions. These findings highlight the importance of accounting for visual attention in models of driver decision-making, and pave the way for gaze-aware driver models that support the development and testing of ADAS and ADS in scenarios with divided attention.",
+      "url": "https://arxiv.org/abs/2612.00592",
+      "pdf": "https://arxiv.org/pdf/2612.00592v1"
+    },
+    {
+      "id": "2612.01160",
+      "field": "bio",
+      "source": "arXiv",
+      "source_label": "arXiv · q-bio.NC",
+      "published": "2026-12-01",
+      "title_en": "Communicative goals shape the survival of linguistic diversity under social contact",
+      "title_zh": "语言为啥有的同化有的保留？社交目标说了算",
+      "one_liner": "用1080人实验发现：群体接触时，若只为互相听懂，语言差异会快速消失；若还想表明“我是谁”，差异能保留下来。",
+      "why": "高中生每天都在和不同圈子的人说话，能直接体会“口音/用词”会变。这篇论文用游戏化实验把“想被听懂”和“想被认出是圈内人”拆开，结论清楚，还能联系课本里的“语言与社会”。",
+      "sections": {
+        "background": "以前研究语言变化，要么观察真实社区，但说话人的动机和社交网络缠在一起，分不清谁在起作用；要么在实验室里做小规模实验，但很少同时控制“交流目标”和“接触模式”。所以“为什么有的语言差异消失、有的保留”一直没被干净地拆开。",
+        "method": "研究者招募1080人，分成120个9人小组。先让每3人小组给不熟悉的形状起名字，形成自己的叫法。然后操纵两件事：小组是继续分开还是混合；说话人只被奖励“让对方听懂”，还是额外奖励“被认出是原组成员”。最后看他们的命名约定怎么变。",
+        "finding": "即使没有明确奖励“表明身份”，小组也会自然形成能区分组别的叫法。混合后，若只追求互相听懂，差异迅速缩小；若还追求表明身份，差异能维持（但不扩大），代价是沟通效率降低。提前告诉他们会混合，并没有明显改变最初约定的形成。",
+        "impact": "说明语言多样性不一定是“沟通失败”，可能是有意维持社会身份的结果。对理解方言保护、网络社群黑话、甚至跨文化沟通都有启发，但论文只做了实验室游戏，真实社会更复杂。"
+      },
+      "analogy": "就像两个班一起上选修课：如果只求合作完成任务，大家很快会用同一套简称；但如果还想让别人知道“我是几班的”，就会保留一些本班才懂的叫法，哪怕沟通稍微费劲。",
+      "terms": [
+        {
+          "t": "语言约定",
+          "d": "一群人共同同意用某个词指某个东西，比如都管那种形状叫“dax”。论文里用它衡量群体语言差异。"
+        },
+        {
+          "t": "社会身份",
+          "d": "一个人属于哪个群体、想被别人看成哪类人。论文里指说话人希望被认出是原小组的人。"
+        },
+        {
+          "t": "沟通效率",
+          "d": "双方多快多准地互相理解。论文里用奖励“被听懂”来操作，效率降低表现为理解变难。"
+        },
+        {
+          "t": "预注册实验",
+          "d": "在做实验前公开研究计划和假设，防止事后挑结果。论文用它保证结论可信。"
+        },
+        {
+          "t": "混合接触",
+          "d": "原来分开的小组开始互相交流。论文里指不同小组的人被放到一起说话。"
+        },
+        {
+          "t": "群体差异",
+          "d": "不同小组在用语上的不同。论文里用听者能否根据叫法判断说话人来自哪组来测量。"
+        }
+      ],
+      "tags": [
+        "语言",
+        "社会心理学",
+        "实验"
+      ],
+      "difficulty": 1,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "Alicia M. Chen",
+        "Rebecca Saxe",
+        "Robert D. Hawkins"
+      ],
+      "abstract": "When communities come into contact, their ways of speaking often become more similar. Yet sometimes, differences between groups persist. Why does this happen? These contrasting outcomes may reflect two basic motivations for using language: to be understood, and to express social identity. Yet how these motivations shape the trajectory of linguistic change remains unclear, because speakers' motivations are intertwined with patterns of social interaction in natural communities. Here we independently manipulated communicative goals and patterns of interaction in a large-scale, preregistered experiment (n = 1080 participants across 120 nine-person populations). Groups of three first developed their own names for unfamiliar shapes while communicating only with one another. We then manipulated whether groups remained separate or mixed, and whether speakers were rewarded solely for being understood or also for being recognized as members of their original group. Even without explicit incentives to express social identity, groups developed distinct linguistic conventions that allowed listeners to identify group membership. When groups mixed, these differences rapidly diminished when speakers sought only to be understood. By contrast, the goal of expressing social identity helped sustain (but not amplify) existing differences, at a cost to communicative efficiency. Anticipating this social goal did not detectably alter the initial formation of conventions. Linguistic differences can thus emerge and acquire social meaning through ordinary efforts to communicate, and subsequently be sustained by speakers' motivations to express their social identity.",
+      "url": "https://arxiv.org/abs/2612.01160",
+      "pdf": "https://arxiv.org/pdf/2612.01160v1"
+    },
+    {
+      "id": "2612.02083",
+      "field": "chip",
+      "source": "arXiv",
+      "source_label": "arXiv · cs.HC",
+      "published": "2026-12-01",
+      "title_en": "High-density, conformable temporary tattoo electrodes enable decoding hand gestures from intrinsic hand muscles",
+      "title_zh": "临时纹身电极贴手上，解码手势准确率超97%",
+      "one_liner": "研究者做出约5微米厚的临时纹身电极阵列，贴在手掌和手背，从手部深层肌肉记录电信号，能识别12种手势，动态条件下中位准确率最高97.5%，静态下99.9%。",
+      "why": "你玩手机、比手势，未来可能不用摄像头，贴一张‘纹身贴’就行。这篇论文把柔性电子、机器学习用在人机交互上，和日常经验直接挂钩，还能看到‘从信号到分类’的完整链条。",
+      "sections": {
+        "background": "手部内在肌很小、位置深、彼此挨得近，普通表面电极很难只听到某一块肌肉的‘独奏’。手一动，皮肤弯曲拉伸，电极容易移位、接触不良，甚至同时收到多块肌肉混在一起的信号，所以动态手势识别一直很难做稳。",
+        "method": "他们用干式临时纹身电极做成高密度阵列，分别贴在手掌和手背，厚度约5微米，能像纹身一样贴合皮肤。采集17名参与者的表面肌电信号，再用机器学习模型把信号映射到12种手势，分动态和静态两种条件测试分类准确率。",
+        "finding": "在动态条件下，手势分类的中位准确率达到97.5%；在静态条件下达到99.9%。其中一名参与者的高密度记录还足以重建更细的手部动作。说明这种超薄贴合电极能在手部运动时稳定抓到肌肉特异性信号，而不是靠摄像头看手型。",
+        "impact": "可能让手势控制、假肢操作、虚拟现实输入变得更轻便，不依赖摄像头和笨重电极。它也提示：未来人机接口的瓶颈可能不在算法，而在‘怎么舒服地贴上传感器’。目前样本只有17人，离日常产品还有距离。"
+      },
+      "analogy": "就像把一张会导电的纹身贴贴在手背上，手怎么动它都跟着皱、跟着弯，不会像硬贴片那样翘边掉线，于是能一直听清手里面每块小肌肉的‘悄悄话’。",
+      "terms": [
+        {
+          "t": "表面肌电信号（sEMG）",
+          "d": "肌肉收缩时皮肤表面测到的电信号。论文用它判断手部肌肉在做什么动作，是手势识别的主要输入。"
+        },
+        {
+          "t": "高密度表面肌电（HD-sEMG）",
+          "d": "用很多密集小电极同时记录肌电，能区分挨得很近的肌肉。论文靠它从手部深层小肌肉拿到更细的信号。"
+        },
+        {
+          "t": "临时纹身电极（TTE）",
+          "d": "像纹身贴一样贴在皮肤上的超薄干电极。论文里厚度约5微米，能在手弯曲时保持贴合，减少运动伪影。"
+        },
+        {
+          "t": "内在手肌",
+          "d": "手掌内部负责精细动作的小肌肉。它们位置深、体积小，论文要解决的就是如何无创地单独记录它们。"
+        },
+        {
+          "t": "动态条件",
+          "d": "手正在做动作时采集信号。论文里动态手势分类中位准确率为97.5%，比静态更难。"
+        },
+        {
+          "t": "静态条件",
+          "d": "手保持某个姿势不动时采集信号。论文里静态手势分类中位准确率达99.9%，作为对照。"
+        },
+        {
+          "t": "机器学习分类",
+          "d": "让计算机从样本中学习信号与手势的对应关系。论文用它对12种手势做自动识别，并报告准确率。"
+        }
+      ],
+      "tags": [
+        "柔性电子",
+        "人机交互",
+        "手势识别"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "Valentina Giannotti",
+        "Leonardo Magnolfi",
+        "Marina Galliani",
+        "Dario Farina",
+        "Francesco Greco",
+        "Deren Y. Barsakcioglu",
+        "Laura M. Ferrari"
+      ],
+      "abstract": "The coordinated activation of the intrinsic hand muscles enables the precise force control required for fine manipulation. However, recording their electrophysiological activity non-invasively remains challenging because of their small size, anatomical depth, and close spatial arrangement. The difficulty is further amplified during hand movements, when the skin undergoes substantial bending, stretching, and wrinkling, causing conventional surface electrodes to shift, lose contact, or bridge multiple muscles. Consequently, the bulk, rigidity, and limited conformability of traditional electrode arrays make them poorly suited for stable, muscle-specific recordings during dynamic hand movements, despite recent advances in flexible sensor technologies. Here, we present dry temporary tattoo electrode (TTE) arrays for high-density surface electromyography (HD-sEMG) that enable recording from the intrinsic hand musculature. We further show the decoding of 12 hand gestures under both dynamic and isometric conditions based on these recordings. Designed for both the palmar and dorsal surfaces of the hand, the arrays have a thickness of approximately 5 $μ$m, enabling conformal skin contact with minimal obtrusiveness. Using palmar and dorsal TTE arrays, we acquired a dataset from 17 participants and achieved median gesture classification accuracies of up to 97.5% and 99.9% under dynamic and isometric conditions, respectively. In one participant, HD-sEMG recordings enabled the reconstruction of 15 joint angles, with a median normalised mean absolute error (NMAE) of approximately 5.3%. These results open new avenues for studying hand biomechanics and neuromechanical control, and support the development of unobtrusive human-machine interfaces and control systems for assistive devices.",
+      "url": "https://arxiv.org/abs/2612.02083",
+      "pdf": "https://arxiv.org/pdf/2612.02083v1"
+    },
+    {
+      "id": "2612.02177",
+      "field": "chip",
+      "source": "arXiv",
+      "source_label": "arXiv · cond-mat.mes-hall",
+      "published": "2026-12-01",
+      "title_en": "Interfacial water solvates electrons in narrow-band 2D materials",
+      "title_zh": "水不只是溶剂：它能让二维材料里的电子‘穿上水外套’",
+      "one_liner": "理论研究发现，水界面的极性涨落可以‘溶剂化’二维材料的前线电子，形成水极化子，把原本相干的能带输运变成跳跃式或慢速关联的电荷运动。",
+      "why": "课本里水常被当成背景溶剂，这篇论文说水能直接改变电子行为，把电化学和凝聚态物理连起来。对理解电池、纳米流体甚至二维器件都有启发，概念新但可以讲清楚。",
+      "sections": {
+        "background": "液体和二维材料接触的界面在储能、纳流控、电化学里很常见，但通常假设液体只通过静态屏蔽影响电子。水分子有极性、会转动，在太赫兹频率有电荷涨落，这些动态效应对电子输运的影响此前没有被系统纳入。",
+        "method": "他们建立液体-电子系统的场论，结合量子嵌入方法，区分强耦合和弱耦合两种溶剂化区间；再把分子动力学和第一性原理降维方法接进框架，预测水与Nb3Br8界面的瞬态溶剂化，以及WSe2/WS2摩尔超晶格中的强溶剂化。",
+        "finding": "在强耦合下，电子会自陷并在格点间按Marcus电子转移理论跳跃；在弱耦合下，出现瞬态的溶剂化，表现为缓慢且关联的电荷动力学。具体预测：室温下WSe2/WS2异质双层在水界面会从坏金属输运变成溶剂化电子的跳跃。",
+        "impact": "这提示液体可以是调控二维材料电子关联性质的‘动态旋钮’，可能影响未来电化学器件、纳米流体和二维电子器件的设计。目前主要是理论预测，还需要实验直接观测‘水极化子’来验证。"
+      },
+      "analogy": "电子原本像在光滑冰面上滑行，水分子像一群会晃动的小磁铁，围上来给电子套上一件‘水外套’，电子就走不动了，只能一跳一跳地挪。",
+      "terms": [
+        {
+          "t": "二维材料",
+          "d": "厚度只有几个原子层的材料，电子被限制在平面内运动。论文研究水与这类材料界面上的电子行为。"
+        },
+        {
+          "t": "溶剂化",
+          "d": "溶剂分子包围并稳定带电粒子。论文指水分子包围电子，改变其能量和运动方式，形成水极化子。"
+        },
+        {
+          "t": "水极化子",
+          "d": "电子与水分子极化涨落耦合形成的准粒子。论文用它描述水界面电子从能带输运变为跳跃或慢速关联运动。"
+        },
+        {
+          "t": "能带输运",
+          "d": "电子在周期性晶格中像波一样相干传播。论文指出水界面可能把它变成跳跃式输运。"
+        },
+        {
+          "t": "Marcus电子转移理论",
+          "d": "描述电子在分子间跳跃速率的经典理论。论文在强耦合区间用它解释溶剂化电子的格点间跳跃。"
+        },
+        {
+          "t": "摩尔超晶格",
+          "d": "两层二维材料轻微扭转或晶格失配形成的大周期图案。论文在WSe2/WS2异质双层中研究水对电子的影响。"
+        },
+        {
+          "t": "量子嵌入",
+          "d": "把复杂系统分成几块分别精确处理的计算方法。论文用它把液体环境和电子系统耦合起来。"
+        },
+        {
+          "t": "太赫兹频率",
+          "d": "每秒约一万亿次振荡的频率。论文用水在太赫兹频段的电荷涨落说明液体不是静态的。"
+        }
+      ],
+      "tags": [
+        "二维材料",
+        "界面物理",
+        "电化学"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": false,
+      "authors": [
+        "Hao Lu",
+        "Jacques Mandriota",
+        "Mikołaj J. Gawkowski",
+        "Benjamin X. Shi",
+        "Venkat Kapil",
+        "Erik G. C. P. van Loon",
+        "Malte Rösner",
+        "Nikita Kavokine"
+      ],
+      "abstract": "Interfaces between liquids and 2D materials are central to energy storage, nanofluidic and electrochemical systems. A liquid is usually assumed to act on a material's electrons only through static screening. Yet polar liquids such as water are far from static, hosting charge fluctuations at terahertz frequencies. Here, we show that water can solvate the frontier-orbital electrons of 2D materials, turning coherent band transport into correlated dynamics of \"hydropolarons\". Combining a field theory of the liquid-electron system with quantum embedding, we establish two solvation regimes. At strong coupling, electrons self-trap and hop between sites following Marcus electron-transfer theory; at much weaker coupling, a transient form of solvation persists, characterized by slow and correlated charge dynamics. Integrating molecular dynamics and first-principles downfolding into this framework, we predict transient solvation at the water-$\\rm Nb_3Br_8$ interface, and strong solvation in moiré transition-metal dichalcogenides: in a $\\rm WSe_2/WS_2$ heterobilayer at room temperature, water turns bad-metallic transport into hopping of solvated electrons. Our results establish liquids as a dynamic handle on the correlated electronic properties of 2D materials, and bridge correlated electron physics with electrochemistry and nanofluidics.",
+      "url": "https://arxiv.org/abs/2612.02177",
+      "pdf": "https://arxiv.org/pdf/2612.02177v1"
+    },
+    {
+      "id": "2612.02180",
+      "field": "chip",
+      "source": "arXiv",
+      "source_label": "arXiv · physics.app-ph",
+      "published": "2026-12-01",
+      "title_en": "Shape-Engineered Field-Free Voltage-Controlled Magnetic Tunnel Junction Entropy Source",
+      "title_zh": "把磁性隧道结做成椭圆，不用外磁场也能当随机数源",
+      "one_liner": "研究者把电压控制磁性隧道结做成80×40纳米的椭圆形，利用形状各向异性替代外部磁场，在无磁场条件下产生随机比特流，配合简单电路通过NIST随机性测试，准确率97%。",
+      "why": "手机加密、抽奖、仿真都要用随机数。这篇论文用芯片里的一个纳米小柱子产生真随机，还解决了‘必须外加磁场’的麻烦，和物理课上的磁性、概率都有联系。",
+      "sections": {
+        "background": "电压控制磁性隧道结——一种靠电压改变磁化方向的小器件——本来有希望做低能耗随机数源。但之前的方案需要从外面加磁场来打破对称，否则随机翻转不够随机；外磁场又难在芯片上大规模集成，所以卡在‘能演示、难阵列化’。",
+        "method": "他们把垂直磁化的电压控制磁性隧道结加工成80×40纳米的椭圆形，让形状本身产生面内单轴各向异性，代替外磁场。用模拟比较椭圆和圆形器件的随机翻转行为，并在同一晶圆上做20对器件做实验对比，再配一个轻量线性反馈移位寄存器电路做后处理。",
+        "finding": "模拟显示椭圆几何比圆形更快达到对称随机翻转，而且所需电压更低；实验上，在同样无磁场脉冲条件下，椭圆器件产生的比特流偏差更小。配合调理电路后，在NIST SP 800-22随机性测试套件上达到97%的通过准确率。",
+        "impact": "可能让真随机数源更容易做成片上阵列，用于硬件安全、概率计算等。它说明‘几何形状’本身可以当设计参数来替代外场，对做低功耗安全芯片有启发。不过97%是统计测试通过率，不等于所有随机性指标都完美。"
+      },
+      "analogy": "就像掷硬币，如果硬币两面完全对称，结果才够随机；以前得靠外加磁场这个‘隐形的手’把硬币扶正，现在把硬币本身做成椭圆，它自己就更容易公平地翻面。",
+      "terms": [
+        {
+          "t": "磁性隧道结（MTJ）",
+          "d": "两层磁性材料夹一层绝缘层的纳米器件，磁化方向不同则电阻不同。论文用它作为产生随机比特的物理单元。"
+        },
+        {
+          "t": "电压控制磁性隧道结（V-MTJ）",
+          "d": "靠加电压而不是电流来改变磁化的磁性隧道结。论文用它实现低能耗的随机翻转，并去掉外磁场。"
+        },
+        {
+          "t": "形状各向异性",
+          "d": "器件形状不对称导致磁性有容易磁化的方向。论文把器件做成椭圆，用这种效应代替外部磁场。"
+        },
+        {
+          "t": "随机比特流",
+          "d": "一串0和1，每个比特不可预测。论文的目标就是让这种比特流足够随机，用于加密或概率计算。"
+        },
+        {
+          "t": "NIST SP 800-22",
+          "d": "一套检验随机数质量的统计测试标准。论文用它的通过率来衡量比特流随机性，达到97%。"
+        },
+        {
+          "t": "线性反馈移位寄存器（LFSR）",
+          "d": "一种简单的数字电路，能对比特流做混合处理。论文用它做轻量后处理，改善随机性。"
+        },
+        {
+          "t": "概率计算",
+          "d": "用随机比特的概率来表示和计算的一类计算方式。论文把这种随机数源列为可能的应用方向。"
+        }
+      ],
+      "tags": [
+        "自旋电子学",
+        "硬件安全",
+        "随机数"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": false,
+      "authors": [
+        "Jordan Athas",
+        "Eleonora Raimondo",
+        "Christian Duffee",
+        "Noraica Davila Melendez",
+        "Jordan A. Katine",
+        "Giovanni Finocchio",
+        "Pedram Khalili Amiri"
+      ],
+      "abstract": "Compact physical random number generators are important for hardware security, probabilistic algorithms, and emerging unconventional computing systems. Voltage-controlled magnetic tunnel junctions (V-MTJs) offer a route to low-energy, time-gated entropy generation, but previous implementations required externally applied magnetic fields, limiting integration into scalable on-chip arrays. Here we demonstrate that V-MTJ nanopillar shape can replace external magnetic biasing, enabling a magnetic-field-free V-MTJ entropy source through engineered in-plane shape-induced anisotropy. By patterning perpendicularly magnetized V-MTJs into an 80 x 40 nm elliptical geometry, we introduce a uniaxial in-plane anisotropy that modifies the voltage-driven relaxation pathway during energy barrier suppression. Simulations show that the elliptical geometry reaches symmetric stochastic switching faster and at lower voltage than circular devices, while supporting field-free precessional dynamics that are absent in the circular geometry. Experimentally, 20 pairs of elliptical and circular devices, fabricated in close proximity on the same wafer, show that elliptical devices produce lower bitstream bias under identical field-free pulsing conditions. Combined with a lightweight linear-feedback shift-register-inspired conditioning circuit, the elliptical devices achieve 97% accuracy on the NIST SP 800-22 statistical test suite. The measured bitstreams provide probabilistic computing performance comparable to pseudorandom generators while substantially reducing the estimated transistor count.",
+      "url": "https://arxiv.org/abs/2612.02180",
+      "pdf": "https://arxiv.org/pdf/2612.02180v1"
+    },
+    {
+      "id": "2612.02317",
+      "field": "bio",
+      "source": "arXiv",
+      "source_label": "arXiv · physics.bio-ph",
+      "published": "2026-12-01",
+      "title_en": "GPU-parallel flicker spectroscopy of red blood cell populations",
+      "title_zh": "一次拍几千个红细胞，测出它们的软硬",
+      "one_liner": "用GPU加速分析普通显微镜视频，同时追踪4729个红细胞的膜抖动，测出每个细胞的弯曲刚度、张力和骨架约束。",
+      "why": "红细胞、显微镜、GPU都是高中生能接触到的概念。论文把“细胞膜在抖”这种肉眼看不见的事，变成能批量测量的机械地图，还能看出不同献血者之间的差异，很能激发对生物物理的兴趣。",
+      "sections": {
+        "background": "红细胞膜会自发抖动，抖动的模式藏着膜的软硬信息，这套分析叫“闪烁光谱”。但过去主要一次只测一个细胞，因为要逐帧追踪细胞轮廓，计算量大，没法做群体研究。所以“细胞群体里机械性质有多大差异”一直很难回答。",
+        "method": "研究者把深度学习选细胞、GPU批量亚像素轮廓追踪和运动校正结合起来，在普通明场视频里同时追踪所有合格红细胞。追踪细胞数从1个增加到7个，耗时只多11%。然后用仪器校正后的“受限Helfrich模型”算出每个细胞的有效弯曲刚度、张力和细胞骨架约束。",
+        "finding": "在6名健康献血者的4729个红细胞上，方法能分辨出献血者之间的机械差异，还能检测到槲皮素（一种植物化合物）处理引起的膜扰动。这说明普通视频显微镜可以变成细胞群体的“机械地图”，而不只是看形态。",
+        "impact": "为“机械细胞术”提供了新框架：以后可能用廉价显微镜批量筛查细胞机械性质，辅助研究贫血、感染等与红细胞变形有关的疾病。不过目前只做了健康献血者和一种扰动，临床价值还需更多验证。"
+      },
+      "analogy": "就像用手机拍一群人跳舞：以前只能盯着一个人分析动作，现在用GPU同时追踪几千人，还能从每个人的抖动幅度看出谁“软”谁“硬”，甚至看出不同队伍的风格差异。",
+      "terms": [
+        {
+          "t": "闪烁光谱",
+          "d": "通过分析细胞膜自发抖动的模式来推算膜力学性质的方法。论文用它测量红细胞的弯曲刚度等。"
+        },
+        {
+          "t": "Helfrich模型",
+          "d": "描述膜弯曲能量与曲率关系的物理模型。论文用它的“受限”版本从抖动中反推膜参数。"
+        },
+        {
+          "t": "弯曲刚度",
+          "d": "膜抵抗弯曲的强弱，越大越“硬”。论文为每个红细胞估计这个值。"
+        },
+        {
+          "t": "膜张力",
+          "d": "膜被拉紧的程度，影响抖动幅度。论文把它和弯曲刚度一起估计。"
+        },
+        {
+          "t": "细胞骨架约束",
+          "d": "膜下蛋白网络对膜抖动的限制。论文用模型参数描述这种约束的强弱。"
+        },
+        {
+          "t": "GPU并行",
+          "d": "用显卡同时做大量计算。论文靠它把逐细胞追踪加速到能处理群体规模。"
+        },
+        {
+          "t": "亚像素轮廓追踪",
+          "d": "在小于一个像素的精度上跟踪细胞边缘。论文用它保留膜抖动的细节。"
+        },
+        {
+          "t": "机械细胞术",
+          "d": "像流式细胞术那样批量测量细胞机械性质的方法。论文把它作为应用方向提出。"
+        }
+      ],
+      "tags": [
+        "红细胞",
+        "生物物理",
+        "显微成像"
+      ],
+      "difficulty": 2,
+      "minutes": 5,
+      "pick": false,
+      "authors": [
+        "Jorge Barcenilla González",
+        "Sandra Montalvo-Quirós",
+        "Claudia Varela-Guisasola",
+        "Carlos del Pozo-Rojas",
+        "Lorena Álvarez Pérez",
+        "Jose M. Sánchez Velázquez",
+        "Fernando Díaz de María",
+        "Francisco Monroy",
+        "Diego Herráez-Aguilar"
+      ],
+      "abstract": "The spontaneous membrane fluctuations of red blood cells (RBCs), known as flickering, provide access to membrane mechanics within Helfrich's curvature-elasticity framework. However, contour-based flicker spectroscopy has remained predominantly a single-cell technique, limiting its applicability to population-scale studies. Here, we introduce GPU-parallel flicker spectroscopy to interrogate simultaneously all eligible RBCs within a conventional brightfield recording. Combining deep-learning-based cell selection with GPU-batched sub-pixel contour tracking and motion correction, the method preserves the spatial, temporal and modal structure of individual membrane fluctuations. Increasing the number of tracked cells from one to seven increases the tracking time by only 11%. An instrument-corrected, confined Helfrich model yields cell-resolved estimates of effective bending rigidity, tension and cytoskeletal confinement, complemented by spatially resolved descriptors of membrane dynamics. This multiscale representation transforms conventional videomicroscopy into mechanical maps of cell populations. We demonstrate the method on 4,729 RBCs from six healthy donors, resolving donor-dependent mechanical heterogeneity and detecting the response to a controlled membrane perturbation by quercetin. By extending Helfrich-based membrane fluctuation spectroscopy to the population scale, this technology provides a framework for fluctuation-based mechano-cytometry.",
+      "url": "https://arxiv.org/abs/2612.02317",
+      "pdf": "https://arxiv.org/pdf/2612.02317v1"
+    },
+    {
+      "id": "2612.02339",
+      "field": "chem",
+      "source": "arXiv",
+      "source_label": "arXiv · cond-mat.soft",
+      "published": "2026-12-01",
+      "title_en": "Direct tracking finds no light-induced slowing of carbon nanotube diffusion in water",
+      "title_zh": "直接追踪发现光并不减慢水中碳纳米管扩散",
+      "one_liner": "通过直接追踪单个碳纳米管，发现光照强度变化二十倍，其扩散系数变化在统计误差内为零，否定了之前报道的光致减速效应。",
+      "why": "这篇论文涉及一个有趣的科学争议：光能否减慢水中碳纳米管的扩散。高中生学过扩散和光与物质相互作用的基础，能理解实验设计。研究结果强调直接测量和统计检验的重要性，培养批判性思维。",
+      "sections": {
+        "background": "之前有研究报道，光可以减慢水中单壁碳纳米管的扩散，最多减慢50%，并归因于激子与水的量子摩擦。主要证据来自荧光相关光谱。但这种方法可能受强度依赖性检测偏差影响，导致结果不可靠。因此需要更直接的追踪方法来验证。",
+        "method": "研究人员直接追踪同批碳纳米管，包括约1微米长的短管（取向模糊）和约2微米长的长管（取向可分辨）。他们改变光照强度，测量扩散系数。对于短管，他们去除了强度依赖性检测带来的偏差，然后在二十倍强度范围内比较扩散系数。对于长管，在兩倍强度范围内测量平移和旋转扩散。",
+        "finding": "对于短管，扩散系数变化为每千瓦每平方厘米0.2±0.5%，在统计误差内为零，与之前报道的至少1.6%的下降不一致。对于长管，光照强度增加或减少时，平移和旋转扩散均无显著变化。因此，没有证据表明光会减慢碳纳米管在水中的扩散。",
+        "impact": "这项研究纠正了之前的错误认识，提醒人们荧光相关光谱可能存在系统偏差。它展示了直接追踪方法在验证扩散行为中的可靠性，可能促使重新审视光与纳米材料相互作用的类似研究。对纳米流体和生物传感等领域有参考价值。"
+      },
+      "analogy": "就像有人说灯光能让水中的小棍子游得慢，但这次我们直接盯着小棍子看，发现无论灯亮灯暗，它们游的速度其实没变。之前的结论可能是观察方法本身带来的错觉。",
+      "terms": [
+        {
+          "t": "碳纳米管",
+          "d": "由碳原子卷成的中空圆柱，直径纳米级，论文中研究它在水中的扩散行为。"
+        },
+        {
+          "t": "扩散系数",
+          "d": "描述粒子扩散快慢的物理量，单位是平方米每秒，论文中测量它是否随光照变化。"
+        },
+        {
+          "t": "荧光相关光谱",
+          "d": "通过分析荧光涨落来测量扩散的方法，之前的研究用它得出光致减速结论，但可能存在偏差。"
+        },
+        {
+          "t": "激子",
+          "d": "光激发产生的电子-空穴对，之前认为激子与水的相互作用导致量子摩擦，从而减慢扩散。"
+        },
+        {
+          "t": "量子摩擦",
+          "d": "量子涨落引起的阻力，之前被用来解释光致减速，但本论文未发现支持证据。"
+        },
+        {
+          "t": "统计误差",
+          "d": "测量结果的不确定度，论文中扩散系数变化在误差范围内为零，说明没有显著效应。"
+        },
+        {
+          "t": "平移扩散",
+          "d": "粒子整体位置移动的扩散，论文中长管的平移扩散未受光照影响。"
+        },
+        {
+          "t": "旋转扩散",
+          "d": "粒子自身旋转的扩散，论文中长管的旋转扩散也未受光照影响。"
+        }
+      ],
+      "tags": [
+        "纳米材料",
+        "扩散",
+        "实验物理"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Yining Gan",
+        "Qi Pan",
+        "Steve Granick"
+      ],
+      "abstract": "Light has been reported to slow the diffusion of single-walled carbon nanotubes in water by up to 50%, an effect attributed to quantum friction between excitons and water. The main evidence came from fluorescence correlation spectroscopy. Here we track nanotubes of the same product directly, both shorter nanotubes (ca. 1 micrometer long, whose orientations are blurred at our frame rate) and longer nanotubes (ca. 2 micrometers long, whose orientations are resolvable). For the shorter nanotubes, after removing the bias from intensity-dependent detection, the diffusion coefficient changes over a twentyfold range of intensity are zero within the statistical uncertainty, 0.2 plus/minus 0.5% per kW cm-2 (estimate plus/minus SE). This is inconsistent with the decrease of at least 1.6% per kW cm-2 implied by the reported dependence. For the longer nanotubes, tracked over a two-fold range of intensity, we find no significant change in translational or rotational diffusion when the intensity is increased or decreased.",
+      "url": "https://arxiv.org/abs/2612.02339",
+      "pdf": "https://arxiv.org/pdf/2612.02339v1"
+    },
+    {
+      "id": "2612.02384",
+      "field": "chem",
+      "source": "arXiv",
+      "source_label": "arXiv · cond-mat.mtrl-sci",
+      "published": "2026-12-01",
+      "title_en": "Enhanced Performance of Grafted Diamond/GaN p-n Diodes via Bilayer Interfacial Engineering and Thermal Budget Optimization",
+      "title_zh": "双层界面工程让金刚石/氮化镓二极管性能大增",
+      "one_liner": "研究人员用超薄氧化铝/氮化硅双层界面和降低的键合温度，造出金刚石/氮化镓p-n二极管，整流比提高22倍，正向电流密度提高29倍，比导通电阻降低40倍。",
+      "why": "这篇论文讲的是如何把两种性能优异的半导体材料——金刚石和氮化镓——贴合在一起做成电子器件。高中生学过二极管和半导体基础，能理解其中的物理概念。研究结果用具体数字展示了界面工程的重要性，贴近现代电子器件的实际应用。",
+      "sections": {
+        "background": "金刚石和氮化镓都是宽禁带半导体，前者导热极好，后者高频高压性能好，把它们结合能做出更强大的电子器件。但两种材料晶格和热膨胀不匹配，直接生长困难。之前有人用超薄氧化铝层把金刚石和氮化镓键合在一起，做出了p-n二极管，但界面处元素互相扩散，p型接触电阻也高，导致正向电流小、电流-电压曲线有回滞，性能不理想。",
+        "method": "研究团队在键合界面插入超薄的氧化铝/氮化硅双层，并降低键合过程中的热预算（即减少高温处理时间和温度），来抑制元素互扩散。他们制备了金刚石/氮化镓p-n二极管，并测量其电流-电压特性，计算整流比、正向电流密度和比导通电阻。同时用结构表征手段观察界面，确认元素扩散减少。",
+        "finding": "与之前的工作相比，新二极管的整流比提高了22倍，正向电流密度提高了29倍，比导通电阻降低了40倍，电流-电压回滞几乎消失。结构表征显示金刚石/氮化镓界面更清晰，元素互扩散减少。这些结果说明双层界面工程和热预算优化能显著提升键合异质结器件的性能。",
+        "impact": "这项研究展示了界面工程在集成不同半导体材料中的关键作用，可能为高性能功率电子和射频器件开辟新途径。金刚石/氮化镓二极管有望在高温、高频、大功率场合替代传统器件，但离实际应用还有距离，需要进一步优化和验证可靠性。"
+      },
+      "analogy": "就像把两块不同材质的积木拼在一起，中间涂上合适的胶水（双层界面），并控制好按压的温度和时间（热预算），让接缝更紧密、更少缝隙，拼出的结构就更结实、更导电。",
+      "terms": [
+        {
+          "t": "宽禁带半导体",
+          "d": "禁带宽度大于2电子伏特的半导体，如金刚石和氮化镓，能承受高电压和高温，在论文中是两种要集成的材料。"
+        },
+        {
+          "t": "p-n二极管",
+          "d": "由p型和n型半导体接触形成的器件，只允许电流单向通过，论文中用它来展示金刚石/氮化镓异质结的性能。"
+        },
+        {
+          "t": "晶格匹配",
+          "d": "两种材料的原子排列周期相近，便于直接生长在一起；金刚石和氮化镓晶格不匹配，所以需要键合技术。"
+        },
+        {
+          "t": "键合",
+          "d": "通过化学或物理作用把两块材料贴合在一起，论文中用超薄氧化铝/氮化硅层辅助键合金刚石和氮化镓。"
+        },
+        {
+          "t": "整流比",
+          "d": "正向电流与反向电流的比值，衡量二极管单向导电性能，论文中提高了22倍。"
+        },
+        {
+          "t": "比导通电阻",
+          "d": "单位面积的通态电阻，越小越好，论文中降低了40倍，意味着器件发热更少、效率更高。"
+        },
+        {
+          "t": "热预算",
+          "d": "制造过程中经历的热处理温度和时间总和，论文中降低热预算以减少元素互扩散。"
+        },
+        {
+          "t": "元素互扩散",
+          "d": "高温下不同材料中的原子互相渗透，导致界面模糊和性能下降，论文用双层界面抑制它。"
+        }
+      ],
+      "tags": [
+        "半导体",
+        "材料科学",
+        "电子器件"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "Tsung-Han Tsai",
+        "Xuanyu Zhou",
+        "Qingxiao Wang",
+        "Luke Suter",
+        "Chenyu Wang",
+        "Aaron Hardy",
+        "Tien Khee Ng",
+        "Yang Liu",
+        "Michael Eller",
+        "Stephanie Liu",
+        "Connor S. Bailey",
+        "Chunbo Zhang",
+        "Matthias Muehle",
+        "Jung-Hun Seo",
+        "Boon S. Ooi",
+        "Katherine Fountaine",
+        "Vincent Gambin",
+        "Zhenqiang Ma"
+      ],
+      "abstract": "Diamond has attracted significant attention for high-performance electronic devices owing to its exceptional electrical and thermal properties. However, integrating diamond with other wide-bandgap semiconductors remains challenging due to lattice and thermal-expansion mismatches. Although diamond/GaN p-n diodes have previously been demonstrated through semiconductor grafting using an ultrathin Al2O3 interfacial layer, their performance was limited by significant elemental interdiffusion at the heterointerface and high on-resistance associated with a non-optimized p-type contact, accompanied by relatively low forward current density and pronounced J-V hysteresis. Here, we demonstrate enhanced diamond/GaN p-n diode performance through interfacial engineering using an ultrathin Al2O3/SiNx bilayer and a reduced bonding thermal budget. Compared with our previous work, the fabricated diodes exhibit a higher (22 times) rectification ratio, increased (29 times) forward current density, reduced (40 times) specific on-resistance, and negligible J-V hysteresis. Structural characterization further reveals a more clearly defined diamond/GaN interface with reduced elemental interdiffusion. These results demonstrate the importance of interfacial engineering for improving the performance of grafted diamond/GaN heterojunction devices.",
+      "url": "https://arxiv.org/abs/2612.02384",
+      "pdf": "https://arxiv.org/pdf/2612.02384v1"
+    },
+    {
+      "id": "2612.02393",
+      "field": "math",
+      "source": "arXiv",
+      "source_label": "arXiv · math.CO",
+      "published": "2026-12-01",
+      "title_en": "The planar Gates of Hell problem via recursive matrix sparsification",
+      "title_zh": "正方形里撒点，误差有多小？",
+      "one_liner": "证明在单位正方形上，任意概率分布都能用 n 个等权重点近似，误差不超过 (½⌈log₂ n⌉+1)/n。",
+      "why": "这个问题从 1970 年代悬到现在，结论干净、数字具体，而且和‘用点近似分布’的直觉紧密相关。高中生能看懂问题本身，也能感受到‘把连续问题离散化’的数学思想。",
+      "sections": {
+        "background": "‘地狱之门’问题问的是：在单位正方形里放 n 个点，让它们尽可能均匀地代表整个正方形上的概率分布。衡量标准叫星 discrepancy——对每个左下角矩形，比较点落在里面的比例和真实概率的差。长期以来，人们只知道下界约 1/n，上界却差得远，平面情形一直没解决。",
+        "method": "作者把问题转化成矩阵问题：给定一个双随机矩阵（每行每列和都为 1），要找一个排列矩阵，使所有前缀和误差不超过 ½⌈log₂ n⌉。他们设计了一个递归稀疏化算法，每次把矩阵拆成更稀疏的块，递归处理，最终得到排列矩阵。整个过程只用 O(n²) 次算术运算和比较。",
+        "finding": "对任意 Borel 概率测度，都能找到 n 个等权重点，星 discrepancy 不超过 (½⌈log₂ n⌉+1)/n。结合 Schmidt 的经典下界，平面‘地狱之门’问题被正面解决。作为工具，他们还得到：任何双随机矩阵都能用排列矩阵逼近，前缀和误差 ≤ ½⌈log₂ n⌉。",
+        "impact": "这个结果给出了平面最优的离散化误差阶，可能影响数值积分、计算机图形学中的采样设计，以及概率分布的近似表示。递归稀疏化算法本身也可能用于其他矩阵逼近问题。"
+      },
+      "analogy": "就像用 n 个代表来投票：每个代表代表一块区域，但代表只能站在格点上。你要让每个矩形区域里‘代表数占比’和‘真实人口占比’尽量接近。这篇论文说，不管人口怎么分布，你都能选出 n 个代表，让最大偏差不超过一个明确的小量。",
+      "terms": [
+        {
+          "t": "星 discrepancy",
+          "d": "衡量点集均匀性的指标：对每个左下角矩形，比较点落入比例与真实概率的最大差。论文用它定义‘近似好坏’。"
+        },
+        {
+          "t": "Borel 概率测度",
+          "d": "定义在正方形所有可测子集上的概率分布，可理解为任意‘人口分布’。论文证明对任意这种分布都成立。"
+        },
+        {
+          "t": "双随机矩阵",
+          "d": "每行每列和都为 1 的非负矩阵，可表示概率转移。论文把撒点问题转化为找它的排列逼近。"
+        },
+        {
+          "t": "排列矩阵",
+          "d": "每行每列恰有一个 1、其余为 0 的矩阵，对应一个排列。论文要构造它来逼近双随机矩阵。"
+        },
+        {
+          "t": "前缀和误差",
+          "d": "矩阵左上角 k×k 子矩阵的元素和与排列矩阵对应和的差。论文控制所有前缀和误差。"
+        },
+        {
+          "t": "递归稀疏化",
+          "d": "把大矩阵拆成小块递归处理的算法策略。论文用它把双随机矩阵逐步变成排列矩阵。"
+        },
+        {
+          "t": "Schmidt 下界",
+          "d": "经典结果：对勒贝格测度，星 discrepancy 至少约 c/n。论文的上界与它匹配，所以问题解决。"
+        }
+      ],
+      "tags": [
+        "组合数学",
+        "离散化",
+        "算法"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "Balázs Maga"
+      ],
+      "abstract": "We prove that every Borel probability measure on the unit square admits an equal-weight $n$-point approximation with star discrepancy at most $(\\frac12\\lceil\\log_2 n\\rceil+1)/n$. Together with Schmidt's classical planar lower bound for Lebesgue measure, this answers the planar Gates of Hell problem positively. Our proof relies on a recursive sparsification algorithm which, for every doubly stochastic $n\\times n$ matrix $A$, produces a permutation matrix $P$ with prefix-sum error at most $\\frac12\\lceil\\log_2 n\\rceil$, using $O(n^2)$ arithmetic operations and comparisons.",
+      "url": "https://arxiv.org/abs/2612.02393",
+      "pdf": "https://arxiv.org/pdf/2612.02393v1"
+    },
+    {
+      "id": "2612.02414",
+      "field": "physics",
+      "source": "arXiv",
+      "source_label": "arXiv · cond-mat.mtrl-sci",
+      "published": "2026-12-01",
+      "title_en": "Optopiezo-anomalous Hall effect: Diagnosing altermagnets",
+      "title_zh": "用光和应变识别交替磁体",
+      "one_liner": "提出光压反常霍尔效应，通过双频光照和剪切应变产生的霍尔电压，区分 d 波交替磁体与普通反铁磁体。",
+      "why": "交替磁体是近年发现的新磁性材料，净磁化为零却具有独特性质，但很难与普通反铁磁体区分。这篇论文提出一种光学-力学联合探测方案，涉及光、电、力，能让学生看到多物理场如何协同诊断材料。",
+      "sections": {
+        "background": "交替磁体是一种新型磁性材料，自旋交替排列但净磁化为零，却表现出类似铁磁体的自旋分裂。它与普通反铁磁体在输运上很难区分，尤其当自旋方向垂直表面时，两者都没有反常霍尔效应。传统方法如角分辨光电子能谱（ARPES）昂贵且复杂。",
+        "method": "作者提出在 Rashba 薄膜中，用频率为 ω 和 2ω 的锁相光照射，同时施加剪切应变，测量电流样品的霍尔电压。他们用连续模型和精确晶格模型计算 d 波交替磁体和反铁磁体的响应。",
+        "finding": "在 d 波交替磁体中，双频光开启光压反常霍尔效应，而反铁磁体响应为零。对于平面 g 波和 i 波交替磁体，单束光就足够。在精确晶格模型中，单束线偏振光倾斜于晶轴即可，反铁磁响应严格为零。双频下反铁磁响应虽有限，但比交替磁体小约光子能量与带宽之比。",
+        "impact": "这提供了一种新的、桌面式的实验手段来识别交替磁体，无需大型光源。它可能加速交替磁体的发现和表征，并推动自旋电子学应用，因为交替磁体有望用于无耗散自旋输运。"
+      },
+      "analogy": "就像用特定节奏的光和特定的拉扯方向去敲打材料，交替磁体会“唱歌”（产生霍尔电压），而普通反铁磁体沉默不语，从而区分两者。",
+      "terms": [
+        {
+          "t": "交替磁体",
+          "d": "一种净磁化为零但自旋分裂的新型磁性材料。论文的目标是区分它与普通反铁磁体。"
+        },
+        {
+          "t": "反常霍尔效应",
+          "d": "电流在磁场中产生横向电压的现象。论文利用它作为探测信号。"
+        },
+        {
+          "t": "Rashba 薄膜",
+          "d": "一种存在自旋-轨道耦合的二维电子系统。论文在该体系中设计探测方案。"
+        },
+        {
+          "t": "剪切应变",
+          "d": "材料形状发生角度变化的一种形变。论文用它来打破对称性，开启霍尔响应。"
+        },
+        {
+          "t": "锁相光",
+          "d": "两束频率成整数倍且相位固定的光。论文用 ω 和 2ω 双频光驱动效应。"
+        },
+        {
+          "t": "d 波交替磁体",
+          "d": "自旋分裂具有 d 波对称性的交替磁体。论文重点研究这种类型。"
+        }
+      ],
+      "tags": [
+        "凝聚态物理",
+        "磁性材料",
+        "光学探测"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Mohsen Yarmohammadi",
+        "James K. Freericks",
+        "Jairo Sinova"
+      ],
+      "abstract": "Beyond ARPES, distinguishing a two-dimensional $d$-wave altermagnet from a collinear antiferromagnet remains a challenge: both have zero net magnetization, and with an out-of-plane Néel vector neither shows an anomalous Hall effect, so transport alone cannot separate them. We propose here a new optically switched, piezo-electrically read-out fingerprint of altermagnetism, termed optopiezo-anomalous Hall effect (OPAHE). We show that in a Rashba film pumped by phase-locked light at frequencies $ω$ and $2ω$, a shear strain changes the Hall voltage of a current-carrying sample. In a continuum model, at leading order in $1/ω$, the two-frequency light switches on the OPAHE in the $d$-wave altermagnet and leaves it zero in the antiferromagnet; in planar $g$- and $i$-wave altermagnets a single beam suffices. In an exact lattice model of the $d$-wave altermagnet, a single linearly polarized beam tilted from the crystal axes is enough, and the antiferromagnetic response vanishes exactly; under two frequencies the antiferromagnetic response is finite but smaller than the altermagnetic one by about the ratio of photon energy to bandwidth. Unlike the nonlinear Hall signal of a Berry-curvature dipole, the OPAHE is linear in the current and locked to the strain and to the optical pumping.",
+      "url": "https://arxiv.org/abs/2612.02414",
+      "pdf": "https://arxiv.org/pdf/2612.02414v1"
+    },
+    {
+      "id": "2612.02415",
+      "field": "math",
+      "source": "arXiv",
+      "source_label": "arXiv · math.CO",
+      "published": "2026-12-01",
+      "title_en": "The Nikodym Set problem over finite fields",
+      "title_zh": "有限域上的尼科迪姆集有多大？",
+      "one_liner": "证明有限域 F_q^d 中最小的尼科迪姆集大小约为 q^d - q^{d - 2^{1-d} - o(1)}。",
+      "why": "这个问题定义简单：每个点都有一条线，除了它自己全在集合里。它像一种‘遮住所有点’的游戏，高中生能画图理解，结论中的指数 2^{1-d} 也出人意料。",
+      "sections": {
+        "background": "尼科迪姆集是有限域上的点集 N，使得对每个点 p，都存在一条过 p 的直线，除了 p 之外整条线都在 N 里。经典尼科迪姆问题在实数域上研究测度，有限域版本问的是最小 size。此前只知道一些特殊 q 或 d 的估计，一般情形不清楚。",
+        "method": "作者结合了多项式方法和组合构造。下界用多项式计数：如果 N 太小，构造一个低次多项式在 N 上为零但在某个点非零，导出矛盾。上界则给出显式构造，利用有限域上的子空间和线结构，逐步去掉一些点。",
+        "finding": "对任意素数 q，最小尼科迪姆集的大小是 q^d - q^{d - 2^{1-d} - o(1)}。也就是说，几乎整个空间都要放进去，但可以去掉大约 q^{d - 2^{1-d}} 个点。指数 2^{1-d} 随维数 d 增大而迅速变小。",
+        "impact": "这个结果精确刻画了有限域上尼科迪姆集的最小规模，可能推动有限域组合几何中其他‘遮线’问题的研究，也与多项式方法在极值组合中的应用有关。"
+      },
+      "analogy": "想象一个城市网格，每个路口都要有一条街，除了这个路口本身，整条街都算‘被覆盖’。你要选最少的街道段，使得每个路口都被一条几乎完整的街覆盖。论文说，几乎整个城市都得选上，但可以留出一些角落。",
+      "terms": [
+        {
+          "t": "有限域 F_q",
+          "d": "只有 q 个元素的域，q 为素数。论文在 F_q^d 上定义尼科迪姆集。"
+        },
+        {
+          "t": "尼科迪姆集",
+          "d": "点集 N，使得每个点都有一条过它的线，除它本身外全在 N 中。论文求其最小 size。"
+        },
+        {
+          "t": "多项式方法",
+          "d": "用低次多项式在集合上为零来导出矛盾，从而证明下界。论文用它估计尼科迪姆集不能太小。"
+        },
+        {
+          "t": "子空间",
+          "d": "有限域向量空间中满足加法和数乘封闭的子集。论文构造上界时利用子空间结构。"
+        },
+        {
+          "t": "o(1)",
+          "d": "当 q 或 d 趋于无穷时趋于 0 的量。论文的指数中有 o(1) 修正项。"
+        },
+        {
+          "t": "素数 q",
+          "d": "只能被 1 和自身整除的正整数。论文结果对所有素数 q 成立。"
+        }
+      ],
+      "tags": [
+        "组合数学",
+        "有限域",
+        "极值几何"
+      ],
+      "difficulty": 3,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Ting-Wei Chao",
+        "Zach Hunter",
+        "Cosmin Pohoata",
+        "Hung-Hsun Hans Yu",
+        "Shengtong Zhang"
+      ],
+      "abstract": "A Nikodym set over finite fields is a set of points $N \\subseteq \\mathbb{F}_q^d$ such that for each point $p$ in $\\mathbb{F}_q^d$, there is a line $\\ell$ passing $p$ such that $\\ell \\backslash \\{p\\} \\subseteq N$. We show that for all prime $q$, the smallest Nikodym set in $\\mathbb{F}_q^d$ has size $q^d - q^{d - 2^{1 - d} - o(1)}$.",
+      "url": "https://arxiv.org/abs/2612.02415",
+      "pdf": "https://arxiv.org/pdf/2612.02415v1"
+    },
+    {
+      "id": "2612.02416",
+      "field": "physics",
+      "source": "arXiv",
+      "source_label": "arXiv · quant-ph",
+      "published": "2026-12-01",
+      "title_en": "Thermodynamic limits of a quasi-polynomial quantum algorithm for module lattices",
+      "title_zh": "量子算法被热力学定律判死刑",
+      "one_liner": "Anthropic 提出的准多项式量子算法，因所需能量超过宇宙可供应总量，被证明在物理上无法实现。",
+      "why": "这篇论文把抽象的量子算法和热力学极限联系起来，用宇宙尺度的能量预算判断算法能否运行，能让高中生看到物理定律如何约束计算机科学，理解理论可行不等于实际可行。",
+      "sections": {
+        "background": "量子计算机被认为能破解某些密码，比如基于格的后量子密码 ML-KEM。最近有公司提出一种量子算法，声称能快速解决这类问题，但专家指出它不实用。然而，不实用到底有多不实用？之前没人定量回答。这篇论文用热力学定律来算账。",
+        "method": "作者计算算法中每个“类态”的制备和擦除成本。根据 Landauer 原理，擦除信息要耗能；根据 Margolus-Levitin 界限，量子态演化速度有上限。他们估算总能量需求，并与宇宙事件视界内所有物质能提供的能量比较。",
+        "finding": "对于格秩 m≥250 的问题，算法需要的“作用量”超过宇宙中所有物质从大爆炸到恒星形成结束所能提供的总量。即使只要求 10^14 年内完成，也热力学不可能。消耗的熵更早超出擦除和存储预算。因此，该算法在任何有优势的规模上都无法在宇宙中运行。",
+        "impact": "这给“量子算法威胁密码安全”的讨论提供了物理约束视角：即使算法理论复杂度低，也可能因热力学极限而无法实现。它提醒人们，评估量子算法需考虑物理资源，而不仅是数学复杂度。"
+      },
+      "analogy": "就像有人设计了一辆理论上能跑的车，但一算油耗，发现需要整个地球的石油才能开一公里。这论文就是给量子算法算了一笔宇宙级的油费账。",
+      "terms": [
+        {
+          "t": "类态",
+          "d": "算法中反复制备的一种量子态，是运行的核心资源。论文计算制备和擦除这些态的能量成本。"
+        },
+        {
+          "t": "Landauer 原理",
+          "d": "擦除一比特信息至少要消耗一定能量。论文用它计算算法擦除信息的最低能耗。"
+        },
+        {
+          "t": "Margolus-Levitin 界限",
+          "d": "量子态演化速度有上限，由能量决定。论文用它限制算法在给定时间内能完成的操作次数。"
+        },
+        {
+          "t": "格",
+          "d": "一种数学结构，是后量子密码的基础。论文针对格问题计算算法所需资源。"
+        },
+        {
+          "t": "ML-KEM",
+          "d": "一种后量子密码方案，基于格问题。论文讨论的算法若可行会威胁它，但实际不可行。"
+        },
+        {
+          "t": "事件视界",
+          "d": "宇宙中光能到达我们的最远边界。论文用视界内所有物质的能量作为总预算。"
+        }
+      ],
+      "tags": [
+        "量子计算",
+        "热力学",
+        "密码学"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "Ralf Riedinger"
+      ],
+      "abstract": "Recently, Anthropic released a quantum algorithm with quasi-polynomial running time for integral and module lattices, which underlie several post-quantum cryptography schemes, including ML-KEM. However, asymptotic complexity does not settle whether an algorithm can be executed physically. The authors, and independent experts, acknowledge that the algorithm is not practical, does not impact the security of ML-KEM or ML-DSA, and would require galactic resources. Here, we quantify its cost using computational speed limits, and find that the algorithm is thermodynamically impossible to evaluate within $10^{14}$ years for relevant problem sizes. Each class state, the central resource of the algorithm, is prepared on an initialized register that evolves into an orthogonal state, subject to the Landauer limit and the Margolus--Levitin bound. Due to the large number of class states required, the algorithm requires more action than all matter inside the cosmic event horizon can supply until star formation ceases, for lattices of rank $m\\gtrsim250$. The entropy of the consumed states exceeds the corresponding erasure and memory budgets even earlier. Therefore, the algorithm cannot be executed in our universe within this time at any scale where it provides an advantage. Its cost is not just galactic, but beyond cosmological.",
+      "url": "https://arxiv.org/abs/2612.02416",
+      "pdf": "https://arxiv.org/pdf/2612.02416v1"
+    },
+    {
+      "id": "2612.02430",
+      "field": "math",
+      "source": "arXiv",
+      "source_label": "arXiv · math.CO",
+      "published": "2026-12-01",
+      "title_en": "Ramsey Numbers of Sparse Graphs: The Power of Many Cliques",
+      "title_zh": "稀疏图的拉姆齐数，被一堆团搞定",
+      "one_liner": "证明最大度为 Δ 的 n 顶点图，其 k 色拉姆齐数至多 2^{c_k Δ} n，解决了 1970 年代以来的猜想。",
+      "why": "拉姆齐理论问‘要多大才能保证出现某种结构’，结论常常出人意料。这篇论文用‘很多团’这个简单想法解决了几十年的猜想，高中生能理解‘团’和‘染色’的概念，也能体会组合证明的巧妙。",
+      "sections": {
+        "background": "拉姆齐数 R(G) 是最小的 N，使得任何 N 个顶点的图，要么包含 G，要么其补图包含 G。Burr 和 Erdős 在 1970 年代猜想：对最大度为 Δ 的图，R(G) 应该只比 n 大一个指数于 Δ 的因子。几十年来只对特殊图类有进展，一般情形一直没解决。",
+        "method": "作者发展了一个初等嵌入方法：如果一个图包含很多 4Δ 阶的团（两两相连的顶点集），那么它一定能嵌入任何最大度为 Δ 的 n 顶点图。他们先用概率或组合手段保证大图中存在很多这样的团，然后逐个嵌入目标图的顶点。",
+        "finding": "对任意 n 顶点、最大度 Δ 的图，k 色拉姆齐数 ≤ 2^{c_k Δ} n，其中 c_k 只依赖颜色数 k。这证实了 Conlon、Fox 和 Sudakov 的猜想。另外，对 m 条边且无孤立点的图，k 色拉姆齐数 ≤ 2^{c_k √m}，推广了 Erdős 1980 年代的猜想。两个界在指数常数意义下都是最优的。",
+        "impact": "这个统一方法还顺带解决了离对角拉姆齐数、有界度超图、拉姆齐重数和不对称染色等问题。它表明‘找很多团’是理解稀疏图拉姆齐数的关键，可能推动更多极值组合问题。"
+      },
+      "analogy": "就像你要在一个大派对里找一群互相认识的人（团）。论文说：如果派对里到处是小圈子，那么不管你想安排什么‘稀疏’的熟人网络，都能找到地方塞进去。小圈子越多，越容易塞。",
+      "terms": [
+        {
+          "t": "拉姆齐数",
+          "d": "最小的 N，使得任何 N 顶点图要么包含图 G，要么其补图包含 G。论文估计它的上界。"
+        },
+        {
+          "t": "最大度 Δ",
+          "d": "图中一个顶点最多连出的边数。论文要求目标图的最大度不超过 Δ。"
+        },
+        {
+          "t": "团",
+          "d": "两两相连的顶点集合，即完全子图。论文利用大图中很多 4Δ 阶团来嵌入目标图。"
+        },
+        {
+          "t": "k 色拉姆齐数",
+          "d": "用 k 种颜色给完全图边染色，保证出现单色 G 的最小顶点数。论文给出上界。"
+        },
+        {
+          "t": "补图",
+          "d": "把原图中没连边的顶点对连上、有边的去掉，得到的新图。拉姆齐数定义中同时考虑图和补图。"
+        },
+        {
+          "t": "嵌入",
+          "d": "把目标图 G 的顶点映射到大图的顶点，保持边关系。论文的核心就是构造这种映射。"
+        },
+        {
+          "t": "离对角拉姆齐数",
+          "d": "两个不同图 G 和 H 的拉姆齐数：保证要么出现 G 要么出现 H。论文的方法也适用。"
+        }
+      ],
+      "tags": [
+        "组合数学",
+        "拉姆齐理论",
+        "图论"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Nemanja Draganić",
+        "Benny Sudakov"
+      ],
+      "abstract": "We develop an elementary and powerful method for embedding sparse graphs. It shows that a graph containing many cliques of order $4Δ$ contains every graph on $n$ vertices with maximum degree $Δ$. Using it, we resolve several longstanding problems in Ramsey theory. We prove that the $k$-colour Ramsey number of every graph with $n$ vertices and maximum degree $Δ$ is at most $2^{c_kΔ}n$. This completes a long line of research initiated by Burr and Erdős in the 1970s and confirms a conjecture of Conlon, Fox and Sudakov. We also prove that the $k$-colour Ramsey number of every graph with $m$ edges and no isolated vertices is at most $2^{c_k\\sqrt m}$, resolving the multicolour extension of a conjecture of Erdős from the 1980s. Both bounds are best possible up to the constants in the exponents. With little additional work, the same method resolves several further problems concerning off-diagonal Ramsey numbers, hypergraphs of bounded degree, Ramsey multiplicity and unbalanced colourings.",
+      "url": "https://arxiv.org/abs/2612.02430",
+      "pdf": "https://arxiv.org/pdf/2612.02430v1"
+    },
+    {
+      "id": "2612.02449",
+      "field": "physics",
+      "source": "arXiv",
+      "source_label": "arXiv · cond-mat.str-el",
+      "published": "2026-12-01",
+      "title_en": "Towards a quantum ruby lattice antiferromagnet",
+      "title_zh": "在氟化物中造出量子红宝石晶格",
+      "one_liner": "科学家合成 CsBaTi3F12，其中钛离子形成近乎完美的红宝石晶格，实验显示无磁序，理论预测有量子自旋液体和磁化平台。",
+      "why": "红宝石晶格是理论预言能承载量子自旋液体等新奇物态的结构，但一直缺乏量子材料实现。这篇论文首次合成量子版本，把课本上的晶格几何与前沿量子磁性联系起来，适合对材料科学和量子物理感兴趣的高中生。",
+      "sections": {
+        "background": "红宝石晶格由三角形、正方形和六边形拼成，理论预言其中可能出现量子自旋液体——一种电子自旋即使冷却到绝对零度也不冻结成磁序的状态。这种物态对量子计算有潜在价值。但之前只在经典磁体中实现，量子版本一直没找到。",
+        "method": "作者合成 CsBaTi3F12 晶体，其中 Ti3+ 离子带一个未成对电子（自旋 1/2），排列成红宝石晶格。他们测量热力学性质和高场磁化，并用密度泛函理论计算自旋间的耦合，再用张量网络方法模拟基态。",
+        "finding": "实验显示直到 2 K 都没有磁有序迹象。计算表明所有最近邻耦合都是反铁磁的，但晶格畸变导致自旋链由交替的正方形和三角形组成。张量网络模拟显示基态有能隙，并出现 1/3 和 2/3 饱和磁化强度的量子平台。",
+        "impact": "这是第一个量子红宝石晶格反铁磁体，为研究量子自旋液体和磁化平台提供了新材料平台。它可能推动量子计算所需拓扑物态的探索，并启发更多类似材料的合成。"
+      },
+      "analogy": "就像终于找到了一个完美的原子级“棋盘”，棋子（自旋）按照特殊规则排列，理论预言这个棋盘上会出现奇特的量子舞步，现在实验证实了棋盘的存在。",
+      "terms": [
+        {
+          "t": "红宝石晶格",
+          "d": "由三角形、正方形和六边形拼成的二维网络，理论预言可承载量子自旋液体。论文首次在量子磁体中实现。"
+        },
+        {
+          "t": "量子自旋液体",
+          "d": "一种自旋不冻结成磁序的量子态，可能用于拓扑量子计算。论文的目标物态。"
+        },
+        {
+          "t": "反铁磁耦合",
+          "d": "相邻自旋倾向于反平行排列的相互作用。论文计算表明所有最近邻都是反铁磁的。"
+        },
+        {
+          "t": "张量网络",
+          "d": "一种数值方法，用张量收缩表示多体量子态。论文用它模拟基态和磁化平台。"
+        },
+        {
+          "t": "磁化平台",
+          "d": "磁化强度随磁场变化时出现的平台状稳定值。论文预测在 1/3 和 2/3 饱和磁化处出现。"
+        },
+        {
+          "t": "密度泛函理论",
+          "d": "一种计算材料电子结构的方法。论文用它映射出自旋间的耦合常数。"
+        }
+      ],
+      "tags": [
+        "凝聚态物理",
+        "量子磁性",
+        "材料合成"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "Pratyay Ghosh",
+        "Daniel Guterding",
+        "Akira Matsuo",
+        "Koichi Kindo",
+        "Taketo Nakatani",
+        "Chishiro Michioka",
+        "Harald O. Jeschke",
+        "Hiroaki Ueda"
+      ],
+      "abstract": "The ruby lattice, an Archimedean tiling of triangles, squares, and hexagons, is predicted to host exotic phases such as quantum spin liquids, valence-bond crystals, and magnetization plateaus. Its topologically ordered phases have also made it prominent in the context of quantum computing. While some of us recently identified two chromium and iron fluorides as classical antiferromagnets on the ruby lattice, a quantum analogue has so far been missing. Here, we synthesize CsBaTi$_3$F$_{12}$, in which Ti$^{3+}$ ions with $S=1/2$ form a nearly perfect ruby lattice. Thermodynamic and high-field magnetization measurements show no signature of magnetic order down to 2 K. Using density functional theory based energy mapping, we find all nearest-neighbour couplings of the Heisenberg Hamiltonian to be antiferromagnetic. However, the distortions of the ruby lattice result in a Hamiltonian characterized by unusual spin chains of alternating squares and triangles. Using a combination of tensor network techniques we show that CsBaTi$_3$F$_{12}$ has a gapped ground state and features a sequence of quantum plateaus at 1/3 and 2/3 of the saturation magnetization.",
+      "url": "https://arxiv.org/abs/2612.02449",
+      "pdf": "https://arxiv.org/pdf/2612.02449v1"
+    },
+    {
       "id": "2611.40391",
       "field": "bio",
       "source": "arXiv",
@@ -4319,896 +5243,6 @@
       "abstract": "Energy correlators are infrared safe because each detector weights a parton by its energy, but a weight in the arrival time makes them infrared unsafe in gauge theories. For the state created by a scalar operator that makes two partons at lowest order in a weakly coupled conformal gauge theory, we show that the correlator of two time-weighted energy detectors (the light-ray operators $\\int\\!du\\,u\\,T_{uu}$) at separated directions diverges at two loops like the logarithm of the time window. The logarithm does not come from a single soft gluon, but from a soft parton pair with comparable energies, one parton in each detector; its coefficient is a closed-form function of the angle for any matter content. In $N=4$ super Yang-Mills theory, we recover this coefficient from the two-gluon Regge term of the known four-point function and derive a simple relation to the logarithm in the charge correlator. In the planar theory the leading logarithms resum to a power of the window, set by the BFKL intercept.",
       "url": "https://arxiv.org/abs/2611.34886",
       "pdf": "https://arxiv.org/pdf/2611.34886v1"
-    },
-    {
-      "id": "2611.34889",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · quant-ph",
-      "published": "2026-11-25",
-      "title_en": "The Price of Quantum Advantage in Computational Chemistry",
-      "title_zh": "量子化学计算：量子计算机划算吗？",
-      "one_liner": "对比经典算法与量子算法在化学模拟上的成本，发现即使量子硬件很便宜，经典计算仍更经济。",
-      "why": "这篇论文直接回答“量子计算机什么时候能实用”这个热点问题，用具体数字和化学体系（如固氮酶）做比较，让高中生看到量子计算不是万能，经济账也很关键。",
-      "sections": {
-        "background": "量子计算机被宣传能解决经典计算机算不动的化学问题，比如模拟固氮酶（FeMoco）这样的复杂分子。但经典算法也在进步，到底量子优势何时到来？之前缺少对实际成本和经典基线的系统比较，大家只关注“能不能”，没算“值不值”。",
-        "method": "作者选了26个化学基准实例，包括FeMoco、铁硫簇、细胞色素P450等，用两种高精度经典方法（SHCI和TrimCI）计算，同时估算容错量子计算机所需的资源（量子比特数、运行时间），再折算成“盈亏平衡”的整机每小时价格。",
-        "finding": "即使量子整机每小时只要7000美元（很乐观的假设），在7个体系中有6个经典计算仍更便宜。只有FeMoco对经典方法的选择和 extrapolation 策略敏感，可能量子有优势。研究还发现轨道选择影响量子相位估计所需行列式支持的大小。",
-        "impact": "提醒人们量子优势不是单纯的物理问题，经济性同样重要；也强调可靠的经典参考计算是评估量子优势的前提。可能影响未来量子计算的研究方向和投资决策。"
-      },
-      "analogy": "就像比较高铁和飞机：飞机更快，但加上机场建设、安检时间，短途可能高铁更划算。量子计算机是飞机，经典算法是高铁，算总账才知道谁赢。",
-      "terms": [
-        {
-          "t": "FeMoco",
-          "d": "固氮酶的铁钼辅因子，是生物固氮的关键，也是量子化学模拟的著名难题，论文用它作为基准实例。"
-        },
-        {
-          "t": "SHCI",
-          "d": "半随机启发式组态相互作用，一种高精度经典量子化学方法，论文用它作为经典基线之一。"
-        },
-        {
-          "t": "TrimCI",
-          "d": "另一种经典量子化学方法，通过截断组态空间来近似求解，论文用作对比基线。"
-        },
-        {
-          "t": "量子相位估计(QPE)",
-          "d": "量子算法，用于估计本征值，在化学模拟中用来求分子能量，论文讨论其资源需求。"
-        },
-        {
-          "t": "容错量子计算机",
-          "d": "能纠正错误的量子计算机，理论上可运行大算法，论文估算其运行成本。"
-        },
-        {
-          "t": "盈亏平衡价格",
-          "d": "量子计算每小时成本降到多少时，总成本与经典计算相等，论文计算这个价格。"
-        },
-        {
-          "t": "行列式支持",
-          "d": "量子态在组态空间中的非零系数范围，影响QPE所需资源，论文分析轨道选择对其影响。"
-        }
-      ],
-      "tags": [
-        "量子计算",
-        "量子化学",
-        "经济性"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Haejung Koh",
-        "Katerina Gratsea",
-        "Hao Zhang",
-        "Matthew Otten"
-      ],
-      "abstract": "As the fault-tolerant era approaches, the question shifts from ``is it possible'' to ``is it worthwhile.'' To assess practical quantum advantage against reliable classical baselines, we examine 26 benchmark instances including FeMoco, iron-sulfur clusters, cytochrome P450, and ruthenium catalysts using two selected configuration interaction solvers, SHCI and TrimCI. Comparing classical workloads with fault-tolerant resource estimates, we calculate the break-even whole-QPU hourly price. Even at an optimistic price of US\\$7{,}000 per whole-QPU hour, and with mid-range CPU clusters, classical computation remains cheaper for six of seven systems. FeMoco alone remains sensitive to the classical method and extrapolation strategy. Wavefunction analysis further reveals how orbital choice affects the determinant support required for target-state overlap in quantum phase estimation (QPE). Our results highlight the importance of reliable classical references and trial-state characterization, and quantify the economic conditions under which quantum computing can become competitive with classical alternatives.",
-      "url": "https://arxiv.org/abs/2611.34889",
-      "pdf": "https://arxiv.org/pdf/2611.34889v1"
-    },
-    {
-      "id": "2611.34891",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · quant-ph",
-      "published": "2026-11-25",
-      "title_en": "Neural Network Decoders For Qubit Loss",
-      "title_zh": "用神经网络解码量子比特丢失",
-      "one_liner": "提出一种卷积神经网络解码器，利用丢失信息来纠正量子错误，在表面码上达到高精度，并在高率量子LDPC码上把逻辑错误率降低超过1000倍。",
-      "why": "量子计算机最大的障碍是错误。这篇论文用机器学习解决一个具体问题：量子比特丢失。它把神经网络和量子纠错结合，结论有明确数字，适合对计算机和物理交叉感兴趣的高中生。",
-      "sections": {
-        "background": "量子纠错需要不断检测和纠正错误。但量子比特可能丢失（比如原子飞走），这不在标准纠错框架内，需要额外电路重置。如果重置时能记录丢失信息，解码器就能利用它提高纠错能力。然而，模拟丢失和高效解码的计算量很大，尤其对于高率量子LDPC码，传统方法难以扩展。",
-        "method": "作者设计了一个丢失感知的卷积神经网络解码器，并用一个叫slim的新采样器生成训练数据，其吞吐量与纯泡利噪声的最先进方法相当。他们在表面码上比较了该解码器与计算昂贵的最大似然解码器，并在[[144,12,12]]双变量自行车码上研究带丢失的行走综合征提取电路。",
-        "finding": "在表面码上，神经网络解码器以低得多的延迟达到与最大似然解码器相同的精度。对于[[144,12,12]]码，在物理错误率低于1%时，纯丢失模型下逻辑错误率降低超过1000倍。这表明丢失信息可以显著提升纠错性能。",
-        "impact": "这项技术可能让量子计算机更有效地处理丢失错误，降低纠错开销，推动实用量子计算。它也展示了机器学习在量子硬件控制中的潜力。不过目前是模拟研究，实际硬件验证还需时间。"
-      },
-      "analogy": "就像玩拼图时有人偷走了几块，传统方法只能猜，而新方法不仅知道哪块丢了，还能根据丢失的位置更快拼出原图。",
-      "terms": [
-        {
-          "t": "量子比特",
-          "d": "量子计算的基本单位，可以处于0和1的叠加。本文研究它丢失时如何纠错。"
-        },
-        {
-          "t": "量子纠错",
-          "d": "检测并纠正量子计算中的错误，防止信息丢失。本文用解码器实现纠错。"
-        },
-        {
-          "t": "表面码",
-          "d": "一种常用的量子纠错码，把量子比特排成二维网格。本文在表面码上测试解码器。"
-        },
-        {
-          "t": "LDPC码",
-          "d": "低密度奇偶校验码，一种高效纠错码。本文研究高率量子LDPC码的解码。"
-        },
-        {
-          "t": "卷积神经网络",
-          "d": "一种擅长处理网格数据的机器学习模型。本文用它作为解码器。"
-        },
-        {
-          "t": "逻辑错误率",
-          "d": "纠错后仍然出错的概率。本文用降低1000倍来说明性能提升。"
-        },
-        {
-          "t": "综合征提取",
-          "d": "测量纠错码的校验子以发现错误。本文研究带丢失的提取电路。"
-        }
-      ],
-      "tags": [
-        "量子计算",
-        "机器学习",
-        "纠错"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "J. Wilson Staples",
-        "Winston Fu",
-        "Yihe Dong",
-        "Jeff D. Thompson"
-      ],
-      "abstract": "Qubit loss is a significant source of error in many quantum hardware platforms, requiring circuits that periodically replace or reset qubits to maintain fault-tolerance. When the reset process includes loss-resolving measurements, this information can improve decoding and substantially reduce overhead compared to the case where this information is not available. Prior work has demonstrated loss-tolerant circuits for the surface code that show significantly improved thresholds and subthreshold scaling by incorporating loss information. However, the computational complexity of loss simulation and decoding, which falls outside of the usual stabilizer framework, has limited extending these studies to high-rate qLDPC codes, which are already challenging to decode in the absence of loss. In this work, we present a loss-aware convolutional neural-network (CNN) decoder framework that circumvents this challenge. Training is enabled by a novel sampler, \\texttt{slim}, which achieves a throughput for circuits with Pauli noise and loss that is comparable to the state-of-the-art for pure Pauli noise. On the surface code with loss, the decoder matches the accuracy of computationally expensive most-likely error (MLE) decoders at much lower latency. For the $[[144,12,12]]$ bivariate bicycle (Gross) code, we study a walking syndrome extraction circuit with Pauli and loss errors. For physical error rates $p<1\\%$, we observe a more than $10^3$-fold lower logical error rate for a pure loss model, relative to a pure Pauli error model at the same physical error rate, along with significantly enhanced sub-threshold error rate scaling. This demonstrates that loss-dominated error models can also significantly improve performance in a high-rate qLDPC code, and provides a simulation and decoder training platform that can be extended to other codes and algorithmic gadgets.",
-      "url": "https://arxiv.org/abs/2611.34891",
-      "pdf": "https://arxiv.org/pdf/2611.34891v1"
-    },
-    {
-      "id": "2611.34892",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · hep-th",
-      "published": "2026-11-25",
-      "title_en": "Massive Triangle in Cosmological Correlator beyond Conformal Coupling",
-      "title_zh": "宇宙学关联函数中的大质量三角",
-      "one_liner": "计算了暴胀期间大质量标量场产生的原初双谱的一圈修正，给出任意动量下的解析表达式，并验证了结果。",
-      "why": "这篇论文研究宇宙学中的原初非高斯性，即宇宙早期密度涨落的统计性质。它计算了重质量粒子对双谱的贡献，给出了精确的解析公式。高中生可以从中了解宇宙学如何通过观测统计规律来探索超高能物理，以及数学在物理中的威力。",
-      "sections": {
-        "background": "暴胀理论认为宇宙早期经历加速膨胀，量子涨落被拉伸成宏观密度扰动。这些扰动的统计性质（如双谱）包含新物理的信息。但计算大质量粒子的一圈贡献一直很难，因为涉及复杂的费曼积分，通常只能数值计算或近似。",
-        "method": "作者考虑一个与暴胀子成对耦合的大质量标量场，计算它产生的单圈原初双谱。他们用多重多对数函数表示任意外部动量下的质量修正，并引入辅助能量修饰以保持有理时间积分。最后通过独立的全圈计算验证结果。",
-        "finding": "他们得到了两个领先的质量修正的闭合解析表达式，用权重为3和4的多重多对数函数表示。尽管中间几何涉及椭圆积分，但最终结果出奇简单。他们还确定了次领先的轻场奇异性，并恢复了重质量有效理论。独立的全圈计算验证了这些公式。",
-        "impact": "这项研究提供了精确的解析工具，使宇宙学家能更准确地预言原初双谱，从而利用未来观测（如星系巡天）检验暴胀模型和寻找新粒子。它也可能简化其他类似计算。"
-      },
-      "analogy": "就像预测天气，以前只能靠数值模拟，现在有了精确的公式，可以快速计算不同条件下的结果。这里他们找到了计算宇宙早期密度涨落统计的“公式”，让理论预测更准确。",
-      "terms": [
-        {
-          "t": "暴胀",
-          "d": "宇宙早期极短时间内的加速膨胀阶段。论文研究暴胀期间产生的原初扰动。"
-        },
-        {
-          "t": "双谱",
-          "d": "描述三点关联函数的统计量，反映非高斯性。论文计算了原初双谱的一圈修正。"
-        },
-        {
-          "t": "一圈修正",
-          "d": "量子场论中圈图的一阶贡献。论文计算了大质量标量场的一圈修正。"
-        },
-        {
-          "t": "多重多对数函数",
-          "d": "一类特殊函数，常用于表示费曼积分结果。论文用它们表示质量修正的解析表达式。"
-        },
-        {
-          "t": "有效理论",
-          "d": "在低能下近似描述高能物理的理论。论文恢复了重质量有效理论，以检验结果。"
-        },
-        {
-          "t": "非高斯性",
-          "d": "统计分布偏离高斯分布的性质。原初双谱是探测非高斯性的主要工具。"
-        },
-        {
-          "t": "费曼积分",
-          "d": "量子场论中计算散射振幅的积分。论文涉及复杂的费曼积分计算。"
-        }
-      ],
-      "tags": [
-        "宇宙学",
-        "暴胀",
-        "量子场论"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Taushif Ahmed",
-        "Syed Mehedi Hasan"
-      ],
-      "abstract": "A massive scalar coupled in pairs to the inflaton generates a one-loop primordial bispectrum whose mass corrections at generic momenta have lacked closed analytic expressions beyond conformal coupling. We obtain two leading mass corrections at arbitrary external momenta in terms of multiple polylogarithms of uniform weights three and four. Auxiliary-energy dressings preserve rational time integrals, revealing unexpected simplicity despite elliptic intermediate geometry. Independent full-loop evaluations, including blinded predictions, validate the closed forms. We also determine a subleading light-field singularity and recover the heavy-mass effective theory.",
-      "url": "https://arxiv.org/abs/2611.34892",
-      "pdf": "https://arxiv.org/pdf/2611.34892v1"
-    },
-    {
-      "id": "2611.34895",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · physics.hist-ph",
-      "published": "2026-11-25",
-      "title_en": "Schrödinger's Legacy: The Wave Function and Quantum Reality",
-      "title_zh": "薛定谔的遗产：波函数与量子实在",
-      "one_liner": "回顾薛定谔对波函数的实在论解释，指出它虽被哥本哈根诠释取代，但仍在现代量子化学和实在论方法中延续。",
-      "why": "这篇论文讨论量子力学中最核心的哲学问题：波函数到底代表什么？薛定谔曾认为它是电子电荷密度，虽然后来被Born的概率解释取代，但这种实在论思想在现代量子化学和多重场解释中仍有影响。高中生可以了解科学理论如何演变，以及哲学思考对科学的影响。",
-      "sections": {
-        "background": "量子力学中，波函数通常被理解为概率幅，但它的本质一直有争议。哥本哈根诠释强调观测和概率，而薛定谔等人坚持实在论，认为波函数描述客观实在。这种分歧至今未完全解决，影响了量子力学的基础理解。",
-        "method": "作者通过历史梳理和哲学分析，考察薛定谔如何提出波函数作为电荷密度的解释，以及它为何被放弃。然后追踪这种实在论思想在现代量子化学（如密度泛函理论）和实在论解释（如质量密度方法、多重场解释）中的延续。",
-        "finding": "论文发现，薛定谔的电荷密度解释虽然不再被主流接受，但其核心思想——波函数描述某种真实物理场——在现代量子化学计算原子分子形状时非常有用，并且在质量密度方法和多重场解释中得以复活。这表明薛定谔的遗产比通常认为的更深远。",
-        "impact": "这项研究提醒我们，科学理论的发展不是简单的取代，旧思想可能在新形式下延续。它也可能促进对量子力学基础的重新思考，特别是关于波函数本体论的地位。"
-      },
-      "analogy": "就像一条河，主流河道改了，但旧河道的某些支流还在流淌。薛定谔的实在论思想虽然不再是主航道，但它的支流仍滋润着现代量子化学和哲学。",
-      "terms": [
-        {
-          "t": "波函数",
-          "d": "量子力学中描述量子态的数学函数，通常包含概率信息。论文讨论薛定谔对它的实在论解释。"
-        },
-        {
-          "t": "实在论",
-          "d": "哲学观点，认为物理理论描述的是独立于观察者的客观实在。薛定谔持实在论立场，认为波函数代表真实物理场。"
-        },
-        {
-          "t": "哥本哈根诠释",
-          "d": "量子力学的主流解释，强调观测导致波函数坍缩，概率是基本的。论文对比了薛定谔解释与哥本哈根诠释。"
-        },
-        {
-          "t": "Born统计解释",
-          "d": "玻恩提出的波函数概率解释，认为波函数模方给出粒子出现的概率密度。它取代了薛定谔的电荷密度解释。"
-        },
-        {
-          "t": "量子化学",
-          "d": "用量子力学方法研究化学问题的学科。论文指出薛定谔的实在论思想在量子化学计算中仍有应用。"
-        },
-        {
-          "t": "质量密度方法",
-          "d": "一种实在论解释，认为波函数描述质量密度而非电荷密度。它是薛定谔思想的现代延续。"
-        },
-        {
-          "t": "多重场解释",
-          "d": "一种量子力学解释，认为波函数对应多个场。它体现了薛定谔实在论传统的现代发展。"
-        }
-      ],
-      "tags": [
-        "量子力学",
-        "科学哲学",
-        "波函数"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Davide Romano",
-        "Massimiliano Badino"
-      ],
-      "abstract": "The article discusses how Schrödinger arrived at the formulation of wave mechanics and his legacy on the philosophy of quantum mechanics, focusing in particular on the metaphysics of the wave function. Schrödinger's interpretation of the wave function as electron charge density is generally dismissed or presented only as a curious historical example in the literature. On a closer look, however, while this interpretation was eventually abandoned in favor of Born's statistical interpretation, Schrödinger's idea survived in modern realist approaches to the wave function, such as the mass-density approach and the multi-field interpretation. It also proved to be of great utility in modern techniques and approximations in quantum chemistry to compute the shape of atoms and molecules. Overall, Schrödinger's interpretation of the wave function and his realist understanding of quantum mechanics paved the way to modern attempts to define a clear ontology of the microscopic world, a tradition that survived the Copenhagen interpretation of Bohr and Heisenberg and that is still present today.",
-      "url": "https://arxiv.org/abs/2611.34895",
-      "pdf": "https://arxiv.org/pdf/2611.34895v1"
-    },
-    {
-      "id": "2611.34900",
-      "field": "chip",
-      "source": "arXiv",
-      "source_label": "arXiv · cond-mat.mes-hall",
-      "published": "2026-11-25",
-      "title_en": "Brightening spin- and parity-forbidden interlayer excitons through rhombohedral stacking",
-      "title_zh": "菱方堆叠点亮禁戒的层间激子",
-      "one_liner": "在3R堆叠的二硫化钼双层中，原本对称性禁戒的两种层间激子被“点亮”，并揭示了隐藏的规范不变相位差。",
-      "why": "激子是半导体中电子和空穴的束缚对，发光特性与堆叠方式有关。这篇论文展示了如何通过堆叠控制激子的发光，把抽象的量子相位和日常的发光现象联系起来，适合对光学和材料感兴趣的同学。",
-      "sections": {
-        "background": "在二维半导体中，激子的发光通常受对称性限制，某些激子不能发光。层间堆叠方式可以改变对称性，但如何利用堆叠来“点亮”禁戒激子并理解其机制仍是一个挑战。",
-        "method": "作者研究了3R堆叠的二硫化钼双层，通过测量磁光效应（g因子）和与层内激子的共振杂化，识别了两种层间激子：自旋相反的1s激子和宇称奇异的2p激子。他们分析了杂化后的跃迁偶极矩。",
-        "finding": "两种禁戒激子被成功点亮。杂化的2p激子表现出相长量子干涉，揭示了组成电子态之间隐藏的规范不变相位差。这表明堆叠控制可以调控激子的量子相位。",
-        "impact": "该研究建立了堆叠控制作为调制二维半导体中激子量子相位的强大方法，可能为激子器件和量子光学应用提供新途径。"
-      },
-      "analogy": "就像两个音叉，单独敲击时声音很弱，但放在一起共振时声音变大，这里堆叠方式让原本不發光的激子通过干涉“共振”而发光。",
-      "terms": [
-        {
-          "t": "激子",
-          "d": "半导体中电子和空穴通过库仑作用束缚成的准粒子，可以发光，本文研究层间激子。"
-        },
-        {
-          "t": "层间激子",
-          "d": "电子和空穴分别位于不同层的激子，其性质受堆叠方式影响，本文中两种被点亮。"
-        },
-        {
-          "t": "菱方堆叠",
-          "d": "三层原子按ABC顺序堆叠的方式，本文中3R堆叠的二硫化钼双层改变了对称性。"
-        },
-        {
-          "t": "g因子",
-          "d": "描述激子在磁场中能级分裂的系数，本文用来识别激子的自旋和谷特性。"
-        },
-        {
-          "t": "宇称",
-          "d": "波函数在空间反演下的对称性，本文中2p激子具有奇宇称，原本禁戒。"
-        },
-        {
-          "t": "量子干涉",
-          "d": "不同路径的量子态叠加时相互增强或减弱的现象，本文中相长干涉使激子变亮。"
-        },
-        {
-          "t": "规范不变相位",
-          "d": "波函数在规范变换下保持不变的相位差，本文中揭示了隐藏的相位对比。"
-        }
-      ],
-      "tags": [
-        "二维材料",
-        "激子",
-        "堆叠工程"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Haodong Hu",
-        "Chih-En Hsu",
-        "Kenji Watanabe",
-        "Takashi Taniguchi",
-        "Hung-Chung Hsueh",
-        "Zhenglu Li",
-        "Ziliang Ye"
-      ],
-      "abstract": "Brightened symmetry-forbidden excitons can provide critical information about the electronic structure and many-body interactions in semiconductors. Recently, interlayer atomic registry has emerged as a new way to control atomically thin layered materials in both ground and excited states. Here we show that the rhombohedral stacking in a 3R-MoS_2 homobilayer can brighten two symmetry-forbidden interlayer excitons: one is a spin-unlike 1s exciton and the other is a parity-odd 2p exciton. The nature of these interlayer excitons is revealed by their gfactors as well as the hybridization patterns observed when they are tuned to resonate with intralayer excitons. Surprisingly, the hybridized 2p exciton exhibits a constructive quantum interference between the acquired transition dipoles, revealing a hidden gauge-invariant phase contrast between the constituent electronic states. Our results establish stacking control as a powerful approach for modulating quantum phases of excitons in 2D semiconductors.",
-      "url": "https://arxiv.org/abs/2611.34900",
-      "pdf": "https://arxiv.org/pdf/2611.34900v1"
-    },
-    {
-      "id": "2611.34902",
-      "field": "math",
-      "source": "arXiv",
-      "source_label": "arXiv · math.NT",
-      "published": "2026-11-25",
-      "title_en": "Pairing Powers of Pythagorean Pairs II",
-      "title_zh": "勾股数对与椭圆曲线的秩：无限多解的判定",
-      "one_liner": "论文证明：一个斜边-直角边对 (c,d) 能通过勾股数对生成无限多新对，当且仅当某个椭圆曲线有无穷多个有理点。",
-      "why": "勾股定理是中学内容，但论文把它和椭圆曲线——现代数论的核心对象——联系起来。高中生能看到熟悉的勾股数背后藏着深刻的数学结构，感受“初等”问题如何通向高等研究。",
-      "sections": {
-        "background": "勾股数 (a,b,c) 满足 a²+b²=c²。一个自然问题是：给定斜边-直角边对 (c,d)，能否找到另一个勾股数对 (k,l)，使得 (c^k, d^l) 仍是斜边-直角边对？这涉及“幂次”和“生成新对”的概念。此前对这类问题的研究很少，缺乏系统工具。",
-        "method": "作者为每个斜边-直角边对 (c,d) 和每个正整数 h 构造一条椭圆曲线 Γ_{c^h,d^h}: y² = x³ + (c^{2h}−d^{2h})x² − c^{2h}d^{2h}x。然后利用椭圆曲线理论：一条椭圆曲线上的有理点构成一个群，其自由部分的秩（rank）决定是否有无限多个有理点。作者证明该曲线的挠群是 Z/2Z × Z/2Z，并建立“存在无限多生成对”与“曲线秩为正”的等价关系。",
-        "finding": "主要结论：对每个 h≥1，(c,d) 是 h 次幂生成对当且仅当椭圆曲线 Γ_{c^h,d^h} 的秩为正。此时存在无限多个互不成倍数的勾股数对 (k,l)。此外，每个斜边-直角边对都是 1 次和 3 次幂生成对，并给出了 2 次幂生成的充分条件。对 (c,a) 和 (c,b) 两种情形分别做了详细计算。",
-        "impact": "这项工作把勾股数的生成问题转化为椭圆曲线的秩计算，为研究类似问题提供了新框架。它展示了数论中不同对象之间的深刻联系，可能推动对椭圆曲线秩的进一步研究。对高中生来说，这是理解“初等数论如何走向现代数论”的绝佳案例。"
-      },
-      "analogy": "就像一把钥匙（椭圆曲线的秩）能打开一扇门（无限多勾股数对）。如果秩为正，门后就有无限多宝藏；如果秩为零，门是锁着的。",
-      "terms": [
-        {
-          "t": "勾股数",
-          "d": "满足 a²+b²=c² 的正整数三元组。论文研究由勾股数生成的斜边-直角边对。"
-        },
-        {
-          "t": "斜边-直角边对 (hl-pair)",
-          "d": "正整数对 (c,d) 使得 c²−d² 是非零平方数。论文的核心研究对象。"
-        },
-        {
-          "t": "椭圆曲线",
-          "d": "形如 y²=x³+ax+b 的曲线，其有理点构成群。论文用其秩判断无限多生成对的存在性。"
-        },
-        {
-          "t": "秩 (rank)",
-          "d": "椭圆曲线有理点群的自由部分的秩。论文证明秩为正等价于存在无限多生成对。"
-        },
-        {
-          "t": "挠群",
-          "d": "椭圆曲线上有限阶点构成的子群。论文证明所构造曲线的挠群为 Z/2Z×Z/2Z。"
-        },
-        {
-          "t": "幂次生成对",
-          "d": "若存在勾股数对 (k,l) 使得 (c^h k, d^h l) 仍是斜边-直角边对，则称 (c,d) 为 h 次幂生成对。论文给出判定条件。"
-        }
-      ],
-      "tags": [
-        "数论",
-        "勾股数",
-        "椭圆曲线"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Lorenz Halbeisen",
-        "Norbert Hungerbühler",
-        "Arman Shamsi Zargar"
-      ],
-      "abstract": "Let $(a,b,c)$ be a pythagorean triple, i.e., $a^2+b^2=c^2$. Then $(c,a)$ and $(c,b)$ are hypotenuse-leg pairs (hl-pairs), i.e., pairs $(c,d)$ of positive integers such that $c^2-d^2$ is a non-zero square. An hl-pair $(c,d)$ is called a pythapotent hl-pair of degree $h$ if there is a pythagorean pair $(k,l)$, which is not a multiple of the pythagorean pair $(d,\\sqrt{c^2-d^2})$, such that $(c^hk,d^hl)$ is again an hl-pair. To each hl-pair $(c,d)$ and each $h\\geq 1$ we assign the elliptic curve $Γ_{c^h,d^h}: y^2=x^3+(c^{2h}-d^{2h})x^2-c^{2h}d^{2h}x$ and show that its torsion group is $\\Bbb Z/2\\Bbb Z\\times\\mathbb Z/2\\mathbb Z$ and that $(c,d)$ is a pythapotent hl-pair of degree $h$ if and only if $Γ_{c^h,d^h}$ has positive rank over $\\mathbb Q$. In this case there are infinitely many such pythagorean pairs $(k,l)$, not multiples of each other. Moreover, every hl-pair is a pythapotent hl-pair of degree $1$ and a pythapotent hl-pair of degree $3$, and we give sufficient conditions for degree $2$. The two cases $(c,a)$ and $(c,b)$, where $a=m^2-n^2$ and $b=2mn$, are worked out separately.",
-      "url": "https://arxiv.org/abs/2611.34902",
-      "pdf": "https://arxiv.org/pdf/2611.34902v1"
-    },
-    {
-      "id": "2611.34909",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · quant-ph",
-      "published": "2026-11-25",
-      "title_en": "The thermodynamic budget of objectivity",
-      "title_zh": "客观事实的热力学代价：记录需要多少能量？",
-      "one_liner": "计算创建和维持客观记录所需的最小功，发现冗余度越高能耗越大，且存在角度临界值。",
-      "why": "把“客观事实”和热力学联系起来，用信息论和量子力学解释为什么记录需要能量，涉及兰道尔原理等课本概念，能激发对信息物理本质的兴趣。",
-      "sections": {
-        "background": "量子力学中，一个事件成为“客观事实”需要多个独立记录，但记录是物理过程，需要消耗能量。之前很少定量研究创建和维持客观性所需的热力学成本，以及记录基的选择如何影响成本。",
-        "method": "作者建立最小模型：一个中心量子比特被驱动，将信息写入N个初始热态的记录器，有温度为T的热浴和功源。计算创建冗余度R、信息亏损δ的记录所需的最小功，并分析记录基与相互作用基失配角度θ的影响。",
-        "finding": "创建一条记录所需功W ≥ R k_B T ln2 (1-δ) H(ε)，与冗余度成正比。当失配角超过临界角θ_c = 2 arcsin√(H₂⁻¹(δ))时，无论多少功都无法实现客观性；低于θ_c时，最优功有闭合形式。减少客观性需要访问至少R - R_min + 1条记录，否则不可能。",
-        "impact": "为理解客观性的物理基础提供热力学视角，连接量子信息、热力学和统计物理。可能影响量子测量理论和量子热力学的发展。"
-      },
-      "analogy": "就像保存文件需要硬盘和电力：多存几份备份（冗余）更可靠，但耗电更多；如果备份格式不对（角度失配），可能根本读不出来。",
-      "terms": [
-        {
-          "t": "量子比特",
-          "d": "量子信息的基本单位，可处于0和1的叠加态，论文中中心量子比特是写入记录的源头。"
-        },
-        {
-          "t": "冗余度(R)",
-          "d": "独立记录同一事件的数量，冗余度越高，事实越客观，论文计算其能量成本。"
-        },
-        {
-          "t": "信息亏损(δ)",
-          "d": "允许观察者忽略事件的最大概率，论文用它定义客观性的程度。"
-        },
-        {
-          "t": "兰道尔原理",
-          "d": "擦除一比特信息至少耗散k_B T ln2的能量，论文以此为基础计算记录成本。"
-        },
-        {
-          "t": "记录基",
-          "d": "记录器存储信息所用的量子态基，论文研究其与相互作用基的失配角度θ的影响。"
-        },
-        {
-          "t": "临界角(θ_c)",
-          "d": "记录基与相互作用基的最大允许夹角，超过则无法实现客观性，论文给出公式。"
-        },
-        {
-          "t": "互信息",
-          "d": "衡量两个系统关联程度的量，论文中擦除记录会耗散互信息对应的能量。"
-        }
-      ],
-      "tags": [
-        "量子信息",
-        "热力学",
-        "客观性"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Wonyong Chung"
-      ],
-      "abstract": "An event becomes a fact when enough independent records of it exist such that no operation is possible that leaves all observers ignorant of it again. Records are physical, and creating, keeping, and destroying them have thermodynamic costs. We compute these costs exactly in a minimal broadcast model with a driven central qubit writing records into $N$ initially thermal registers, with work sources and baths at temperature $T$. The basic arguments for the operations are outlined here, with full treatment in the text. Creation of one event record at redundancy $R$ and information deficit $δ$ requires work $W \\ge R\\, k_\\mathrm{B}T \\ln 2\\, (1-δ) H(\\varepsilon)$, linear in redundancy at the Landauer coefficient. Recording in a basis misaligned by $θ$ with the einselecting interaction fails at a critical angle, $θ_c = 2\\arcsin\\sqrt{H_2^{-1}(δ)}$, beyond which objectivity is unreachable at any work, and below $θ_c$ the optimal work is a closed form in the pointer basis that minimizes the work of objectivity. Reducing objectivity is impossible at any work with access to fewer than $R - R_{\\min} + 1$ records, while work protects nothing if given access. Inter-record redundancy is extractable free energy and erasing the accessed records yields a net gain of work beyond the first copy. The second law constrains the destruction of the correlation: erasing a fact from a sector an adversary controls dissipates at least the mutual information erased, but a consolidation dissipates nothing. Records in re-thermalizing media are nonequilibrium steady states, and the minimal power to maintain a record at $(R,δ)$ is the known two-state driving bound evaluated at the record-quality boundary.",
-      "url": "https://arxiv.org/abs/2611.34909",
-      "pdf": "https://arxiv.org/pdf/2611.34909v1"
-    },
-    {
-      "id": "2611.34913",
-      "field": "math",
-      "source": "arXiv",
-      "source_label": "arXiv · math.NT",
-      "published": "2026-11-25",
-      "title_en": "On the Distribution of Prime Factors of $\\lfloor αn^2 \\rfloor$",
-      "title_zh": "数列 ⌊αn²⌋ 的质因数个数呈高斯分布",
-      "one_liner": "论文证明：对无理数 α，当 n 随机选取时，⌊αn²⌋ 的质因数个数（重数计）经过标准化后趋近标准高斯分布。",
-      "why": "质因数分解是中学数学熟悉的内容，但“质因数个数”的分布却联系到概率论的中心极限定理。这篇论文把数论和概率统计巧妙地结合起来，结论直观又出人意料，适合高中生感受数学不同分支的交汇。",
-      "sections": {
-        "background": "数论中一个经典问题是研究整数的质因数个数 ω(n) 的分布。Erdős–Kac 定理说，对普通整数，ω(n) 近似服从高斯分布。但如果我们不取所有整数，而是取一个二次多项式序列，比如 ⌊αn²⌋，它的质因数个数会怎样？此前对一般多项式序列的结果很少，因为序列中的数不独立，且可能有很多小质因数。",
-        "method": "作者使用解析数论中的筛法（一种估计满足同余条件的整数个数的工具）和概率极限定理。关键是把 ⌊αn²⌋ 的质因数计数拆成小质数和大质数两部分：小质数部分用筛法控制其均值与方差，大质数部分用第二矩方法证明其影响可忽略。对于有理数 α，则利用周期性和质因数分解的显式公式。",
-        "finding": "主要结果：对任意无理数 α>0，随机变量 (ω(⌊αn²⌋) − log log N)/√(log log N) 当 N→∞ 时依分布收敛到标准高斯分布。也就是说，⌊αn²⌋ 的质因数个数平均约为 log log N，波动幅度约为 √(log log N)，和普通整数一样。此外，对正有理数 α，作者完全刻画了 ω(⌊αn²⌋) 的分布。",
-        "impact": "这是首次对无理数 α 的二次序列证明质因数个数的正态性，推广了 Erdős–Kac 定理到非独立序列。方法可能启发对其他多项式序列的研究，并加深对质因数分布普遍性的理解。对高中生来说，它展示了概率思想在数论中的力量。"
-      },
-      "analogy": "就像统计一个班级的身高：虽然每个学生身高不同，但整体分布近似钟形曲线。这里把 ⌊αn²⌋ 当作学生，质因数个数当作身高，发现它们也服从钟形分布。",
-      "terms": [
-        {
-          "t": "质因数个数 ω(n)",
-          "d": "n 的不同质因数个数（重数计）。论文研究 ω(⌊αn²⌋) 的分布，是核心研究对象。"
-        },
-        {
-          "t": "高斯分布",
-          "d": "即正态分布，钟形曲线。论文证明标准化后的 ω(⌊αn²⌋) 趋近标准高斯分布。"
-        },
-        {
-          "t": "依分布收敛",
-          "d": "随机变量序列的分布函数逐点收敛到目标分布。论文用此说明当 N 增大时分布趋近高斯。"
-        },
-        {
-          "t": "筛法",
-          "d": "一种数论工具，用于估计满足同余条件的整数个数。论文用它控制小质因数部分的贡献。"
-        },
-        {
-          "t": "第二矩方法",
-          "d": "通过计算随机变量平方的期望来估计方差。论文用此证明大质因数部分影响可忽略。"
-        },
-        {
-          "t": "无理数",
-          "d": "不能表示为两个整数之比的实数，如 √2。论文要求 α 为无理数，避免周期性带来的退化。"
-        },
-        {
-          "t": "有理数",
-          "d": "可表示为分数 a/b 的数。论文对有理数 α 也给出了完整分布描述。"
-        }
-      ],
-      "tags": [
-        "数论",
-        "概率",
-        "质因数"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Cati Alexandru",
-        "Johannes Borgwardt",
-        "Benjamin Faltin",
-        "Giorgos Petritakis"
-      ],
-      "abstract": "Let $α> 0$ be irrational. We show that $ω(\\lfloorαn^2\\rfloor)$ obeys a Gaussian distribution. That is, for $n$ chosen uniformly at random from $\\{1,\\ldots,N\\}$, the random variable $(ω(\\lfloorαn^2\\rfloor) - \\log\\log N)/\\sqrt{\\log\\log N}$ converges in distribution to the standard Gaussian as $N$ tends to infinity. Additionally, we fully describe the distribution of $ω(\\lfloorαn^2\\rfloor)$ for a positive rational $α$.",
-      "url": "https://arxiv.org/abs/2611.34913",
-      "pdf": "https://arxiv.org/pdf/2611.34913v1"
-    },
-    {
-      "id": "2611.34916",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · quant-ph",
-      "published": "2026-11-25",
-      "title_en": "Complementary mechanisms of critical quantum metrology",
-      "title_zh": "临界量子度量：噪声抑制也能提高精度",
-      "one_liner": "发现临界量子度量中除了响应增强机制外，还存在通过噪声抑制来提高参数估计精度的互补机制，两者在特定状态下误差均达N^{-2/3}。",
-      "why": "量子度量学是提高测量精度的前沿，这篇论文揭示了临界系统中两种互补的增强机制，而且结论清晰、与实验系统相关。适合对量子技术和精密测量感兴趣的同学，能让你看到量子噪声如何被利用。",
-      "sections": {
-        "background": "传统量子度量利用系统在相变点附近对外界参数的敏感性增强来提高测量精度，但噪声也会增加。之前的研究主要关注响应增强，而忽略了噪声抑制的可能。相干辐射自旋态（CRSS）是一类特殊的量子态，在临界点r=1处发生二阶相变，为研究这两种机制提供了平台。",
-        "method": "作者定义CRSS为集体自旋降算符的渐近本征态，参数r和φ。在临界点附近，他们分别计算了估计r和φ的误差。对于r，响应增强但噪声也增加；对于φ，噪声被抑制但响应不变。他们还在耗散（超辐射）和哈密顿（伊辛）系统中展示了CRSS的快速制备。",
-        "finding": "估计r和φ的误差都达到~N^{-2/3}，优于标准量子极限N^{-1/2}。其中φ的估计完全来自噪声抑制，无需响应增强。这首次实现了对临界系统内禀相位的量子增强度量。",
-        "impact": "这项研究扩展了临界度量的机制，可能推动量子传感和计量技术的发展。对高中生来说，它展示了量子噪声不总是敌人，巧妙利用可以提高精度。"
-      },
-      "analogy": "就像在嘈杂的房间里听声音，通常要喊得更响（响应增强），但也可以利用房间的消音特性（噪声抑制）来听清，论文发现了后一种方法。",
-      "terms": [
-        {
-          "t": "量子度量学",
-          "d": "利用量子效应提高测量精度的学科，本文研究临界系统中的参数估计。"
-        },
-        {
-          "t": "临界点",
-          "d": "相变发生的参数点，系统在此处对扰动敏感，本文利用临界点附近的特性。"
-        },
-        {
-          "t": "相干辐射自旋态（CRSS）",
-          "d": "集体自旋降算符的渐近本征态，在r=1处发生相变，是本文的研究平台。"
-        },
-        {
-          "t": "标准量子极限",
-          "d": "经典方法下测量误差随粒子数N的缩放极限N^{-1/2}，本文结果优于它。"
-        },
-        {
-          "t": "噪声抑制",
-          "d": "减少量子涨落以提高测量精度，本文发现估计φ时噪声被抑制。"
-        },
-        {
-          "t": "耗散系统",
-          "d": "与环境有能量交换的系统，本文在超辐射系统中实现CRSS。"
-        },
-        {
-          "t": "哈密顿系统",
-          "d": "孤立系统，本文在伊辛模型中实现CRSS。"
-        }
-      ],
-      "tags": [
-        "量子度量",
-        "临界现象",
-        "量子噪声"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Nikita Leppenen",
-        "Shaked Levy",
-        "Ephraim Shahmoon"
-      ],
-      "abstract": "Critical metrology conventionally exploits enhanced susceptibility to a system parameter near a phase transition. Here we identify a complementary mechanism for critically enhanced estimation of intrinsic system parameters via suppressed quantum noise rather than enhanced response. We demonstrate both mechanisms in coherently radiating spin states (CRSS)-correlated states of $N$ spin-$1/2$ particles defined as asymptotic eigenstates of the collective-spin lowering operator with complex eigenvalue $r e^{-i\\varphi}$. At the critical value $r=1$, CRSS exhibit a second-order transition. We show that near criticality, estimation of $r$ benefits from enhanced susceptibility despite increased noise, whereas estimation of $\\varphi$ benefits from suppressed quantum noise without enhanced response. Remarkably, both yield the same estimation error $\\sim N^{-2/3}$, improving over the standard quantum limit $N^{-1/2}$. For $\\varphi$, this establishes quantum-enhanced metrology of phases intrinsic to the critical system, rather than phases externally encoded by interferometry. We demonstrate these results for CRSS realizations in both dissipative (superradiant) and Hamiltonian (Ising) systems relevant to cavity QED and trapped ions, where fast preparation of CRSS is shown possible thanks to gap opening. Applications to metrology of coupling rates and phases or optical lengths are discussed.",
-      "url": "https://arxiv.org/abs/2611.34916",
-      "pdf": "https://arxiv.org/pdf/2611.34916v1"
-    },
-    {
-      "id": "2611.34917",
-      "field": "math",
-      "source": "arXiv",
-      "source_label": "arXiv · math.NT",
-      "published": "2026-11-25",
-      "title_en": "Sums of Kloosterman fractions and applications",
-      "title_zh": "Kloosterman 分数和的新界限及其应用",
-      "one_liner": "论文改进了 Kloosterman 分数双线性和三线性型的估计，节省了 N^{1/12}A^{1/3}，并应用于 zeta 函数矩和分布问题。",
-      "why": "这篇论文属于数论，研究的是看似简单的分数和，却和著名的黎曼 zeta 函数有关。高中生可能好奇数学家如何研究素数分布，而这篇论文展示了现代数论中精细估计的技巧。虽然具体内容较深，但导览能让你理解数论学家在做什么，以及为什么这些估计重要。",
-      "sections": {
-        "background": "Kloosterman 和是形如 ∑ e((a x + b x^{-1})/q) 的指数和，在解析数论中频繁出现。估计这种和的大小是核心问题，Duke-Friedlander-Iwaniec 和 Bettin-Chandee 等人曾给出重要界限，但仍有改进空间。这些估计应用于 zeta 函数的矩、素数分布等经典问题，改进界限能推动相关结果。",
-        "method": "作者利用自守形式的光谱理论，特别是关于 Maass 谱的大筛不等式，并允许对水平进行平均。他们通过分析 Kloosterman 分数和的双线性与三线性形式，结合 Duke-Friedlander-Iwaniec 和 Bettin-Chandee 的方法，得到了新的估计。关键创新是处理例外 Maass 谱的新大筛不等式。",
-        "finding": "当 M=N 且 A 较小时，新界限比平凡界节省 N^{1/12}A^{1/3}。作为应用，他们得到 zeta 函数二阶矩 twisted by Dirichlet 多项式的渐近公式，长度达到 T^{0.532}，改进了之前 Bettin-Chandee-Radziwill 的 T^{0.515} 和 Dong-Robles-Zeindler 的 T^{0.518}。此外，还改进了非平衡卷积的分布水平。",
-        "impact": "这些改进虽然看似微小，但在数论中往往能引发连锁反应，比如更精确的素数定理误差项或更长的 Dirichlet 多项式。新的大筛不等式可能独立有用。对于高中生，它展示了现代数论如何通过精细分析推进对素数规律的理解。"
-      },
-      "analogy": "就像用更精确的尺子测量一个复杂形状的边长，虽然每次只改进一点点，但累积起来能更准确地计算面积。数论中的估计也是如此，微小改进可能带来整体认识的提升。",
-      "terms": [
-        {
-          "t": "Kloosterman 和",
-          "d": "形如 ∑ e((a x + b x^{-1})/q) 的指数和，在数论中用于研究素数分布，论文改进其估计。"
-        },
-        {
-          "t": "自守形式",
-          "d": "一种在数论中具有高度对称性的函数，其光谱理论用于分析 Kloosterman 和，论文利用此工具。"
-        },
-        {
-          "t": "Maass 谱",
-          "d": "自守形式的一种谱，与 Maass 形式相关，论文在例外谱中使用了新的大筛不等式。"
-        },
-        {
-          "t": "大筛不等式",
-          "d": "数论中用于估计一族指数和平均大小的工具，论文提出新版本以处理例外谱。"
-        },
-        {
-          "t": "zeta 函数",
-          "d": "黎曼 zeta 函数，与素数分布密切相关，论文研究其二阶矩的渐近行为。"
-        },
-        {
-          "t": "Dirichlet 多项式",
-          "d": "形如 ∑ a_n n^{-s} 的有限和，论文中用于扭曲 zeta 函数，长度达到 T^{0.532}。"
-        },
-        {
-          "t": "分布水平",
-          "d": "描述素数在等差数列中分布均匀程度的指标，论文改进了非平衡卷积的分布水平。"
-        }
-      ],
-      "tags": [
-        "数论",
-        "解析数论",
-        "自守形式"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Alexandru Pascadi"
-      ],
-      "abstract": "We obtain improved bounds for bilinear and trilinear forms with Kloosterman fractions, building on the works of Duke-Friedlander-Iwaniec and Bettin-Chandee. Our results use the spectral theory of automorphic forms, and save $N^{1/12} A^{1/3}$ over the trivial bound when $M = N$ and $A$ is small. In the exceptional Maass spectrum, we rely on a new large sieve inequality with averaging over the levels, which may be of independent interest. Applications include an asymptotic for the second moment of the zeta function twisted by a Dirichlet polynomial of length $T^{0.532}$ (improving Bettin-Chandee-Radziwill's $T^{0.515}$ and Dong-Robles-Zeindler's $T^{0.518}$), as well as an improved level of distribution for unbalanced convolutions (improving results of Fouvry-Radziwill, Wright, and Dong-Robles-Zeindler).",
-      "url": "https://arxiv.org/abs/2611.34917",
-      "pdf": "https://arxiv.org/pdf/2611.34917v1"
-    },
-    {
-      "id": "2611.34921",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · quant-ph",
-      "published": "2026-11-25",
-      "title_en": "Bound Entanglement with Negative Partial Transpose Exists",
-      "title_zh": "负部分转置的束缚纠缠确实存在",
-      "one_liner": "构造出一个量子态，它有负的部分转置（通常意味着可提取纠缠），但无论多少副本都无法提取出纠缠，证明束缚纠缠与负部分转置可以共存。",
-      "why": "量子纠缠是量子计算的核心资源，但‘有纠缠’和‘能用纠缠’是两回事。这篇论文用具体例子打破了人们长期以来的一个直觉，而且结论干净、数字明确，适合对量子信息好奇的高中生理解‘资源’和‘可操作性’的区别。",
-      "sections": {
-        "background": "在量子信息中，判断一个量子态是否纠缠有一个常用数学判据：部分转置。如果部分转置后出现负本征值，通常就认为态是纠缠的。但纠缠还分‘可提取’和‘不可提取’：前者能通过本地操作和经典通信（LOCC）蒸馏出贝尔态，后者叫束缚纠缠。此前人们不清楚，负部分转置是否一定意味着可提取纠缠。",
-        "method": "作者研究了一个具体的Werner态，定义在8×8维的复合系统上，形式为ρ=(23I-3SWAP)/1448，其中I是单位矩阵，SWAP是交换两个子系统的算符。他们证明这个态的部分转置有负本征值，同时证明任何LOCC协议都无法从任意多份该态中蒸馏出纠缠，甚至允许更一般的可分操作，输出两比特与贝尔态的保真度也不超过(1+√2)/4≈0.604。",
-        "finding": "这个态确实有负部分转置，但它是束缚纠缠的：无法蒸馏。保真度上限0.604远低于1，说明即使最优操作也得不到接近完美的贝尔态。由此还推出，可蒸馏纠缠既不是可加的也不是凸的，这修正了量子纠缠理论中的基本认识。",
-        "impact": "它澄清了纠缠判据的边界：负部分转置不是可提取纠缠的保证。这对量子信息理论有基础意义，也可能影响未来量子资源理论中对纠缠的定量刻画。对高中生来说，它展示了数学判据和物理操作之间的微妙差距。"
-      },
-      "analogy": "就像你有一把锁和钥匙，但钥匙被焊死在锁里，你知道里面有东西（负部分转置），却怎么也打不开（无法蒸馏）。",
-      "terms": [
-        {
-          "t": "量子纠缠",
-          "d": "两个粒子状态关联，测量一个立刻知道另一个，是量子计算的重要资源。本文研究哪种纠缠能被提取使用。"
-        },
-        {
-          "t": "部分转置",
-          "d": "对复合系统只转置其中一个子系统的密度矩阵，负本征值常作为纠缠判据。本文用它显示态有纠缠。"
-        },
-        {
-          "t": "束缚纠缠",
-          "d": "有纠缠但不能通过本地操作和经典通信提取出来的量子态。本文证明这种态确实存在。"
-        },
-        {
-          "t": "LOCC",
-          "d": "本地操作和经典通信，指各方在自己实验室操作并打电话协调。本文用它定义‘可提取’的操作范围。"
-        },
-        {
-          "t": "贝尔态",
-          "d": "两比特最大纠缠态，是蒸馏的目标。本文证明输出与贝尔态的保真度不超过0.604。"
-        },
-        {
-          "t": "保真度",
-          "d": "衡量两个量子态有多接近，1表示完全相同。本文用0.604的上限说明无法得到理想贝尔态。"
-        },
-        {
-          "t": "可蒸馏纠缠",
-          "d": "能从多份副本中提取出的纠缠量。本文证明它不可加也不凸，修正了基本性质。"
-        }
-      ],
-      "tags": [
-        "量子信息",
-        "纠缠理论",
-        "数学物理"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": true,
-      "authors": [
-        "Islam Faisal"
-      ],
-      "abstract": "We show that the Werner state $ρ= (23 I - 3\\,\\mathrm{SWAP})/1448$ on $\\mathbb{C}^8 \\otimes \\mathbb{C}^8$ has a negative partial transpose and is bound entangled: no LOCC protocol can distill entanglement from any number of copies of $ρ$, and even with separable operations the fidelity of a two-qubit output with a Bell state never exceeds $(1+\\sqrt{2})/4 \\approx 0.604$. It follows that distillable entanglement is neither additive nor convex.",
-      "url": "https://arxiv.org/abs/2611.34921",
-      "pdf": "https://arxiv.org/pdf/2611.34921v1"
-    },
-    {
-      "id": "2611.34922",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · hep-th",
-      "published": "2026-11-25",
-      "title_en": "Vacuum correlation measures as CFT partition functions",
-      "title_zh": "真空中的量子关联：用配分函数计算互信息",
-      "one_liner": "证明在任意维共形场论中，两个不相交球之间的真空互信息可以映射为特定拓扑流形上的配分函数，并给出显式计算结果。",
-      "why": "量子信息与量子场论的交叉是当前理论物理的前沿，这篇论文用几何方法计算量子关联，展示了数学与物理的深刻联系。适合对量子纠缠和场论感兴趣的同学，能帮你理解抽象概念如何具体计算。",
-      "sections": {
-        "background": "在量子场论中，真空并非空无一物，而是充满量子涨落。两个空间区域之间的量子互信息衡量它们纠缠的程度。但直接计算互信息很困难，尤其是对于相互作用的场论。共形场论（CFT）是一类具有尺度不变性的场论，之前缺乏计算互信息的通用方法。",
-        "method": "作者利用共形对称性，将整数阶的真空夹心Rényi互信息（SRMI）映射到一个拓扑为#^{n-1}(S^1×S^{d-1})的流形上的配分函数。对于n=2，它等于S^{d-1}上的热配分函数，并给出冯·诺依曼互信息的上界。对于n>2，SRMI在有限间隔下发散，源于配分函数的热点极限。",
-        "finding": "他们显式评估了CFT中的SRMI，并与密度矩阵计算比较，结果吻合。对于n=2，互信息上界由热配分函数给出；对于n>2，SRMI发散。这提供了计算量子关联的新工具。",
-        "impact": "这项研究为计算量子场论中的纠缠度量提供了新途径，可能有助于理解黑洞信息悖论和量子引力。对高中生来说，它展示了如何用几何和拓扑工具解决量子问题。"
-      },
-      "analogy": "就像用地图上的面积来估算两个城市间的联系强度，论文找到了用几何形状（配分函数）来计算量子关联的方法。",
-      "terms": [
-        {
-          "t": "共形场论（CFT）",
-          "d": "具有尺度不变性的量子场论，本文证明在其框架下互信息可映射为配分函数。"
-        },
-        {
-          "t": "Rényi互信息",
-          "d": "一种衡量两个系统间量子关联的量，本文研究其真空夹心版本（SRMI）。"
-        },
-        {
-          "t": "配分函数",
-          "d": "统计物理中描述系统所有可能状态权重和的函数，本文将其与互信息联系起来。"
-        },
-        {
-          "t": "冯·诺依曼互信息",
-          "d": "标准的量子互信息度量，本文用SRMI给出其上界。"
-        },
-        {
-          "t": "拓扑流形",
-          "d": "局部像欧几里得空间但整体形状复杂的空间，本文中配分函数定义在特定拓扑流形上。"
-        },
-        {
-          "t": "热点极限",
-          "d": "配分函数在某个极限下由局部热点贡献主导，导致SRMI发散。"
-        },
-        {
-          "t": "密度矩阵",
-          "d": "描述量子系统状态的矩阵，本文用其计算互信息以验证结果。"
-        }
-      ],
-      "tags": [
-        "量子信息",
-        "共形场论",
-        "量子纠缠"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Hewei Frederic Jia"
-      ],
-      "abstract": "We show that in any $d$-dimensional CFT, the vacuum sandwiched Rényi mutual information (SRMI) of integer order $n$ between two disjoint balls maps to a CFT partition function on a manifold of topology $\\#^{n-1}(S^1 \\times S^{d-1})$, with moduli fixed by the ball configuration and single-ball modular flow. At $n=2$, it is given by the thermal partition function on $S^{d-1}$, upper-bounding the von Neumann mutual information. For $n>2$, SRMI diverges at finite separation due to a hot-spot limit of the partition function. Explicit CFT evaluations agree well with density matrix computations.",
-      "url": "https://arxiv.org/abs/2611.34922",
-      "pdf": "https://arxiv.org/pdf/2611.34922v1"
-    },
-    {
-      "id": "2611.34924",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · hep-th",
-      "published": "2026-11-25",
-      "title_en": "An algebraic quantization of gravity from the null cone",
-      "title_zh": "从零锥出发的引力代数量子化",
-      "one_liner": "提出一种不依赖背景的真空广义相对论量子化方案，在有限牛顿常数下得到可观测量代数，并算出黑洞熵的对数修正。",
-      "why": "这篇论文试图解决物理学最大难题之一：如何把引力量子化。它从零锥这种具体几何出发，避开了一些技术困难，还得到了和霍金辐射相关的黑洞熵结果。高中生可以从中看到，量子引力不是空谈，而是有具体计算和可检验的结论，比如黑洞熵的修正项。",
-      "sections": {
-        "background": "引力量子化一直很难，因为广义相对论是背景独立的，而常用量子场论需要固定背景。以往方法要么微扰展开时出现无穷大，要么无法处理强引力。另外，黑洞熵的微观起源也不清楚。这篇论文想在不依赖背景的情况下，直接构造量子理论，并计算黑洞熵的修正。",
-        "method": "他们从一阶引力出发，在相交的零锥上解约束，得到约化相空间。然后把泊松括号提升为对易关系，用高斯波函数构造希尔伯特空间，并定义可观测量代数。通过组合零锥上的振幅，得到路径积分，并计算引力子对产生振幅。最后用微分同胚不变性证明因果钻石的希尔伯特空间是有限维的。",
-        "finding": "他们发现，尽管微扰展开有对数发散，但非微扰计算给出有限的闭合表达式。对于大史瓦西黑洞，他们从洛伦兹迹得到贝肯斯坦-霍金熵，并算出一圈对数修正，系数与森（Sen）用欧几里得方法得到的一致。这表明他们的方法能重现已知结果，并可能推广到其他情况。",
-        "impact": "这项研究提供了一种新的量子引力方案，可能帮助理解黑洞熵的微观起源。如果正确，它能为量子引力提供更严格的数学基础，并可能用于研究早期宇宙。不过，目前还只是初步结果，需要更多检验。"
-      },
-      "analogy": "就像用乐高积木搭房子，以往的方法要求先有地基（背景），但引力本身是地基的一部分。他们改用一种特殊的积木（零锥），直接搭出房子，还发现房子的某个属性（熵）和已知的测量结果吻合。",
-      "terms": [
-        {
-          "t": "量子化",
-          "d": "把经典物理理论改写成量子力学描述的过程。这篇论文试图把广义相对论量子化，以统一引力和量子力学。"
-        },
-        {
-          "t": "广义相对论",
-          "d": "爱因斯坦的引力理论，认为引力是时空弯曲的表现。这篇论文研究的是真空广义相对论，即没有物质的情况。"
-        },
-        {
-          "t": "零锥",
-          "d": "时空中光信号传播的曲面，由所有从一点出发的光线路径组成。论文在零锥上解约束，作为构造量子理论的起点。"
-        },
-        {
-          "t": "泊松括号",
-          "d": "经典力学中描述物理量之间关系的一种运算。论文将其提升为量子对易关系，实现从经典到量子的过渡。"
-        },
-        {
-          "t": "希尔伯特空间",
-          "d": "量子力学中描述量子态的数学空间。论文构造了一个非微扰的希尔伯特空间表示，用于定义量子态。"
-        },
-        {
-          "t": "路径积分",
-          "d": "量子力学中计算概率振幅的方法，对所有可能路径求和。论文得到洛伦兹路径积分，并证明求和绝对收敛。"
-        },
-        {
-          "t": "贝肯斯坦-霍金熵",
-          "d": "黑洞的熵，与黑洞视界面积成正比。论文从洛伦兹迹推导出这个熵，并计算其对数修正。"
-        },
-        {
-          "t": "微分同胚不变性",
-          "d": "广义相对论的基本对称性，指坐标变换不影响物理。论文利用它证明因果钻石的希尔伯特空间是有限维的。"
-        }
-      ],
-      "tags": [
-        "量子引力",
-        "黑洞熵",
-        "广义相对论"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": true,
-      "authors": [
-        "Venkatesa Chandrasekaran"
-      ],
-      "abstract": "We propose a background independent quantization of vacuum general relativity on four dimensional Lorentzian spacetimes. Starting from first order gravity, we solve the gravitational constraints on intersecting null cones of a bulk subregion and obtain the reduced phase space at finite $G_N$. We promote its canonical Poisson brackets to commutation relations and use deformations of the reduced action to define an algebra of observables. Equipped with this, we use Gaussian wavefunctions of canonical pairs to construct a nonperturbative Hilbert space representation, for which this algebra generates a type I factor. By composing amplitudes between states prepared on null cones, we then obtain a Lorentzian path integral in which each sum over intermediate states converges absolutely. As a check, we compute the amplitude for graviton pair creation and annihilation on a null cone nonperturbatively in $G_N$ and find a finite closed form expression, even though expanding first in $G_N$ yields a logarithmic divergence. We next use diffeomorphism invariance of the path integral to show that a macroscopic causal diamond with a given maximum size has a finite dimensional Hilbert space. From the Lorentzian trace we obtain the Bekenstein Hawking entropy for marginally trapped surfaces and calculate its logarithmic correction for large Schwarzschild black holes, recovering at one loop the coefficient Sen obtained through Euclidean methods. We end by deriving the semiclassical Einstein equations to one loop as the low energy limit of this theory.",
-      "url": "https://arxiv.org/abs/2611.34924",
-      "pdf": "https://arxiv.org/pdf/2611.34924v1"
-    },
-    {
-      "id": "2611.34927",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · hep-ph",
-      "published": "2026-11-25",
-      "title_en": "KEBBABS: Kilometric Enhanced Balloon-Baseline for Axion Birefringence Search",
-      "title_zh": "用高空气球测轴子暗物质",
-      "one_liner": "提出用两个平流层气球相距几十公里组成光学链路，探测轴子暗物质引起的激光偏振旋转，并估算可达到的灵敏度。",
-      "why": "暗物质是宇宙学最大谜团之一，而轴子是一种热门候选。这篇论文把探测方案讲得很具体：两个气球、激光偏振、可达到的耦合强度。它把天体物理、粒子物理和光学实验连在一起，适合对宇宙和实验物理感兴趣的高中生。",
-      "sections": {
-        "background": "宇宙中约85%的物质是暗物质，但我们不知道它是什么。轴子是一种假想粒子，如果存在，它和光子耦合会使穿过磁场的激光偏振面发生微小旋转。地面实验（如CAST）已经搜索过一部分参数空间，但更轻的轴子对应更弱的信号，需要更长的基线或更强的磁场，传统方法遇到瓶颈。",
-        "method": "作者提出KEBBABS方案：两个气球在30-40公里高空飞行，一个向另一个发射线偏振激光，后者反射回来，第一个气球上的偏振仪测量偏振旋转。长基线替代了光学腔的多次反射。他们针对轴子质量4×10^-15到10^-11电子伏特，计算不同配置下的探测灵敏度，并考虑气球滚转带来的背景。",
-        "finding": "在轴子质量10^-14电子伏特处，一个低成本‘探路者’配置用已有技术就能探测到耦合常数小至2.8×10^-11 GeV^-1，比CAST上限低约2倍。‘今日可行’配置可触及天体物理界限附近，‘未来’配置可达6.4×10^-15 GeV^-1，比天体物理界限低约两个数量级。",
-        "impact": "如果实现，这种气球实验能以相对低成本探索尚未被覆盖的轴子参数空间，为暗物质探测提供新途径。它也可能推动高空光学干涉测量技术的发展。不过目前只是方案和灵敏度估算，实际飞行实验尚未进行。"
-      },
-      "analogy": "就像用两面相隔很远的镜子玩激光传话，如果中间有‘轴子风’吹过，光的振动方向会被悄悄拧一下，我们通过测量这个微小扭转来发现暗物质。",
-      "terms": [
-        {
-          "t": "轴子",
-          "d": "一种假想的超轻粒子，是暗物质候选者。本文利用它与光子耦合引起的偏振旋转来探测它。"
-        },
-        {
-          "t": "暗物质",
-          "d": "宇宙中不发光但通过引力影响星系的物质，占物质总量约85%。本文寻找的轴子就是其中一种可能。"
-        },
-        {
-          "t": "偏振",
-          "d": "光波振动方向。轴子会使线偏振光的振动方向缓慢旋转，本文测量这个旋转角。"
-        },
-        {
-          "t": "耦合常数",
-          "d": "描述轴子和光子相互作用强弱的数，越小越难探测。本文给出可达到的最小值。"
-        },
-        {
-          "t": "电子伏特",
-          "d": "能量单位，1电子伏特是电子经过1伏特电压获得的能量。本文用eV表示轴子质量。"
-        },
-        {
-          "t": "CAST",
-          "d": "一个地面轴子实验，利用强磁场和X射线探测器。本文用它的上限作为比较基准。"
-        },
-        {
-          "t": "平流层气球",
-          "d": "飞到30-40公里高空的气球，大气稀薄，适合做长基线光学实验。本文用两个这样的气球。"
-        }
-      ],
-      "tags": [
-        "暗物质",
-        "粒子物理",
-        "实验方案"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Tommaso Feri",
-        "Silvia Gasparotto"
-      ],
-      "abstract": "We propose a broadband search for ultralight axion dark matter through the rotation of laser polarization induced by the axion--photon coupling. Two stratospheric balloons flying at altitudes of 30--40 km form a free-space optical link. One balloon sends a linearly polarized beam to the other, which reflects it back to a polarimeter on the first balloon. The long physical baseline provides an alternative to the repeated reflections used in resonant optical cavities. We target axion masses in the range $4\\times10^{-15}\\,\\mathrm{eV}\\lesssim m_a\\lesssim10^{-11}\\,\\mathrm{eV}$. The lower edge corresponds to a frequency of about $1\\,\\mathrm{Hz}$, below which gondola roll about the line of sight can mimic a polarization signal. At $m_a=10^{-14}\\,\\mathrm{eV}$, a low-cost Pathfinder using flight-demonstrated technology could probe couplings as small as $g_{aγ}\\simeq2.8\\times10^{-11}\\,\\mathrm{GeV}^{-1}$, about a factor of two below the CAST bound. At the same mass, the Feasible today configuration could probe couplings just below the astrophysical bounds considered here, while the Futuristic configuration could reach $g_{aγ}\\simeq6.4\\times10^{-15}\\,\\mathrm{GeV}^{-1}$, roughly two orders of magnitude below those bounds.",
-      "url": "https://arxiv.org/abs/2611.34927",
-      "pdf": "https://arxiv.org/pdf/2611.34927v1"
     }
   ]
 }
