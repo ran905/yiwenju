@@ -9416,5 +9416,240 @@
     "comment": "",
     "url": "https://arxiv.org/abs/2612.02177",
     "pdf": "https://arxiv.org/pdf/2612.02177v1"
+  },
+  "2612.06060": {
+    "id": "2612.06060",
+    "title": "Automated crystal orientation mapping by analytic azimuthal-harmonic correlation of sparse Bragg peak lists",
+    "abstract": "Automated crystal orientation mapping indexes 4D-STEM diffraction patterns against simulated templates. We present a harmonic matcher that encodes measured Bragg peak lists and kinematic templates as azimuthal Fourier coefficients on the crystal's radial shells, evaluated at continuous peak positions. A square-root Gaussian kernel and two-sided normalization make the correlogram a normalized kernel correlation, and one inverse fast Fourier transform scores all in-plane angles of each zone axis in the Laue-group fundamental domain. Acquisition parameters are selected by maximizing the explained fraction of measured peaks. In simulations of 1-5 overlapping fcc Au grains, the matcher recovers single grains as reliably as py4DSTEM and more overlapping grains, with the fewest spurious orientations. On WS$_2$ and bent Sb$_2$Se$_3$ films without ground truth, it explains at least as many measured peaks as py4DSTEM on identical peak lists, and its Sb$_2$Se$_3$ orientations repeat within 1° between two scans at 95% of positions (py4DSTEM: 75%). Matching runs at up to $2.4 \\times 10^5$ patterns per second on one GPU. Non-local harmonic averaging explains more held-out peaks in sparse 30 kV data of a Au film, and a map of a deformed NiAl-Cr(Mo) composite resolves rotations about the beam with a neighbor-difference noise of 0.12°.",
+    "authors": [
+      "Shengbo You",
+      "Jonas Metz",
+      "Johannes Boehmer",
+      "Mingjian Wu",
+      "Johannes Will",
+      "Jan Vollhüter",
+      "Steffen Neumeier",
+      "Pei-Chun Liao",
+      "Julien Bachmann",
+      "Erdmann Spiecker",
+      "Philipp M. Pelz"
+    ],
+    "published": "2026-12-03T16:52:53Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "29 pages, 7 figures, 1 table; supplementary material (25 pages) appended. Submitted to Microscopy and Microanalysis",
+    "url": "https://arxiv.org/abs/2612.06060",
+    "pdf": "https://arxiv.org/pdf/2612.06060v1"
+  },
+  "2612.05943": {
+    "id": "2612.05943",
+    "title": "Modeling and design of rotation sensors based on Sagnac interference in graphene",
+    "abstract": "As an alternative to optical interferometers, matter wave interferometers have been studied for many years for their potential as reliable and sensitive rotation sensors, i.e., gyroscopes. Of particular interest are those that use electron interference as the rotation sensing mechanism, as such systems may be directly integrated into chip-level systems. Here we derive a general expression describing the resolution limit of such electronic gyroscopes, and then apply this expression to quantify the performance of electronic gyroscopes based on graphene. We find that in general, there are considerable material and engineering challenges that must be overcome to use electron interference in graphene for gyroscope applications.",
+    "authors": [
+      "Aron W. Cummings",
+      "Grzegorz Hader",
+      "Zitao Tang",
+      "E. H. Yang"
+    ],
+    "published": "2026-12-03T15:43:38Z",
+    "primary": "cond-mat.mes-hall",
+    "comment": "10 pages, 7 figures",
+    "url": "https://arxiv.org/abs/2612.05943",
+    "pdf": "https://arxiv.org/pdf/2612.05943v1"
+  },
+  "2612.06300": {
+    "id": "2612.06300",
+    "title": "Compressibility of randomized quantum measurement records reveals entanglement and criticality",
+    "abstract": "Quantum correlations underlie emergent collective phenomena in many-body systems, including quantum phase transitions. Entanglement measures are powerful tools for characterizing these phenomena, but remain challenging to evaluate in large systems. Randomized measurement protocols offer an experimentally accessible route to probing quantum correlations and entanglement measures. Here, we take a complementary perspective and investigate what classical information-theoretic properties of randomized measurement records reveal about the underlying quantum state. We focus on the Shannon entropy of randomized Pauli measurement outcomes, termed the randomized measurement entropy (RME), which is directly linked to the compressibility of the data. We show that the RME of ground states signals phase transitions in transverse-field Ising and Heisenberg XXZ Hamiltonians. We derive lower bounds relating the RME to the entanglement within a quantum state and show that, for pure states, the RME can also certify entanglement. To study the RME directly from measurement records, we propose two data-driven approaches: a proxy based on lossless data compression and an estimator based on generative neural networks, which we connect through arithmetic coding. Finally, we study the classical Fisher information of the randomized measurement records as a complementary diagnostic of phase transitions. Together, these results connect the compressibility of classical measurement records to quantum entanglement, opening new avenues for probing quantum many-body phenomena directly from randomized measurement data.",
+    "authors": [
+      "Zahra Farahmand",
+      "Nicola Togni",
+      "Anna Dawid",
+      "Juan Carrasquilla"
+    ],
+    "published": "2026-12-03T18:58:16Z",
+    "primary": "quant-ph",
+    "comment": "21 pages, 11 figures",
+    "url": "https://arxiv.org/abs/2612.06300",
+    "pdf": "https://arxiv.org/pdf/2612.06300v1"
+  },
+  "2612.06012": {
+    "id": "2612.06012",
+    "title": "True Random Numbers as a Free By-Product of Routine DNA Sequencing",
+    "abstract": "True random numbers underpin digital privacy, but they must be drawn from an unpredictable physical process whose random aspects can be privately observed. We show that DNA sequencing protocols already produce vast quantities of observable randomness as a free by-product of routine experiments. The uncertainty lies not within the molecules themselves, but in where and when each of N well-mixed molecules is observed: its spatial position on a flow cell, the well it occupies, or the moment it threads a nanopore. Reading this observation order as a random permutation of a run's N sequences relative to their lexicographic order, worth up to log(N!) bits, we construct generators for major platforms and library types. Their outputs pass the standard randomness tests on every sequencing technology we tested, and for short-read sequencing the yield can exceed the information content of the genome reconstructed from the same run. Because statistical tests cannot establish unpredictability, we develop a physical model of the source in the context of whole-genome sequencing and identify molecular mass and instrument-induced duplication as key mechanisms of bias and dependence. Using a simple pairwise construction that generates about 0.5 bits per read, we statistically bound the source min-entropy against an adversary who knows DNA sequences, enabling safe simultaneous use of sequencing for both reading of DNA molecules and private randomness extraction.",
+    "authors": [
+      "Puru Sharma",
+      "Gary Yipeng Goh",
+      "Bin Gao",
+      "Milica Djuric-Jovicic",
+      "Djordje Jevdjic"
+    ],
+    "published": "2026-12-03T16:23:09Z",
+    "primary": "cs.IT",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.06012",
+    "pdf": "https://arxiv.org/pdf/2612.06012v1"
+  },
+  "2612.06299": {
+    "id": "2612.06299",
+    "title": "A tensor is all you need: resolving quantum field theory to four loops and beyond",
+    "abstract": "We present tensor networks as a remarkably precise laboratory for studying quantum field theory, both within and beyond the perturbative regime. At weak coupling, we demonstrate that Hamiltonian simulation of elastic scattering in bi-scalar theories can recover dynamical observables that we compare with perturbation theory up to four-loop order. At strong coupling we find close agreement with the Padé approximant to better than a percent level, beyond the range where the fixed-order expansion remains reliable.",
+    "authors": [
+      "S Abel",
+      "M Spannowsky",
+      "S Williams"
+    ],
+    "published": "2026-12-03T18:58:13Z",
+    "primary": "hep-th",
+    "comment": "11 pages, 10 figures",
+    "url": "https://arxiv.org/abs/2612.06299",
+    "pdf": "https://arxiv.org/pdf/2612.06299v1"
+  },
+  "2612.06277": {
+    "id": "2612.06277",
+    "title": "Extracting interfacial defect densities in Si/SiGe spin-qubit structures using bias cooling",
+    "abstract": "In Si/SiGe spin-qubit heterostructures, interface traps can shift operating voltages, generate hysteresis, and may contribute to charge noise. However, established trap-spectroscopy techniques are difficult to apply directly to undoped accumulation-mode heterostructures at cryogenic temperatures. Here, we introduce an in situ method for determining the energy-dependent interface-trap density in Si/SiGe spin-qubit structures based on measuring shifts in the quantum-well turn-on voltage after cooling under different gate biases. We validate our protocol both in simulation and by measuring the difference in interface defect density of a Si/SiGe field-effect transistor before and after annealing.",
+    "authors": [
+      "Habitamu Y. Walelign",
+      "Lokendra S. Dhami",
+      "John M. Nichol"
+    ],
+    "published": "2026-12-03T18:52:29Z",
+    "primary": "quant-ph",
+    "comment": "5 pages, 4 figures",
+    "url": "https://arxiv.org/abs/2612.06277",
+    "pdf": "https://arxiv.org/pdf/2612.06277v1"
+  },
+  "2612.06075": {
+    "id": "2612.06075",
+    "title": "Efficient Simulation of Texture Evolution using Optimal Sampling",
+    "abstract": "During plastic deformation, every crystallite rotates, and the orientation distribution function (ODF) of the specimen changes accordingly. Mathematically, this texture evolution is described by a transport equation for the ODF, driven by the orientation-dependent spin field of the chosen deformation model. We use this formal description as the common basis on which we derive and compare two numerical methods. The harmonic method expresses the transport equation in the harmonic domain and solves it for arbitrary initial ODFs by fast Fourier techniques. The particle method approximates the initial ODF by a discrete set of orientations, follows their rotation during the deformation, and finally estimates the deformed ODF from them. The key question of the particle method is how best to approximate an ODF by a set of orientations. To this end, we propose an optimal sampling method that generalizes the approach of Knezevic et al.: instead of the plain distance between harmonic coefficients, it minimizes the $\\mathrm{L}^{2}$-discrepancy, an error measure that we show to be far more sensitive. In numerical simulations, the harmonic method is the most accurate, and the particle method needs about ten times fewer orientations with optimal samples than with random samples to reach the same accuracy. All methods are implemented in MTEX 7.2.0 and are tested on the deformation of magnesium and olivine.",
+    "authors": [
+      "Ralf Hielscher",
+      "Erik Wünsche"
+    ],
+    "published": "2026-12-03T17:02:01Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "33 pages, 14 figures",
+    "url": "https://arxiv.org/abs/2612.06075",
+    "pdf": "https://arxiv.org/pdf/2612.06075v1"
+  },
+  "2612.05808": {
+    "id": "2612.05808",
+    "title": "Nocturnal Rest-to-Activity Transition Dynamics and Depressive Symptoms in NHANES 2013-2014",
+    "abstract": "Wrist actigraphy can describe nocturnal rest-activity organization beyond average activity, but within-night state transitions remain under-studied in population samples. Using NHANES 2013-2014, we examined whether nocturnal rest-to-activity transition probability (P01), a movement-defined temporal statistic, was cross-sectionally associated with depressive symptom burden. P01 was calculated from complete, clock-aligned 10-minute blocks within a fixed 22:00 to 06:00 window; a transition required exact temporal adjacency, and states were defined by each participant's median block activity. P01 is not a circadian phase, period, or amplitude measure. PHQ-9 was scored from all nine items. HC3 ordinary least-squares models adjusted for age, sex, and BMI (Model 1; N=4,508) and additionally for poverty-income ratio, self-reported weekday sleep duration, and an actigraphy-derived WASO proxy (Model 2; N=4,048). P01 was positively associated with PHQ-9 in Model 1 (beta=10.12663, 95% CI 7.35564 to 12.89762) and Model 2 (beta=5.72278, 95% CI 2.47934 to 8.96622). Survey-weighted Model 2 was directionally consistent (beta=5.86690, p=0.0200). In exploratory five-fold cross-validation, adding P01 to demographic predictors increased out-of-fold AUC from 0.613 to 0.632 (delta=0.018, 95% CI 0.008 to 0.030). The association is cross-sectional; discrimination was modest and external validation is absent.",
+    "authors": [
+      "Minjun Park"
+    ],
+    "published": "2026-12-03T14:31:06Z",
+    "primary": "q-bio.QM",
+    "comment": "Previously posted on Research Square (Version 1): https://doi.org/10.21203/rs.3.rs-9238576/v1",
+    "url": "https://arxiv.org/abs/2612.05808",
+    "pdf": "https://arxiv.org/pdf/2612.05808v1"
+  },
+  "2612.05334": {
+    "id": "2612.05334",
+    "title": "Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling",
+    "abstract": "Electroencephalography (EEG) brain-age models fit chronological age regressions on reference cohorts and evaluate the residual brain-age gap (BAG) as a clinical marker. Whether lower chronological age error improves clinical discrimination remains unresolved, and patient cohorts frequently exhibit negative BAGs. We examined how separating aperiodic 1/f background activity (including spectral knee frequency) from periodic oscillatory peaks affects age prediction and case-control discrimination across 3,812 participants from TUAB (N=2,314), TDBRAIN V3.1 (N=1,299), and LEMON (N=199). On TUAB, four converged raw-waveform deep networks achieved the lowest normal-test mean absolute error (MAE, 7.92 to 8.83 yr) alongside near-chance clinical discrimination (negative-BAG ROC AUC, 0.461 to 0.563). Conversely, parameterized spectral models preserved within-cohort discrimination (combined random forest AUC 0.727; aperiodic knee Ridge five-fold cross-validation AUC 0.747; knee frequency alone without explicit missingness indicators, 0.715), with comparable discrimination from direct age-residualized aperiodic parameters. Trajectory analysis and controlled 1/f whitening supported training-dependent attenuation of early-epoch aperiodic alignment in raw deep models. Locally fitted TDBRAIN models replicated transdiagnostic aperiodic discrimination (sex- and age-matched within 5 yr, AUC 0.712 to 0.780), whereas evaluated zero-shot TUAB-to-TDBRAIN spectral models showed near-chance clinical discrimination (0.473 to 0.535) despite LEMON healthy young-versus-older discrimination (0.907). Normal-only anomaly detection (0.798) achieved a higher AUC than scalar BAG. These findings support evaluating chronological age accuracy and clinical discrimination as distinct objectives in EEG normative modeling.",
+    "authors": [
+      "Jasmeet Singh Bindra",
+      "Siddharth Panwar"
+    ],
+    "published": "2026-12-03T09:30:36Z",
+    "primary": "eess.SP",
+    "comment": "12 pages (8-page main manuscript and 4-page supplementary material), 5 figures",
+    "url": "https://arxiv.org/abs/2612.05334",
+    "pdf": "https://arxiv.org/pdf/2612.05334v1"
+  },
+  "2612.06132": {
+    "id": "2612.06132",
+    "title": "Celeritas: Architecture-Aware FHE Kernel Generation Across Diverse GPUs",
+    "abstract": "GPUs have emerged as the preferred platform for FHE acceleration. However, modern GPU architectures differ in memory bandwidth, arithmetic throughput, and native instruction support. Consequently, optimizations tuned for one GPU are often suboptimal, or even counterproductive, on another. This problem is compounded by aggressive kernel fusion, which produces diverse call shapes that favor different execution strategies. To address these challenges, we present Celeritas, a code-generation framework that specializes CKKS kernels to the target GPU and fused kernel shape. Guided by an architectural analysis of FHE bottlenecks, Celeritas adapts algorithms and implementations to each GPU's limiting resource, tailoring traffic- or instruction-reducing optimizations to the target GPU's hardware balance. Additionally, Celeritas leverages Tensor Cores in various formats, and implements kernel variants that specialize work mapping and tiling strategies to kernel dimensions. On the NVIDIA B300 GPU, Celeritas runs CKKS bootstrapping in 6.6 ms, 2.0x faster than Cerium, and in 3.8 ms with multi-GPU scaling. Applications run 1.8-2.2x faster: on eight B300s, ResNet-50 classifies an encrypted ImageNet image in 0.89 s, encrypted BERT-Base runs in 4.5 s, and Llama3-8B prefill runs in 22 s. Celeritas on a next-generation VR200 GPU bootstraps in 4.4 ms, and four VR200s roughly match the speed of eight B300s.",
+    "authors": [
+      "Siddharth Jayashankar",
+      "Michael B. Sullivan",
+      "Simon Langowski",
+      "Wenting Zheng",
+      "Dimitrios Skarlatos",
+      "Christos Kozyrakis"
+    ],
+    "published": "2026-12-03T17:35:11Z",
+    "primary": "cs.CR",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.06132",
+    "pdf": "https://arxiv.org/pdf/2612.06132v1"
+  },
+  "2612.06053": {
+    "id": "2612.06053",
+    "title": "A New Analytic Interpolation Ansatz for the Homogeneous Electron Gas and its Consequences for Non-Empirical Density Functionals",
+    "abstract": "A novel analytical interpolation ansatz for the correlation energy density of the homogenous electron gas is generated by the application of symbolic regression. A subsequent asymptotic refinement to the known high and low density limits results in highly accurate model expressions. Comparisons to currently used parametrizations for three different Quantum Monte Carlo data sets, extrapolated to the thermodynamic limit of the homogenous electron gas, demonstrate the accuracy of the model expressions, which is comparable with or higher than that of existing models. The effect of variations in the HEG parametrization, due to differences in the analytic expression and optimization coefficients, are investigated for self-consistent-field solutions and linear-response properties. Results indicate that energy differences are not considerably affected by changing the HEG parametrization. However, numerical anomalies of linear-response excitation energies of the order of 0.1 eV are found for all classes of non-empirical functionals. Those anomalies seem to be correlated to the first-order variation of the correlation energy functional with respect to the correlation energy parametrization of the homogenous electron gas. This study demonstrates the applicability of symbolic regression for the generation of correlation-energy-density parametrizations with unprecedented accuracy and the effect of increased precision for electronic structure calculations.",
+    "authors": [
+      "Andreas Riedmiller",
+      "Johannes Neugebauer"
+    ],
+    "published": "2026-12-03T16:49:13Z",
+    "primary": "physics.chem-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.06053",
+    "pdf": "https://arxiv.org/pdf/2612.06053v1"
+  },
+  "2612.06228": {
+    "id": "2612.06228",
+    "title": "On the Ramsey number of the Petersen graph",
+    "abstract": "We prove that the Ramsey number of the Petersen graph is at least 22. This improves on the previously best-known lower bound of 19, due to Harborth and Krause from 2006. To establish our lower bound, we prove that the Sachs graph of order 21, which is self-complementary, does not contain a subgraph isomorphic to the Petersen graph.",
+    "authors": [
+      "Dermot McCarthy"
+    ],
+    "published": "2026-12-03T18:31:58Z",
+    "primary": "math.CO",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.06228",
+    "pdf": "https://arxiv.org/pdf/2612.06228v1"
+  },
+  "2612.06317": {
+    "id": "2612.06317",
+    "title": "Polaron quantum Zeno effect and many-body entanglement dynamics on a monitored Hubbard-Holstein quantum simulator",
+    "abstract": "Electron-phonon interactions govern phenomena in quantum matter, ranging from polaron formation to competing Mott and charge-density-wave (CDW) phases. Directly measuring the electron-phonon entanglement would reveal the quantum origin of these effects, yet it has remained an experimental challenge. Here we realize the Hubbard-Holstein model on a superconducting quantum processor. Our circuit enables simultaneous readout of electrons and phonons combined with controllable mid-circuit monitoring of the phonons. We observe the strong mobility suppression of electrons triggered by the entanglement with the phonon cloud. This phonon-induced quantum Zeno effect explains the mass renormalization of the polaron quasiparticle. Mid-circuit measurements of the phonon number act as an effective quantum eraser of the electron position recorded in the phonons and restore the electron mobility, highlighting the quantum nature of the polaron physics. Extending this protocol to half filling, we observe a nonequilibrium crossover between Mott and CDW orders. Mid-circuit phonon-number measurements then melt the CDW correlations. Our work establishes measurement-controlled quantum simulation as a versatile route to harness entanglement and decoherence in many-body fermion-boson systems.",
+    "authors": [
+      "Chan Bin Bark",
+      "Yoonil Koo",
+      "Kwang Jun Ahn",
+      "Youngsun Han",
+      "Sangmo Cheon",
+      "Youngseok Kim",
+      "Moon Jip Park"
+    ],
+    "published": "2026-12-03T18:59:48Z",
+    "primary": "quant-ph",
+    "comment": "7 pages, 5 figures + 6 Extended Data figures (4 pages) + Supplementary Material (20 pages, 9 figures)",
+    "url": "https://arxiv.org/abs/2612.06317",
+    "pdf": "https://arxiv.org/pdf/2612.06317v1"
+  },
+  "2612.06222": {
+    "id": "2612.06222",
+    "title": "Perfect powers with bases up to \\(10^4\\) in the Perrin and Padovan sequences",
+    "abstract": "Let \\((P_n)_{n \\geq 0}\\) be the sequence of Padovan numbers and \\((R_n)_{n \\geq 0}\\) the sequence of Perrin numbers. In this article, we solve the Diophantine equation \\(U_n = y^k\\), where \\(U_n \\in \\{P_n, R_n\\}\\), \\(k \\geq 2\\) and \\(2 \\leq y \\leq 10^4\\). We show that there are no solutions for the Perrin sequence, and the only solutions for the Padovan sequence are \\(4, 9, 16\\), and \\(49\\).",
+    "authors": [
+      "Youba Bagayoko",
+      "Cherif B. Deme",
+      "Bernadette Faye"
+    ],
+    "published": "2026-12-03T18:28:48Z",
+    "primary": "math.NT",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.06222",
+    "pdf": "https://arxiv.org/pdf/2612.06222v1"
+  },
+  "2612.06173": {
+    "id": "2612.06173",
+    "title": "Asymptotically Tight Bound for Traceability Codes of General Strength",
+    "abstract": "A $t$-traceability code identifies a member of any coalition of at most $t$ users by comparing its codewords with a descendant of the coalition. Blackburn, Etzion and Ng asked whether a $q$-ary code of this kind, of fixed length $n$, has size $O_{n,t}(q^{\\lceil n/t^2\\rceil})$. We prove this bound for every $n$ and $t$ by applying the Erdős--Rado sunflower bound.",
+    "authors": [
+      "Hong-Bin Chen"
+    ],
+    "published": "2026-12-03T18:01:34Z",
+    "primary": "math.CO",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.06173",
+    "pdf": "https://arxiv.org/pdf/2612.06173v1"
   }
 }
