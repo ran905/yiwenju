@@ -9651,5 +9651,263 @@
     "comment": "",
     "url": "https://arxiv.org/abs/2612.06173",
     "pdf": "https://arxiv.org/pdf/2612.06173v1"
+  },
+  "2612.05937": {
+    "id": "2612.05937",
+    "title": "Modeling the Classical Side of Fault Tolerance: Compilation and Cycle-Level Simulation for FTQC",
+    "abstract": "Fault-tolerant quantum computing (FTQC) requires fine-grained interaction between a classical host CPU and quantum controller to orchestrate real-time execution of complex programs over hundreds of thousands of qubits. In this regime, compilers and resource estimators have proven critical for uncovering optimizations and quantifying program execution costs. However, prior compilers focus on circuit optimization and scheduling, while it is unclear how best to lower circuits into an FTQC-tailored instruction set used by the classical host to drive execution on the quantum controller. Similarly, quantum resource estimation hinges on broad assumptions about logical cycle times without modeling the classical compute needed to meet these cycle times. To address these gaps, we introduce an open-source, end-to-end framework for compiling and simulating FTQC program execution. Our framework takes physical circuits describing fault-tolerant logical primitives and uses an LLVM-based compiler to lower them into executable RISC-V assembly with vector quantum instructions that directly encode the SIMD structure of FTQC primitives. Over several optimization passes, our compiler reduces program size up to 41$\\times$ relative to a scalar ISA encoding. Our simulator extends gem5's RISC-V CPU model and adds a parameterized quantum controller model to simulate the new quantum instructions and fine-grained host-controller interactions cycle by cycle. We perform extensive design space explorations (DSEs) over $>$30,000 simulations, reducing our vector architecture's execution time up to 5.47$\\times$ via iterative fine-tuning. The vector architecture speeds up execution by up to 128$\\times$ relative to a DSE-optimized scalar baseline. Overall, our framework enables low-cost DSE and compiler-architecture co-design, while our results position vectorization as a powerful enabler of scalable FTQC execution.",
+    "authors": [
+      "Alexander Knapen",
+      "Yuewen Hou",
+      "Michael J. Keiser",
+      "Chad Rigetti",
+      "Gokul Subramanian Ravi"
+    ],
+    "published": "2026-12-03T15:40:43Z",
+    "primary": "quant-ph",
+    "comment": "14 pages, 14 figures",
+    "url": "https://arxiv.org/abs/2612.05937",
+    "pdf": "https://arxiv.org/pdf/2612.05937v1"
+  },
+  "2612.06288": {
+    "id": "2612.06288",
+    "title": "Universality of Entanglement Purification",
+    "abstract": "Entanglement purification protocols (EPPs) transform multiple noisy entangled states into fewer less noisy ones. EPPs are thus an essential primitive for resource state preparation in fault-tolerant quantum information processing. Although commonly assumed, identical copies of noisy input state is almost never justified in reality. The potential heterogeneity among the multiple input states poses a natural and important question: can EPPs guarantee that the successful output state always has no lower fidelity than all input states, i.e. can EPPs be universal? Despite the importance, only partial no-go results were known for EPPs of 2-qubit Bell states. Here, we completely examine all pure entangled target states defined on an arbitrary number of qudits of arbitrary local dimension, under arbitrary noise but with fidelity above an arbitrarily high threshold. We rule out nontrivial separable (SEP) universal EPPs under multiple natural operational settings characterized by different levels of available information and catalysis. Exceptions exist only when the target state has a rank-deficient one-party reduced state and the best input is known, or when a mixed catalyst only needs marginal preservation on success. We further generalize to $n$-to-$k$ EPPs and the effective successful output fidelity is given by the $k$-th root of the joint fidelity of the $k$ outputs, and $k>1$ eliminates the nontrivial exceptions for one-output EPPs. In contrast, for arbitrary pure target state and $n\\ge 2,k\\ge 1$, there always exist completely positive partial transpose-preserving (PPT) universal EPPs, as long as the input states have sufficiently high fidelity.",
+    "authors": [
+      "Allen Zang",
+      "Xinan Chen",
+      "Eric Chitambar",
+      "Martin Suchara",
+      "Tian Zhong"
+    ],
+    "published": "2026-12-03T18:55:47Z",
+    "primary": "quant-ph",
+    "comment": "37 pages, no figure",
+    "url": "https://arxiv.org/abs/2612.06288",
+    "pdf": "https://arxiv.org/pdf/2612.06288v1"
+  },
+  "2612.06271": {
+    "id": "2612.06271",
+    "title": "Regularity of intermediate ideals between powers of edge ideals",
+    "abstract": "Minh and Vu conjectured that adjoining minimal generators of the symbolic power $I^{(q)}$ to the power $I^q$ of an edge ideal $I$ does not change the Castelnuovo--Mumford regularity. We disprove this conjecture: the regularity can increase by an unbounded amount, even on a fixed graph with six vertices, the fewest possible. The examples come from a transfer formula: on a family of graphs for which $I^q$, $\\overline{I^q}$ and $I^{(q)}$ all have regularity $2q$, it expresses the regularity of an intermediate ideal through that of an arbitrary equigenerated monomial ideal in the leaf variables. This yields a counterexample with $q=5$ on eight vertices, and one that fails only in characteristic two. For a second family of graphs we compute the regularity of every ideal obtained by adjoining minimal generators of $\\overline{I^q}$ to $I^q$, which shows that the range $q\\le4$ in the rigidity theorem of Minh and Vu for integral closures is sharp. In contrast, we prove rigidity for disjoint unions of cliques.",
+    "authors": [
+      "L. A. Dupont García",
+      "J. Martínez-Bernal"
+    ],
+    "published": "2026-12-03T18:51:19Z",
+    "primary": "math.AC",
+    "comment": "20 pages, 1 figure, 1 table",
+    "url": "https://arxiv.org/abs/2612.06271",
+    "pdf": "https://arxiv.org/pdf/2612.06271v1"
+  },
+  "2612.05311": {
+    "id": "2612.05311",
+    "title": "Optimal degrees of pure and mixed selectivity in a multimodal network model with sensory asymmetries",
+    "abstract": "Cerebellar-like circuits combine input streams that differ in how many stimuli they carry and in how reliable they are, and their expanded layers contain purely selective and mixed (multimodal) cells in proportions that vary between regions and species. We study a feedforward network in which two input modalities, asymmetric in load (number of patterns) and in noise, are randomly and nonlinearly projected onto an expanded layer and read out by a Hebbian classifier. The layer can integrate the two streams in two ways: by partitioning its neurons into purely selective and mixed subpopulations, or by letting every neuron mix both streams with a tunable weighting, which we parametrise by a mixing angle. Analytically, the interference that limits generalisation reduces, at leading order in the number of patterns, to a sum of two squared effective modality weights, each divided by that modality's load. Its minimum requires the effective weights to be matched to the loads, which yields closed-form optima for the multimodal fraction, the modality weighting and the load ratio a given representation is best suited to. Full mixing with equal weighting is optimal only for symmetric modalities; under load asymmetry, purely selective cells for the richer modality appear above a critical load ratio that sparse coding raises; when the weighting is free, a fully mixed layer that biases its weighting matches or outperforms every partition. Noise asymmetry is compensated poorly by either strategy, and when both asymmetries are strong sparse coding ceases to be optimal. Maximal representation dimensionality and minimal readout error coincide only for symmetric modalities. We relate these predictions to the multimodal fractions and unequal synaptic weightings measured in cerebellar granule cells and mushroom-body Kenyon cells.",
+    "authors": [
+      "Arvin G. Subramaniam",
+      "Valerie Wang",
+      "Minhuan Li",
+      "Benjamin S. Ruben",
+      "Cengiz Pehlevan"
+    ],
+    "published": "2026-12-03T09:18:30Z",
+    "primary": "cond-mat.dis-nn",
+    "comment": "27 pages, 21 figures (11 main, 10 supplementary), 7 tables",
+    "url": "https://arxiv.org/abs/2612.05311",
+    "pdf": "https://arxiv.org/pdf/2612.05311v1"
+  },
+  "2612.06019": {
+    "id": "2612.06019",
+    "title": "BerryCPT: A perturbation-theory code for the Berry curvature and orbital angular momentum of Bloch states in first-principles calculations",
+    "abstract": "We present BerryCPT, an open-source post-processing code that computes the band- and $k$-resolved Berry curvature (BC) and orbital angular momentum (OAM) of Bloch states from WIEN2k and VASP density functional theory calculations. The WIEN2k implementation also allows computing of the spin BC and the spin-projected OAM. These quantities are evaluated within degenerate perturbation theory from the interband velocity matrix elements of the Bloch states, directly from the first-principles calculation and without constructing Wannier functions. As illustrative applications, the band-resolved spin BC locates the band inversion in the topological insulator Bi$_2$Se$_3$, while the total BC of the occupied states plays this role in the noncentrosymmetric topological insulator Sb$_2$TeSe$_2$. The computed OAM reproduces the sign pattern of the circular dichroism measured by angle-resolved photoemission spectroscopy for the WSe$_2$ monolayer and its reversal between the two enantiomers of the chiral semimetal CoSi. The spin-projected OAM of the kagome metal CoSn follows the momentum dependence of the measured spin-resolved circular dichroism. The OAM is not a universal proxy for the BC, and we quantify how far the two differ, which sets the limits of what the measured dichroism can tell about the BC. Wannier interpolation reproduces the BC, but a close fit to the first-principles band structure does not ensure an accurate OAM, since its intra-atomic part requires couplings to states far above the Wannier window.",
+    "authors": [
+      "Andres F. Gomez-Bastidas",
+      "Peter Blaha",
+      "Oleg Rubel"
+    ],
+    "published": "2026-12-03T16:29:43Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "53 pages, 19 figures, incl. supplementary material",
+    "url": "https://arxiv.org/abs/2612.06019",
+    "pdf": "https://arxiv.org/pdf/2612.06019v1"
+  },
+  "2612.06146": {
+    "id": "2612.06146",
+    "title": "Characterization of uniqueness, stability, and reducibility for stiffness tensors in 2D",
+    "abstract": "We study the recovery of a two-dimensional stiffness tensor from its slowness surface. A cubic polynomial characterizes tensors admitting two perpendicular reflection symmetries, known as orthotropic tensors. For positive-definite tensors, slowness polynomials are squarefree, and reducibility can occur only on the orthotropic locus. On the space of all real stiffness tensors, nonuniqueness is confined to that locus, and the Euclidean closure of the nonunique locus is exactly the orthotropic locus. We also characterize the rank-deficiency locus of the coefficient map and hence the failure of local Lipschitz stability. Consequently, every oblique (non-orthotropic) positive-definite tensor has an irreducible slowness polynomial and is uniquely and locally stably determined by its slowness surface, with stability measured in a polynomial coefficient space.",
+    "authors": [
+      "Antonio Cocan",
+      "Maarten V. de Hoop",
+      "Joonas Ilmavirta",
+      "Matti Lassas",
+      "Anthony Várilly-Alvarado"
+    ],
+    "published": "2026-12-03T17:40:59Z",
+    "primary": "math.AG",
+    "comment": "11 pages",
+    "url": "https://arxiv.org/abs/2612.06146",
+    "pdf": "https://arxiv.org/pdf/2612.06146v1"
+  },
+  "2612.06305": {
+    "id": "2612.06305",
+    "title": "Multi-circuit learning of a differentiable noise model and its identifiability from Fisher information",
+    "abstract": "We present a method for learning a generic, device-wide Markovian noise model end-to-end from the counts of many structurally different circuits at once, since the output of a single circuit leaves such a model underdetermined. Every channel, attached to a qubit or a coupler, is a completely positive and trace-preserving map of a prescribed Kraus rank, and the circuits are simulated by a differentiable matrix product density operator. On Google's Quantum Virtual Machine, whose true noise is known, the model trained on many circuits of 10 qubits predicts held-out counts better than every single-circuit model in every comparison, and its mean total-variation distance to the true distributions is 7--16 times smaller than theirs. The Fisher information shows which circuit families identifiability requires. With families designed from this analysis, the data determine every direction of the model but one, apart from redundancies that change no prediction. A control model trained on circuits whose outputs factorize into one- and two-qubit patches leaves the coherent errors of the $CZ$ gates almost undetermined and predicts wide entangling circuits worse, whereas the full training set, with shallow circuits that entangle all qubits, determines these errors. At 16 qubits, the multi-circuit model again wins every comparison with the single-circuit models and recovers the coherent errors of the $CZ$ gates 4--9 times more accurately than they do, but it underestimates readout errors and idle relaxation.",
+    "authors": [
+      "Ryo Sakai",
+      "Yu Yamashiro"
+    ],
+    "published": "2026-12-03T18:59:02Z",
+    "primary": "quant-ph",
+    "comment": "8 pages, 3 figures",
+    "url": "https://arxiv.org/abs/2612.06305",
+    "pdf": "https://arxiv.org/pdf/2612.06305v1"
+  },
+  "2612.06264": {
+    "id": "2612.06264",
+    "title": "Lexicographic amplification for directed hypergraphs",
+    "abstract": "An $r$-digraph consists of finitely many vertices and arcs, where each arc is an ordered $r$-tuple of pairwise distinct vertices. We prove an amplification theorem for $r$-digraphs, asserting (roughly) that for every integer $r\\geq 3$, there are arbitrarily large $r$-digraphs with subpolynomial independence number that agree with lexicographic powers of a single arc on every small subdigraph (whereas each such power as a whole has polynomial-size independent sets -- hence the \"amplification\"). This innocent-looking theorem, applied as a black box, resolves a number of open problems concerning polynomial growth of variants of Ramsey numbers; namely, it yields: (1) A proof of a conjecture due to Conlon, Fox, Gunby, He, Mubayi, Suk, Verstraëte, and Yu that characterizes, for each $r\\geq 3$, the $r$-uniform hypergraphs $H$ for which the off-diagonal Ramsey number $R(H,n)$ is polynomial in $n$, and in fact a proof of a stronger conjecture due to He and Nie that characterizes polynomial growth of hypergraph Erdős-Rogers functions for all uniformities $r\\geq 3$; (2) A disproof of the multicolor Erdős-Hajnal conjecture for every number of colors at least three, along with a characterization of all true instances for every number of colors at least four; and (3) A disproof of the directed Erdős-Hajnal conjecture due to Harutyunyan, McDiarmid, and Puig i Surroca (already for the cyclic triangle), and of a stronger conjecture due to Harutyunyan, Le, Newman, and Thomassé, that the dichromatic number of digraphs with no cyclic triangle is polynomially bounded by their independence number.",
+    "authors": [
+      "Sepehr Hajebi"
+    ],
+    "published": "2026-12-03T18:48:46Z",
+    "primary": "math.CO",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.06264",
+    "pdf": "https://arxiv.org/pdf/2612.06264v1"
+  },
+  "2612.06160": {
+    "id": "2612.06160",
+    "title": "Twist-Chirality Correspondence in Homobilayers: Reversal of Radial Edelstein Effect and Altermagnetic Spin Splitting",
+    "abstract": "We establish when opposite twists in homobilayers produce structural enantiomers and when this relation enforces sign changes in spin-dependent observables. For direct twisting about a fixed center without interlayer sliding, an improper monolayer symmetry fixing that center guarantees an improper mapping between opposite-twist structures. Without such a symmetry, at most countably many angles admit this mapping. Mirror-assisted twisting guarantees the mapping for any parent symmetry, yielding enantiomers for chiral bilayers. For homobilayers with D3, D4, or D6 symmetry, an enantiomeric relation between opposite twists enforces a sign change of the purely radial Edelstein response. First-principles calculations show such reversal in 2H-MoTe2 and no overall sign reversal in SnP2Se6, whose opposite-twist structures lack the enantiomeric relation. For collinear altermagnets whose opposite-twist structures are related by a horizontal mirror, twist reversal changes the sign of the nonrelativistic spin splitting throughout the two-dimensional Brillouin zone at fixed layer-resolved magnetic order, as illustrated by 2H-VSe2 and 1T-NiCl2. Our results establish when twist reversal switches structural chirality and when that switch enforces spin reversal.",
+    "authors": [
+      "Weiyi Pan",
+      "Jaroslav Fabian"
+    ],
+    "published": "2026-12-03T17:47:47Z",
+    "primary": "cond-mat.mes-hall",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.06160",
+    "pdf": "https://arxiv.org/pdf/2612.06160v1"
+  },
+  "2612.05900": {
+    "id": "2612.05900",
+    "title": "Dimensional and compositional control of coherent transport in direct-bandgap GeSn",
+    "abstract": "GeSn is emerging as a key group-IV semiconductor for future electronic, photonic, and quantum technologies due to its highly tunable band structure and compatibility with Si manufacturing. In heavily phosphorus-doped GeSn, quantum transport is governed by a minority population of high-mobility Γ-electrons, while conventional Hall measurements are dominated by a dense reservoir of low-mobility L-electrons. Here, we investigate the evolution of electron transport under dimensional scaling, distinguishing Landau quantization of Γ-electrons from phase-coherent interference in the multivalley electronic system. Vertical scaling preserves the Landau quantization of Γ-electrons, while angle-dependent magnetotransport establishes its three-dimensional origin. Lateral confinement further demonstrates that Γ-electron Shubnikov-de Haas oscillations persist as device dimensions approach the electronic phase-coherence length. Weak-localization signatures across the investigated structures confirm the persistence of phase-coherent transport. In high-Sn content nanowires, residual parallel conduction through the p-type GeSn buffer limits the visibility of universal conductance fluctuations, rather than the disappearance of phase coherence. In the investigated heterostructures with lower Sn concentration, reduced buffer conduction enables the observation of universal conductance fluctuations, with phase-coherence lengths of 100-200 nm. These results demonstrate how dimensional scaling and competing transport channels govern the accessibility of distinct quantum-transport phenomena in GeSn, providing insights for the development of future group-IV mesoscopic and quantum devices.",
+    "authors": [
+      "Prateek Kaul",
+      "Jiayuan Zhang",
+      "Jingxuan Sun",
+      "Jonas Buchhorn",
+      "Jan Karthein",
+      "Michael Randle",
+      "Daan Wielens",
+      "Detlev Grützmacher",
+      "Chuan Li",
+      "Thomas Schäpers",
+      "Dan Buca"
+    ],
+    "published": "2026-12-03T15:23:36Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.05900",
+    "pdf": "https://arxiv.org/pdf/2612.05900v1"
+  },
+  "2612.05765": {
+    "id": "2612.05765",
+    "title": "Diffusion-based restoration and learning of motor cortical representations for continuous movement decoding",
+    "abstract": "For chronic intracortical neural recordings, accurate continuous movement trajectory decoding requires careful consideration of neural signal heterogeneity and the dynamical relationships between high-dimensional neural population activity and motor behaviour. Here we propose a two-stage trajectory-conditioned diffusion distillation framework for decoding movement trajectories from intracortical neural signals. Using 512-channel MERF ultraflexible microelectrode arrays, we collected neural spike data from the motor cortex of non-human primate rhesus macaque over a period of approximately one year. Through an eight-direction center-out reaching task, we found that partially degraded neural activity retains behaviour-related information available for motor decoding, and that trajectory-conditioned diffusion preserves population activity statistics, direction tuning of recorded neural units and direction-dependent population response patterns. Our offline evaluation demonstrated high trajectory-decoding correlations for the diffusion distillation framework, outperforming the other evaluated decoding models and diffusion methods. Trajectory-conditioned diffusion distillation exhibited particularly favourable decoding performance in challenging trajectory regions, such as movement endpoints. Experiments using a controlled neural simulation system showed that the diffusion distillation framework could recover behaviour-related neural structures and preserve more movement-related information. Our study highlights the potential of diffusion distillation to exploit high-dimensional neural-behavioural dynamics retained in degraded neural activity for improving motor decoding in intracortical brain-computer interfaces.",
+    "authors": [
+      "Jia Li",
+      "Bin Min",
+      "Zhouyu Ji",
+      "Kai Liu",
+      "Ke Qin",
+      "Junxian Li",
+      "Shurui Li",
+      "Zhengze Wang",
+      "Tianmeng He",
+      "Andrzej Cichocki",
+      "Chengyu Li",
+      "Tzyy-Ping Jung",
+      "Jing Jin"
+    ],
+    "published": "2026-12-03T14:12:50Z",
+    "primary": "q-bio.NC",
+    "comment": "23 pages, 7 main figures, 3 extended data figures, and 2 extended data tables",
+    "url": "https://arxiv.org/abs/2612.05765",
+    "pdf": "https://arxiv.org/pdf/2612.05765v1"
+  },
+  "2612.06080": {
+    "id": "2612.06080",
+    "title": "Symmetry-Driven Electrical Control of Majorana Fusion and Braiding via Altermagnetism",
+    "abstract": "Fusion and braiding of Majorana zero modes (MZMs) are central to establishing their non-Abelian nature and harnessing it for topological quantum computing. These operations require local control of superconducting topology, commonly achieved by electrically tuning the chemical potential. However, disorder-induced potential inhomogeneities complicate such tuning, while gate voltages often simultaneously modify other parameters governing the topological phase, hindering precise MZM control. Here we reveal how magnetic crystal symmetry provides a distinct route to electrical manipulation of MZMs by controlling the spin splitting itself. Combining symmetry analysis, tight-binding models, and first-principles calculations, we show how an electric field transforms a spin-degenerate antiferromagnet into an altermagnet, allowing for continuous tuning and reversal of its characteristic momentum-alternating spin splitting. Integrating such electric-field-controllable altermagnets into planar Josephson junctions enables electrically driven topological transitions and the emergence of MZMs without an applied Zeeman field. Remarkably, through tailored sequences of local gate voltages, we translate electrical control of spin splitting into spatial control of MZMs, thereby establishing protocols for their fusion and braiding in two-dimensional junction networks. Our findings establish a symmetry-driven control principle for topological superconductivity, bridging electrically tunable altermagnetism and programmable Majorana networks.",
+    "authors": [
+      "Wei Tu",
+      "Richang Huang",
+      "Ziye Zhu",
+      "Xunkai Duan",
+      "Yongliang Hu",
+      "Xianzhang Chen",
+      "Wei Qin",
+      "Zhenyu Zhang",
+      "Tong Zhou"
+    ],
+    "published": "2026-12-03T17:05:16Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.06080",
+    "pdf": "https://arxiv.org/pdf/2612.06080v1"
+  },
+  "2612.06282": {
+    "id": "2612.06282",
+    "title": "Tracing baryons with kinematic Sunyaev-Zel'dovich effect and Fast Radio Bursts",
+    "abstract": "Kinematic Sunyaev-Zel'dovich effect (kSZ) and dispersion measure (DM) of Fast Radio Bursts (FRBs) are direct probes of the electron density in the Universe. In this work, we study their complementarity in mapping the distribution of baryons via cross-correlations in real and Fourier spaces with Large Scale Structure surveys such as the Dark Energy Spectroscopic Instrument (DESI). In particular, we consider future kSZ constraints from Simons Observatory and different scenarios for localized FRB samples: N$^{\\rm tot}_{\\rm FRB}=10^{2}/10^{3}/10^{4}/10^{5}$ and noise levels $σ_{\\rm FRB}=100/200/300$ pc/cm$^{3}$, corresponding to current catalogs and upcoming observations from dedicated surveys. We compute forecasts on optical depth, $τ$, stacked on positions of galaxies in real space and, equivalently, on the angular cross-power spectrum $C_{\\ell}^{τg}$ in Fourier space. We find that for most configurations studied, kSZ performs better on small scales, while FRBs provide tighter constraints on large scales and in cross-correlations with low-$z$ galaxy samples. Together they allow the mapping of baryons across a wide range of scales and galaxy populations.",
+    "authors": [
+      "Alina Sabyr",
+      "Simone Ferraro",
+      "Boryana Hadzhiyska"
+    ],
+    "published": "2026-12-03T18:54:00Z",
+    "primary": "astro-ph.CO",
+    "comment": "19 pages, 10 figures; comments welcome!",
+    "url": "https://arxiv.org/abs/2612.06282",
+    "pdf": "https://arxiv.org/pdf/2612.06282v1"
+  },
+  "2612.05830": {
+    "id": "2612.05830",
+    "title": "Prediction-to-Pathway Tracing: Explainable Pan-Cancer Classification and Biological Interpretation of Transcriptomic Profiles",
+    "abstract": "Gene-level attribution is widely used to interpret transcriptomic cancer classifiers, yet the biological relevance of attribution-derived gene sets is difficult to separate from the effects of expression abundance. We present Prediction-to-Pathway Tracing, a framework that evaluates gene-level explanations through functional enrichment, expression-based comparisons, model randomisation and feature perturbation. A convolution-and-attention classifier trained on all 60,660 annotated gene features of TCGA RNA-seq profiles reaches 93.1% test accuracy over 33 tumour types. Gradient x input recovers established tissue-of-origin markers such as KLK3, ALB, TG and SFTPB and gives 54 associations with MSigDB perturbation signatures at FDR < 0.05, compared with a mean of 14.9 for expression-matched random gene sets; plain saliency gives none. Mean-expression rankings and attributions of untrained networks, however, also yield significant, type-specific and tissue-concordant associations above the same null. Feature perturbation distinguishes the trained attribution rankings from these controls: replacing the ten highest-ranked genes per tumour type lowers the classification margin by 28.6 and 29.3 logits for gradient x input and integrated gradients, against 19.9 for an untrained network, 17.1 for mean expression and less than 1 for saliency and expression-matched random genes. Marker sets show limited agreement across model configurations and random initialisations (mean Jaccard indices 0.20 and 0.23). Functional enrichment alone is therefore insufficient to establish that an explanation reflects the classifier; biological interpretation should combine expression-aware controls with direct tests of model dependence, and the recovered signatures predominantly reflect tissue identity rather than malignancy-specific processes.",
+    "authors": [
+      "Keniel Peart",
+      "Joanna Grundy"
+    ],
+    "published": "2026-12-03T14:43:14Z",
+    "primary": "cs.LG",
+    "comment": "24 pages, 14 figures, 14 tables. Code, trained models and analysis outputs: https://github.com/keniel123/pathway-tracing",
+    "url": "https://arxiv.org/abs/2612.05830",
+    "pdf": "https://arxiv.org/pdf/2612.05830v1"
+  },
+  "2612.06166": {
+    "id": "2612.06166",
+    "title": "Experimentally Determined Anisotropic and Temperature-Dependent Electron-Phonon Coupling in the Weyl Semimetal WTe$_2$",
+    "abstract": "Electron-phonon coupling (EPC) gives rise to various interesting phenomena in two-dimensional (2D) transition-metal dichalcogenides (TMDs). While mode-resolved and temperature-dependent EPC matrix elements are crucial for understanding these exotic properties, experimental measurements remain limited due to inherent challenges. In this work, we report experimental measurements of phonon mode-resolved EPC in Weyl semimetal T$_d$-WTe$_2$ by combining inelastic X-ray scattering on high-quality WTe$_2$ crystals at 17K and 297K with first-principles calculations to obtain mode-dependent EPC matrix elements. The EPC matrix elements show strong directional anisotropy and temperature dependence. We attribute this behavior to the temperature-induced Lifshitz transition around 160K, where the shift in chemical potential drastically changes the Fermi surface topology and, consequently, the Lindhard response function. Our thermal conductivity calculations, which only consider phonon-phonon scattering, significantly overestimate the experimental values below the Lifshitz transition temperature, providing additional evidence that strong EPC acts as an important phonon-scattering mechanism at low temperatures. Our findings reveal how the unique temperature-dependent and anisotropic EPC of WTe$_2$ strongly influences low-temperature phonon transport across the Lifshitz transition, establish mode-resolved EPC measurements as a sensitive probe of Fermi-surface topology, and can be harnessed for thermal management and phonon engineering in next-generation quantum and electronic applications.",
+    "authors": [
+      "Jinghang Dai",
+      "Han Huang",
+      "Gustavo Alvarez",
+      "Joyce Christiansen-Salameh",
+      "Danrui Ni",
+      "Ahmet Alatas",
+      "Mario Medina",
+      "Carla Slebodnick",
+      "Robert J. Cava",
+      "Zhiting Tian"
+    ],
+    "published": "2026-12-03T17:52:34Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "10 pages, 6 figures",
+    "url": "https://arxiv.org/abs/2612.06166",
+    "pdf": "https://arxiv.org/pdf/2612.06166v1"
   }
 }
