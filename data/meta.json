@@ -9909,5 +9909,200 @@
     "comment": "10 pages, 6 figures",
     "url": "https://arxiv.org/abs/2612.06166",
     "pdf": "https://arxiv.org/pdf/2612.06166v1"
+  },
+  "2612.06242": {
+    "id": "2612.06242",
+    "title": "Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids",
+    "abstract": "First-principles calculations of defect dynamics in solids rely on accurate potential-energy surfaces (PESs) of defects away from equilibrium. Lattice displacements can change the relative energies of localized defect states and extended conduction-band (CB) states, making the electronic structure and PES sensitive to Brillouin-zone (BZ) sampling. Here, using a $k$-resolved two-state Hamiltonian, we identify two mechanisms underlying this sampling sensitivity. First, in the presence of finite coupling between the defect and CB states, lattice displacements that bring the defect level closer to the CB reduce the localization of the defect state and cause it to inherit the CB dispersion. This leads to substantial differences in the calculated PES even when the electronic occupations remain unchanged. In this regime, the widely used $Γ$-only sampling in regular defect calculations underestimates the gradient of the PES. We demonstrate this mechanism for electron capture at the selenium vacancy in Sb$_2$Se$_3$, where the underestimation of the PES by $Γ$-only sampling removes the intersection of the two PESs in the configuration-coordinate diagram, yielding a capture coefficient 3-4 orders of magnitude lower than that obtained using an off-center $k$-point. Second, in the weak-coupling regime, the defect level crosses the CB at different lattice configurations at different $k$ points. Different BZ samplings can thus lead to different electronic occupations despite the same nominal supercell charge. For the neutral nitrogen vacancy in GaN, we show that such occupation changes are accompanied by pronounced differences in the local lattice dynamics obtained from ab initio molecular dynamics simulations.",
+    "authors": [
+      "Shanshan Wang",
+      "Junjie Zhou",
+      "Menglin Huang",
+      "Shiyou Chen"
+    ],
+    "published": "2026-12-03T18:39:39Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.06242",
+    "pdf": "https://arxiv.org/pdf/2612.06242v1"
+  },
+  "2612.06176": {
+    "id": "2612.06176",
+    "title": "Amplifying propagating magnons with inverted magnetization",
+    "abstract": "To detect weak signals of magnons, they have to be amplified to rise above the noise floor of a detector. We propose to amplify propagating magnons in a waveguide using an inverted nanomagnet, whose magnetization is stabilized antiparallel to the applied field by a spin current. The negative-energy excitations around the inverted magnetization are called antimagnons. The coupling of magnons and antimagnons leads to amplification of magnons propagating through the nanomagnet. We derive the Heisenberg-Langevin equations of motion for this open quantum system. We find that the gain rises as the spin current is lowered towards the instability of the nanomagnet. The gain--bandwidth product is set by the antimagnon decay rate into the waveguide. The thermal noise of the waveguide is amplified together with the signal, and additionally, the antimagnons add noise that grows with the gain. Compared to a bare detector with a finite noise floor, the signal-to-noise ratio (SNR) improves when the detector noise exceeds the noise added by the antimagnons. For illustrative parameters at room temperature, the gain reaches several thousand, and the SNR improves for detectors with a noise above $\\sim 5000$ magnons.",
+    "authors": [
+      "Sanchar Sharma",
+      "Artim L. Bassant",
+      "Rembert A. Duine"
+    ],
+    "published": "2026-12-03T18:03:54Z",
+    "primary": "cond-mat.mes-hall",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.06176",
+    "pdf": "https://arxiv.org/pdf/2612.06176v1"
+  },
+  "2612.06148": {
+    "id": "2612.06148",
+    "title": "Revisiting Machine Learning for Koopman Operator Methods",
+    "abstract": "Koopman operator methods describe nonlinear dynamics through linear evolution in a space of observables, increasingly learned from data. Yet low prediction error alone does not establish a useful finite-dimensional Koopman representation. In particular, propagating observables with the Koopman matrix and reprojecting each predicted state back into observable space define different predictors: the latter iterates a nonlinear state-update map and does not use the full matrix. Accurate reprojected predictions can therefore arise without an approximately invariant observable space, while the spectrum of the learned matrix may not characterize the predictor actually used. We formalize this distinction by deriving how the two protocols diverge and separating the roles of state-map regression and observable-space closure in the standard training objective. We compare fixed polynomial and radial-basis dictionaries with learned multilayer-perceptron and mixed-function dictionaries at matched dimensions, with a common validation-based selection on seven dynamical systems. Under matrix-power prediction, the best learned dictionaries (trained with the one-step closure loss) and the best fixed ones perform similarly, with errors differing by less than a factor of two and no family consistently dominant. Under reprojection, rankings vary across systems: learned dictionaries lead in several cases, while a tensor-product polynomial dictionary (up to coordinate degree two) matches the best learned models for the Lorenz and Rössler systems. Where Koopman eigenvalues are known independently, no dictionary family reproduces them consistently better, emphasizing that prediction errors should be reported alongside the prediction protocol, closure residuals and spectral tests in a stated function space.",
+    "authors": [
+      "João Böger",
+      "Oskar Bohn Lassen",
+      "Niccolò Zagli",
+      "Simon Driscoll",
+      "Francisco Camara Pereira"
+    ],
+    "published": "2026-12-03T17:41:48Z",
+    "primary": "nlin.CD",
+    "comment": "32 pages (24 pages main text + 8 pages supplementary material). Submitted to Chaos (if published, it will be found at https://pubs.aip.org/aip/cha). Code, data, and trained models: https://doi.org/10.5281/zenodo.24783787",
+    "url": "https://arxiv.org/abs/2612.06148",
+    "pdf": "https://arxiv.org/pdf/2612.06148v1"
+  },
+  "2612.04736": {
+    "id": "2612.04736",
+    "title": "YMiRNet: Multimodal Transfer Learning for Data-Scarce miRNA-Protein Interaction Prediction",
+    "abstract": "Experimentally supported microRNA (miRNA)-protein interactions are limited and unevenly distributed across proteins, motivating transfer from larger RNA-binding resources. We present YMiRNet, a supervised multimodal scoring framework that integrates RNA/miRNA nucleotide sequences, protein evolutionary profiles, and protein contact maps. Dedicated encoders feed an attention-guided fusion module and a binary prediction head. The same three-branch architecture is first pretrained on RNA-RNA-binding protein examples and then adapted to a smaller miRNA-associated resource. This scoring formulation complements the candidate discovery and similarity analysis workflow of DeepMiRBP. On the inherited target benchmark, YMiRNet achieves accuracy of 0.862, F1 of 0.868, and ROC-AUC of 0.879. Within-model ablations show absolute ROC-AUC differences of 0.009 for source pretraining, 0.015 for the full input set relative to sequence alone, and 0.004 for attention fusion relative to concatenation. These descriptive results support further investigation of transfer and complementary protein features under limited target supervision. We distinguish held-out-example classification from candidate discovery and identify the provenance, uncertainty, and entity-disjoint evaluations needed to assess broader biological use.",
+    "authors": [
+      "Sasan Azizian",
+      "Elham Rastegari",
+      "Juan Cui"
+    ],
+    "published": "2026-12-02T23:13:47Z",
+    "primary": "q-bio.QM",
+    "comment": "8 pages, 1 figure, 5 tables. Accepted at the 2026 IEEE International Conference on Bioinformatics and Biomedicine (BIBM 2026)",
+    "url": "https://arxiv.org/abs/2612.04736",
+    "pdf": "https://arxiv.org/pdf/2612.04736v1"
+  },
+  "2612.06250": {
+    "id": "2612.06250",
+    "title": "A conservative scheme for the Nernst-Planck-Poisson equations with discontinuous coefficients for describing terminal processes in excitable cells",
+    "abstract": "In this work a numerical electrodiffusion model of the cell membrane has been created. The model is used to study the dynamics of the spatial distribution of four ions in the intracellular and extracellular environment (potassium, organic anions, sodium, and chlorine) and corresponding electrical potential. The main attention is paid to the conservativeness of the numerical scheme required for the correct description of the transition between physiological and pathological equilibria in limited extracellular space conditions which remain poorly investigated both experimentally and theoretically. The created model provides high efficiency and accuracy due to the compactness of the numerical scheme and the choice of the optimal method of coupling flows at the interfaces (cytoplasm-membrane, membrane-extracellular medium) and at the outer boundaries of the simulated space. The conservation of matter in the system is achieved through the implementation of a balance-based approach for the Nernst-Planck-Poisson equations with discontinuous coefficients. The model allows calculating not only equilibrium potentials but also detailed dynamics of ion concentrations and potentials during short-term changes in membrane permeability for different ions. A distinctive feature of the created model is the ability to describe terminal processes like irreversible changes in membrane permeability which leads to significant alteration in ion concentrations both in the cytoplasm and in the extracellular space. The ability to model irreversible and long-lasting processes is a valuable addition to models of this kind. Thus, the proposed approach can be used as a tool for understanding experimental data obtained in the study of spreading depolarizations and negative ultraslow potentials observed during migraines, head injuries and ischemic processes in the brain.",
+    "authors": [
+      "Andrey Zakharov"
+    ],
+    "published": "2026-12-03T18:42:49Z",
+    "primary": "q-bio.QM",
+    "comment": "pages 17-29, in Russian",
+    "url": "https://arxiv.org/abs/2612.06250",
+    "pdf": "https://arxiv.org/pdf/2612.06250v1"
+  },
+  "2612.06174": {
+    "id": "2612.06174",
+    "title": "Exact Realization and Fiber Geometry of Polynomial Neural Networks for $A_n$ and $D_n$ Singularities",
+    "abstract": "We study $A_n$ and $D_n$ singularities through polynomial neural networks with monomial activations. We introduce {\\it Separated Polynomial Neural Networks} (sPNNs for short) whose independent branches realize the homogeneous components of a polynomial, yielding explicit representations of ADE singularities. For shallow homogeneous networks, we analyze realization fibers under the Waring map. For the homogenized $A_n$-singularity $f_n=z^{n+1}-s^{n-1}xy$, we compute the differential along a distinguished block-structured stratum at minimal width $2n+1$ and establish, modulo neuron-rescaling symmetries, the excess-dimension formula $δ_W(A_n)=2μ(A_n)-2$ where $μ$ denotes the Milnor number. For the homogenized $D_n$-singularities, we similarly obtain $δ_W(D_n)=4μ(D_n)-18$ on a nonempty Zariski-open subset of an explicit four-block stratum of width $4n-12$ for $n\\geq 8$. These formulas connect the geometry of realization fibers with classical singularity invariants and the structure of zero-loss sets in neural network optimization.",
+    "authors": [
+      "O. R. Akkol",
+      "A. B. Softa",
+      "N. E. Sengezer",
+      "M. Tosun"
+    ],
+    "published": "2026-12-03T18:03:14Z",
+    "primary": "math.AG",
+    "comment": "39 pages. Includes Macaulay2 verification scripts as ancillary files",
+    "url": "https://arxiv.org/abs/2612.06174",
+    "pdf": "https://arxiv.org/pdf/2612.06174v1"
+  },
+  "2612.06216": {
+    "id": "2612.06216",
+    "title": "Projectile-trajectory dependence of electronic-energy-loss fluctuations in solids",
+    "abstract": "Fluctuations in the energy lost by nuclei projectiles to electrons in matter provide insight into this paradigmatic quantum dissipation process. Here we introduce a first-principles method for propa- gating large ensembles of energetic ions through crystal channels over extended path lengths, using non-equilibrium force fields constructed from real-time time-dependent density-functional theory calculations. Applied to helium ions that traverse silicon single-crystal along (100) thin films, the method reveals trajectory-induced straggling that increases with velocity, consistent with experi- mental measurements, and persists under narrow exit-angle selection. We show that the energy-loss variance grows non-linearly with material thickness between 200 and 450 nm, with covariance be- tween earlier and later losses dominating this growth. Our calculations ratify expectations of an intrinsic straggling (of quantum origin) for hyperchanneling conditions, where the trajectory-induced contribution we obtain is a small fraction of what measured, consistent with a model-based esti- mate of intrinsic energy-loss straggling along a fixed projectile trajectory. Our work clarifies the role of projectile dynamics in transmitted-energy broadening and establishes an ab initio route to quantifying this contribution.",
+    "authors": [
+      "Hongrui Zhang",
+      "Emilio Artacho"
+    ],
+    "published": "2026-12-03T18:25:15Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.06216",
+    "pdf": "https://arxiv.org/pdf/2612.06216v1"
+  },
+  "2612.06295": {
+    "id": "2612.06295",
+    "title": "A Landscape from a Polytope: One Million Candidate de Sitter Vacua",
+    "abstract": "We construct 1,159,086 candidate de Sitter vacua in compactifications of type IIB string theory, at leading order in the $α'$ and $g_s$ expansions. First, we confront the issue of Dirac quantization of three-form flux, following an observation of Frey and Polchinski: in many cases, type IIB compactifications with odd-integer flux quanta are inconsistent, unless exotic orientifold planes cancel the anomaly. This mod 2 obstruction presents a significant restriction on the flux landscape. We overcome the obstruction in a novel way, by devising compensator bundles on seven-branes, whose twists cancel the anomaly induced by odd flux quanta. We then construct Calabi-Yau orientifolds and choose quantized fluxes whose anomalies we cancel with specific $\\mathrm{PSO}(8)$ compensator bundles on a divisor hosting four D7-branes and an O7-plane. Next, we present a new and more general ansatz for perturbatively flat vacua, which yields landscapes of nearly degenerate flux vacua whose observables exhibit microscopic relative spacing. Combining these tools, we construct configurations that each include a Klebanov-Strassler throat containing an anti-D3-brane. The supersymmetry-breaking energy of the anti-D3-brane, computed at leading order in $α'$, causes an uplift to a metastable de Sitter vacuum. The 't Hooft coupling $g_s M$, which measures control of the $α'$ expansion, is as large as $g_s M\\approx 3.45$ in our examples. This work provides a new foundation for part of the type IIB landscape.",
+    "authors": [
+      "Federico Compagnin",
+      "Nate MacFadden",
+      "Liam McAllister",
+      "Jakob Moritz",
+      "Richard Nally",
+      "Andreas Schachner"
+    ],
+    "published": "2026-12-03T18:56:55Z",
+    "primary": "hep-th",
+    "comment": "89 pages, 34 figures, 9 tables",
+    "url": "https://arxiv.org/abs/2612.06295",
+    "pdf": "https://arxiv.org/pdf/2612.06295v1"
+  },
+  "2612.05972": {
+    "id": "2612.05972",
+    "title": "Polaritonic Metasurfaces From Two-Dimensional Semiconductors",
+    "abstract": "We develop a light scattering theory for polaritonic metasurfaces formed by spatially patterned two-dimensional excitonic materials. The theory connects the familiar limits of homogeneous monolayered semiconductors and localized-emitter arrays, as realized by atomic lattices, revealing an intermediate regime whose optical response is determined by collective light-matter interactions, excitonic motion, and confinement. We identify pronounced interference structures and polarization-dependent optical responses that can be traced back to a Fano interference of bright and dark states, connected by modulation-induced scattering. In addition, distinct states within the light-cone are shown to be symmetry-protected from scattering and to form long-lived states with large Purcell enhancement. Together, these results establish patterning as an attractive design handle on the collective optical response of polaritonic metasurfaces, giving access to a wide array of flexible optical bandstructures beyond the limits of point-like emitters and broad-band semiconductors.",
+    "authors": [
+      "Hiram E. Diaz Berrios",
+      "Oriol Rubies-Bigorda",
+      "Valentin Walther"
+    ],
+    "published": "2026-12-03T15:56:38Z",
+    "primary": "cond-mat.mes-hall",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.05972",
+    "pdf": "https://arxiv.org/pdf/2612.05972v1"
+  },
+  "2612.06186": {
+    "id": "2612.06186",
+    "title": "Differentiable 3D Quantum Transport Beyond Potentials",
+    "abstract": "The design variables of a nanoscale electron device are mostly material and geometric: layer thicknesses, alloy compositions and cross-sections. Gradient-based design therefore needs derivatives of the transmission with respect to these quantities, whereas existing differentiable transport solvers act on potentials or tight-binding matrix elements in one, two or atomistic dimensions. We develop a three-dimensional finite-volume NEGF solver whose transmission is differentiated exactly, as a discrete model, with respect to the effective-mass field, the cell widths and interface positions, the lead parameters and the device-lead coupling. Leads whose mass varies across the cross-section are solved exactly and differentiated through Stein equations that diagonalise in a transverse basis. The recursive adjoints need 16 times less memory than automatic differentiation, and all derivatives agree with finite differences. In a resonant-tunnelling nanowire, optimising interface positions outperformed composition-only optimisation in all 20 paired runs. Code and data are available at https://github.com/eshwarRA/diff-negf-3d",
+    "authors": [
+      "Eshwar R A",
+      "Shreyus Goutham Kumar"
+    ],
+    "published": "2026-12-03T18:10:30Z",
+    "primary": "cs.LG",
+    "comment": "32 pages, 8 figures, 12 tables, 3 algorithms. Research conducted at the Quantum and Nano Devices Laboratory (QuaNaD), PES University. Code and data: https://github.com/eshwarRA/diff-negf-3d",
+    "url": "https://arxiv.org/abs/2612.06186",
+    "pdf": "https://arxiv.org/pdf/2612.06186v1"
+  },
+  "2612.06309": {
+    "id": "2612.06309",
+    "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+    "abstract": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the input at one end. With the standard truncation of the singular values, which follows the singular value decomposition after each two-site gate, the TNRC with $χ\\geq 2$ is chaotic in all our tests and thus does not forget its initial condition; \\textit{i.e.} it lacks the echo-state property that a reservoir requires. We introduce a tapered truncation, which damps the kept singular values that are close to the largest discarded one, and find that, with a suitable taper exponent, it restores the echo-state property for chains of up to 64 qubits. At a fixed number of features, the memory capacity of the TNRC grows with the width of the chain, its number of qubits, as that of a delay line grows with its length. At 64 qubits, it exceeds that of an echo state network with as many nodes as the TNRC has features. Meanwhile, the state remains nearly pure, and the entanglement across each bond, which cannot exceed $\\logχ$, stays far below this bound. Together, these results indicate that the memory is provided by the width of the chain and requires little entanglement. The bond dimension still matters: both the memory capacity and the information processing capacity grow with $χ$, although the latter remains below that of the echo state network.",
+    "authors": [
+      "Ryo Sakai",
+      "Kohei Suzuki"
+    ],
+    "published": "2026-12-03T18:59:09Z",
+    "primary": "quant-ph",
+    "comment": "25 pages, 8 figures",
+    "url": "https://arxiv.org/abs/2612.06309",
+    "pdf": "https://arxiv.org/pdf/2612.06309v1"
+  },
+  "2612.06286": {
+    "id": "2612.06286",
+    "title": "Local ground-state stability under distant perturbations and weak errors in long-range quantum systems",
+    "abstract": "We study how local ground-state measurements respond to distant perturbations and weak errors acting throughout a quantum spin system. For frustration-free Hamiltonians with sufficiently fast power-law decay, we prove polynomial stability under quantitative invertibility, local energy control and boundary control. For positive interactions sharing a product ground state with a uniform on-site excitation gap, we obtain bounds independent of the strength and support size of strictly supported distant perturbations. These bounds hold for decay exponent $α>2D$ in dimension $D$, at arbitrary fixed background coupling, and extend to finite-depth local unitary circuit images. If the total pair coupling per site is uniformly smaller than the on-site gap in the product representation, we obtain improved distance and error exponents, including linear dependence on the weak-error strength. Matching examples show that these exponents are optimal within this class. All bounds are uniform in volume and also apply to states whose energy is close to the perturbed ground-state energy. Neither a perturbed spectral gap nor a gapped interpolation is required. Applications include polarized long-range ferromagnets and entangled cluster ground states.",
+    "authors": [
+      "Ángela Capel",
+      "Tim Möbus",
+      "Kai Schmidt-Brauns"
+    ],
+    "published": "2026-12-03T18:55:08Z",
+    "primary": "quant-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.06286",
+    "pdf": "https://arxiv.org/pdf/2612.06286v1"
+  },
+  "2612.06281": {
+    "id": "2612.06281",
+    "title": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
+    "abstract": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the student and teacher, which determine the joint Gaussian statistics of their trajectories. Recurrence introduces temporal correlations, making the probability of receiving a reward a Gaussian persistence problem. We characterise its exponential decay with episode length through the dominant eigenvalue of a transfer operator, and show that recurrence can either increase or decrease reward availability depending on the alignment of temporal responses between teacher and student. These changes in trajectory statistics can accelerate or delay escape from sparse-reward plateaus, while in a reward-limited regime plateau-escape times grow exponentially with episode length. Our results provide a quantitative theory of how recurrent connectivity and sparse reward interact during learning.",
+    "authors": [
+      "Dimitra Maoutsa"
+    ],
+    "published": "2026-12-03T18:53:58Z",
+    "primary": "q-bio.NC",
+    "comment": "10 + 57 pages; 5 + 19 figures; Accepted at NeurIPS 2026 (main conference). Project page: https://dimitra-maoutsa.github.io/RL-lRNN-learning-dynamics/ . Contains edits to the camera-ready version. Comments are welcome",
+    "url": "https://arxiv.org/abs/2612.06281",
+    "pdf": "https://arxiv.org/pdf/2612.06281v1"
   }
 }
