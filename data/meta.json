@@ -10104,5 +10104,295 @@
     "comment": "10 + 57 pages; 5 + 19 figures; Accepted at NeurIPS 2026 (main conference). Project page: https://dimitra-maoutsa.github.io/RL-lRNN-learning-dynamics/ . Contains edits to the camera-ready version. Comments are welcome",
     "url": "https://arxiv.org/abs/2612.06281",
     "pdf": "https://arxiv.org/pdf/2612.06281v1"
+  },
+  "2612.06896": {
+    "id": "2612.06896",
+    "title": "NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks",
+    "abstract": "A key problem in neuroscience is understanding how cognitive function emerges from the dynamics of neural circuits. While classical Spiking Neural Networks (SNNs) provide a viable, biologically-based template for modeling these dynamics, their value can emerge only through comparisons to experimental data. Here, we present NeuroLoom, an open-source, customizable framework to design, validate, and analyze models of cortical microcircuits against experimental data. NeuroLoom provides a complete end-to-end workflow that incorporates a model library of standard neurons and synapses and programmatic access to the Allen Brain Observatory experimental recordings through the AllenSDK, making it simple to construct, fit, and analyze model microcircuits. We demonstrate the capabilities of the framework through a pilot experiment in which a cortical microcircuit model of adaptive exponential integrate-and-fire (AdEx) neurons is constrained and validated against in-vivo electrophysiology recordings from the mouse visual cortex. The framework additionally contains runnable examples of important cortical phenomena, including models of synaptic plasticity, cognitive performance, and neuromodulation, making NeuroLoom a step towards building stronger, verifiable models of the brain, and is an extensible, interpretable framework to facilitate advancing interdisciplinary research.",
+    "authors": [
+      "Sunkalp Chandra",
+      "Gautham Korrapati",
+      "Dheeraj Chintapalli",
+      "Seungyong Yang",
+      "Saketh Satti",
+      "Jainish H. Patel"
+    ],
+    "published": "2026-12-04T05:33:03Z",
+    "primary": "q-bio.NC",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.06896",
+    "pdf": "https://arxiv.org/pdf/2612.06896v1"
+  },
+  "2612.07481": {
+    "id": "2612.07481",
+    "title": "Gate-based Majorana braiding: Quantum simulation and top-transmon proposal",
+    "abstract": "The search for elusive Majorana zero modes in solid-state devices has occupied the scientific community for more than a decade. Their unambiguous detection is expected to rely on a braiding protocol that can verify their non-Abelian statistics. We use Trotterization to emulate a variant of a T-junction coupling-based protocol in quantum digital simulations on the ibm_fez quantum processor. Remarkably, only a few Trotter steps suffice to reproduce a Majorana braid in the absence of decoherence and noise. In experiments on ibm_fez, this ideal limit cannot be reached because virtual Majorana states lack topological protection. However, we show that error-mitigation techniques can restore the experimental fidelity to values close to the theoretical prediction. Our gate-based braiding protocol provides a new non-adiabatic alternative to existing adiabatic or measurement-based frameworks. We further discuss how our findings can be realized on topological Majorana-transmon architectures that use flux-controlled couplings between Majorana zero modes. To this end, we adapt the architecture's layout to recent advances in candidate topological nanowires and in operational transmons in strong magnetic fields. Our estimates indicate that observing Majorana braiding statistics with this protocol is feasible under realistic conditions.",
+    "authors": [
+      "Stefan Schmitz",
+      "Kevin Lively",
+      "Maike Drieb-Schön",
+      "Tim Bode",
+      "Benedikt Fauseweh",
+      "Dmitry Bagrets"
+    ],
+    "published": "2026-12-04T13:44:43Z",
+    "primary": "quant-ph",
+    "comment": "20 pages, 11 figures, 2 tables",
+    "url": "https://arxiv.org/abs/2612.07481",
+    "pdf": "https://arxiv.org/pdf/2612.07481v1"
+  },
+  "2612.06449": {
+    "id": "2612.06449",
+    "title": "Spike tracking tunes a low-bandwidth analog feature for intracortical brain-computer interfaces",
+    "abstract": "Intracortical brain-computer interfaces (iBCIs) require informative neural features to decode motions or intentions. Traditional threshold-crossing rates (TCRs) discard spikes below the threshold. Features built from filtering, rectification and integration avoid the threshold, but their frequency bands have been selected without a principled metric and their integration has not been examined systematically. We propose leaky-integrated spiking activity (LISA), a causal feature whose frequency band is set for each subject by a label-free metric, the spike-tracking signal-to-noise ratio (st-SNR), and whose RC integrator weights recent activity exponentially. Across five datasets from three species, the st-SNR band lay close to the best decoding band, the RC integrator improved decoding performance over a window of equal smoothing with recurrent and transformer decoders, and LISA achieved decoding performance comparable to or superior to that of other baselines. LISA can also be computed in the analog domain, reducing the bandwidth by 800x. These results demonstrate that LISA offers a promising low-bandwidth solution for next-generation, fully implantable wireless iBCI systems.",
+    "authors": [
+      "Peicheng Wu",
+      "Mohammad Moulod",
+      "Lin Du"
+    ],
+    "published": "2026-12-03T19:21:19Z",
+    "primary": "q-bio.NC",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.06449",
+    "pdf": "https://arxiv.org/pdf/2612.06449v1"
+  },
+  "2612.07508": {
+    "id": "2612.07508",
+    "title": "Sensing Life Beyond the Classical Limit: Quantum Biotechnology from Cell to Clinic",
+    "abstract": "Quantum sensing now operates in living systems. Quantum magnetometers record brain activity in the clinic, and hyperpolarized magnetic resonance imaging (MRI) maps tumor metabolism in patients. Within the past two years, a genetically encoded spin qubit has been driven coherently in cooled human cells, and radio waves have driven radical-pair spin dynamics in living bacteria and a living animal. We assess 27 quantum biotechnologies, from clinical magnetometers and hyperpolarized MRI to probes inside living cells and entangled light. For each we state the quantum resource it uses, what it adds beyond the best available method, the scale it reaches today, and its main limitation. Classical biophysics moved from ensembles in tissue to single molecules in cells a generation ago. The genetically encoded probes demonstrated so far are read as averages over many copies. A single copy, read alone, would report the magnetic field, nuclear spins, and radicals within a few nanometers of one protein in a living cell. Radio waves can shift radical-pair yields in a protein. Switching them on and off while recording a cellular response, such as gene expression, would show whether spin coherence in a protein can control that response. We sort proposed quantum effects in biology by the strength of their evidence, from established to speculative, and treat living matter as a laboratory for open quantum systems. We set milestones from laboratory demonstration to clinical use over the next twenty years, and pose 32 open problems in neuroscience, metabolism, pathological processes and treatment, cell and molecular biophysics, measurement and control of biomolecules, quantum biology, and open quantum systems in living matter.",
+    "authors": [
+      "Issam A. Awad",
+      "Warwick P. Bowen",
+      "Robijn F. Bruinsma",
+      "Dominik B. Bucher",
+      "Lincoln D. Carr",
+      "Chia-Fu Chou",
+      "Qiang Cui",
+      "Aaron P. Esser-Kahn",
+      "Randall H. Goldsmith",
+      "Oleg A. Igoshin",
+      "Kunihiko Ishii",
+      "Nikhil Jayakumar",
+      "Pallav Kosuri",
+      "Sabrina R. Leslie",
+      "Michael Levy",
+      "Peter C. Maurer",
+      "Alexander T. Pearson",
+      "Martin B. Plenio",
+      "Jennifer L. Ross",
+      "Joshua W. Shaevitz",
+      "Julian Solway",
+      "Allison H. Squires",
+      "Julia R. Widom",
+      "Wesley P. Wong"
+    ],
+    "published": "2026-12-04T13:57:35Z",
+    "primary": "physics.bio-ph",
+    "comment": "43 pages, 4 figures, 4 tables",
+    "url": "https://arxiv.org/abs/2612.07508",
+    "pdf": "https://arxiv.org/pdf/2612.07508v1"
+  },
+  "2612.07499": {
+    "id": "2612.07499",
+    "title": "Mapping Cellulose in the Plant Cell Wall by Self-Supervised Denoising of Low-Dose 4D-STEM Data",
+    "abstract": "Composite materials play a crucial role in everyday life, from advanced carbon-fiber materials to naturally grown wood. Many of them are built from crystalline fibers embedded in a continuous matrix, and their properties depend on how the fibers are organized at the nanoscale. Four-dimensional scanning transmission electron microscopy (4D-STEM) is well suited to study this organization, but many such materials are highly beam sensitive, and the dose they tolerate allows at best a single measurement, with signals close to the noise level. To address this problem, we adopted a self-supervised denoising network with hidden patches, which avoids several requirements of other methods: a second exposure, similar neighboring scan positions, or uncorrelated detector counts. We apply it to a scan series of a plant cell wall, combined with multislice simulations, and show that the boundary between two layers of differently oriented cellulose microfibrils, and the region where they overlap, can be resolved from single diffraction patterns. More broadly, the approach opens the door to studying materials that tolerate only extremely low doses at the level of single diffraction patterns.",
+    "authors": [
+      "Daniel Khaykelson",
+      "Mathias Nero",
+      "Tom Willhammar"
+    ],
+    "published": "2026-12-04T13:54:15Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "28 pages, 5 figures; Supporting Information included",
+    "url": "https://arxiv.org/abs/2612.07499",
+    "pdf": "https://arxiv.org/pdf/2612.07499v1"
+  },
+  "2612.07449": {
+    "id": "2612.07449",
+    "title": "All-electrical quantum control of a silicon MOS qubit array via intrinsic spin-orbit coupling",
+    "abstract": "Silicon spin qubits based on industrial metal-oxide-semiconductor (MOS) processes are promising for scalable quantum computing, but controlling their spins usually requires extra structures, such as microwave antennas or micromagnets, which complicate scaling. Here we show that the gates that already define the quantum dots can control the spins on their own, using only the weak intrinsic spin-orbit coupling at the silicon-oxide interface. We electrically drive all four qubits in an array fabricated on a 300-mm wafer line, reaching single-qubit gate fidelities of up to 99.53%, comparable to antenna-driven gates on the same device. The number of electrons in each dot provides a post-fabrication tuning knob: at one site, filling the dot from one to five electrons increases the electrically driven Rabi frequency from 0.14 to 1.03 MHz and the gate fidelity from 96.09% to 99.50%. Because no additional structures or control lines are required, the approach extends directly to the dense, multiqubit devices already being fabricated in foundries.",
+    "authors": [
+      "Noah D. Johnson",
+      "Vatsal K. Bandaru",
+      "Seong Woo Oh",
+      "Shize Che",
+      "Mridul Pushp",
+      "Jonathan M. Hess",
+      "Giovanni A. Oakes",
+      "David J. Ibberson",
+      "Keith Muir",
+      "April Carniol",
+      "Sofie Beyne",
+      "Yosuke Shimura",
+      "Danny Wan",
+      "Julien Jussot",
+      "Stefan Kubicek",
+      "Kristiaan De Greve",
+      "M. Fernando Gonzalez-Zalba",
+      "Ross C. C. Leon",
+      "John J. L. Morton",
+      "Anthony J. Sigillito"
+    ],
+    "published": "2026-12-04T13:20:19Z",
+    "primary": "cond-mat.mes-hall",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.07449",
+    "pdf": "https://arxiv.org/pdf/2612.07449v1"
+  },
+  "2612.07407": {
+    "id": "2612.07407",
+    "title": "Finite-Dimensional Posets",
+    "abstract": "We study the problem of determining when a poset $X$ has finite (Dushnik-Miller) dimension. Our main result shows that $X$ is finite-dimensional whenever its incomparable height is finite and the set of all principal final segments in X, ordered by inclusion, has finite width. We illustrate the scope of this result through several applications.",
+    "authors": [
+      "Efe A. Ok"
+    ],
+    "published": "2026-12-04T12:50:32Z",
+    "primary": "math.CO",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.07407",
+    "pdf": "https://arxiv.org/pdf/2612.07407v1"
+  },
+  "2612.07502": {
+    "id": "2612.07502",
+    "title": "Beyond classical diffusion: Do quantum walks improve the characterization of option prices?",
+    "abstract": "Accurate long-term option pricing is crucial for the reliable valuation and risk management of options with extended times to expiration spanning several months or years. It is commonly assumed that option prices can be modeled using classical Gaussian dynamics for the temporal evolution of the underlying asset price. In a detailed data analysis, we explore whether discrete-time quantum walks can improve the modeling of option pricing curves. To this end, the quantum walk model is fitted to 612 option pricing curves across 49 assets, with times to expiration ranging from 1 to 920 days. For times to expiration exceeding 200 days, the quantum walk model outperforms its classical counterpart in 67.72% of the analyzed cases. At shorter times to expiration, quantum walks do not provide a substantially improved framework over their classical counterpart. The increasing entropy of entanglement at longer times to expiration further suggests that the improved performance may be associated with stronger correlations between the modeled price dynamics and the internal coin dynamics. These results indicate that discrete-time quantum walks provide a promising framework for long-term option pricing and motivate further investigation of their use in financial modeling.",
+    "authors": [
+      "Stijn De Backer",
+      "Jan Ryckebusch",
+      "Koen Schoors"
+    ],
+    "published": "2026-12-04T13:55:09Z",
+    "primary": "q-fin.ST",
+    "comment": "22 pages, 7 figures, 1 table",
+    "url": "https://arxiv.org/abs/2612.07502",
+    "pdf": "https://arxiv.org/pdf/2612.07502v1"
+  },
+  "2612.07492": {
+    "id": "2612.07492",
+    "title": "Calculating Reduction Properties of Organic Battery Materials using Quantum Computers: How Close are Current Quantum Simulations to Reality?",
+    "abstract": "In this work, we present a comprehensive quantum simulation study of key organic materials relevant for battery technology, using a novel variational quantum eigensolver (VQE) ansatz called hybrid digitized counterdiabatic quantum computing (h-DCQC). We focus on benzoquinone (BQ), a prototypical building block of organic electrode materials, and ethylene carbonate (EC), a major component of battery electrolytes. We investigate their electronic structure across redox states and demonstrate that EC shows relatively weak electron correlation, while BQ displays pronounced static correlation due to extensive $π$-electron delocalization. This makes BQ a compelling candidate for quantum simulation and a demanding test case for quantum algorithms. We further emphasize rigorous quantum chemical pre- and post-processing and investigate the influence of active orbital selection, the orbital basis, and hardware noise to go beyond pure algorithmic testing to ensure that our results are not only computationally efficient but also chemically meaningful. Through various benchmarking tests, we show that the h-DCQC ansatz offers numerous advantages in terms of resource requirements compared to several commonly used flavors of VQE, while still maintaining a high degree of accuracy. We validate our approach by comparing computed electron affinities to classical benchmarks and experimental data, demonstrating that accurate predictions require going beyond a solution confined to an active space alone. Therefore, we expand our workflow by including dynamic correlation effects of the inactive orbitals through quantum measurements of reduced density matrices. Finally, we systematically analyze the impact of dominant noise sources and quantify the required hardware improvements necessary to achieve accurate simulations.",
+    "authors": [
+      "Filip Novak",
+      "Juliane Heitkämper",
+      "Andreas Tsevas",
+      "Pavle Nikacevic",
+      "Elias Walter",
+      "Lorenz Omran",
+      "Alejandro Cadavid",
+      "Narendra N. Hegade",
+      "Archismita Dalal",
+      "Mahul Pandey",
+      "Gernot Füchsel",
+      "Birger Horstmann"
+    ],
+    "published": "2026-12-04T13:49:00Z",
+    "primary": "physics.chem-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.07492",
+    "pdf": "https://arxiv.org/pdf/2612.07492v1"
+  },
+  "2612.07480": {
+    "id": "2612.07480",
+    "title": "Nonvanishing flats of Boolean functions and higher-order sum-freedom",
+    "abstract": "A nonvanishing $k$-flat with respect to a function $F$ from $\\mathbb{F}_2^n$ to $\\mathbb{F}_2^m$ is an affine $k$-dimensional subspace of $\\mathbb{F}_2^n$ such that the sum of the images of $F$ over this subspace is nonzero. Nonvanishing flats regained lots of interest with Carlet's recent introduction of $k$th-order sum-free functions, which are functions where all $k$-flats are nonvanishing, a natural generalization of APN functions. In this paper, we show that $k$th-order sum-free functions can be distinguished by the number of nonvanishing $k$-flats of their component functions, and we use this approach to introduce a third-order sum-free function on $\\mathbb{F}_2^7$ that is not included in the known families. This motivates us to study the number of nonvanishing $k$-flats of Boolean functions in general. There are surprisingly many results about this number hidden in the literature. We bring these results about the average degree-$k$ monomial density and the number of weight-$2^k$ codewords of certain linear codes together and give an overview in terms of nonvanishing flats. This leads, for example, to bounds on the number of nonvanishing $k$-flats of Boolean functions.",
+    "authors": [
+      "Christian Kaspers",
+      "Alexandr Polujan",
+      "Francisco-Javier Soto",
+      "Alexander Pott",
+      "Domingo Gómez-Pérez",
+      "Vishnupriya Anupindi"
+    ],
+    "published": "2026-12-04T13:44:40Z",
+    "primary": "math.CO",
+    "comment": "Parts of this work have been presented at the Fourteenth International Workshop on Coding and Cryptography (WCC 2026, Paris), at the 11th International Workshop on Boolean Functions and their Applications (BFA 2026, Bergen), and at the conference Finite Geometry, Combinatorics, Boolean Functions and their Links (2026, Magdeburg)",
+    "url": "https://arxiv.org/abs/2612.07480",
+    "pdf": "https://arxiv.org/pdf/2612.07480v1"
+  },
+  "2612.07350": {
+    "id": "2612.07350",
+    "title": "Robust spin qubit with fidelity exceeding 99.9% enabled by frequency-modulated concatenated continuous driving",
+    "abstract": "High-fidelity and robust qubit control is a fundamental requirement for scalable fault-tolerant quantum computation. In semiconductor platforms, however, achieving this goal is particularly challenging due to the presence of substantial charge noise. Here,we introduce a frequency-modulated concatenated continuous drive (FM-CCD) scheme to overcome this challenge, demonstrating a high performance single qubit in a silicon metal-oxide-semiconductor (SiMOS) quantum dot. The FM-CCD technique dramatically enhances the qubits resilience to noise: it extends the dephasing time T2* from 650.6 ns to 90.7 us and improves the Rabi coherence time T2Rabi from 18.9 us to 101.1 us. Furthermore, the idle gate fidelity is elevated from 96.93% to 99.67%, while the fidelities of the Xπ/2 and Yπ/2 gates reach 99.96% and 99.95%, respectively. Subsequent error analysis confirms the robustness of the FM-CCD qubit in the presence of strong charge noise, and theoretical fidelity simulations quantitatively support this result. Moreover, we confirm that the FM-CCD single-qubit gate is compatible with bare two-qubit operations. Together, the above results demonstrate FM-CCD as a promising method for scalable fault-tolerant quantum computing based on silicon spin qubits.",
+    "authors": [
+      "Wei-Zhu Liao",
+      "Ao-Ran Li",
+      "Zhen-Zhen Kong",
+      "Rong-Long Ma",
+      "Ning Chu",
+      "Jia-Lu Wang",
+      "Sheng-Kai Zhu",
+      "Chu Wang",
+      "Yi-Fan Lu",
+      "Yi Jin",
+      "Gui-Lei Wang",
+      "Gang Cao",
+      "Hai-Ou Li",
+      "Guo-Ping Guo"
+    ],
+    "published": "2026-12-04T11:52:21Z",
+    "primary": "quant-ph",
+    "comment": "16 pages, 5 figures, Accepted for publication in npj quantum information,",
+    "url": "https://arxiv.org/abs/2612.07350",
+    "pdf": "https://arxiv.org/pdf/2612.07350v1"
+  },
+  "2612.07261": {
+    "id": "2612.07261",
+    "title": "The Model Draws, the Tools Decide: A Fully Open-Source, AI-Driven Extension of the 130nm IHP SG13G2 PDK",
+    "abstract": "Large language model (LLM) agents now write code for many steps of the chip design flow, but anything that reaches silicon must be correct, whatever the model reports about its own work. We study this tension on a task that has so far required expert layout designers: drawing new standard cells. We present AION (AI-Optimized Netlist-to-Layout), a fully open-source RTL-to-GDS flow in which an LLM agent extends the standard-cell library of the open IHP SG13G2 130nm PDK with cells derived from the target design. AION keeps deterministic every step that existing tools already solve well and uses the model only where the search is open-ended: drawing the layout. Layout is posed as a coding task: the agent writes a Python generator on top of correct-by-construction primitives instead of raw GDS. The agent is never trusted: it may edit a single file, only host-run DRC, LVS and routability checks accept a layout, and a cell enters the library only if it beats the PDK cells it replaces. With Claude Opus 5.5, every cell in our logged runs passed verification in the first loop turn, in a median of 5.7 minutes and 32k output tokens (about US$1.31) per cell, whereas the open-weight models we tried produced no clean cell. On a dual-precision posit ALU taped out in a Tiny Tapeout tile in September 2026, the extended library reduces standard-cell area by 8.37% and routed wirelength by 11.50% versus a PDK-only baseline, with clean signoff; on a RISC-V core and a SHA-256 core, it reduces area by 4.64% and 4.68% and wirelength by 5.25% and 9.93%. We distill the lessons into takeaways for applying LLM agents to physical design.",
+    "authors": [
+      "Filippo Quadri",
+      "Davide Schiavone",
+      "David Mallasén",
+      "David Atienza"
+    ],
+    "published": "2026-12-04T10:45:07Z",
+    "primary": "cs.AR",
+    "comment": "10 pages, 5 figures, the framework is opensource and can be found in: https://github.com/esl-epfl/aion_framework",
+    "url": "https://arxiv.org/abs/2612.07261",
+    "pdf": "https://arxiv.org/pdf/2612.07261v1"
+  },
+  "2612.06460": {
+    "id": "2612.06460",
+    "title": "Meditation Induced Modulation of Functional Connectivity",
+    "abstract": "Focused attention meditation (FAM) is both a sustained cognitive task and a therapeutic tool, yet how training changes large-scale brain coordination is not well understood. We study how six weeks of Japa meditation training with two different mantras, the Hare Krishna (HK) mantra and the shorter Sa-Ta-Na-Ma (SA) mantra, changes alpha-band functional connectivity in novice meditators. Phase synchrony between 12 frontoparietal EEG channels is estimated with a reduced interference Rihaczek time-frequency distribution, and the change in phase locking value (PLV) during silent meditation from before to after training is compared between groups in the lower (8-10 Hz) and upper (10-12 Hz) alpha bands. The two groups change in opposite directions: frontoparietal synchrony increases after HK training and decreases after SA training. Edge-wise tests show more group differences in the upper alpha band, with the strongest effect on the CP3-CPz connection. While classifiers trained on session-averaged PLV changes perform poorly, classifiers using window-level PLV changes reach up to 78.2% accuracy and an area under the curve of 0.87, indicating that the time-varying structure of connectivity carries information lost by averaging.",
+    "authors": [
+      "Gul Efsan Ozbekoglu",
+      "Angqi Li",
+      "Saiprasad Ravishankar",
+      "Selin Aviyente"
+    ],
+    "published": "2026-12-03T19:29:17Z",
+    "primary": "q-bio.NC",
+    "comment": "Accepted for publication in the 2026 60th Asilomar Conference on Signals, Systems, and Computers",
+    "url": "https://arxiv.org/abs/2612.06460",
+    "pdf": "https://arxiv.org/pdf/2612.06460v1"
+  },
+  "2612.07466": {
+    "id": "2612.07466",
+    "title": "Thue equations over $\\mathbb{Q}$ and imaginary quadratic fields: small solutions, failures of the integral Hasse principle and the $100\\%$ conjecture on average",
+    "abstract": "Let $K$ be $\\mathbb{Q}$ or an imaginary quadratic field of class number one, let $n\\geq3$, and let $h$ be a non-zero integer of~$K$. We show that almost all binary forms~$F$ of degree~$n$ with coefficients in the ring of integers of~$K$ and height at most~$X$ do not represent~$h$ by a solution of size at most $X^n/(\\log X)^n$. Combined with the quantitative subspace theorem, this shows that a positive proportion of the Thue equations $F(x,y)=h$ are soluble everywhere locally but not in integers. For $K=\\mathbb{Q}$ this gives a new proof of a theorem of Akhtari and Bhargava. We also show that, on average over~$h$, $100\\%$ of the everywhere locally soluble equations have no integral solution.",
+    "authors": [
+      "Bernadette Faye"
+    ],
+    "published": "2026-12-04T13:33:54Z",
+    "primary": "math.NT",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.07466",
+    "pdf": "https://arxiv.org/pdf/2612.07466v1"
+  },
+  "2612.07458": {
+    "id": "2612.07458",
+    "title": "Framework Charges Inform Deep Learning of Metal-Organic Framework Hydrophobicity through the Pore Electrostatic Potential",
+    "abstract": "Hydrophobicity determines whether metal-organic frameworks (MOFs) suit gas separation under humid conditions or water harvesting. It is commonly characterized by the Henry's constant of water ($K_\\mathrm{H}$), simulated for each structure. Machine learning is faster, but most models omit the framework-water electrostatics. We report the Charge-aware Multi-modal neural Network (CMoNet), which receives the partial atomic charges as atom features of a crystal graph and as the electrostatic potential and field on a grid in the pores, and classifies a MOF from its predicted $\\log_{10} K_\\mathrm{H}$. On 2,674 experimental MOFs without open metal sites, in five-fold cross-validation with duplicate structures grouped, CMoNet reached an area under the receiver operating characteristic curve (ROC-AUC) of 0.88, compared with 0.84 for PMTransformer and CGCNN, 0.75 for MOFormer, and 0.79 for a descriptor-based random forest. The charges helped through the grid: adding the electrostatic grid to the crystal graph raised the ROC-AUC by 0.02 to 0.03, a grid marking only the accessible points lowered it, and the charges in the graph added 0.01 without the grid and nothing with it. As a prescreening filter taking approximately 1 s per structure, CMoNet discarded a fifth of the candidates while keeping 94% of the hydrophobic MOFs, and approximately half while keeping 90% of the hydrophilic MOFs. On MOFs first deposited after 2018, every model was 0.08 to 0.15 lower in ROC-AUC than on held-out older MOFs. Without grouping, test MOFs with duplicates in training reached the ROC-AUC obtained from the duplicate labels alone, so duplicates need to be grouped before splitting.",
+    "authors": [
+      "Sunghyun Yoon",
+      "Juhwan Noh",
+      "Yongchul G. Chung"
+    ],
+    "published": "2026-12-04T13:25:18Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.07458",
+    "pdf": "https://arxiv.org/pdf/2612.07458v1"
   }
 }
