@@ -10394,5 +10394,265 @@
     "comment": "",
     "url": "https://arxiv.org/abs/2612.07458",
     "pdf": "https://arxiv.org/pdf/2612.07458v1"
+  },
+  "2612.09229": {
+    "id": "2612.09229",
+    "title": "A shape overlap rule that predicts fly wiring also lets networks learn",
+    "abstract": "Neurons form synapses only where their branches meet (Peters' rule), but contact does not guarantee connection. How little of a neuron's shape suffices to predict its partners, and whether shape alone could hold what a circuit learns, is unknown. Here we show that nine numbers per neuron (the position, extent and orientation of one Gaussian) predict much of fly wiring, and that the same overlap rule wires model circuits that learn. With no fitted parameters or connectivity data, Gaussian overlap separates connected from unconnected pairs in larval and adult Drosophila (area under the curve 0.925 and 0.932; distance alone, 0.904 and 0.889). In the adult, orientation adds information beyond distance (+0.04 among nearby pairs; +0.03 in a preregistered test in a second fly) and indicates which cell types connect at each place. Mouse visual cortex differs: shape adds little, even at finer resolution. The fly rule, one coefficient per sender times overlap, defines a recurrent network with no weight matrix in which Dale's principle follows from the rule and exact gradients come from replaying errors through the forward wiring. Such networks learn memory and image-recognition tasks. These results suggest that one geometric rule could link how a nervous system is wired to how it learns.",
+    "authors": [
+      "Haruki Fukuda"
+    ],
+    "published": "2026-12-05T22:54:00Z",
+    "primary": "q-bio.NC",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.09229",
+    "pdf": "https://arxiv.org/pdf/2612.09229v1"
+  },
+  "2612.10017": {
+    "id": "2612.10017",
+    "title": "Dopamine dynamics in decision-making processes of the basal ganglia: review, reconciliation, and open problems",
+    "abstract": "Dopamine (DA) is widely held to be the key neuromodulator responsible for encoding factors such as motivation, salience, reward rate, and encounters with unexpected rewards. It is also implicated in a variety of pathological conditions, ranging from Parkinson's disease to ludopathy (gambling addiction). Yet despite nearly seventy years of DA research, a precise delineation of its functions in the brain and the mechanisms by which DA acts have yet to be definitively determined. Furthermore, recent developments in high temporal resolution observational techniques (e.g., fibre photometry) have characterised the phenomenon of ramping in the extracellular DA signal, revealing a complexity that goes beyond the classic two component model of tonic-phasic DA. By integrating the anatomy of the basal ganglia's dopaminergic pathways, the electrophysiological properties of DA neurons, and empirical evidence for DA's roles in decision-making, we aim to reconcile traditional and emerging views of DA function in the midbrain. In particular, we focus on what we see as the two fundamental questions for advancing our understanding of DA and its influence on behaviour: how is DA-encoded information integrated across the striatum to guide action selection and what mechanisms give rise to ramping DA signals? In addition to a review and reconciliation of these problems at the frontiers of research, we will provide some novel falsifiable hypotheses.",
+    "authors": [
+      "Alex Gwyn O'Hare",
+      "Jonathan E. Rubin",
+      "Timothy Verstynen",
+      "Catalina Vich"
+    ],
+    "published": "2026-12-06T21:01:30Z",
+    "primary": "q-bio.NC",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.10017",
+    "pdf": "https://arxiv.org/pdf/2612.10017v1"
+  },
+  "2612.11449": {
+    "id": "2612.11449",
+    "title": "Ergoregion Mergers in a New Light: Five-Dimensional Myers-Perry Binaries",
+    "abstract": "We present a complete analytical classification of ergoregion mergers in aligned binaries of extremal 5D Myers--Perry black holes within a recently constructed family of regular multicentered vacuum solutions. By recasting the ergosurface condition as a level-set problem, we uncover an exact criterion that determines the merger mechanism, governed by a single combination $δ$ of the individual black-hole dipole parameters. For $δ^2\\leq1$, the ergoregions merge directly on the symmetry axis, whereas for $δ^2>1$, they first merge along an off-axis critical circle, giving rise to a bounded non-ergoregion cavity that eventually vanishes through a subsequent axial transition. We determine the corresponding critical separations and characterize the resulting changes in the global topology of the spatial ergosurfaces. Finally, we prove that every regular bounded cavity admits a static timelike geodesic at a unique position on its internal symmetry axis and supports null Killing geodesics both on and away from it. The axial null orbit is unique, spatially closed along the compact $ψ$-fiber, and unstable under axial perturbations, whereas off-axis null Killing geodesics necessarily involve both rotational directions.",
+    "authors": [
+      "Enrique Mier-Alonso",
+      "María J. Rodríguez",
+      "Samuel Rosende Herrero"
+    ],
+    "published": "2026-12-07T16:43:04Z",
+    "primary": "gr-qc",
+    "comment": "37 pages, 4 figures. Comments are welcome",
+    "url": "https://arxiv.org/abs/2612.11449",
+    "pdf": "https://arxiv.org/pdf/2612.11449v1"
+  },
+  "2612.11393": {
+    "id": "2612.11393",
+    "title": "Exploring Ketohydroperoxide Reactions with a Hessian-Aware Reactive Potential",
+    "abstract": "Exhaustive pathway searches across competing mechanisms and conformations require extensive density functional theory (DFT) force and Hessian calculations. Trained on reference curvature, our Hessian-aware reactive potential (HARP) computes $\\sim$0.1 s analytic Hessians and screens candidates in one-twentieth of DFT validation time. For 3-hydroperoxypropanal, HARP cuts transition state Hessian error from 8.30 to 2.64 kcal mol$^{-1}$ $\\textÅ^{-2}$ over force training, converges DFT guesses in a median of five steps, and with three search algorithms and singlet DFT maps 349 pathways across 73 families. The 291 saddle points include 80 uncatalogued structures, lowering reported barriers up to 16.7 kcal mol$^{-1}$, and directly reach 17 multistep YARP products. Noncovalent hydroperoxy interactions govern the lowest barriers. In decarbonylation, lone pair assistance favors direct aldehydic hydrogen transfer over covalent relay by 6-8 kcal mol$^{-1}$ across DFT and CCSD(T), an advantage erased by rotating the group via lost interfragment interaction rather than intrafragment reorganization. In epoxidation, an intact hydroperoxy group undercuts the reported barrier by 5.1 kcal mol$^{-1}$ through intramolecular hydrogen bonding. At 800 K, minimum barriers mispredict kinetics, as parallel saddle points boost rates up to 5.25-fold and thermal free energies override the lowest barrier in 15 of 47 families with multiple saddle points.",
+    "authors": [
+      "Bowen Li",
+      "Xinyu Lu",
+      "Sixuan Mi",
+      "Jiuyang Jia",
+      "Jiabin Yin",
+      "Han Wang",
+      "Jinzhe Zeng",
+      "Tong Zhu"
+    ],
+    "published": "2026-12-07T16:15:55Z",
+    "primary": "physics.chem-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.11393",
+    "pdf": "https://arxiv.org/pdf/2612.11393v1"
+  },
+  "2612.10990": {
+    "id": "2612.10990",
+    "title": "Analysis and control of valley state initialization error in silicon spin qubits",
+    "abstract": "We study valley state initialization errors in a gate-defined $^{28}\\mathrm{Si}/\\mathrm{SiGe}$ double quantum dot. Silicon quantum dots possess a low-energy valley degree of freedom in addition to spin. During Pauli spin blockade (PSB) initialization, charge separation can populate unintended valley branches. We call this process valley leakage and the resulting unintended population the valley leakage population. Experimentally, frequency-resolved Rabi measurements show that the extracted valley leakage population can increase, decrease, or vary nonmonotonically with ramp time and is generally lower in the gate configuration that places the qubit pair farther from the charge sensor. We describe the initialization dynamics with a five-state singlet charge-valley model that includes coherent evolution, finite-temperature phonon transitions, and sensor-induced fluctuations of the local valley coupling. Within the minimal phase-only tunneling model, the relative valley phase organizes the calculated ramp-time regimes, while sensor-induced perturbations modify the leakage population in a phase- and ramp-dependent manner. The model further predicts that the sensor operating point can affect the initialized valley population. Consistent with this prediction, a sensor-plunger-voltage sweep reveals a nonmonotonic dependence of the extracted leakage population on the sensor operating point. Together, these results highlight the role of both the local valley structure and the sensor environment in valley-sensitive initialization.",
+    "authors": [
+      "Chanung Park",
+      "Jaemin Park",
+      "Lucas E. A. Stehouwer",
+      "Davide Degli Esposti",
+      "Giordano Scappucci",
+      "Dohun Kim"
+    ],
+    "published": "2026-12-07T12:49:01Z",
+    "primary": "quant-ph",
+    "comment": "19 pages, 5 figures",
+    "url": "https://arxiv.org/abs/2612.10990",
+    "pdf": "https://arxiv.org/pdf/2612.10990v1"
+  },
+  "2612.11491": {
+    "id": "2612.11491",
+    "title": "Entangling two qubits with unequal couplings to a common cavity",
+    "abstract": "When two qubits with equal bare frequencies couple unequally to a common cavity, different dispersive shifts break exchange resonance and limit entanglement generation. We develop a detuning-compensation scheme for Bell-state preparation and half-exchange entangling gates with fixed, unequal couplings. In the effective dispersive model, we derive the bare frequency offset that restores resonance and the surrounding window permitting equal excitation sharing. Choosing the stopping time at each frequency in this window implements the same effective half-exchange gate up to local phase rotations. In the full qubit-cavity dynamics, we separate incomplete vacuum return from mismatch in the qubit amplitudes and phases and show that compensation suppresses this mismatch. A longer gate near a window edge improves vacuum return, yet added decoherence can outweigh this gain. As a concrete benchmark, we apply the analytic offset as a smooth-pulse plateau to two tunable transmons with strongly unequal couplings. Once the duration is calibrated from single-excitation populations, a multilevel-enhanced conditional phase remains the dominant lossless error. Under weak cavity and qubit loss, compensation raises the three-level average logical gate fidelity from 0.9523 at equal bare frequencies to 0.9967. These results provide an analytically guided calibration route toward high-fidelity entangling gates in superconducting and hybrid platforms with fixed, asymmetric bus couplings.",
+    "authors": [
+      "Zheng-Hao Guo",
+      "Yi-Fan Ye",
+      "Zi-Min Li"
+    ],
+    "published": "2026-12-07T17:01:59Z",
+    "primary": "quant-ph",
+    "comment": "15 pages, 8 figures",
+    "url": "https://arxiv.org/abs/2612.11491",
+    "pdf": "https://arxiv.org/pdf/2612.11491v1"
+  },
+  "2612.11562": {
+    "id": "2612.11562",
+    "title": "Capturing many-body electronic correlations in the equations of state of iron at Earth's mantle conditions",
+    "abstract": "Predicting the equations of state of iron at Earth's mantle conditions is a central unsolved question of first-principles geophysics calculations. While density functional theory (DFT) is successful in reproducing experimental observations at Earth's core conditions, its predictions for the mantle remain unsatisfactory. The discrepancy is believed to originate from electronic correlation effects that are lacking in DFT, since the localized character of the iron $d$-electrons becomes more important at lower pressures. In this work, we explored a computationally efficient approach that corrects DFT by capturing most of the missing correlations generated by the iron $d$-electrons: the union of DFT and the Gutzwiller approximation (DFT+GA) at finite temperature. Combining the electronic free energies obtained from charge-self-consistent DFT+GA with quasi-harmonic phonon contributions, we obtain the equations of state for both the hcp and fcc phases of iron in substantially better agreement with experiments. Electronic correlations also stabilize fcc iron relative to hcp iron and noticeably improve the predicted fcc-hcp transition pressure compared with DFT calculations including phonon contributions, while quantitative differences remain in the temperature dependence of the phase boundary. These results reinforce the importance of strong electronic correlation effects at planetary interior conditions and establish DFT+GA as a useful computational approach for investigating these systems.",
+    "authors": [
+      "Ina Park",
+      "Junjie Jiang",
+      "Yang Sun",
+      "Samuele Giuli",
+      "Jae-Mo Lihm",
+      "Olivier Gingras",
+      "Renata M. Wentzcovitch"
+    ],
+    "published": "2026-12-07T17:42:42Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "10 pages, 5 figures",
+    "url": "https://arxiv.org/abs/2612.11562",
+    "pdf": "https://arxiv.org/pdf/2612.11562v1"
+  },
+  "2612.11535": {
+    "id": "2612.11535",
+    "title": "Universal graphs for spanning trees",
+    "abstract": "Chung and Graham asked for the minimum number $s(n)$ of edges in a graph on $n$ vertices containing every tree on $n$ vertices as a subgraph. We prove \\[ s(n)= (1+o(1)) \\mkern1mu n\\ln n. \\]",
+    "authors": [
+      "Zhen He",
+      "Nika Salia",
+      "Casey Tompkins"
+    ],
+    "published": "2026-12-07T17:26:08Z",
+    "primary": "math.CO",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.11535",
+    "pdf": "https://arxiv.org/pdf/2612.11535v1"
+  },
+  "2612.11480": {
+    "id": "2612.11480",
+    "title": "Counting $D_4$ quartic polynomials",
+    "abstract": "We give an asymptotic formula for the number of tuples $(a, b, c, d, e) \\in ([-H, H] \\cap \\mathbb{Z})^5$ such that the polynomial $$ f(x) = ax^4 + bx^3 + cx^2 + dx + e $$ is irreducible with Galois group $D_4$. This is the first transitive, non-$S_n$ Galois group for which such an asymptotic formula has been determined.",
+    "authors": [
+      "Theresa C. Anderson",
+      "Sam Chow",
+      "Rainer Dietmann",
+      "David Hokken",
+      "Peter Koymans"
+    ],
+    "published": "2026-12-07T16:58:15Z",
+    "primary": "math.NT",
+    "comment": "23 pages, comments welcome",
+    "url": "https://arxiv.org/abs/2612.11480",
+    "pdf": "https://arxiv.org/pdf/2612.11480v1"
+  },
+  "2612.11441": {
+    "id": "2612.11441",
+    "title": "Ridout's theorem for $π$",
+    "abstract": "How much structure in the base-$b$ digits of $π$ follows from optimal rational approximation, and where do Diophantine methods meet a barrier before normality? Writing $s_S(n) = \\prod_{\\ell \\in S} \\ell^{v_\\ell(n)}$ for the largest divisor of $n \\ge 1$ supported on a finite prime set $S$, we first establish Ridout's theorem for $π$: for every pair of finite prime sets $P, D$ and every $\\varepsilon > 0$, $|π- p/q| > s_P(|p|) s_D(q) / q^{2+\\varepsilon}$ holds for all sufficiently large integers $q$ and all nonzero integers $p$, including unreduced fractions and overlapping sets $P, D$. Along the simple continued-fraction convergents $p_j/q_j$ to $π$, this forces $\\log(s_P(|p_j|) s_D(q_j)) / \\log q_j \\to 0$. In every integer base $b \\ge 2$, it implies that the first repeated factor position $r_b(k)$ and the subword complexity $p_b(k)$ of $π$ satisfy $\\limsup_{k\\to\\infty} p_b(k)/k \\ge \\limsup_{k\\to\\infty} r_b(k)/k \\ge 2$ -- strictly surpassing what $μ(π) = 2$ alone can force -- and that any fifteen consecutive equal-length digit blocks near the start of the expansion take at least three distinct values. Conversely, we construct uncountably many transcendental numbers satisfying all the same Ridout inequalities whose empirical digit measures in every base realize every shift-invariant probability measure as a subsequential limit, showing that finite-prime approximation bounds cannot by themselves resolve the normality of $π$. The arithmetic proof evaluates two complementary expansions of a single cleared interpolation minor -- one exposing numerator prime powers and one exposing denominator prime powers -- along a convergent subsequence of local valuation profiles. Each prime contributes an arithmetic saving matching its asymptotic valuation weight, so the total valuation weight $τ$ cancels identically between the analytic and arithmetic bounds.",
+    "authors": [
+      "Yin-Kai Yu"
+    ],
+    "published": "2026-12-07T16:38:53Z",
+    "primary": "math.NT",
+    "comment": "24 pages, 2 figures. Companion Lean 4.36.0 formalization and verification artifacts at https://github.com/YinkaiYu/pi-ridout-theorem",
+    "url": "https://arxiv.org/abs/2612.11441",
+    "pdf": "https://arxiv.org/pdf/2612.11441v1"
+  },
+  "2612.11186": {
+    "id": "2612.11186",
+    "title": "Atomic scale structure and thermal stability of Ge-Bi-S and Ge-Bi-Sb-S glasses",
+    "abstract": "The structure of Ge-Bi-S and Ge-Bi-Sb-S glasses with 6 - 17 at. % Bi content was investigated by neutron diffraction, X-ray diffraction, and extended X-ray absorption spectroscopy (EXAFS) at the Ge, and Sb K-edges, and Bi L3-edge complemented by Raman spectroscopy and thermal analysis. The diffraction and EXAFS data sets were fitted using the reverse Monte Carlo method. The resulting large-scale structural models were analyzed to determine short-range order parameters. The investigated glasses are chemically ordered: the experimental data can be fitted by models in which Ge, Bi, and Sb atoms have only S neighbors (and S-S bonds are present only in S-rich glasses). The constituent elements mostly follow the 8 - $N$ rule, Ge, Bi, Sb, and S atoms have 4, 3, 3, and 2 nearest neighbors, respectively. Additional correlations at 2.8 - 3.3 Å originating most probably from long Bi-S pairs were also detected.",
+    "authors": [
+      "Ildikó Pethes",
+      "Youssef Ghandaoui",
+      "Dóra Zalka",
+      "Stefan Michalik",
+      "Takashi Honda",
+      "László Pusztai",
+      "Ildikó Harsányi",
+      "Radwan Chahal",
+      "Pierre Lucas",
+      "Virginie Nazabal",
+      "Pál Jóvári"
+    ],
+    "published": "2026-12-07T14:29:13Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "46 pages with 12 figures, submitted to the Journal of the American Ceramic Society",
+    "url": "https://arxiv.org/abs/2612.11186",
+    "pdf": "https://arxiv.org/pdf/2612.11186v1"
+  },
+  "2612.10988": {
+    "id": "2612.10988",
+    "title": "Repurposing Microcontroller Graphics Engines for Deep Learning Inference",
+    "abstract": "Modern wearable devices and home appliances increasingly incorporate display screens to visualize information. These displays are driven by a graphics engine on the device's microcontroller (MCU), which primarily render the visual outputs. However, this hardware sits idle whenever the screen is off or static, which accounts for most of the device's runtime. We argue that this hardware can be repurposed to serve as an accelerator for processing tasks such as deep learning (DL) inference. Although desktop and mobile GPUs are widely used for computations, repurposing MCU graphics engines (GEs) for such workloads is, to our knowledge, unexplored. To address this, we characterise five GEs on four commodity MCUs and demonstrate how their drawing operations can support core DL layers, including convolutions, activations, and pooling. Following this characterisation, we develop a compiler that maps DL model operations across the CPU and GEs to optimise for latency, energy, or CPU busy time within a specified accuracy limit. Across eight sensing models spanning audio, vision, and motion, the resulting executions run 1.16x to 1.47x faster, consume 1.17x to 1.30x less energy, and reduce CPU busy time by 1.28x to 1.80x on average, depending on the board, compared with SIMD-optimised CPU-only execution. Furthermore, a camera-and-display prototype confirms that offloading inference to the GE does not contend with the display operations. In a smart-glasses use case, the GE also complements an on-chip NPU by preparing camera frames, increasing the frame rate by 5.2x while leaving the CPU free 96% of the time. The compiler is open source at https://github.com/VIS-WA/gfxc",
+    "authors": [
+      "Savitha Viswanadh Kandala",
+      "Rajashekar Reddy Chinthalapani",
+      "Supun Kuruppu",
+      "Aditya Anirudh Jonnalagadda",
+      "Ambuj Varshney"
+    ],
+    "published": "2026-12-07T12:47:48Z",
+    "primary": "cs.AR",
+    "comment": "12 pages main text, 14 figures, 6 tables",
+    "url": "https://arxiv.org/abs/2612.10988",
+    "pdf": "https://arxiv.org/pdf/2612.10988v1"
+  },
+  "2612.11548": {
+    "id": "2612.11548",
+    "title": "Heat-Driven Voltage Amplification in a Superconducting Tunnel Junction",
+    "abstract": "Amplifying weak electrical signals near millikelvin devices is limited by the cooling power available at these temperatures. We demonstrate quasi-static thermoelectric voltage amplification using an asymmetric aluminum-based superconducting tunnel junction at a bath temperature of $25\\,\\mathrm{mK}$. Heating the electrode with the larger superconducting gap drives a quasiparticle current against the junction voltage, enabling the junction to deliver DC electrical power. At an estimated heating power of $100\\,\\mathrm{pW}$ applied to this electrode, the measured DC current-voltage characteristic exhibits a region of negative differential resistance that enables voltage amplification with a series load. Changing the load at $25\\,\\mathrm{mK}$, we obtain voltage gains that exceed $10\\,\\mathrm{dB}$ for an input with a maximum amplitude of $1\\,μ\\mathrm{V}$. Amplification is also observed at bath temperatures up to $200\\,\\mathrm{mK}$. These results establish bipolar superconducting thermoelectricity as a mechanism for direct voltage-to-voltage amplification at mixing-chamber temperatures.",
+    "authors": [
+      "Giacomo Trupiano",
+      "Filippo Antola",
+      "Giorgio De Simoni",
+      "Francesco Giazotto"
+    ],
+    "published": "2026-12-07T17:33:54Z",
+    "primary": "cond-mat.supr-con",
+    "comment": "10 pages, 8 figures",
+    "url": "https://arxiv.org/abs/2612.11548",
+    "pdf": "https://arxiv.org/pdf/2612.11548v1"
+  },
+  "2612.11181": {
+    "id": "2612.11181",
+    "title": "Pressure-induced superconductivity in 2H-TaS$_2$ with dilute magnetic Mn intercalation",
+    "abstract": "Magnetic intercalation offers a powerful strategy for tuning the physical properties of layered transition-metal dichalcogenides, yet its impact on pressure-induced superconductivity remains largely unexplored. Here, we report pressure-induced superconductivity in nonstoichiometric, dilute Mn-intercalated 2H-TaS$_2$, namely 2H-Mn$_{0.089}$TaS$_2$, whose ambient-pressure ground state is a cluster spin glass. 2H-Mn$_{0.089}$TaS$_2$ predominantly retains the parent 2H framework without forming the ordered Mn superlattices typical of 1/3 or 1/4 intercalation. In contrast to pristine 2H-TaS$_2$, no superconducting transition is detected in the low- and intermediate-pressure regime in 2H-Mn$_{0.089}$TaS$_2$, consistent with pair breaking by Mn-derived local moments, with additional contributions potentially arising from intercalation-induced disorder scattering. Upon further compression, superconducting signatures emerge near 100 GPa and are progressively enhanced with increasing pressure, with Tc reaching 3.25 K at 147.2 GPa. High-pressure x-ray diffraction measurements reveal no resolvable structural transition up to 132.7 GPa. This differs from the structural modification reported alongside the high-pressure superconducting state of pristine 2H-TaS$_2$. These results demonstrate that dilute magnetic Mn intercalation substantially reshapes the pressure-dependent superconducting behavior of 2H-TaS$_2$, establishing nonstoichiometric magnetic intercalation as a promising route for exploring superconductivity in layered materials under extreme compression.",
+    "authors": [
+      "Xiangzhuo Xing",
+      "Na Zuo",
+      "Xiangyu Li",
+      "Jiajia Feng",
+      "Guanghao Liang",
+      "Xiaolei Yi",
+      "Yan Meng",
+      "Nan Zhou",
+      "Xin Chen",
+      "Xiaofeng Xu",
+      "Xuan Luo",
+      "Bin Chen",
+      "Yuping Sun",
+      "Xiaobing Liu"
+    ],
+    "published": "2026-12-07T14:26:09Z",
+    "primary": "cond-mat.supr-con",
+    "comment": "17 pages, 4 figures",
+    "url": "https://arxiv.org/abs/2612.11181",
+    "pdf": "https://arxiv.org/pdf/2612.11181v1"
+  },
+  "2612.09372": {
+    "id": "2612.09372",
+    "title": "A Group-Theoretic Perspective on Neural Path Integration",
+    "abstract": "We develop a group-theoretic framework predicting that the neural representations supporting path integration reflect the mathematical structure of the space being navigated. Path integration is the process through which an animal estimates its allocentric position and heading by integrating egocentric movements. We formalize path integration as sequential group composition over finite groups, with different groups describing different discretizations of space. Using group Fourier analysis, we analytically construct recurrent neural networks that perform the computation exactly. These circuits decompose into modules indexed by irreducible representations (irreps) and achieve asymptotically optimal hidden width. For angular path integration, the circuit yields sinusoidal weights resembling EPG-to-$\\Delta7$ connectivity in Drosophila. For planar navigation on a triangular lattice, the circuit reproduces key features of the entorhinal grid-cell code: hexagonal grid modules at distinct spatial scales, conjunctive position-heading tuning, and toroidal population topology. For 3D navigation, the same construction predicts a grid-cell code with irregular yet locally structured spatial tuning. Taken together, our results suggest that irreps provide a common organizing principle for neural representations supporting path integration across spaces and species.",
+    "authors": [
+      "Daniel Kunin",
+      "Christopher J. Kymn",
+      "Francisco Acosta",
+      "Giovanni Luca Marchetti",
+      "Nina Miolane"
+    ],
+    "published": "2026-12-06T04:03:53Z",
+    "primary": "q-bio.NC",
+    "comment": "41 pages, 24 figures",
+    "url": "https://arxiv.org/abs/2612.09372",
+    "pdf": "https://arxiv.org/pdf/2612.09372v1"
   }
 }
