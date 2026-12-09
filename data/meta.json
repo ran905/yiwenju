@@ -10654,5 +10654,226 @@
     "comment": "41 pages, 24 figures",
     "url": "https://arxiv.org/abs/2612.09372",
     "pdf": "https://arxiv.org/pdf/2612.09372v1"
+  },
+  "2612.13219": {
+    "id": "2612.13219",
+    "title": "EnMem: Experience as Intuitive Encoder Memory",
+    "abstract": "LLM agents can retrieve rules or query generative memory models, yet still lack fast, internalized intuition for real-time action. Simply training experience into weights fails when rules shift conditionally: old habits are hard to erase, and continual updates turn overconfident or unstable. To separate rule editing from fast execution, we introduce EnMem (Experience as Intuitive Encoder Memory). EnMem marks invalid records inactive in an auditable Explicit Bank and periodically compiles active experience into a 435M cross-encoder with Brier training, flushing transient patches. In 20-39 ms with zero output tokens, one encoder supports local tool gating with any System 2 LLM and closed-loop candidate ranking. Across five runs under conditional policy shifts, EnMem leads mixed accuracy (89.5%) and selective coverage (91.8%), improves retention over naive fine-tuning (92.6% vs. 90.5%), curbs variance, and ports across five LLMs. On 15,274 lithography trials, it beats neural and tree surrogates (82.4% vs. 73.0%/78.4% Top-1) and accelerates closed-loop Calibre optimization by 10 rounds with 40% fewer failures, matching a 78-feature GBDT asymptotically.",
+    "authors": [
+      "Tianyi Li",
+      "Wenxuan Dong",
+      "Nan Wang",
+      "Donger Luo",
+      "Xinyun Zhang",
+      "Hao Geng"
+    ],
+    "published": "2026-12-08T14:04:21Z",
+    "primary": "cs.AI",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.13219",
+    "pdf": "https://arxiv.org/pdf/2612.13219v1"
+  },
+  "2612.13693": {
+    "id": "2612.13693",
+    "title": "Belief Propagation for Tensor Networks: A Free Energy Perspective",
+    "abstract": "Belief propagation (BP), long a workhorse of statistical inference and error correction, has emerged as a powerful tool for contracting and optimizing tensor networks. In this Perspective we present tensor network BP and its extensions from a single viewpoint: the region-based approximation of the free energy $F = -\\log Z$ associated with a tensor network. BP makes the simplest such approximation, the Bethe free energy, stationary. Its stationary point then provides the environments, gauges and gate updates at the heart of many practical tensor network algorithms used for quantum simulation. Building the free energy from larger regions opens up two routes beyond the Bethe approximation. One makes the corresponding enlarged free energy stationary, giving generalized message passing procedures within which algorithms such as CTMRG can be formulated. The other route evaluates the larger-region free energy at the BP messages, giving loop and cluster corrections whose convergence can, under suitable conditions, be rigorously established. We survey applications to quantum dynamics and to the equilibrium physics of challenging quantum models, and close with our outlook on the open problems and opportunities in the fields of many-body physics, quantum computation, error correction and statistical physics.",
+    "authors": [
+      "Joseph Tindall",
+      "Johnnie Gray",
+      "Siddhant Midha",
+      "Matthew T. Fishman",
+      "Michael P. Zaletel",
+      "Dmitry A. Abanin",
+      "Garnet Kin-Lic Chan",
+      "E. Miles Stoudenmire"
+    ],
+    "published": "2026-12-08T18:59:02Z",
+    "primary": "quant-ph",
+    "comment": "15 pages + references, 6 figures + 1 table",
+    "url": "https://arxiv.org/abs/2612.13693",
+    "pdf": "https://arxiv.org/pdf/2612.13693v1"
+  },
+  "2612.13631": {
+    "id": "2612.13631",
+    "title": "Asymptotically optimal edge placement for algebraic connectivity in cycle graphs",
+    "abstract": "We ask where to add $p$ edges to the cycle $C_n$ to maximize its algebraic connectivity. Each new edge adds a positive semidefinite matrix of rank one to the Laplacian, so Weyl's interlacing inequalities bound the resulting algebraic connectivity by the $(p+1)$st positive Laplacian eigenvalue of the cycle, counting multiplicity. We first solve the corresponding placement problem on the unit circle, where we attain the interlacing bound for every $p$. We then use the continuum solution to construct placements on $C_n$ that, for fixed $p$, come within $O(n^{-3})$ of the interlacing bound. Setting $k=\\lfloor p/2\\rfloor+1$, we prove that the maximum algebraic connectivity is $4π^2k^2/n^2+O(n^{-3})$ as $n\\to\\infty$. For even $p$ and $2k\\mid n$, we compute the coefficient of $n^{-3}$ for each placement in our construction. We also obtain two exact results for finite cycles. When $4\\mid n$ and $n\\geq8$, two perpendicular diameters form the unique optimal pair up to symmetry. When $6\\mid n$, three equally spaced diameters attain the interlacing bound.",
+    "authors": [
+      "Javier Perez Alvaro",
+      "Jianru Shen"
+    ],
+    "published": "2026-12-08T18:21:00Z",
+    "primary": "math.CO",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.13631",
+    "pdf": "https://arxiv.org/pdf/2612.13631v1"
+  },
+  "2612.13618": {
+    "id": "2612.13618",
+    "title": "HyperWeave: A Python-to-FPGA Framework for Composing Hyperdimensional Computing Applications",
+    "abstract": "Hyperdimensional computing (HDC) is a brain-inspired computing paradigm that performs element-wise operations over high-dimensional vectors, often using low-precision arithmetic. This makes it well-suited for FPGA acceleration. Existing HDC-FPGA frameworks lack either application-level composability or automatic hardware optimization. With composability, users can weave (construct) applications using reusable HDC operations, whereas with automatic optimization, the FPGA implementation is optimized without manual intervention. We present HyperWeave, a Python-to-FPGA framework in which users compose HDC applications from Python APIs. Each Python API maps to a parameterized HLS library function, while design-space exploration (DSE) automatically optimizes the resulting FPGA implementation under resource constraints. We further develop FPGA-optimized architectures for on-the-fly hypervector generation, recurrence-based spatial encoding, and packed streaming similarity search. Across four applications, HyperWeave achieves up to 27.47x and 15.39x speedup over optimized CPU and GPU baselines, respectively, demonstrating strong performance. HyperWeave further improves user productivity via reduced programming and FPGA design-space exploration effort. It also enables portability, retargeting the same user application and DSE flow across datacenter and edge FPGAs. HyperWeave code will be open-sourced.",
+    "authors": [
+      "Jebacyril Arockiaraj",
+      "Haoyang Fan",
+      "Bhavesh Phundkar",
+      "Dhruv Parikh",
+      "Viktor Prasanna"
+    ],
+    "published": "2026-12-08T18:09:15Z",
+    "primary": "cs.AR",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.13618",
+    "pdf": "https://arxiv.org/pdf/2612.13618v1"
+  },
+  "2612.12806": {
+    "id": "2612.12806",
+    "title": "Regulating the inhibition parameter: a two-timescale control model of numerosity range switching",
+    "abstract": "How can one neural network both subitize small sets and estimate large ones? In a recurrent on-centre off-surround network, the answer lies in lateral inhibition: strong inhibition gives a precise code for small numbers, weak inhibition a coarse code for large ones. This account predicted, and behavioural work confirmed, an asymmetric cost of switching between ranges: a small display after large ones takes about 150~ms longer, whereas a large display after small ones is underestimated but not slowed. Yet no version of the model has said how inhibition is adjusted, so none could produce a switch cost. We treat inhibition as a quantity the brain must regulate. Mapping the network's response, we find that the inhibition giving the most sensitive code falls smoothly with numerosity and stays at a roughly constant fraction of the point where the network becomes unstable. We then let inhibition be tuned within each trial by noisy trial-and-error on that sensitivity, and nudged between trials by the numbers just seen. The key result is geometric: when inhibition is too low for a small display, the error is easy to detect and is corrected, which takes time; when it is too high for a large display, the error is invisible and goes uncorrected, which costs accuracy instead. With two parameters fitted, the model reproduces the time cost, its rapid recovery and its growth with the length of the preceding run. It also fails in instructive ways: it predicts that small-to-large switches are faster, not slower, and it overstates the underestimation. Finally, we compare the model with capacity-limited accounts of number perception. These explain much of the psychophysics but carry nothing over between trials; even when given a memory of recent numbers, they place the extra processing on the wrong switch. We propose two experiments that can tell the accounts apart. All code is provided.",
+    "authors": [
+      "Mrinmayi Banginwar",
+      "Rakesh Sengupta"
+    ],
+    "published": "2026-12-08T09:29:38Z",
+    "primary": "q-bio.NC",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.12806",
+    "pdf": "https://arxiv.org/pdf/2612.12806v1"
+  },
+  "2612.13355": {
+    "id": "2612.13355",
+    "title": "First-Principles Insights into the Optical Response of the MOF-5 Metal-Organic Framework for Gas Sensing Applications",
+    "abstract": "Precise molecular-scale gas sensing relies on detecting subtle perturbations in the host material's electronic states and optical excitations induced by guest adsorption. Here, we combine hybrid density functional theory and time-dependent Hartree-Fock calculations to investigate the structural, electronic, and optical response of the MOF-5 metal-organic framework [Zn$_4$O(BDC)$_3$, BDC = benzodicarboxylate] for detecting toxic gases (CO, CO$_2$, NO, NO$_2$, SO$_2$) and common atmospheric species (N$_2$, O$_2$, H$_2$O). Although the physisorption of NO, NO$_2$, SO$_2$, and O$_2$ is weak, dominated by dispersive interactions with adsorption energies ranging from $-0.16$ to $-0.26$~eV, these molecules induce discrete in-gap states that generate strong and selective optical features in the visible range. These pronounced absorption characteristics, absent for CO$_2$, CO, N$_2$, and H$_2$O, reveal a clear spectral fingerprint for discriminating toxic gases. Furthermore, X-ray photoelectron spectroscopy simulations show significant core-level shifts for SO$_2$, NO$_2$, NO, and O$_2$, corroborating the strong perturbation of the MOF-5 electronic structure by these species. Our findings demonstrate that MOF-5 exhibits highly selective and tunable optical responses, positioning it as a promising platform for next-generation molecular gas sensing technologies.",
+    "authors": [
+      "Pedro H. Souza",
+      "Walter Orellana"
+    ],
+    "published": "2026-12-08T15:18:48Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.13355",
+    "pdf": "https://arxiv.org/pdf/2612.13355v1"
+  },
+  "2612.13116": {
+    "id": "2612.13116",
+    "title": "A two-decade analysis of butterfly occupancy trends in southwestern France reveals more declines than increases",
+    "abstract": "Tracking species trends at national or regional level allows to pilot local conservation policy. However, precise information at regional scale is often lacking when the desired spatial grid is fine-scaled and standardized surveys are sparse: one solution involves pooling diverse available datasets using appropriate models. Using multi-season site-occupancy models, we estimated annual occupancy of 104 species of butterflies over 20 years (2005-2024) by combining opportunistic and standardized data from southwestern France. Because data quantity increased over time, we ran simulations to evaluate which model out of several state-of-the-art options robustly separated true occupancy from data-quantity trends. We then compared estimated occupancy, naïve occupancy, and abundance trends, and evaluated estimated area of occupancy against red list thresholds. In simulations, occupancy models with temporal autocorrelation and year random effects yielded unbiased occupancy estimates and fair uncertainty estimates when data were scarce, in spite of increases in data quantity over time. In empirical analyses, 65 out of the 104 evaluated species (62.5%) showed an occupancy decrease, in line with trends in other countries. The occupancy-abundance correlation was positive for 72% of the species, and strongly so ($\\geq 0.25$) for 17 species. Estimated occupancy area was always larger than red list thresholds, indicating that current distributions may be wider than previously documented. Eight out of 28 Data Deficient and Near-Threatened species showed higher decline probability than threatened species, and occupancy decline exceeding 30%, and may therefore become locally threatened in the coming decades.",
+    "authors": [
+      "André Luís Luza",
+      "Didier Alard",
+      "Frédéric Archaux",
+      "Frédéric Barraquand"
+    ],
+    "published": "2026-12-08T13:00:41Z",
+    "primary": "q-bio.PE",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.13116",
+    "pdf": "https://arxiv.org/pdf/2612.13116v1"
+  },
+  "2612.13695": {
+    "id": "2612.13695",
+    "title": "Bubble Walls Revive Primordial Black Holes from Supercooled Phase Transitions",
+    "abstract": "We show that strongly supercooled first-order phase transitions efficiently form primordial black holes (PBHs), contrary to recent results. The difference comes from the bubble walls, which carry the released vacuum energy into the regions that are still in the false vacuum and source the metric perturbations. Bracketing the fate of the walls after they collide between free streaming and instant thermalisation, we find that PBHs exceed the dark matter abundance for $β/H_\\star\\lesssim5$--$8$ around the electroweak scale.",
+    "authors": [
+      "Yann Gouttenoire",
+      "Marek Lewicki",
+      "Piotr Toczek",
+      "Ville Vaskonen"
+    ],
+    "published": "2026-12-08T18:59:28Z",
+    "primary": "astro-ph.CO",
+    "comment": "6 pages, 4 figures",
+    "url": "https://arxiv.org/abs/2612.13695",
+    "pdf": "https://arxiv.org/pdf/2612.13695v1"
+  },
+  "2612.13670": {
+    "id": "2612.13670",
+    "title": "Time crystal based on negative moment of inertia",
+    "abstract": "We discuss an idealized model in which the fluctuations of quantum fields produce a negative moment of inertia. We show that the thermodynamic ground state of this system corresponds to a spontaneously rotating time-crystalline phase that breaks continuous time-translation symmetry without external driving. Some no-go theorems and their evasion in this model are discussed briefly. A key enabling mechanism is that in quantum theory the energy density need not be positive locally.",
+    "authors": [
+      "Maxim Chernodub",
+      "Frank Wilczek"
+    ],
+    "published": "2026-12-08T18:52:11Z",
+    "primary": "quant-ph",
+    "comment": "23 pages, 7 figures",
+    "url": "https://arxiv.org/abs/2612.13670",
+    "pdf": "https://arxiv.org/pdf/2612.13670v1"
+  },
+  "2612.13576": {
+    "id": "2612.13576",
+    "title": "Spontaneous Lipid Vesicle Formation Inside a Droplet Through an Evaporation-Hydration Cycle",
+    "abstract": "Evaporation is a spontaneous physical process through which particles, molecules, and macromolecules can self-assemble into regular patterns. In nature, evaporation and hydration cycles can occur repeatedly. Here, we investigated the spontaneous formation of lipid vesicles through an evaporationhydration cycle in the form of a sessile droplet. The in situ Grazing Incidence Small-Angle X-ray Scattering (GISAXS) results show that the formation of a coffee ring in a sessile droplet leads to the self-organization of lipids into bilayers during the evaporation step. A subsequent hydration step, which induces solutal Marangoni flow on the lipid film, leads to the growth of giant lipid assemblies. The Marangoni flow alongside hydration-driven stress leads to various arrangements, such as myelin figures and lipid vesicles. This study thus shows that the evaporation-hydration cycle of small droplets containing lipids and solutes can facilitate the formation of lipid vesicles driven by physical phenomena. We foresee that these physical insights into spontaneous formation of lipid assemblies could serve as a useful model for protocell emergence, while also offering practical implications for the formation of lipid vesicles using droplet microfluidics.",
+    "authors": [
+      "Robab Jahangir",
+      "Yufeng Zhai",
+      "Vaishnav B",
+      "Sarathlal Koyiloth Vayalil",
+      "Stephan V. Roth",
+      "Vahid Nasirimarekani"
+    ],
+    "published": "2026-12-08T17:40:58Z",
+    "primary": "cond-mat.soft",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.13576",
+    "pdf": "https://arxiv.org/pdf/2612.13576v1"
+  },
+  "2612.13569": {
+    "id": "2612.13569",
+    "title": "The View-Obstruction Problem for Spheres in Dimensions Eight Through Sixteen",
+    "abstract": "Place closed Euclidean balls of radius $r$ at every point of the shifted lattice $c + \\mathbb{Z}^n$, where $c = (1/2, \\dots, 1/2)$. The view-obstruction problem for spheres asks for the least $r$ such that every ray from the origin into the open positive orthant meets a ball; equivalently, it asks for $Δ_n = \\sup_{v \\in \\mathbb{Z}_{>0}^n} \\min_{t \\in \\mathbb{R}} \\sum_{i=1}^n \\|t v_i - 1/2\\|^2$, where $\\|x\\|$ is the distance from $x$ to the nearest integer. Starting from the author's earlier determination of $Δ_6$ and $Δ_7$, we combine Tan and Zhang's primal Korkine-Zolotarev (KZ) projected-lattice framework with Allikvere's modular prime-divisibility and binary-lifting sieve to determine $Δ_n$ and prove uniqueness of the primitive attaining direction (up to coordinate permutation, with an explicit isolation gap of $10^{-6}$) for all nine dimensions $n = 8, \\dots, 16$. For $n = 8, \\dots, 15$ the proof uses only classical KZ height inequalities. It independently recovers Tan and Zhang's values for $n = 8, 9, 10$, establishing uniqueness, and resolves five new dimensions: $Δ_{11} = 83/119$, $Δ_{12} = 109/141$, $Δ_{13} = 205/241$, $Δ_{14} = 7589/8180$, and $Δ_{15} = 343/338$. For $n = 16$, adjoining the published KZ inequalities of Pendavingh and van Zwam yields $Δ_{16} = 1007/924$, uniquely attained by permutations of $(1,2,3,4,5,6,7,8,9,10,11,13,15,17,19,23)$. The method avoids enumerating vectors of bounded norm: exact rational Farkas certificates bound the covolume of every rational subspace of dimension at most three that could exceed the threshold, and a modular sieve over primes in exact integer arithmetic then excludes all such subspaces of dimension two and three and pins down the one-dimensional maximizer.",
+    "authors": [
+      "Vineet Kahlon"
+    ],
+    "published": "2026-12-08T17:35:48Z",
+    "primary": "math.NT",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.13569",
+    "pdf": "https://arxiv.org/pdf/2612.13569v1"
+  },
+  "2612.13547": {
+    "id": "2612.13547",
+    "title": "NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction",
+    "abstract": "The construction of Rectilinear Steiner Minimum Arborescence (RSMA) is critical in modern chip design flow. Exact RSMA methods suffer from prohibitive runtime, while heuristic RSMA methods are prone to falling into local optima. This paper proposes NeuralSkeleton, a learning-based RSMA construction method. Specifically, the RSMA skeleton is represented as a connection heatmap, and a generative model is trained to predict the heatmap given pin nets as inputs. Routing anchors are then extracted from the predicted heatmap using a routing skeleton decoding algorithm, and finally, the RSMA is constructed through a heuristic refinement process. Extensive experiments demonstrate that NeuralSkeleton significantly outperforms the well-known heuristic algorithm in terms of total wirelength, achieving an average gap of only 0.35% from the optimal solutions. Additionally, NeuralSkeleton exhibits strong generalization to both large-scale pin nets and real-world benchmarks.",
+    "authors": [
+      "Zhiping Jin",
+      "Biao Liu",
+      "Qi Xu",
+      "Xingquan Li",
+      "Bo Yuan"
+    ],
+    "published": "2026-12-08T17:22:37Z",
+    "primary": "cs.AI",
+    "comment": "Accepted to AAAI 2027 (with supplementary material). 12 pages, 11 figures",
+    "url": "https://arxiv.org/abs/2612.13547",
+    "pdf": "https://arxiv.org/pdf/2612.13547v1"
+  },
+  "2612.13460": {
+    "id": "2612.13460",
+    "title": "Vision-language models as zero-shot annotators for animal pose estimation",
+    "abstract": "Manually labelling anatomical keypoints in video remains a major bottleneck in animal pose estimation. Recent work suggests that vision-language models (VLMs) can draft these labels from plain-text descriptions, yet it remains unclear which models are reliable, whether self-reported annotation confidence can flag errors for review and how well their labels train downstream pose models. Here we benchmarked 13 general-purpose VLMs on three datasets spanning interacting mice, mouse locomotion and wild mammals. Leading models, led by Gemini 4 Neon, performed as reliably as individual human annotators. On interacting mice, several models agreed more closely with the multi-annotator consensus than individual humans did. Top models also generalized across camera views and species. On complex scenes with occlusion, self-reported annotation confidence helped flag uncertain placements for selective human review. Furthermore, DeepLabCut models trained on unedited VLM labels performed on par with human-trained models on locomotion recordings, closely reproducing paw trajectories while diverging mainly on landmarks without sharp visual boundaries, such as points along the tail. At roughly 0.03 to 7 USD per 100 images, keypoint annotation by VLMs paired with selective human review offers a practical alternative to manual labelling from scratch. To support this workflow, we developed Keypoint Draft, an open-source tool that lets researchers describe keypoints in plain language, review proposed labels and export them for training in DeepLabCut or SLEAP.",
+    "authors": [
+      "Genji Kawakita"
+    ],
+    "published": "2026-12-08T16:23:00Z",
+    "primary": "cs.CV",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.13460",
+    "pdf": "https://arxiv.org/pdf/2612.13460v1"
+  },
+  "2612.13408": {
+    "id": "2612.13408",
+    "title": "Tortuosity scaling in graphite electrodes predicted by a combined FEM and EIS workflow",
+    "abstract": "Understanding the evolution of tortuosity in graphite anodes under applied pressure is critical for optimizing ionic transport properties of lithium-ion batteries. While traditional approaches, such as the Discrete Element Method (DEM), rely on simplified particle shapes (e.g., spheres or ellipsoids), they fail to accurately capture the complex morphology (intricate surface irregularities and lamellar structure) of real graphite particles. A novel Finite Element Method (FEM) workflow modeling the mechanical compression reveals that surface roughness dominates tortuosity, with real graphite particles exhibiting values up to 50\\% higher than smooth morphological approximations. This explains why Bruggeman's model is not valid for real graphite particles, as the inverse dependence $τ\\propto \\frac{1}φ$ of tortuosity $τ$ to porosity $φ$ is assessed and confirmed by EIS measurements on the same graphite electrodes. Consequently, tortuosity might be underestimated in industrial models, potentially leading to overestimated battery performance in fast charge/discharge regimes.",
+    "authors": [
+      "Pierrick Guichard",
+      "François Cadiou",
+      "Christophe Bourcier",
+      "Benoit Mathieu",
+      "{É}ric Woillez"
+    ],
+    "published": "2026-12-08T15:54:40Z",
+    "primary": "physics.chem-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.13408",
+    "pdf": "https://arxiv.org/pdf/2612.13408v1"
   }
 }
