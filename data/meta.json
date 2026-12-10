@@ -10875,5 +10875,255 @@
     "comment": "",
     "url": "https://arxiv.org/abs/2612.13408",
     "pdf": "https://arxiv.org/pdf/2612.13408v1"
+  },
+  "2612.15449": {
+    "id": "2612.15449",
+    "title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+    "abstract": "Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain similarity search engine with three contributions. First, a reconfigurable chunk interconnect supports variable vector dimensions with multiple connection configurations, reducing transmission-gate count by 79.2% versus all-to-all connection for 16 CAM chunks with 4 max connection per row. Second, a top-1 selection circuit operates directly on time-domain distances, using triggered level-sensitive latches that require fewer transistors than edge-triggered latches and provide a tunable latching window. Third, a counter-controlled latching window enables fixed-radius search, retrieving all neighbors within a programmable time-distance of the top-1 candidate. Implemented in TSMC 28nm, we achieves 2.1 ns latency and 0.51 pJ/search, with 7.4x lower energy and 17.4x smaller area than Winner-Takes-All (WTA) tree baseline at matched accuracy of 92% on CIFAR-10.",
+    "authors": [
+      "Md Mizanur Rahaman Nayan",
+      "Azad J Naeemi"
+    ],
+    "published": "2026-12-09T18:43:20Z",
+    "primary": "cs.LG",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.15449",
+    "pdf": "https://arxiv.org/pdf/2612.15449v1"
+  },
+  "2612.15430": {
+    "id": "2612.15430",
+    "title": "Multiscale magnetometry reveals ferrimagnetism in single-crystalline flakes of a two-dimensional metal-organic framework",
+    "abstract": "Two-dimensional (2D) magnets provide a platform for exploring low-dimensional magnetism and developing spintronic devices, yet their chemical diversity and tunability remain limited. Metal-organic frameworks (MOFs) offer a bottom-up approach to tailor magnetic interactions through the selection of metal nodes and the rational design of organic ligands. Despite progress in demonstrating magnetic order in 2D MOFs, spatially resolved investigations of their magnetism remain scarce. Here, we establish ferrimagnetism in single-crystalline flakes of a layered MOF, [N(CH3)4]2[Fe2CA3] (H2CA = chloranilic acid), through multiscale magnetometry. Superconducting quantum interference device (SQUID) magnetometry of an ensemble of oriented crystals reveals pronounced easy-axis magnetic anisotropy. Reflective magnetic circular dichroism (RMCD) microscopy confirms magnetic ordering in an individual mechanically exfoliated flake and identifies a higher magnetic ordering temperature than that observed for the ensemble. Scanning nitrogen-vacancy microscopy (SNVM) further resolves spatially inhomogeneous magnetization reversal at the nanoscale, suggesting enhanced coercivity near the flake edges. These findings connect ensemble magnetic properties with local magnetization reversal in a 2D ferrimagnetic MOF, highlighting the potential of 2D MOFs as a chemically tunable platform for exploring low-dimensional magnetism and van der Waals spintronics.",
+    "authors": [
+      "Haozhou Sun",
+      "Cunquan Li",
+      "Naizhou Wang",
+      "Lei Sun"
+    ],
+    "published": "2026-12-09T18:30:19Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "9 pages, 4 figures",
+    "url": "https://arxiv.org/abs/2612.15430",
+    "pdf": "https://arxiv.org/pdf/2612.15430v1"
+  },
+  "2612.15193": {
+    "id": "2612.15193",
+    "title": "Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials",
+    "abstract": "Foundation machine-learned interatomic potentials (MLIPs), trained on large first-principles (FP) datasets, are often described as enabling near-FP accuracy at a fraction of their computational cost. While modern MLIPs have clustered on standard benchmarks of FP energies and forces, their performance has not been systematically demonstrated on thermophysical properties such as phase and adsorption equilibria, which are known to be sensitive to small errors in the potential. Here, we report the vapor-liquid coexistence curves of methane and water and the isotherms of water adsorption in a flexible, all-silica MFI zeolite calculated with Gibbs ensemble and grand canonical Monte Carlo simulations for various variants of the MACE and DeepMD MLIPs. None of the models match the accuracy of classical force fields in predicting the experimental coexistence properties. MACE-OFF-24, which was trained to the wB97M-D3(BJ) level of theory using a subset of the SPICE2 dataset, predicts the critical temperatures of methane and water within 20 K but overestimates their critical densities by more than 20%. DPA-2.4-7M predicts a critical temperature nearly 100 K too low for methane (using the SPICE2 head) and 70 K too high for water (using the H2O_PD head). Similarly, the adsorption isotherms of water in MFI are shifted to higher fugacities by about two orders of magnitude for MACE-MH-1 and DPA-2.4-7M (both trained on the OMat24 dataset) and to lower fugacities by a factor of 3 -- 4 for MACE-MH-1 (trained on the MatPES r2SCAN crystal dataset). Dispersion corrections shift the pore-filling step to pressures lower than experiments by 1 -- 2 orders of magnitude and saturation loadings about 50% too high. These results highlight the importance of accurate dispersive and other long-range interactions in reproducing phase equilibria properties and point to directions of improvement for future MLIP development.",
+    "authors": [
+      "Aditya Karande",
+      "Ping Yang",
+      "Peng Bai"
+    ],
+    "published": "2026-12-09T15:52:57Z",
+    "primary": "physics.chem-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.15193",
+    "pdf": "https://arxiv.org/pdf/2612.15193v1"
+  },
+  "2612.13994": {
+    "id": "2612.13994",
+    "title": "MM-PET-AI: Unified Whole-Body Lesion Segmentation across FDG, DOTATATE, and PSMA PET/CT",
+    "abstract": "Whole-body PET/CT interpretation is laborious because lesions are spatially dispersed and radiotracer biodistribution is heterogeneous, motivating generalizable automated segmentation. We developed MM-PET-AI, a shared model for 18F-fluorodeoxyglucose (FDG), 68Ga-dodecanetetraacetic acid-tyrosine-3-octreotate (DOTATATE), and 18F/68Ga-labeled prostate-specific membrane antigen (PSMA) ligands. The framework combines asymmetric PET and CT transformer encoders, bidirectional context exchange, a PET-local convolutional branch, and a shared decoder. Joint supervision combines structure-aware lesion segmentation, CT-derived organ pseudo-labels, scan-level lesion presence, and radiotracer classification. Training from scratch is followed by small-lesion fine-tuning using component-based patch sampling and an auxiliary PET-local head. We used 2,814 whole-body PET/CT scans from public and institutional cohorts spanning 12 tumor types, with 1,832 training, 450 validation, and 532 test scans, and compared against four convolutional or transformer baselines and nnU-Net. MM-PET-AI achieved a mean Dice similarity coefficient (DSC) of 0.602 and intersection over union of 0.510, versus DSCs of 0.537 for nnU-Net and 0.514 for 3D U-Net. Scan-level sensitivity, specificity, precision, and F1-score were 89.0%, 74.2%, 91.3%, and 90.1%. Per-tracer DSCs were 0.655 for FDG (n=315), 0.598 for DOTATATE (n=28), and 0.514 for PSMA (n=189). Tracer classification achieved 91.0% accuracy, 84.5% balanced accuracy, and 86.0% macro-F1. External DSCs were 0.642 on DEEP-PSMA and 0.564 on QIN-Breast, versus 0.630 and 0.522 for nnU-Net. One shared model supports tumor quantification across tracers without supplied tracer labels or organ masks at inference. Trained weights and a one-command inference tool are available at https://github.com/NIH-MIP/MM-PET-AI.",
+    "authors": [
+      "Haoyue Zhang",
+      "Alesia Vazquez-Quiroga",
+      "Fahmida Haque",
+      "Esther Mena",
+      "Evrim B Turkbey",
+      "Jorge A. Carrasquillo",
+      "M. Liza Lindenberg",
+      "Charalampos S. Floudas",
+      "Rosandra N. Kaplan",
+      "Elizabeth M. Hill",
+      "Karel Pacak",
+      "Svetlana D. Pack",
+      "Frank I. Lin",
+      "Peter L. Choyke",
+      "Baris Turkbey",
+      "Stephanie Harmon"
+    ],
+    "published": "2026-12-08T21:23:22Z",
+    "primary": "cs.CV",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.13994",
+    "pdf": "https://arxiv.org/pdf/2612.13994v1"
+  },
+  "2612.15484": {
+    "id": "2612.15484",
+    "title": "Strong edge coloring of bipartite graphs with restricted Ore-degree",
+    "abstract": "In a strong edge coloring, any two edges that are incident or joined by a third edge receive distinct colors. The Ore-degree of a graph is the maximum sum of the degrees of the endpoints of an edge. We conjecture that every bipartite graph of Ore-degree $θ$ admits a strong edge coloring with at most $\\lfloor\\frac{θ^2}{4}\\rfloor$ colors. We prove the conjecture fractionally and asymptotically; the asymptotic bound has an error term $O(θ^{7/4}\\sqrt{\\logθ})$. We adapt the column method of Luo, Yu, and Zhou by using the degrees of individual neighbors to bound the number of colors needed in each column. We also prove the conjecture for all $S_{1,1,3}$-free bipartite graphs and show that the bound is sharp.",
+    "authors": [
+      "Eshal Adnan",
+      "Runze Wang"
+    ],
+    "published": "2026-12-09T18:57:54Z",
+    "primary": "math.CO",
+    "comment": "Comments are welcome!",
+    "url": "https://arxiv.org/abs/2612.15484",
+    "pdf": "https://arxiv.org/pdf/2612.15484v1"
+  },
+  "2612.15357": {
+    "id": "2612.15357",
+    "title": "On projective varieties of degree less than their dimension",
+    "abstract": "Let $X\\subset\\mathbb{P}^N$ be a smooth irreducible nondegenerate projective variety over an algebraically closed field of arbitrary characteristic. We prove the conjecture of Barth and Ionescu: if $\\mathrm{deg}\\,X\\le\\mathrm{dim}\\,X-1$, then $X$ is a complete intersection unless it is projectively equivalent to the Grassmannian $\\mathrm{Gr}(2,5)$ embedded in $\\mathbb{P}^9$ via the Plücker map.",
+    "authors": [
+      "Timofey Fedorov"
+    ],
+    "published": "2026-12-09T17:41:35Z",
+    "primary": "math.AG",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.15357",
+    "pdf": "https://arxiv.org/pdf/2612.15357v1"
+  },
+  "2612.14516": {
+    "id": "2612.14516",
+    "title": "CIDER: Progressive Cell-Conditioning for Drug Synergy Prediction",
+    "abstract": "Drug synergy prediction aims to determine whether a drug pair produces synergistic effects in a specific cellular context. The task is challenging because the same drug pair may produce markedly different responses across cellular environments. Although recent methods use the target cell to adapt drug representations, drug-cell interactions, or cell-specific biological networks, cellular context is typically applied within a particular representation pathway. Less explored is how the same cellular condition can be preserved when independently encoded molecular features and relational evidence are brought into interaction. We propose CIDER, a framework that treats the target cell explicitly as a persistent conditioning variable across biological views. Intra-view cell conditioning reprograms drug features in each of the microscopic molecular and macroscopic KG-derived relational views. Cross-view cell conditioning then uses a cell-anchored summary from one view to condition the complementary view, enabling cell-mediated evidence exchange. Experiments on DrugCombDB and OncologyScreen show that CIDER consistently outperforms strong baselines in transductive and cold-start settings. Ablations further show that both view-specific cell conditioning and cell-mediated cross-view exchange contribute beyond late fusion of individually conditioned views. A literature-supported case study provides qualitative evidence for the biological plausibility of high-ranking unobserved candidates. Overall, the results highlight persistent cell conditioning of heterogeneous biological evidence as an effective strategy for robust drug synergy prediction.",
+    "authors": [
+      "Jixuan Peng",
+      "Tingfang Wu",
+      "Weiran Cai"
+    ],
+    "published": "2026-12-09T07:53:36Z",
+    "primary": "cs.LG",
+    "comment": "Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI 2027)",
+    "url": "https://arxiv.org/abs/2612.14516",
+    "pdf": "https://arxiv.org/pdf/2612.14516v1"
+  },
+  "2612.15469": {
+    "id": "2612.15469",
+    "title": "Supernova emission of neutrinophilic dark fermions: self-consistent cooling bounds from free streaming to trapping",
+    "abstract": "We present a general method to compute supernova cooling bounds on particles pair-produced from a thermal background, by solving the stationary Boltzmann equation from free streaming to trapping. We apply it to neutrinophilic dark fermions coupled through a $Z'$ vector mediator. For light mediators, dark fermions escape ballistically at the couplings that set the cooling bounds, so no blackbody approximation can be made, and the bounds are stronger than previous ones by up to an order of magnitude. For intermediate mediator masses, dark fermions of each energy decouple from their own surface with partners that are out of local equilibrium, and the bounds are weaker than previous ones by up to three orders of magnitude. For heavy mediators, contact annihilation and isoenergetic scattering dominate, and our bounds agree in order of magnitude with previous ones. In this regime, the full numerical solution shifts the bounds by tens of percent to a factor of a few, mainly due to in-scattering. The numerical implementation is publicly available in the code DarkCooling.",
+    "authors": [
+      "David Cerdeño",
+      "Marina Cermeño",
+      "Karen Macías Cárdenas"
+    ],
+    "published": "2026-12-09T18:51:44Z",
+    "primary": "hep-ph",
+    "comment": "30 pages, 12 figures",
+    "url": "https://arxiv.org/abs/2612.15469",
+    "pdf": "https://arxiv.org/pdf/2612.15469v1"
+  },
+  "2612.15354": {
+    "id": "2612.15354",
+    "title": "Reliability and stability of EEG features commonly used to predict neurodevelopmental outcomes",
+    "abstract": "Features obtained from electroencephalography (EEG) need to be reliable within participants and to discriminate between participants to qualify as clinically relevant predictors of neurodevelopmental outcomes. Little is currently known about how reliability differs between commonly used experimental paradigms, such as visual evoked potentials, auditory oddball tasks, or face perception tasks. Moreover, it is unknown whether amplitude-related features obtained from classical event-related potentials (ERPs) are outperformed in terms of reliability by features derived from resting-state recordings, including power spectra, microstate analyses, or canonical time-series characteristics (catch22). To close these research gaps, we analyzed EEG data sets of over one thousand participants from the Healthy Brain and Child Development (HBCD) cohort, with a focus on the first year of life. Specifically, we scrutinized split-half reliability, long-term stability, and discriminability of the different electrophysiological markers. Our results suggest that simple power-spectral features derived from a resting-state experiment outperformed classical ERPs and microstate features in terms of reliability, long-term stability, and discriminability, followed by catch22-derived features. However, long-term stability was low across features, indicating that stable electrophysiological traits have not yet formed in early life or are not identifiable in such short experimental sessions. Lastly, features closely related to data quality were among the most reliable features. Our work advocates for a reliability-based feature selection approach, offering a decision framework for selecting EEG measures to predict later typical and clinical outcomes.",
+    "authors": [
+      "Roman Kessler",
+      "Michael A Skeide"
+    ],
+    "published": "2026-12-09T17:39:03Z",
+    "primary": "q-bio.NC",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.15354",
+    "pdf": "https://arxiv.org/pdf/2612.15354v1"
+  },
+  "2612.15312": {
+    "id": "2612.15312",
+    "title": "Detonation Modeling of High-Energy Materials: Integration of Experimental Data, Quantum-Chemical Calculations, and Neural Networks",
+    "abstract": "A novel approach to the construction of neural network based multi factor computational models is presented for calculating and predicting the detonation velocity of high energy materials using experimental data and quantum chemical molecular descriptors (direct problem), as well as for predicting molecular structures that yield a specified detonation velocity (inverse problem). A method of neural network successive approximations is proposed that mitigates random errors in experimental data and improves the quality of network based multi factor computational models. The significance of various molecular descriptors in building network based multi factor computational models is analyzed. The models are constructed using a dataset of 107 experimental detonation velocity measurements for 41 high energy compounds, with detonation velocities ranging from 1.5 to 9.1 km/s. The results show that the neural network successive approximations method significantly reduces the calculation and prediction error compared to a single neural network, and for inverse problems it enables the determination of structural descriptors corresponding to a specified detonation velocity. This work is primarily methodological in nature.",
+    "authors": [
+      "Ouyang Dihua",
+      "Darya Anufrievab",
+      "Victor Abrukovb",
+      "Sergey V. Levchenkoc",
+      "Daniil Saperovb",
+      "Sergey Kuzminb",
+      "Radion Zaripovc"
+    ],
+    "published": "2026-12-09T17:06:02Z",
+    "primary": "physics.chem-ph",
+    "comment": "19 pages, 15 fiqures",
+    "url": "https://arxiv.org/abs/2612.15312",
+    "pdf": "https://arxiv.org/pdf/2612.15312v1"
+  },
+  "2612.15446": {
+    "id": "2612.15446",
+    "title": "Classical algorithms for quantum many-body systems in equilibrium",
+    "abstract": "Predicting the equilibrium properties of quantum many-body systems from its microscopic interactions is a fundamental problem. However, the best previous classical algorithms for general local Hamiltonians took exponential time to estimate the ground-state energy or the partition function. Here, we introduce a unified algorithm framework that can solve both problems in sub-exponential time and polynomial space. Our method tanslates them to trace of paired operators, which can be computed via linear-size tensor network contractions. For systems with extensive interaction strength, we estimate the partition function to inverse-polynomial relative error and provide a compact approximation to the Gibbs state at any fixed positive temperature. At zero temperature, we estimate the ground-state energy to within an arbitrarily small constant fraction of the total interaction strength and provide a compact description of a low-energy pure state, which refutes the quantum gap exponential-time hypothesis. Our framework also extends to a wide range of other physical tasks. Together, these results reshape our understanding of the classical simulability of quantum many-body systems.",
+    "authors": [
+      "Naixu Guo",
+      "Bin Cheng",
+      "Patrick Rebentrost",
+      "Feng Pan"
+    ],
+    "published": "2026-12-09T18:41:27Z",
+    "primary": "quant-ph",
+    "comment": "55 pages, 7 figures, Comments are welcome!",
+    "url": "https://arxiv.org/abs/2612.15446",
+    "pdf": "https://arxiv.org/pdf/2612.15446v1"
+  },
+  "2612.15457": {
+    "id": "2612.15457",
+    "title": "Listen to the vacuum: quantum fluids as laboratories for quantum field entanglement",
+    "abstract": "Quantum field theory predicts that any two disjoint spatial regions are entangled in the vacuum, regardless of their separation. This structure has not been tested experimentally. We propose a protocol to measure entanglement between local field modes in atomic Bose--Einstein condensates (BECs) and quantum fluids of light, whose long-wavelength acoustic excitations realize a quantum field. The protocol combines existing Gaussian tomography techniques that reconstruct the state of this acoustic field with recent theoretical results on which localized modes are entangled. We assess it on the platforms used in three recent experiments, accounting for thermal noise and finite measurement precision. In the one- and two-dimensional atomic BECs, we find that temperature---rather than measurement precision---is the limiting factor. Subsystems made of many localized modes remain entangled up to 5.4 and 6.8 nK, respectively, and, using a Gaussian error model, we find that their entanglement can be detected at three standard deviations up to 4.8 and 5.6 nK, a factor of two to three below the operating temperatures. Both threshold temperatures are of the order of $\\hbar c_s/k_B R$, with $R$ the size of the modes and $c_s$ the speed of sound, so smaller modes raise the signal. In one dimension, an imaging resolution of about 1$μ$m would bring the detection threshold to 12 nK, close to the 14 nK at which the experiment operates. In a driven-dissipative polariton fluid, whose steady state is not thermal, the requirement is on precision instead. Neglecting the excitonic reservoir and the lattice phonons, and within the same error model, entanglement can be detected at three standard deviations for relative errors in the reconstructed second moments below 13\\%. Our analysis thus provides a quantitative roadmap toward the first direct observation of vacuum entanglement in quantum field simulators.",
+    "authors": [
+      "Adrià Delhom",
+      "Álvaro Parra-López",
+      "Patricia Ribes-Metidieri",
+      "Ivan Agullo"
+    ],
+    "published": "2026-12-09T18:47:15Z",
+    "primary": "cond-mat.quant-gas",
+    "comment": "19 pages (8 figures) + References + Appendices (6 figures). Comments are welcome and encouraged",
+    "url": "https://arxiv.org/abs/2612.15457",
+    "pdf": "https://arxiv.org/pdf/2612.15457v1"
+  },
+  "2612.15401": {
+    "id": "2612.15401",
+    "title": "Size-Ramsey for bounded-degree graphs via containers",
+    "abstract": "For every fixed $Δ\\ge 3$ and $t \\ge 2$, we prove that the size-Ramsey number of any $n$-vertex graph $H$ with maximum degree $Δ$ satisfies $$\\hat{r}_t(H) \\le n^{2-2/Δ+O(Δ^{-2})}.$$ This result extends the previous bound of $n^{3/2+o(1)}$ for $Δ= 3$ from two to any fixed number of colours, and improves the best known exponent for any $Δ\\ge 4$. Our method, which is based on a recent container lemma of Campos and Cheng, also establishes that if $p \\ge C N^{-2/(Δ+2)}$ and $N \\ge Cn$ for a constant $C > 0$, then with high probability every $t$-colouring of the edges of $G(N, p)$ has a colour class which contains every $n$-vertex graph with maximum degree $Δ$. This is tight up to a constant factor, and resolves a conjecture of Conlon.",
+    "authors": [
+      "Marcelo Campos",
+      "Gabriel Dahia",
+      "João Pedro Marciano",
+      "Guilherme O. Mota"
+    ],
+    "published": "2026-12-09T18:11:06Z",
+    "primary": "math.CO",
+    "comment": "25 pages",
+    "url": "https://arxiv.org/abs/2612.15401",
+    "pdf": "https://arxiv.org/pdf/2612.15401v1"
+  },
+  "2612.15379": {
+    "id": "2612.15379",
+    "title": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+    "abstract": "The rapid deployment of Large Language Models (LLMs) in safety-critical applications places stringent demands on memory efficiency, energy consumption, and reliability. Low-precision quantization, particularly 4-bit floating-point (FP4) formats, has emerged as an effective approach for reducing memory and computational costs while maintaining high model accuracy. However, the fault resilience of FP4-quantized LLMs remains largely unexplored. Existing mitigation techniques, such as Error-Correcting Codes (ECCs), incur substantial storage and energy overheads that diminish the benefits of FP4 quantization. In this work, we perform systematic bit-flip fault injection experiments on models quantized using different FP4 quantization schemes to characterize their fault sensitivity. Guided by these findings, we propose FR-FP4, a fault-tolerant FP4 quantization format that balances model accuracy, numerical fidelity, and fault resilience. Our results demonstrate that FR-FP4 effectively mitigates the impact of hardware faults without compromising the efficiency gains of low-precision quantization. Under faults affecting 3% of scale values, models quantized using FR-FP4 achieve up to a $1.39\\times$ lower $R_{ppl}$ than models quantized using FP4 with only E4M3 scales on LLaMA-3.1-8B. When faults affect 3% of the weights, FR-FP4 achieves a $3.96\\times$ lower $R_{ppl}$ than NVFP4 on LLaMA-3.1-8B.",
+    "authors": [
+      "Swastik Bhattacharya",
+      "Dipali Jain",
+      "Amisha Srivastava",
+      "Shamik Kundu",
+      "Sanjay Das",
+      "Samit Shahnawaz Miftah",
+      "Arnab Raha",
+      "Kanad Basu"
+    ],
+    "published": "2026-12-09T17:52:40Z",
+    "primary": "cs.LG",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.15379",
+    "pdf": "https://arxiv.org/pdf/2612.15379v1"
+  },
+  "2612.15051": {
+    "id": "2612.15051",
+    "title": "GENIE: Letting Coding Agents Out of the Bottle for Hardware Design",
+    "abstract": "FPGAs are used in datacenters, scale-up machines, as Smart-NICs and accelerators, and to prototype hardware designs. Yet, in spite of their widespread use, programming them requires deep hardware expertise and remains a difficult task. While LLM-based coding agents are increasingly automating the development of system software, hardware presents a far larger design space governed by strict multi-objective constraints requiring throughput, timing closure, resource fit, and host compatibility simultaneously. We hypothesize that shells and agents are complementary: the shell confines the design space to a small set of predefined interfaces, and the agent builds the application logic against them. To test this idea, we present GENIE, an agentic system that raises the level of abstraction from standardized hardware interfaces to plain-English application intent, turning behavioral descriptions into deployable accelerators. Built on the open-source Coyote v2 shell, GENIE pairs interactive specification disambiguation with a sandboxed design loop that uses shell-accurate simulation and data-rich performance feedback to iterate toward designs that are correct, fast, and compatible out of the box with existing software stacks. We evaluate GENIE on four typical datacenter tasks with open- and closed-weight models, vendor-native and open-source agent harnesses, and both RTL and HLS as implementation languages. Across 75 design sessions with Claude models, 91% delivered an accelerator that works correctly on the FPGA and 72% came within 10% of the throughput target, for at most a few tens of dollars per session. GENIE thus makes hardware specialization a routine design decision rather than a multi-year engineering effort.",
+    "authors": [
+      "Maximilian Jakob Heer",
+      "Andrei Girjoaba",
+      "Yongjun He",
+      "Luhao Liu",
+      "Benjamin Ramhorst",
+      "Gustavo Alonso",
+      "Jonas Dann"
+    ],
+    "published": "2026-12-09T14:21:59Z",
+    "primary": "cs.AR",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.15051",
+    "pdf": "https://arxiv.org/pdf/2612.15051v1"
   }
 }

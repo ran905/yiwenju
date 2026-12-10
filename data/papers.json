@@ -2,6 +2,898 @@
   "count": 80,
   "papers": [
     {
+      "id": "2612.14516",
+      "field": "bio",
+      "source": "arXiv",
+      "source_label": "arXiv · cs.LG",
+      "published": "2026-12-09",
+      "title_en": "CIDER: Progressive Cell-Conditioning for Drug Synergy Prediction",
+      "title_zh": "CIDER：让细胞环境“说话”的药物协同预测新模型",
+      "one_liner": "提出CIDER框架，将细胞环境作为持续条件变量，整合分子和关系视图，更准确预测药物协同作用。",
+      "why": "药物组合是癌症治疗的重要策略，但同一对药物在不同细胞中效果可能截然不同。这项研究用人工智能模拟细胞环境对药效的影响，贴近生物课本中的“内环境稳态”和“精准医疗”，能激发对计算生物学的兴趣。",
+      "sections": {
+        "background": "药物协同预测旨在判断两种药物在特定细胞环境中是否产生协同效应（1+1>2）。难点在于，同一对药物在不同细胞中反应可能差异很大。现有方法通常只在单一表示路径中考虑细胞环境，未能充分利用细胞条件信息，导致预测不够准确。",
+        "method": "CIDER框架将目标细胞作为持续的条件变量，贯穿两个“视图”：微观分子视图（药物特征）和宏观知识图谱视图（关系证据）。首先，在每个视图内用细胞条件重编程药物特征；然后，跨视图用细胞锚定的摘要信息进行条件交换，实现细胞介导的证据融合。在DrugCombDB和OncologyScreen数据集上测试。",
+        "finding": "CIDER在转导和冷启动设置下均优于强基线。消融实验表明，视图特异的细胞条件和跨视图交换都有贡献。文献支持的案例研究为高分未观察候选药物提供了生物学合理性证据。",
+        "impact": "这项研究展示了如何更有效地利用细胞环境信息来预测药物组合效果，可能加速抗癌药物组合的筛选。对于高中生，它展示了人工智能如何帮助理解生物系统的复杂性。"
+      },
+      "analogy": "就像做菜，同样的调料在不同食材（细胞）中味道不同。CIDER像一位厨师，先了解食材特性，再调整调料搭配，预测哪两种调料组合能产生美味。",
+      "terms": [
+        {
+          "t": "药物协同",
+          "d": "两种药物联合使用效果大于各自单独效果之和，本研究的目标是预测这种协同作用。"
+        },
+        {
+          "t": "细胞环境",
+          "d": "指细胞内部的分子组成和状态，在这项研究中作为条件变量影响药物反应。"
+        },
+        {
+          "t": "知识图谱",
+          "d": "一种用节点和边表示实体及其关系的结构化数据库，本研究用它提供药物和细胞的关系证据。"
+        },
+        {
+          "t": "转导学习",
+          "d": "训练时使用测试集中的部分数据（如细胞类型），本研究评估了模型在转导设置下的性能。"
+        },
+        {
+          "t": "冷启动",
+          "d": "指测试时遇到训练中未出现的药物或细胞，本研究检验了模型在冷启动下的预测能力。"
+        },
+        {
+          "t": "消融实验",
+          "d": "通过移除模型组件来验证其贡献的实验方法，本研究用它证明细胞条件各模块的有效性。"
+        },
+        {
+          "t": "分子特征",
+          "d": "描述药物分子结构或性质的数值表示，本研究在微观视图中使用。"
+        }
+      ],
+      "tags": [
+        "药物协同",
+        "人工智能",
+        "细胞环境"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "Jixuan Peng",
+        "Tingfang Wu",
+        "Weiran Cai"
+      ],
+      "abstract": "Drug synergy prediction aims to determine whether a drug pair produces synergistic effects in a specific cellular context. The task is challenging because the same drug pair may produce markedly different responses across cellular environments. Although recent methods use the target cell to adapt drug representations, drug-cell interactions, or cell-specific biological networks, cellular context is typically applied within a particular representation pathway. Less explored is how the same cellular condition can be preserved when independently encoded molecular features and relational evidence are brought into interaction. We propose CIDER, a framework that treats the target cell explicitly as a persistent conditioning variable across biological views. Intra-view cell conditioning reprograms drug features in each of the microscopic molecular and macroscopic KG-derived relational views. Cross-view cell conditioning then uses a cell-anchored summary from one view to condition the complementary view, enabling cell-mediated evidence exchange. Experiments on DrugCombDB and OncologyScreen show that CIDER consistently outperforms strong baselines in transductive and cold-start settings. Ablations further show that both view-specific cell conditioning and cell-mediated cross-view exchange contribute beyond late fusion of individually conditioned views. A literature-supported case study provides qualitative evidence for the biological plausibility of high-ranking unobserved candidates. Overall, the results highlight persistent cell conditioning of heterogeneous biological evidence as an effective strategy for robust drug synergy prediction.",
+      "url": "https://arxiv.org/abs/2612.14516",
+      "pdf": "https://arxiv.org/pdf/2612.14516v1"
+    },
+    {
+      "id": "2612.15051",
+      "field": "chip",
+      "source": "arXiv",
+      "source_label": "arXiv · cs.AR",
+      "published": "2026-12-09",
+      "title_en": "GENIE: Letting Coding Agents Out of the Bottle for Hardware Design",
+      "title_zh": "用自然语言让AI设计芯片",
+      "one_liner": "开发GENIE系统，让AI编码代理根据英文描述自动生成可部署的FPGA加速器，75次测试中91%成功。",
+      "why": "写代码让芯片工作通常需要多年经验，但AI可能改变这一点。这篇论文展示如何用自然语言指挥AI设计硬件，适合对编程和芯片感兴趣的高中生，激发对自动化设计的想象。",
+      "sections": {
+        "background": "FPGA是可编程芯片，用于数据中心加速等，但编程需要硬件专业知识，设计空间大且约束多（时序、资源等）。传统方法门槛高，阻碍创新。",
+        "method": "他们构建GENIE系统，基于开源Coyote框架，将设计空间限制在预定义接口，AI代理在沙箱中通过模拟和性能反馈迭代生成硬件设计。",
+        "finding": "在75次设计会话中，91%生成了可部署的加速器，且性能与手写设计相当。使用不同AI模型和实现语言均有效。",
+        "impact": "这可能降低硬件设计门槛，让软件工程师也能快速创建加速器，加速数据中心和边缘计算创新。"
+      },
+      "analogy": "就像用导航软件开车，你只说目的地，导航自动规划路线，你不需要知道每个路口怎么转。",
+      "terms": [
+        {
+          "t": "FPGA",
+          "d": "现场可编程门阵列，一种可配置的芯片。论文用它作为设计目标。"
+        },
+        {
+          "t": "LLM",
+          "d": "大语言模型，能理解和生成文本。论文用其作为编码代理。"
+        },
+        {
+          "t": "代理",
+          "d": "能自主行动的AI程序。论文中的代理根据反馈迭代设计。"
+        },
+        {
+          "t": "RTL",
+          "d": "寄存器传输级，描述硬件电路的语言。论文支持RTL和HLS两种实现。"
+        },
+        {
+          "t": "HLS",
+          "d": "高层次综合，用C/C++等语言描述硬件。论文将其作为实现方式之一。"
+        },
+        {
+          "t": "沙箱",
+          "d": "隔离的测试环境，防止错误影响系统。论文用沙箱模拟设计。"
+        }
+      ],
+      "tags": [
+        "芯片设计",
+        "人工智能",
+        "自动化"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": true,
+      "authors": [
+        "Maximilian Jakob Heer",
+        "Andrei Girjoaba",
+        "Yongjun He",
+        "Luhao Liu",
+        "Benjamin Ramhorst",
+        "Gustavo Alonso",
+        "Jonas Dann"
+      ],
+      "abstract": "FPGAs are used in datacenters, scale-up machines, as Smart-NICs and accelerators, and to prototype hardware designs. Yet, in spite of their widespread use, programming them requires deep hardware expertise and remains a difficult task. While LLM-based coding agents are increasingly automating the development of system software, hardware presents a far larger design space governed by strict multi-objective constraints requiring throughput, timing closure, resource fit, and host compatibility simultaneously. We hypothesize that shells and agents are complementary: the shell confines the design space to a small set of predefined interfaces, and the agent builds the application logic against them. To test this idea, we present GENIE, an agentic system that raises the level of abstraction from standardized hardware interfaces to plain-English application intent, turning behavioral descriptions into deployable accelerators. Built on the open-source Coyote v2 shell, GENIE pairs interactive specification disambiguation with a sandboxed design loop that uses shell-accurate simulation and data-rich performance feedback to iterate toward designs that are correct, fast, and compatible out of the box with existing software stacks. We evaluate GENIE on four typical datacenter tasks with open- and closed-weight models, vendor-native and open-source agent harnesses, and both RTL and HLS as implementation languages. Across 75 design sessions with Claude models, 91% delivered an accelerator that works correctly on the FPGA and 72% came within 10% of the throughput target, for at most a few tens of dollars per session. GENIE thus makes hardware specialization a routine design decision rather than a multi-year engineering effort.",
+      "url": "https://arxiv.org/abs/2612.15051",
+      "pdf": "https://arxiv.org/pdf/2612.15051v1"
+    },
+    {
+      "id": "2612.15193",
+      "field": "chem",
+      "source": "arXiv",
+      "source_label": "arXiv · physics.chem-ph",
+      "published": "2026-12-09",
+      "title_en": "Simulations of Vapor-Liquid and Adsorption Equilibria using Machine Learned Interatomic Potentials",
+      "title_zh": "机器学习原子势预测气液和吸附平衡的准确性",
+      "one_liner": "用机器学习原子势模拟甲烷和水的气液共存及水在沸石中的吸附，发现这些模型还不如传统力场准确。",
+      "why": "机器学习在化学里很火，但这项研究泼了冷水：在相平衡这种敏感性质上，机器学习模型可能不靠谱。它能让你思考“预测准”和“物理对”是两回事，培养批判性思维。",
+      "sections": {
+        "background": "机器学习原子势（MLIP）用第一性原理数据训练，号称能达到接近第一性原理的精度但计算便宜。然而，之前大多在标准能量和力基准上测试，对相平衡、吸附平衡这类对微小误差很敏感的热物理性质，缺乏系统验证。",
+        "method": "作者用吉布斯系综和巨正则蒙特卡洛模拟，计算了甲烷和水的汽液共存曲线，以及水在柔性全硅MFI沸石中的吸附等温线。他们测试了MACE和DeepMD两个系列多个变体的MLIP，并与实验和传统力场比较。",
+        "finding": "没有一个MLIP能达到传统力场预测共存性质的精度。MACE-OFF-24预测甲烷和水的临界温度误差在20 K内，但临界密度高估超过20%。DPA-2.4-7M对甲烷临界温度低约100 K，对水高约70 K。水在MFI中的吸附等温线偏移可达两个数量级。",
+        "impact": "这说明MLIP在热物理性质上还需改进，不能盲目相信其“接近第一性原理”的宣传。对用机器学习做材料模拟的人来说，是个重要提醒：需要针对具体性质做验证。"
+      },
+      "analogy": "就像用一张高分地图导航，街道画得很准，但海拔数据错了，爬山路线就会完全不对——能量准不代表相变行为准。",
+      "terms": [
+        {
+          "t": "机器学习原子势（MLIP）",
+          "d": "用机器学习从第一性原理数据拟合出的原子间相互作用势，计算比第一性原理快。本文测试其预测相平衡的能力。"
+        },
+        {
+          "t": "第一性原理",
+          "d": "不依赖经验参数、直接求解量子力学方程的计算方法。本文用它生成训练数据作为基准。"
+        },
+        {
+          "t": "汽液共存曲线",
+          "d": "描述物质在给定温度下气液两相平衡时的压力或密度关系。本文用它检验MLIP的准确性。"
+        },
+        {
+          "t": "吸附等温线",
+          "d": "在一定温度下，吸附量与气体压力（或逸度）的关系曲线。本文计算水在沸石中的吸附等温线。"
+        },
+        {
+          "t": "吉布斯系综蒙特卡洛",
+          "d": "一种模拟两相共存的分子模拟方法，允许粒子在两相间交换。本文用它计算汽液共存。"
+        },
+        {
+          "t": "巨正则蒙特卡洛",
+          "d": "模拟开放系统吸附的方法，保持化学势不变，粒子数可变。本文用它计算吸附等温线。"
+        },
+        {
+          "t": "MFI沸石",
+          "d": "一种具有规则孔道的硅酸盐材料，常用作分子筛。本文研究水在其孔道中的吸附。"
+        }
+      ],
+      "tags": [
+        "机器学习",
+        "分子模拟",
+        "相平衡"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": true,
+      "authors": [
+        "Aditya Karande",
+        "Ping Yang",
+        "Peng Bai"
+      ],
+      "abstract": "Foundation machine-learned interatomic potentials (MLIPs), trained on large first-principles (FP) datasets, are often described as enabling near-FP accuracy at a fraction of their computational cost. While modern MLIPs have clustered on standard benchmarks of FP energies and forces, their performance has not been systematically demonstrated on thermophysical properties such as phase and adsorption equilibria, which are known to be sensitive to small errors in the potential. Here, we report the vapor-liquid coexistence curves of methane and water and the isotherms of water adsorption in a flexible, all-silica MFI zeolite calculated with Gibbs ensemble and grand canonical Monte Carlo simulations for various variants of the MACE and DeepMD MLIPs. None of the models match the accuracy of classical force fields in predicting the experimental coexistence properties. MACE-OFF-24, which was trained to the wB97M-D3(BJ) level of theory using a subset of the SPICE2 dataset, predicts the critical temperatures of methane and water within 20 K but overestimates their critical densities by more than 20%. DPA-2.4-7M predicts a critical temperature nearly 100 K too low for methane (using the SPICE2 head) and 70 K too high for water (using the H2O_PD head). Similarly, the adsorption isotherms of water in MFI are shifted to higher fugacities by about two orders of magnitude for MACE-MH-1 and DPA-2.4-7M (both trained on the OMat24 dataset) and to lower fugacities by a factor of 3 -- 4 for MACE-MH-1 (trained on the MatPES r2SCAN crystal dataset). Dispersion corrections shift the pore-filling step to pressures lower than experiments by 1 -- 2 orders of magnitude and saturation loadings about 50% too high. These results highlight the importance of accurate dispersive and other long-range interactions in reproducing phase equilibria properties and point to directions of improvement for future MLIP development.",
+      "url": "https://arxiv.org/abs/2612.15193",
+      "pdf": "https://arxiv.org/pdf/2612.15193v1"
+    },
+    {
+      "id": "2612.15312",
+      "field": "chem",
+      "source": "arXiv",
+      "source_label": "arXiv · physics.chem-ph",
+      "published": "2026-12-09",
+      "title_en": "Detonation Modeling of High-Energy Materials: Integration of Experimental Data, Quantum-Chemical Calculations, and Neural Networks",
+      "title_zh": "神经网络预测含能材料的爆速",
+      "one_liner": "用神经网络结合实验数据和量子化学描述符，预测含能材料的爆速，并尝试反推具有指定爆速的分子结构。",
+      "why": "爆速是含能材料的关键性能，传统实验测量危险且昂贵。这项研究展示如何用机器学习从分子结构预测爆速，甚至反向设计分子，体现了化学与人工智能的结合。",
+      "sections": {
+        "background": "含能材料（如炸药）的爆速通常在1.5到9.1 km/s之间，实验测量有风险且数据有限。量子化学计算可以提供分子描述符，但直接计算爆速很困难。神经网络能拟合复杂关系，但实验数据有随机误差，单个网络容易过拟合。",
+        "method": "作者收集了41种含能化合物的107个实验爆速数据，计算量子化学分子描述符作为输入。他们提出“神经网络逐次逼近”方法：用多个神经网络逐步修正，减少实验随机误差的影响。还分析了不同描述符的重要性，并用于正向预测爆速和反向设计结构。",
+        "finding": "逐次逼近法显著降低了计算和预测误差，比单个神经网络更准。在反向问题中，能确定对应指定爆速的结构描述符。研究还分析了哪些分子描述符对爆速影响大。",
+        "impact": "这项工作主要是方法学上的，为含能材料的计算机辅助设计提供了新思路。未来可能帮助减少危险实验，加速新型含能材料的发现。"
+      },
+      "analogy": "就像用多个同学分别估分再取长补短，比一个人估更准——多个神经网络逐步逼近，抵消了实验数据的随机误差。",
+      "terms": [
+        {
+          "t": "爆速",
+          "d": "爆轰波在含能材料中传播的速度，是衡量炸药性能的关键指标。本文预测的目标就是它。"
+        },
+        {
+          "t": "含能材料",
+          "d": "能快速释放大量能量的物质，如炸药、推进剂。本文研究其爆速预测。"
+        },
+        {
+          "t": "量子化学描述符",
+          "d": "从量子化学计算得到的分子特征数值，如电荷、键级等。本文用它们作为神经网络的输入。"
+        },
+        {
+          "t": "神经网络",
+          "d": "一种机器学习模型，由多层节点组成，能拟合复杂非线性关系。本文用它预测爆速。"
+        },
+        {
+          "t": "逐次逼近法",
+          "d": "用多个模型逐步修正预测，降低随机误差。本文提出此方法提高精度。"
+        },
+        {
+          "t": "反向问题",
+          "d": "已知目标性质（如爆速），反推分子结构。本文尝试用神经网络解决它。"
+        }
+      ],
+      "tags": [
+        "含能材料",
+        "神经网络",
+        "爆速预测"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Ouyang Dihua",
+        "Darya Anufrievab",
+        "Victor Abrukovb",
+        "Sergey V. Levchenkoc",
+        "Daniil Saperovb",
+        "Sergey Kuzminb",
+        "Radion Zaripovc"
+      ],
+      "abstract": "A novel approach to the construction of neural network based multi factor computational models is presented for calculating and predicting the detonation velocity of high energy materials using experimental data and quantum chemical molecular descriptors (direct problem), as well as for predicting molecular structures that yield a specified detonation velocity (inverse problem). A method of neural network successive approximations is proposed that mitigates random errors in experimental data and improves the quality of network based multi factor computational models. The significance of various molecular descriptors in building network based multi factor computational models is analyzed. The models are constructed using a dataset of 107 experimental detonation velocity measurements for 41 high energy compounds, with detonation velocities ranging from 1.5 to 9.1 km/s. The results show that the neural network successive approximations method significantly reduces the calculation and prediction error compared to a single neural network, and for inverse problems it enables the determination of structural descriptors corresponding to a specified detonation velocity. This work is primarily methodological in nature.",
+      "url": "https://arxiv.org/abs/2612.15312",
+      "pdf": "https://arxiv.org/pdf/2612.15312v1"
+    },
+    {
+      "id": "2612.15354",
+      "field": "bio",
+      "source": "arXiv",
+      "source_label": "arXiv · q-bio.NC",
+      "published": "2026-12-09",
+      "title_en": "Reliability and stability of EEG features commonly used to predict neurodevelopmental outcomes",
+      "title_zh": "婴儿脑电波哪种指标更可靠？静息态功率谱胜出",
+      "one_liner": "分析超千名婴儿的脑电数据，发现静息态功率谱特征在可靠性、长期稳定性和区分个体上优于传统事件相关电位。",
+      "why": "脑电是窥探大脑活动的窗口，但哪些指标真正可靠？这项研究用大规模数据回答了一个基础问题，能帮高中生理解科学测量中的“信度”概念，并联系到课本上的神经传导和统计知识。",
+      "sections": {
+        "background": "脑电图（EEG）被广泛用于预测婴儿神经发育结果，但不同实验范式（如视觉诱发电位、听觉oddball任务）提取的特征可靠性如何，尚不清楚。特别是，基于事件相关电位（ERP）的振幅特征与静息态 recordings 的功率谱、微状态等特征相比，谁更稳定、更能区分个体，缺乏系统比较。",
+        "method": "研究者利用“健康大脑与儿童发展”（HBCD）队列中超过1000名婴儿的EEG数据，聚焦出生后第一年。他们计算了分半信度、长期稳定性和区分度，比较了视觉诱发电位、听觉oddball、面孔感知任务中的ERP特征，以及静息态功率谱、微状态分析和catch22时间序列特征。",
+        "finding": "静息态功率谱特征在信度、长期稳定性和区分度上均优于经典ERP和微状态特征，catch22特征次之。然而，所有特征的长期稳定性都较低，表明生命早期尚未形成稳定的电生理特质，或短时实验无法捕捉。这提示简单静息态测量可能更可靠。",
+        "impact": "这项研究提醒我们，并非所有脑电指标都同样可靠。对于发育研究，选择稳定、易获取的静息态功率谱可能更高效。也可能影响未来临床筛查工具的设计，但需要更多研究验证。"
+      },
+      "analogy": "就像用不同仪器测身高，有的仪器每次读数波动大，有的则稳定。静息态功率谱就像一把更准的尺子，能更可靠地反映大脑当前状态。",
+      "terms": [
+        {
+          "t": "脑电图（EEG）",
+          "d": "通过头皮电极记录大脑电活动的技术，在这项研究中用于提取多种特征并比较其可靠性。"
+        },
+        {
+          "t": "事件相关电位（ERP）",
+          "d": "大脑对特定刺激（如声音、图像）产生的锁时电反应，本研究比较了基于ERP的振幅特征的可靠性。"
+        },
+        {
+          "t": "静息态",
+          "d": "指受试者清醒、闭眼、不执行特定任务的状态，本研究发现静息态功率谱特征最可靠。"
+        },
+        {
+          "t": "功率谱",
+          "d": "描述信号在不同频率上能量分布的指标，在这项研究中表现出了最高的信度和区分度。"
+        },
+        {
+          "t": "分半信度",
+          "d": "将一次测试分为两半，计算两半结果的相关性，用于评估测量内部一致性，本研究用它衡量特征可靠性。"
+        },
+        {
+          "t": "长期稳定性",
+          "d": "同一特征在不同时间点测量结果的一致性，本研究发现所有特征长期稳定性都较低。"
+        },
+        {
+          "t": "区分度",
+          "d": "特征区分不同个体的能力，本研究用其评估特征是否适合作为个体差异的指标。"
+        },
+        {
+          "t": "微状态分析",
+          "d": "将EEG信号分解为短暂稳定的头皮电位拓扑模式，本研究比较了其与功率谱特征的可靠性。"
+        }
+      ],
+      "tags": [
+        "脑电图",
+        "婴儿发育",
+        "可靠性"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Roman Kessler",
+        "Michael A Skeide"
+      ],
+      "abstract": "Features obtained from electroencephalography (EEG) need to be reliable within participants and to discriminate between participants to qualify as clinically relevant predictors of neurodevelopmental outcomes. Little is currently known about how reliability differs between commonly used experimental paradigms, such as visual evoked potentials, auditory oddball tasks, or face perception tasks. Moreover, it is unknown whether amplitude-related features obtained from classical event-related potentials (ERPs) are outperformed in terms of reliability by features derived from resting-state recordings, including power spectra, microstate analyses, or canonical time-series characteristics (catch22). To close these research gaps, we analyzed EEG data sets of over one thousand participants from the Healthy Brain and Child Development (HBCD) cohort, with a focus on the first year of life. Specifically, we scrutinized split-half reliability, long-term stability, and discriminability of the different electrophysiological markers. Our results suggest that simple power-spectral features derived from a resting-state experiment outperformed classical ERPs and microstate features in terms of reliability, long-term stability, and discriminability, followed by catch22-derived features. However, long-term stability was low across features, indicating that stable electrophysiological traits have not yet formed in early life or are not identifiable in such short experimental sessions. Lastly, features closely related to data quality were among the most reliable features. Our work advocates for a reliability-based feature selection approach, offering a decision framework for selecting EEG measures to predict later typical and clinical outcomes.",
+      "url": "https://arxiv.org/abs/2612.15354",
+      "pdf": "https://arxiv.org/pdf/2612.15354v1"
+    },
+    {
+      "id": "2612.15357",
+      "field": "math",
+      "source": "arXiv",
+      "source_label": "arXiv · math.AG",
+      "published": "2026-12-09",
+      "title_en": "On projective varieties of degree less than their dimension",
+      "title_zh": "度数比维数还小的射影簇只有两种",
+      "one_liner": "证明了Barth-Ionescu猜想：光滑非退化射影簇若度数小于维数，则要么是完全交，要么是Gr(2,5)的Plücker嵌入。",
+      "why": "这个问题来自经典的射影几何，结论干净得令人惊讶：度数比维数还小的簇只有两种可能。它把抽象的高维几何归结为两个具体对象，适合对几何感兴趣的高中生体会数学的分类之美。",
+      "sections": {
+        "background": "在射影空间里，一个簇的“度数”粗略说就是它被一个一般位置超平面切到的点数，“维数”是它自身的参数个数。长期以来，几何学家想知道：如果度数比维数还小，这样的簇长什么样？Barth和Ionescu猜测只有完全交和Gr(2,5)两种。此前只在低维或特殊情形下知道，一般情形一直悬着。",
+        "method": "作者用代数几何中的分类方法，先分析簇的截面和线性生成空间，再借助已知的极小度数簇分类结果，逐步排除其他可能。关键是把度数条件转化为对超平面截线数量的控制，从而迫使簇的结构变得简单。",
+        "finding": "论文证明：若X是光滑不可约非退化射影簇，且deg X ≤ dim X - 1，则X要么是完全交，要么射影等价于用Plücker映射嵌入P^9的Grassmannian Gr(2,5)。Gr(2,5)的度数是5，维数是6，恰好满足deg = dim - 1，是唯一的例外。",
+        "impact": "这解决了Barth-Ionescu猜想，给出一类极小度数簇的完整分类。它可能帮助理解射影空间中的低度子簇，并为相关分类问题提供范例。"
+      },
+      "analogy": "就像在一个大城市里找所有“门牌号比楼层数还小”的特殊建筑，结果发现除了普通公寓楼，只有一座造型奇特的标志性建筑。",
+      "terms": [
+        {
+          "t": "射影簇",
+          "d": "射影空间中由多项式方程定义的几何对象，是代数几何的主要研究对象。本文研究度数小于维数的射影簇的分类。"
+        },
+        {
+          "t": "度数",
+          "d": "簇与一般位置超平面相交的点数，粗略衡量簇的大小。本文的核心条件就是度数小于维数。"
+        },
+        {
+          "t": "维数",
+          "d": "簇的自由参数个数，比如曲线维数1，曲面维数2。本文比较度数与维数的大小。"
+        },
+        {
+          "t": "完全交",
+          "d": "由恰好余维数个方程定义的簇，是最简单的一类射影簇。本文结论说例外只有完全交和Gr(2,5)。"
+        },
+        {
+          "t": "Grassmannian Gr(2,5)",
+          "d": "5维空间中所有2维子空间构成的集合，是一个10维的射影簇。本文中它是唯一的非完全交例外。"
+        },
+        {
+          "t": "Plücker嵌入",
+          "d": "把Grassmannian嵌入射影空间的标准方式，用子空间的坐标（Plücker坐标）实现。本文的例外簇正是通过它嵌入P^9。"
+        },
+        {
+          "t": "非退化",
+          "d": "簇不包含在任何一个真射影子空间里。本文要求簇非退化，否则结论不成立。"
+        }
+      ],
+      "tags": [
+        "代数几何",
+        "射影簇",
+        "分类"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": true,
+      "authors": [
+        "Timofey Fedorov"
+      ],
+      "abstract": "Let $X\\subset\\mathbb{P}^N$ be a smooth irreducible nondegenerate projective variety over an algebraically closed field of arbitrary characteristic. We prove the conjecture of Barth and Ionescu: if $\\mathrm{deg}\\,X\\le\\mathrm{dim}\\,X-1$, then $X$ is a complete intersection unless it is projectively equivalent to the Grassmannian $\\mathrm{Gr}(2,5)$ embedded in $\\mathbb{P}^9$ via the Plücker map.",
+      "url": "https://arxiv.org/abs/2612.15357",
+      "pdf": "https://arxiv.org/pdf/2612.15357v1"
+    },
+    {
+      "id": "2612.15379",
+      "field": "chip",
+      "source": "arXiv",
+      "source_label": "arXiv · cs.LG",
+      "published": "2026-12-09",
+      "title_en": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+      "title_zh": "让大模型在硬件出错时更稳健的4位量化",
+      "one_liner": "提出FR-FP4量化格式，通过调整数值表示，使大模型在硬件故障时性能下降更少。",
+      "why": "大模型正变得无处不在，但硬件可能出错。这篇论文展示如何通过巧妙设计数据格式来提升可靠性，涉及浮点数、量化等课本概念，适合对计算机感兴趣的高中生。",
+      "sections": {
+        "background": "大模型需要大量内存和计算，常被压缩成4位浮点数（FP4）来省资源。但硬件故障会导致位翻转，使模型输出乱码。传统纠错码开销大，抵消了压缩的好处。",
+        "method": "他们先对FP4量化模型做故障注入实验，发现不同位的重要性不同。然后设计FR-FP4格式，重新分配指数和尾数位，增强对关键位故障的容忍度。",
+        "finding": "在3%的缩放因子出错时，FR-FP4的困惑度（越低越好）比仅用E4M3缩放因子的FP4低1.39倍；在3%的权重出错时，比NVFP4低3.96倍。",
+        "impact": "这种格式可能让大模型在汽车、医疗等安全关键场景中更可靠，同时保持低功耗优势。"
+      },
+      "analogy": "就像给重要文件多备几份副本，但只备份关键部分，而不是全部复制，节省空间又提高安全性。",
+      "terms": [
+        {
+          "t": "量化",
+          "d": "把高精度数值用低精度格式表示，减少存储和计算。论文用4位浮点数量化大模型。"
+        },
+        {
+          "t": "FP4",
+          "d": "4位浮点数，只有16种可能值。论文研究其故障容忍性。"
+        },
+        {
+          "t": "位翻转",
+          "d": "存储的二进制位由0变1或由1变0，导致数据错误。论文模拟这种故障。"
+        },
+        {
+          "t": "纠错码",
+          "d": "检测和纠正错误的编码，但增加存储开销。论文用它作为对比基线。"
+        },
+        {
+          "t": "困惑度",
+          "d": "衡量语言模型预测能力的指标，越低越好。论文用它评估故障影响。"
+        },
+        {
+          "t": "LLaMA",
+          "d": "一个开源大语言模型系列。论文用LLaMA-3.1-8B做实验。"
+        }
+      ],
+      "tags": [
+        "大模型",
+        "芯片可靠性",
+        "量化"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Swastik Bhattacharya",
+        "Dipali Jain",
+        "Amisha Srivastava",
+        "Shamik Kundu",
+        "Sanjay Das",
+        "Samit Shahnawaz Miftah",
+        "Arnab Raha",
+        "Kanad Basu"
+      ],
+      "abstract": "The rapid deployment of Large Language Models (LLMs) in safety-critical applications places stringent demands on memory efficiency, energy consumption, and reliability. Low-precision quantization, particularly 4-bit floating-point (FP4) formats, has emerged as an effective approach for reducing memory and computational costs while maintaining high model accuracy. However, the fault resilience of FP4-quantized LLMs remains largely unexplored. Existing mitigation techniques, such as Error-Correcting Codes (ECCs), incur substantial storage and energy overheads that diminish the benefits of FP4 quantization. In this work, we perform systematic bit-flip fault injection experiments on models quantized using different FP4 quantization schemes to characterize their fault sensitivity. Guided by these findings, we propose FR-FP4, a fault-tolerant FP4 quantization format that balances model accuracy, numerical fidelity, and fault resilience. Our results demonstrate that FR-FP4 effectively mitigates the impact of hardware faults without compromising the efficiency gains of low-precision quantization. Under faults affecting 3% of scale values, models quantized using FR-FP4 achieve up to a $1.39\\times$ lower $R_{ppl}$ than models quantized using FP4 with only E4M3 scales on LLaMA-3.1-8B. When faults affect 3% of the weights, FR-FP4 achieves a $3.96\\times$ lower $R_{ppl}$ than NVFP4 on LLaMA-3.1-8B.",
+      "url": "https://arxiv.org/abs/2612.15379",
+      "pdf": "https://arxiv.org/pdf/2612.15379v1"
+    },
+    {
+      "id": "2612.15401",
+      "field": "math",
+      "source": "arXiv",
+      "source_label": "arXiv · math.CO",
+      "published": "2026-12-09",
+      "title_en": "Size-Ramsey for bounded-degree graphs via containers",
+      "title_zh": "用容器方法改进有界度图的size-Ramsey数",
+      "one_liner": "证明最大度为Δ的n顶点图H的t色size-Ramsey数至多n^{2-2/Δ+O(Δ^{-2})}，改进已有上界并解决Conlon猜想。",
+      "why": "Ramsey理论问的是“要多大才能保证出现某种结构”，这个问题具体又直观。论文用组合数学中新鲜的“容器”方法，把上界指数从3/2降到接近2，高中生可以从中体会“保证出现”的数学思想。",
+      "sections": {
+        "background": "size-Ramsey数问的是：最少需要多少条边的图G，才能保证无论怎么把边染成t种颜色，总有一种颜色包含给定的图H。对于最大度为Δ的图H，之前最好的上界是n^{3/2+o(1)}（Δ=3时），对更大的Δ知道得更少。主要困难在于要同时控制所有可能的染色，组合结构太复杂。",
+        "method": "作者使用Campos和Cheng最近提出的容器引理。这个引理把随机图中所有可能“坏”的染色边集装进少数几个容器里，然后证明每个容器都包含H。通过精细估计容器的大小和数量，他们得到新的上界。",
+        "finding": "对任意固定Δ≥3和t≥2，证明size-Ramsey数≤ n^{2-2/Δ+O(Δ^{-2})}。当Δ=3时，指数从3/2降到约4/3；对Δ≥4也改进了已知最好指数。还证明随机图G(N,p)在p≥C N^{-2/(Δ+2)}时，以高概率每个t染色都有一个颜色类包含所有n顶点最大度Δ图，且这个p的阶是最优的（差常数），从而解决Conlon的猜想。",
+        "impact": "这个结果把size-Ramsey数的上界推进了一大步，容器方法也被证明是处理这类问题的有力工具。Conlon猜想的解决可能激发更多关于随机图与Ramsey性质的研究。"
+      },
+      "analogy": "就像你要办一场聚会，保证无论客人怎么分组，总有一组里能找到所有你邀请的“关键人物”。容器方法就是先把可能捣乱的分组方式提前打包成几个箱子，再逐个检查箱子。",
+      "terms": [
+        {
+          "t": "size-Ramsey数",
+          "d": "最小的边数，使得存在一个图G，无论怎么给G的边染t种颜色，总有一种颜色包含图H。本文估计这个数。"
+        },
+        {
+          "t": "最大度Δ",
+          "d": "图中一个顶点最多连出的边数。本文研究最大度固定为Δ的图H。"
+        },
+        {
+          "t": "容器引理",
+          "d": "一种组合工具，把随机图中所有“坏”的边集装进少数几个容器，便于逐一分析。本文的核心方法。"
+        },
+        {
+          "t": "随机图G(N,p)",
+          "d": "N个顶点，每对顶点以概率p独立连边的图。本文用它来构造包含所有H的染色。"
+        },
+        {
+          "t": "染色",
+          "d": "给图的每条边分配一种颜色。本文考虑t种颜色的染色，要求某色包含H。"
+        },
+        {
+          "t": "高概率",
+          "d": "指概率趋于1（当N很大时）。本文的随机图结论以高概率成立。"
+        }
+      ],
+      "tags": [
+        "组合数学",
+        "Ramsey理论",
+        "随机图"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": false,
+      "authors": [
+        "Marcelo Campos",
+        "Gabriel Dahia",
+        "João Pedro Marciano",
+        "Guilherme O. Mota"
+      ],
+      "abstract": "For every fixed $Δ\\ge 3$ and $t \\ge 2$, we prove that the size-Ramsey number of any $n$-vertex graph $H$ with maximum degree $Δ$ satisfies $$\\hat{r}_t(H) \\le n^{2-2/Δ+O(Δ^{-2})}.$$ This result extends the previous bound of $n^{3/2+o(1)}$ for $Δ= 3$ from two to any fixed number of colours, and improves the best known exponent for any $Δ\\ge 4$. Our method, which is based on a recent container lemma of Campos and Cheng, also establishes that if $p \\ge C N^{-2/(Δ+2)}$ and $N \\ge Cn$ for a constant $C > 0$, then with high probability every $t$-colouring of the edges of $G(N, p)$ has a colour class which contains every $n$-vertex graph with maximum degree $Δ$. This is tight up to a constant factor, and resolves a conjecture of Conlon.",
+      "url": "https://arxiv.org/abs/2612.15401",
+      "pdf": "https://arxiv.org/pdf/2612.15401v1"
+    },
+    {
+      "id": "2612.15430",
+      "field": "chem",
+      "source": "arXiv",
+      "source_label": "arXiv · cond-mat.mtrl-sci",
+      "published": "2026-12-09",
+      "title_en": "Multiscale magnetometry reveals ferrimagnetism in single-crystalline flakes of a two-dimensional metal-organic framework",
+      "title_zh": "二维金属有机框架薄片中的亚铁磁性",
+      "one_liner": "科学家用多种磁测量手段，在一种二维金属有机框架的单晶薄片中确认了亚铁磁性，并发现薄片边缘的磁性更难翻转。",
+      "why": "这篇论文把化学设计（选金属、配体）和磁性测量结合起来，能让你看到课本上的“磁性”在真实材料里如何被观测和调控。它涉及二维材料、磁性和纳米尺度测量，是化学与物理交叉的典型例子。",
+      "sections": {
+        "background": "二维磁性材料是研究低维磁性和做自旋电子器件的好平台，但现有的二维磁体化学种类少、性质难调。金属有机框架（MOF）像搭积木一样，通过选金属节点和有机配体来设计磁性，有望解决这个问题。不过，之前对二维MOF磁性的研究大多只测整体样品，缺少对单个薄片内部磁性的空间分辨观测。",
+        "method": "作者研究了一种层状MOF单晶，化学式是[N(CH3)4]2[Fe2CA3]（CA代表氯冉酸配体）。他们先用超导量子干涉仪（SQUID）测量大量取向一致的晶体，看整体磁各向异性；再用反射磁圆二色（RMCD）显微镜确认单个剥离薄片也有磁有序；最后用扫描氮空位显微镜（SNVM）在纳米尺度上观察磁化反转的空间分布。",
+        "finding": "整体测量显示明显的易轴磁各向异性。单个薄片的磁有序温度比整体样品更高。SNVM发现磁化反转在空间上不均匀，薄片边缘的矫顽力（让磁化反转所需的磁场）似乎更强。这些结果把整体磁性和局部磁化反转联系了起来。",
+        "impact": "这项工作表明二维MOF可以作为化学可调的磁性平台，为研究低维磁性和范德华自旋电子学提供新可能。未来或许能通过更换金属或配体来设计磁性，用于新型存储或传感器件。"
+      },
+      "analogy": "就像一群人在操场上排队，整体看方向一致，但靠近围墙的人转身更费劲——薄片边缘的磁化更难翻转。",
+      "terms": [
+        {
+          "t": "金属有机框架（MOF）",
+          "d": "由金属节点和有机配体自组装成的多孔材料，像积木一样可设计。本文用它来获得二维磁性。"
+        },
+        {
+          "t": "亚铁磁性",
+          "d": "一种磁有序，相邻磁矩方向相反但大小不等，整体有净磁化。本文确认了这种磁性。"
+        },
+        {
+          "t": "磁各向异性",
+          "d": "材料在不同方向上磁性不同，比如容易沿某个轴磁化。本文用SQUID测量了易轴。"
+        },
+        {
+          "t": "超导量子干涉仪（SQUID）",
+          "d": "极灵敏的磁测量仪器，能测整体样品的磁矩。本文用它测取向晶体的磁性。"
+        },
+        {
+          "t": "反射磁圆二色（RMCD）",
+          "d": "用光反射时对左、右旋圆偏振光吸收不同来探测磁性。本文用它确认单个薄片的磁有序。"
+        },
+        {
+          "t": "扫描氮空位显微镜（SNVM）",
+          "d": "利用金刚石中氮空位缺陷的量子态来感知纳米尺度磁场。本文用它观察磁化反转的空间分布。"
+        },
+        {
+          "t": "矫顽力",
+          "d": "使磁化方向反转所需的外加磁场大小。本文发现薄片边缘矫顽力可能更强。"
+        }
+      ],
+      "tags": [
+        "二维材料",
+        "磁性",
+        "金属有机框架"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": true,
+      "authors": [
+        "Haozhou Sun",
+        "Cunquan Li",
+        "Naizhou Wang",
+        "Lei Sun"
+      ],
+      "abstract": "Two-dimensional (2D) magnets provide a platform for exploring low-dimensional magnetism and developing spintronic devices, yet their chemical diversity and tunability remain limited. Metal-organic frameworks (MOFs) offer a bottom-up approach to tailor magnetic interactions through the selection of metal nodes and the rational design of organic ligands. Despite progress in demonstrating magnetic order in 2D MOFs, spatially resolved investigations of their magnetism remain scarce. Here, we establish ferrimagnetism in single-crystalline flakes of a layered MOF, [N(CH3)4]2[Fe2CA3] (H2CA = chloranilic acid), through multiscale magnetometry. Superconducting quantum interference device (SQUID) magnetometry of an ensemble of oriented crystals reveals pronounced easy-axis magnetic anisotropy. Reflective magnetic circular dichroism (RMCD) microscopy confirms magnetic ordering in an individual mechanically exfoliated flake and identifies a higher magnetic ordering temperature than that observed for the ensemble. Scanning nitrogen-vacancy microscopy (SNVM) further resolves spatially inhomogeneous magnetization reversal at the nanoscale, suggesting enhanced coercivity near the flake edges. These findings connect ensemble magnetic properties with local magnetization reversal in a 2D ferrimagnetic MOF, highlighting the potential of 2D MOFs as a chemically tunable platform for exploring low-dimensional magnetism and van der Waals spintronics.",
+      "url": "https://arxiv.org/abs/2612.15430",
+      "pdf": "https://arxiv.org/pdf/2612.15430v1"
+    },
+    {
+      "id": "2612.15446",
+      "field": "physics",
+      "source": "arXiv",
+      "source_label": "arXiv · quant-ph",
+      "published": "2026-12-09",
+      "title_en": "Classical algorithms for quantum many-body systems in equilibrium",
+      "title_zh": "经典计算机也能算量子多体问题？新算法打破指数壁垒",
+      "one_liner": "提出统一算法框架，用亚指数时间估计量子多体系统的基态能量和配分函数，挑战了量子优势的假设。",
+      "why": "量子多体问题通常被认为经典计算机算不了，但这篇论文给出了更快的经典算法，还反驳了一个关于量子间隙的指数时间假设。对想了解量子计算和经典计算边界的高中生很有启发。",
+      "sections": {
+        "background": "从微观相互作用预测量子多体系统的平衡性质是物理学的核心问题。但一般局域哈密顿量的基态能量或配分函数，最好的经典算法也要指数时间。人们猜测经典计算机无法高效模拟量子系统，这构成了量子优势的基础。然而，这种猜测缺乏严格证明，而且有些问题可能比想象中容易。",
+        "method": "作者把估计基态能量和配分函数的问题转化为计算成对算符的迹，然后用线性尺寸的张量网络收缩来算。张量网络是一种用图形表示多体量子态的方法，收缩就是计算这些图的数值。他们的框架在亚指数时间内完成，且只占用多项式空间。对于有限温度，他们给出配分函数的逆多项式相对误差估计和吉布斯态的紧凑近似；对于零温，他们给出基态能量的估计和低能纯态的紧凑描述。",
+        "finding": "新算法在亚指数时间内估计配分函数和基态能量，空间只需多项式。对于相互作用强度广延的系统，配分函数的相对误差是逆多项式，基态能量误差可小到总相互作用强度的任意小常数比例。这反驳了“量子间隙指数时间假设”——该假设认为经典计算机需要指数时间才能找到低能态。与之前最好的经典算法相比，时间从指数降到亚指数。",
+        "impact": "这重塑了我们对量子多体系统经典可模拟性的理解，说明量子优势并非无处不在。可能影响量子计算优越性的边界，也为材料科学和量子化学的经典模拟提供新工具。"
+      },
+      "analogy": "就像大家以为必须把整个迷宫每条路都走一遍才能找到出口（指数时间），但作者发现了一种巧妙的折叠地图的方法，只需走少得多的路（亚指数时间）就能找到出口，而且用的内存也不多。",
+      "terms": [
+        {
+          "t": "量子多体系统",
+          "d": "大量粒子组成的量子系统，如电子气、原子核。论文研究其平衡性质的可计算性。"
+        },
+        {
+          "t": "哈密顿量",
+          "d": "描述系统能量的算符，决定动力学。论文针对局域哈密顿量设计算法。"
+        },
+        {
+          "t": "配分函数",
+          "d": "统计物理中求和所有状态的概率权重，决定热力学性质。论文给出其高效近似算法。"
+        },
+        {
+          "t": "基态能量",
+          "d": "系统最低能量，决定零温性质。论文能在亚指数时间内估计它。"
+        },
+        {
+          "t": "张量网络",
+          "d": "用图形表示多体量子态的方法，收缩计算数值。论文用线性尺寸收缩实现算法。"
+        },
+        {
+          "t": "吉布斯态",
+          "d": "热平衡时的量子态，由配分函数决定。论文给出其紧凑近似。"
+        },
+        {
+          "t": "量子间隙指数时间假设",
+          "d": "猜测经典计算机找低能态需指数时间。论文的结果反驳了这一假设。"
+        }
+      ],
+      "tags": [
+        "量子计算",
+        "凝聚态",
+        "算法"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": false,
+      "authors": [
+        "Naixu Guo",
+        "Bin Cheng",
+        "Patrick Rebentrost",
+        "Feng Pan"
+      ],
+      "abstract": "Predicting the equilibrium properties of quantum many-body systems from its microscopic interactions is a fundamental problem. However, the best previous classical algorithms for general local Hamiltonians took exponential time to estimate the ground-state energy or the partition function. Here, we introduce a unified algorithm framework that can solve both problems in sub-exponential time and polynomial space. Our method tanslates them to trace of paired operators, which can be computed via linear-size tensor network contractions. For systems with extensive interaction strength, we estimate the partition function to inverse-polynomial relative error and provide a compact approximation to the Gibbs state at any fixed positive temperature. At zero temperature, we estimate the ground-state energy to within an arbitrarily small constant fraction of the total interaction strength and provide a compact description of a low-energy pure state, which refutes the quantum gap exponential-time hypothesis. Our framework also extends to a wide range of other physical tasks. Together, these results reshape our understanding of the classical simulability of quantum many-body systems.",
+      "url": "https://arxiv.org/abs/2612.15446",
+      "pdf": "https://arxiv.org/pdf/2612.15446v1"
+    },
+    {
+      "id": "2612.15449",
+      "field": "chip",
+      "source": "arXiv",
+      "source_label": "arXiv · cs.LG",
+      "published": "2026-12-09",
+      "title_en": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+      "title_zh": "省电又快速的芯片相似度搜索",
+      "one_liner": "一种新型芯片电路，用时间差表示距离，实现快速、低能耗的相似度搜索，比传统方案省电7.4倍。",
+      "why": "这篇论文和手机人脸解锁、语音助手都相关：它们都要在数据库里找最像的。高中生能看懂如何用简单电路实现智能搜索，还能接触芯片设计的基本思路。",
+      "sections": {
+        "background": "相似度搜索是机器学习的基础任务，比如判断两张图片是否相似。传统方法用数字电路计算距离，耗电大、速度慢。现有加速器如WTA树占用面积大，难以在手机等设备上部署。",
+        "method": "他们设计了一种可重构的电容阵列，用充放电时间表示距离，直接比较时间选出最近邻。还用了锁存器代替触发器，减少晶体管数量，并支持固定半径搜索。",
+        "finding": "在28纳米工艺下，每次搜索仅需2.1纳秒，耗能0.51皮焦，比基线方案省电7.4倍，面积小17.4倍，在CIFAR-10数据集上保持92%的准确率。",
+        "impact": "这种设计可能让手机、摄像头等边缘设备本地完成快速图像识别，减少云端依赖，提升隐私和响应速度。"
+      },
+      "analogy": "就像赛跑时不用秒表计时，而是让选手同时起跑，谁先到终点谁就赢，省去了计时和比较的麻烦。",
+      "terms": [
+        {
+          "t": "相似度搜索",
+          "d": "找出与目标最相似的数据，用于图像识别、推荐系统等。论文用它作为核心任务。"
+        },
+        {
+          "t": "CAM",
+          "d": "内容可寻址存储器，能根据内容查找地址。论文用其阵列计算距离。"
+        },
+        {
+          "t": "锁存器",
+          "d": "一种存储1位数据的电路，比触发器简单。论文用它减少晶体管数量。"
+        },
+        {
+          "t": "时间域",
+          "d": "用时间长短表示数值大小。论文用充放电时间表示距离。"
+        },
+        {
+          "t": "固定半径搜索",
+          "d": "找出所有与目标距离在给定半径内的数据。论文用计数器控制锁存窗口实现。"
+        },
+        {
+          "t": "CIFAR-10",
+          "d": "一个包含10类小图片的数据集，用于测试图像分类。论文用它评估准确率。"
+        }
+      ],
+      "tags": [
+        "芯片设计",
+        "人工智能",
+        "硬件加速"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Md Mizanur Rahaman Nayan",
+        "Azad J Naeemi"
+      ],
+      "abstract": "Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain similarity search engine with three contributions. First, a reconfigurable chunk interconnect supports variable vector dimensions with multiple connection configurations, reducing transmission-gate count by 79.2% versus all-to-all connection for 16 CAM chunks with 4 max connection per row. Second, a top-1 selection circuit operates directly on time-domain distances, using triggered level-sensitive latches that require fewer transistors than edge-triggered latches and provide a tunable latching window. Third, a counter-controlled latching window enables fixed-radius search, retrieving all neighbors within a programmable time-distance of the top-1 candidate. Implemented in TSMC 28nm, we achieves 2.1 ns latency and 0.51 pJ/search, with 7.4x lower energy and 17.4x smaller area than Winner-Takes-All (WTA) tree baseline at matched accuracy of 92% on CIFAR-10.",
+      "url": "https://arxiv.org/abs/2612.15449",
+      "pdf": "https://arxiv.org/pdf/2612.15449v1"
+    },
+    {
+      "id": "2612.15457",
+      "field": "physics",
+      "source": "arXiv",
+      "source_label": "arXiv · cond-mat.quant-gas",
+      "published": "2026-12-09",
+      "title_en": "Listen to the vacuum: quantum fluids as laboratories for quantum field entanglement",
+      "title_zh": "在量子流体中“听”真空的纠缠",
+      "one_liner": "提出用原子玻色-爱因斯坦凝聚和光量子流体测量真空区域间的纠缠，并评估了现有实验的可行性。",
+      "why": "真空不是空的，量子场论说真空中任意两个区域都纠缠着。这篇论文把这种玄乎的预言变成可以在实验室里检验的方案，而且用的是高中生也能理解的声波和温度概念。",
+      "sections": {
+        "background": "量子场论预言，即使把空间分成两个相隔很远的区域，真空态里这两个区域也是纠缠的——测量一个区域会瞬间影响另一个。但真空看不见摸不着，这种纠缠从未被实验证实。难点在于：要测纠缠，得先能精确重建一个量子场的状态，而真空的量子涨落极其微弱，容易被热噪声淹没。",
+        "method": "作者提出用玻色-爱因斯坦凝聚（BEC，一种超冷原子气体）和光量子流体中的声波来模拟量子场。声波的长波激发就像量子场的模式。他们用现有的高斯层析技术（一种从测量数据重建量子态的方法）来重建这些声波模式的状态，并计算不同空间区域之间的纠缠量。他们还考虑了热噪声和测量精度的影响，针对三个近期实验的平台做了数值评估。",
+        "finding": "在一维和二维原子BEC中，温度而不是测量精度是主要限制。由多个局域模式组成的子系统在5.4 nK和6.8 nK以下仍保持纠缠；用高斯误差模型，在三个标准差下可探测到纠缠的温度阈值分别是4.8 nK和5.6 nK，比实验运行温度低两到三倍。阈值温度约等于ℏc_s/(k_B R)，其中R是模式尺寸，c_s是声速，所以模式越小信号越强。在一维中，约1微米的分辨率能把探测阈值提高到12 nK，接近实验的14 nK。",
+        "impact": "这为检验量子场论最基本的预言之一提供了现实路径。如果成功，将首次在实验室中直接观测到真空纠缠，加深我们对量子场和时空结构的理解。也可能推动量子模拟和精密测量技术的发展。"
+      },
+      "analogy": "就像想证明两个相隔很远的房间在没人看时也保持着神秘联系，但房间太黑看不见。作者提议用超冷原子气体里的声波当“探照灯”，通过测量声波的振动来推断这种联系，并算出了需要多冷、多精确才能看到。",
+      "terms": [
+        {
+          "t": "玻色-爱因斯坦凝聚（BEC）",
+          "d": "一种超冷原子气体，原子都掉到最低能态，像一个大波。论文用它中的声波模拟量子场。"
+        },
+        {
+          "t": "量子场论",
+          "d": "把场量子化的理论，预言真空有涨落和纠缠。论文要检验的就是它的预言。"
+        },
+        {
+          "t": "纠缠",
+          "d": "两个量子系统之间的关联，测量一个会瞬间影响另一个。论文的目标就是测量真空区域间的纠缠。"
+        },
+        {
+          "t": "高斯层析",
+          "d": "一种从测量数据重建量子态的方法，适用于高斯态。论文用它来重建声波场的状态。"
+        },
+        {
+          "t": "声速c_s",
+          "d": "声波在介质中传播的速度。论文中阈值温度与声速成正比，声速越大信号越强。"
+        },
+        {
+          "t": "热噪声",
+          "d": "温度引起的随机涨落，会掩盖量子信号。论文发现温度是主要限制因素。"
+        },
+        {
+          "t": "极化激元流体",
+          "d": "光与物质混合的量子流体，其稳态类似量子场。论文将其作为另一个实验平台评估。"
+        }
+      ],
+      "tags": [
+        "量子物理",
+        "凝聚态",
+        "宇宙"
+      ],
+      "difficulty": 2,
+      "minutes": 5,
+      "pick": true,
+      "authors": [
+        "Adrià Delhom",
+        "Álvaro Parra-López",
+        "Patricia Ribes-Metidieri",
+        "Ivan Agullo"
+      ],
+      "abstract": "Quantum field theory predicts that any two disjoint spatial regions are entangled in the vacuum, regardless of their separation. This structure has not been tested experimentally. We propose a protocol to measure entanglement between local field modes in atomic Bose--Einstein condensates (BECs) and quantum fluids of light, whose long-wavelength acoustic excitations realize a quantum field. The protocol combines existing Gaussian tomography techniques that reconstruct the state of this acoustic field with recent theoretical results on which localized modes are entangled. We assess it on the platforms used in three recent experiments, accounting for thermal noise and finite measurement precision. In the one- and two-dimensional atomic BECs, we find that temperature---rather than measurement precision---is the limiting factor. Subsystems made of many localized modes remain entangled up to 5.4 and 6.8 nK, respectively, and, using a Gaussian error model, we find that their entanglement can be detected at three standard deviations up to 4.8 and 5.6 nK, a factor of two to three below the operating temperatures. Both threshold temperatures are of the order of $\\hbar c_s/k_B R$, with $R$ the size of the modes and $c_s$ the speed of sound, so smaller modes raise the signal. In one dimension, an imaging resolution of about 1$μ$m would bring the detection threshold to 12 nK, close to the 14 nK at which the experiment operates. In a driven-dissipative polariton fluid, whose steady state is not thermal, the requirement is on precision instead. Neglecting the excitonic reservoir and the lattice phonons, and within the same error model, entanglement can be detected at three standard deviations for relative errors in the reconstructed second moments below 13\\%. Our analysis thus provides a quantitative roadmap toward the first direct observation of vacuum entanglement in quantum field simulators.",
+      "url": "https://arxiv.org/abs/2612.15457",
+      "pdf": "https://arxiv.org/pdf/2612.15457v1"
+    },
+    {
+      "id": "2612.15469",
+      "field": "physics",
+      "source": "arXiv",
+      "source_label": "arXiv · hep-ph",
+      "published": "2026-12-09",
+      "title_en": "Supernova emission of neutrinophilic dark fermions: self-consistent cooling bounds from free streaming to trapping",
+      "title_zh": "超新星冷却限制暗物质：从自由逃逸到被困住",
+      "one_liner": "用自洽方法计算超新星对嗜中微子暗费米子的冷却限制，发现轻媒介子时限制强一个量级，中间质量时弱三个量级。",
+      "why": "超新星是宇宙中的天然实验室，能帮我们寻找暗物质。这篇论文用更精确的方法改进了暗物质的限制，展示了天体物理如何约束粒子物理。对宇宙和粒子物理感兴趣的高中生会喜欢。",
+      "sections": {
+        "background": "暗物质占宇宙物质的大部分，但性质未知。如果暗物质粒子与中微子有相互作用，它们会在超新星核心大量产生，带走能量，加速冷却。观测到的超新星冷却速度可以限制这种暗物质。但之前的方法要么假设暗物质自由逃逸，要么假设它被困住，没有统一处理从自由到被困的过渡，导致限制不可靠。",
+        "method": "作者建立了一个通用方法：解稳态玻尔兹曼方程，描述暗物质粒子在超新星内部的产生、传播和逃逸。他们考虑嗜中微子暗费米子通过Z'矢量媒介子与中微子耦合。对于不同媒介子质量，暗物质行为不同：轻媒介子时弹道式逃逸，中间质量时每个能量的暗物质从自己的“表面”退耦，重媒介子时接触湮灭和同能散射主导。数值代码DarkCooling公开。",
+        "finding": "轻媒介子时，暗物质弹道式逃逸，冷却限制比之前强最多一个量级；中间媒介子质量时，暗物质与不在局部平衡的伙伴退耦，限制比之前弱最多三个量级；重媒介子时，接触湮灭和同能散射主导，限制与之前数量级一致，但全数值解使限制移动几十个百分点到几倍，主要由于内散射。",
+        "impact": "这提供了更可靠的超新星冷却限制，缩小了暗物质参数空间。方法可推广到其他粒子模型，帮助未来实验寻找暗物质。也说明天体物理观测对粒子物理的重要性。"
+      },
+      "analogy": "就像通过观察一锅沸水冷却的快慢来推断有没有看不见的“偷热贼”。以前要么假设贼偷了热就跑，要么假设贼被关在锅里，现在作者精确计算了贼从跑到被关的全过程，给出了更准的偷热能力限制。",
+      "terms": [
+        {
+          "t": "超新星",
+          "d": "大质量恒星爆炸，核心极热极密，产生大量粒子。论文用其冷却观测限制暗物质。"
+        },
+        {
+          "t": "暗物质",
+          "d": "宇宙中不发光但引力的物质。论文研究其中一种候选粒子。"
+        },
+        {
+          "t": "费米子",
+          "d": "自旋为半整数的粒子，如电子、中微子。论文的暗物质是暗费米子。"
+        },
+        {
+          "t": "玻尔兹曼方程",
+          "d": "描述粒子分布随时间演化的方程。论文解稳态版本来追踪暗物质。"
+        },
+        {
+          "t": "Z'媒介子",
+          "d": "一种假想的矢量粒子，传递暗物质与中微子的相互作用。论文用它设定耦合。"
+        },
+        {
+          "t": "自由流",
+          "d": "粒子几乎不碰撞，直接逃逸。轻媒介子时暗物质自由流。"
+        },
+        {
+          "t": " trapping",
+          "d": "粒子被反复散射，难以逃逸。重媒介子时暗物质被 trapping。"
+        }
+      ],
+      "tags": [
+        "天体物理",
+        "粒子物理",
+        "暗物质"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": false,
+      "authors": [
+        "David Cerdeño",
+        "Marina Cermeño",
+        "Karen Macías Cárdenas"
+      ],
+      "abstract": "We present a general method to compute supernova cooling bounds on particles pair-produced from a thermal background, by solving the stationary Boltzmann equation from free streaming to trapping. We apply it to neutrinophilic dark fermions coupled through a $Z'$ vector mediator. For light mediators, dark fermions escape ballistically at the couplings that set the cooling bounds, so no blackbody approximation can be made, and the bounds are stronger than previous ones by up to an order of magnitude. For intermediate mediator masses, dark fermions of each energy decouple from their own surface with partners that are out of local equilibrium, and the bounds are weaker than previous ones by up to three orders of magnitude. For heavy mediators, contact annihilation and isoenergetic scattering dominate, and our bounds agree in order of magnitude with previous ones. In this regime, the full numerical solution shifts the bounds by tens of percent to a factor of a few, mainly due to in-scattering. The numerical implementation is publicly available in the code DarkCooling.",
+      "url": "https://arxiv.org/abs/2612.15469",
+      "pdf": "https://arxiv.org/pdf/2612.15469v1"
+    },
+    {
+      "id": "2612.15484",
+      "field": "math",
+      "source": "arXiv",
+      "source_label": "arXiv · math.CO",
+      "published": "2026-12-09",
+      "title_en": "Strong edge coloring of bipartite graphs with restricted Ore-degree",
+      "title_zh": "二部图强边染色的Ore度猜想取得进展",
+      "one_liner": "证明二部图强边染色猜想在分数和渐近意义下成立，并给出误差项O(θ^{7/4}√logθ)，还验证了一类禁用子图的情形。",
+      "why": "强边染色是图论中直观又活跃的问题：相邻或隔一条边的边不能同色。论文对Ore度猜想取得实质进展，结论具体，涉及的颜色数上界⌊θ²/4⌋也容易理解，适合高中生感受图论猜想的魅力。",
+      "sections": {
+        "background": "强边染色要求任何两条距离不超过2的边颜色不同。对于二部图，一个自然猜想是：若图的Ore度（一条边两端点度数之和的最大值）为θ，则用⌊θ²/4⌋种颜色总够。此前只对特殊图类或近似情形知道一些结果，一般二部图的情形一直未解决。",
+        "method": "作者改进了Luo、Yu和Zhou的“列方法”：在染色过程中，利用每个邻居的度数来估计每一列需要的颜色数，从而更精细地控制颜色总数。他们还针对禁用子图S_{1,1,3}的情形做了专门分析。",
+        "finding": "证明了猜想在分数意义下成立，并得到渐近上界：颜色数不超过⌊θ²/4⌋ + O(θ^{7/4}√logθ)。对不含S_{1,1,3}的二部图，完全证明猜想，并说明这个界是紧的（即不能更小）。",
+        "impact": "这是向完全解决Ore度猜想迈出的重要一步，列方法的改进可能用于其他染色问题。紧性例子说明猜想的界是最优的，增加了猜想的可信度。"
+      },
+      "analogy": "就像安排考试时间：如果两场考试有共同学生或共同学生的朋友，就不能排在同一时段。Ore度告诉你每场考试涉及多少学生，论文给出一个几乎最优的时段数估计。",
+      "terms": [
+        {
+          "t": "强边染色",
+          "d": "给图的边染色，要求任意两条相邻或相隔一条边的边颜色不同。本文研究二部图的强边染色。"
+        },
+        {
+          "t": "二部图",
+          "d": "顶点能分成两组，所有边都连接两组之间的图。本文的研究对象。"
+        },
+        {
+          "t": "Ore度θ",
+          "d": "图中一条边两个端点度数之和的最大值。本文用θ来给出颜色数的上界。"
+        },
+        {
+          "t": "分数染色",
+          "d": "允许颜色按比例分配的一种染色松弛，比整数染色更容易满足。本文先证明分数版本。"
+        },
+        {
+          "t": "渐近上界",
+          "d": "当θ很大时，颜色数不超过某个表达式的界。本文的界带有误差项O(θ^{7/4}√logθ)。"
+        },
+        {
+          "t": "S_{1,1,3}-free",
+          "d": "不包含特定禁用子图S_{1,1,3}的图。本文对这类二部图完全证明了猜想。"
+        },
+        {
+          "t": "紧的",
+          "d": "指上界不能再改进，存在例子达到这个界。本文说明⌊θ²/4⌋对S_{1,1,3}-free图是紧的。"
+        }
+      ],
+      "tags": [
+        "图论",
+        "边染色",
+        "二部图"
+      ],
+      "difficulty": 2,
+      "minutes": 4,
+      "pick": false,
+      "authors": [
+        "Eshal Adnan",
+        "Runze Wang"
+      ],
+      "abstract": "In a strong edge coloring, any two edges that are incident or joined by a third edge receive distinct colors. The Ore-degree of a graph is the maximum sum of the degrees of the endpoints of an edge. We conjecture that every bipartite graph of Ore-degree $θ$ admits a strong edge coloring with at most $\\lfloor\\frac{θ^2}{4}\\rfloor$ colors. We prove the conjecture fractionally and asymptotically; the asymptotic bound has an error term $O(θ^{7/4}\\sqrt{\\logθ})$. We adapt the column method of Luo, Yu, and Zhou by using the degrees of individual neighbors to bound the number of colors needed in each column. We also prove the conjecture for all $S_{1,1,3}$-free bipartite graphs and show that the bound is sharp.",
+      "url": "https://arxiv.org/abs/2612.15484",
+      "pdf": "https://arxiv.org/pdf/2612.15484v1"
+    },
+    {
       "id": "2612.12806",
       "field": "bio",
       "source": "arXiv",
@@ -887,6 +1779,83 @@
       "abstract": "We show that strongly supercooled first-order phase transitions efficiently form primordial black holes (PBHs), contrary to recent results. The difference comes from the bubble walls, which carry the released vacuum energy into the regions that are still in the false vacuum and source the metric perturbations. Bracketing the fate of the walls after they collide between free streaming and instant thermalisation, we find that PBHs exceed the dark matter abundance for $β/H_\\star\\lesssim5$--$8$ around the electroweak scale.",
       "url": "https://arxiv.org/abs/2612.13695",
       "pdf": "https://arxiv.org/pdf/2612.13695v1"
+    },
+    {
+      "id": "2612.13994",
+      "field": "bio",
+      "source": "arXiv",
+      "source_label": "arXiv · cs.CV",
+      "published": "2026-12-08",
+      "title_en": "MM-PET-AI: Unified Whole-Body Lesion Segmentation across FDG, DOTATATE, and PSMA PET/CT",
+      "title_zh": "一个AI模型同时识别三种PET扫描中的全身肿瘤",
+      "one_liner": "开发MM-PET-AI模型，统一分割FDG、DOTATATE和PSMA三种PET/CT中的全身病灶，性能优于现有方法。",
+      "why": "癌症诊断中，PET/CT扫描的病灶分割耗时且依赖医生经验。这项研究用AI自动识别多种示踪剂下的肿瘤，展示了医学影像与人工智能的结合，能让高中生看到课本知识（如放射性示踪）如何转化为临床工具。",
+      "sections": {
+        "background": "全身PET/CT解读非常费力，因为病灶分散且不同放射性示踪剂的生物分布各异。FDG、DOTATATE和PSMA是三种常用的PET示踪剂，分别用于不同肿瘤。开发能同时处理多种示踪剂的通用自动分割模型是一个挑战。",
+        "method": "MM-PET-AI采用非对称的PET和CT Transformer编码器、双向上下文交换、PET局部卷积分支和共享解码器。联合监督包括结构感知的病灶分割、CT衍生的器官伪标签、扫描级病灶存在和示踪剂分类。先从头训练，再用小病灶微调。使用2814例全身PET/CT扫描，涵盖12种肿瘤类型。",
+        "finding": "MM-PET-AI的平均Dice相似系数（DSC）为0.602，交并比（IoU）为0.510，优于nnU-Net（DSC 0.537）和3D U-Net（DSC 0.514）。扫描级灵敏度89.0%、特异度74.2%、精确率91.3%、F1分数90.1%。示踪剂分类准确率91.0%。",
+        "impact": "这项研究为多示踪剂PET/CT的自动病灶分割提供了统一框架，可能减轻医生工作负担，提高诊断效率。未来或可推广到更多示踪剂和肿瘤类型，但需要更多临床验证。"
+      },
+      "analogy": "就像一位能同时识别多种语言（示踪剂）的翻译，MM-PET-AI能读懂不同PET扫描中的肿瘤信号，并准确标出位置，比单一语言的翻译更高效。",
+      "terms": [
+        {
+          "t": "PET/CT",
+          "d": "正电子发射断层扫描与计算机断层扫描融合的影像技术，本研究用其图像进行病灶分割。"
+        },
+        {
+          "t": "放射性示踪剂",
+          "d": "注入体内后发射正电子的物质，如FDG、DOTATATE、PSMA，用于标记肿瘤，本研究区分了这三种示踪剂。"
+        },
+        {
+          "t": "病灶分割",
+          "d": "在医学图像上标出病变区域的过程，本研究的核心任务是自动分割全身病灶。"
+        },
+        {
+          "t": "Dice相似系数",
+          "d": "衡量两个区域重叠程度的指标，取值0到1，本研究用其评估分割精度，得分0.602。"
+        },
+        {
+          "t": "Transformer",
+          "d": "一种擅长处理序列数据的神经网络结构，本研究用其构建编码器提取图像特征。"
+        },
+        {
+          "t": "交并比（IoU）",
+          "d": "预测区域与真实区域的交集除以并集，本研究用其评估分割效果，值为0.510。"
+        },
+        {
+          "t": "微调",
+          "d": "在预训练模型基础上用特定数据进一步训练，本研究用小病灶数据微调以提升小病灶分割。"
+        }
+      ],
+      "tags": [
+        "医学影像",
+        "人工智能",
+        "肿瘤分割"
+      ],
+      "difficulty": 3,
+      "minutes": 5,
+      "pick": false,
+      "authors": [
+        "Haoyue Zhang",
+        "Alesia Vazquez-Quiroga",
+        "Fahmida Haque",
+        "Esther Mena",
+        "Evrim B Turkbey",
+        "Jorge A. Carrasquillo",
+        "M. Liza Lindenberg",
+        "Charalampos S. Floudas",
+        "Rosandra N. Kaplan",
+        "Elizabeth M. Hill",
+        "Karel Pacak",
+        "Svetlana D. Pack",
+        "Frank I. Lin",
+        "Peter L. Choyke",
+        "Baris Turkbey",
+        "Stephanie Harmon"
+      ],
+      "abstract": "Whole-body PET/CT interpretation is laborious because lesions are spatially dispersed and radiotracer biodistribution is heterogeneous, motivating generalizable automated segmentation. We developed MM-PET-AI, a shared model for 18F-fluorodeoxyglucose (FDG), 68Ga-dodecanetetraacetic acid-tyrosine-3-octreotate (DOTATATE), and 18F/68Ga-labeled prostate-specific membrane antigen (PSMA) ligands. The framework combines asymmetric PET and CT transformer encoders, bidirectional context exchange, a PET-local convolutional branch, and a shared decoder. Joint supervision combines structure-aware lesion segmentation, CT-derived organ pseudo-labels, scan-level lesion presence, and radiotracer classification. Training from scratch is followed by small-lesion fine-tuning using component-based patch sampling and an auxiliary PET-local head. We used 2,814 whole-body PET/CT scans from public and institutional cohorts spanning 12 tumor types, with 1,832 training, 450 validation, and 532 test scans, and compared against four convolutional or transformer baselines and nnU-Net. MM-PET-AI achieved a mean Dice similarity coefficient (DSC) of 0.602 and intersection over union of 0.510, versus DSCs of 0.537 for nnU-Net and 0.514 for 3D U-Net. Scan-level sensitivity, specificity, precision, and F1-score were 89.0%, 74.2%, 91.3%, and 90.1%. Per-tracer DSCs were 0.655 for FDG (n=315), 0.598 for DOTATATE (n=28), and 0.514 for PSMA (n=189). Tracer classification achieved 91.0% accuracy, 84.5% balanced accuracy, and 86.0% macro-F1. External DSCs were 0.642 on DEEP-PSMA and 0.564 on QIN-Breast, versus 0.630 and 0.522 for nnU-Net. One shared model supports tumor quantification across tracers without supplied tracer labels or organ masks at inference. Trained weights and a one-command inference tool are available at https://github.com/NIH-MIP/MM-PET-AI.",
+      "url": "https://arxiv.org/abs/2612.13994",
+      "pdf": "https://arxiv.org/pdf/2612.13994v1"
     },
     {
       "id": "2612.10988",
@@ -4294,973 +5263,6 @@
       "abstract": "To detect weak signals of magnons, they have to be amplified to rise above the noise floor of a detector. We propose to amplify propagating magnons in a waveguide using an inverted nanomagnet, whose magnetization is stabilized antiparallel to the applied field by a spin current. The negative-energy excitations around the inverted magnetization are called antimagnons. The coupling of magnons and antimagnons leads to amplification of magnons propagating through the nanomagnet. We derive the Heisenberg-Langevin equations of motion for this open quantum system. We find that the gain rises as the spin current is lowered towards the instability of the nanomagnet. The gain--bandwidth product is set by the antimagnon decay rate into the waveguide. The thermal noise of the waveguide is amplified together with the signal, and additionally, the antimagnons add noise that grows with the gain. Compared to a bare detector with a finite noise floor, the signal-to-noise ratio (SNR) improves when the detector noise exceeds the noise added by the antimagnons. For illustrative parameters at room temperature, the gain reaches several thousand, and the SNR improves for detectors with a noise above $\\sim 5000$ magnons.",
       "url": "https://arxiv.org/abs/2612.06176",
       "pdf": "https://arxiv.org/pdf/2612.06176v1"
-    },
-    {
-      "id": "2612.06186",
-      "field": "chem",
-      "source": "arXiv",
-      "source_label": "arXiv · cs.LG",
-      "published": "2026-12-03",
-      "title_en": "Differentiable 3D Quantum Transport Beyond Potentials",
-      "title_zh": "可微分三维量子输运求解器优化纳米器件",
-      "one_liner": "开发了可精确求导的三维量子输运求解器，能优化纳米线界面位置，效果优于仅优化材料成分。",
-      "why": "如果你对纳米科技或计算机辅助设计感兴趣，这篇论文展示了如何用数学梯度来优化量子器件。它把量子输运和机器学习中的自动微分思想结合，让你看到跨学科方法的威力。",
-      "sections": {
-        "background": "纳米电子器件的设计变量主要是材料和几何，比如层厚、合金成分和截面。要使用基于梯度的优化方法，需要计算传输系数对这些变量的导数。然而，现有的可微分输运求解器只能处理一维、二维或原子尺度的模型，无法处理三维几何变量。这限制了器件设计的自动化优化。",
-        "method": "作者开发了一个三维有限体积NEGF（非平衡格林函数）求解器，并精确计算传输系数对有效质量场、单元宽度、界面位置、引线参数和器件-引线耦合的导数。对于横截面质量变化的引线，他们通过Stein方程精确求解并求导。递归伴随方法比自动微分节省16倍内存，且所有导数与有限差分一致。",
-        "finding": "在一个共振隧穿纳米线中，他们比较了优化界面位置和仅优化成分的效果。在全部20对配对运行中，优化界面位置都胜出。这表明几何优化在器件设计中可能比材料成分优化更有效。",
-        "impact": "这项研究为纳米器件的梯度优化提供了实用工具，可能加速新型量子器件的设计。开源的代码也便于其他研究者使用，推动可微分物理模拟的发展。"
-      },
-      "analogy": "就像调整相机镜头的多个镜片位置来获得清晰图像，而不是只换镜片材料。精确调整每个镜片的位置（界面）比只改变材料更能提升性能。",
-      "terms": [
-        {
-          "t": "NEGF",
-          "d": "非平衡格林函数，一种处理量子输运的方法。本文开发了三维NEGF求解器，用于计算纳米器件的传输系数。"
-        },
-        {
-          "t": "可微分",
-          "d": "指计算过程可以自动求导数。本文的求解器能精确计算传输系数对设计变量的导数，用于梯度优化。"
-        },
-        {
-          "t": "有效质量",
-          "d": "描述电子在晶体中运动时表现出的质量。本文将其作为设计变量之一进行求导优化。"
-        },
-        {
-          "t": "有限体积法",
-          "d": "一种数值离散方法，将空间分成小体积单元。本文用三维有限体积法求解NEGF方程。"
-        },
-        {
-          "t": "伴随方法",
-          "d": "一种高效计算梯度的方法，通过反向传播误差。本文用递归伴随方法节省内存。"
-        },
-        {
-          "t": "自动微分",
-          "d": "通过计算机程序自动计算导数的技术。本文与伴随方法对比，后者内存效率更高。"
-        },
-        {
-          "t": "共振隧穿",
-          "d": "电子通过量子阱中离散能级时的隧穿现象。本文用共振隧穿纳米线测试优化方法。"
-        }
-      ],
-      "tags": [
-        "量子输运",
-        "纳米器件",
-        "优化算法"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Eshwar R A",
-        "Shreyus Goutham Kumar"
-      ],
-      "abstract": "The design variables of a nanoscale electron device are mostly material and geometric: layer thicknesses, alloy compositions and cross-sections. Gradient-based design therefore needs derivatives of the transmission with respect to these quantities, whereas existing differentiable transport solvers act on potentials or tight-binding matrix elements in one, two or atomistic dimensions. We develop a three-dimensional finite-volume NEGF solver whose transmission is differentiated exactly, as a discrete model, with respect to the effective-mass field, the cell widths and interface positions, the lead parameters and the device-lead coupling. Leads whose mass varies across the cross-section are solved exactly and differentiated through Stein equations that diagonalise in a transverse basis. The recursive adjoints need 16 times less memory than automatic differentiation, and all derivatives agree with finite differences. In a resonant-tunnelling nanowire, optimising interface positions outperformed composition-only optimisation in all 20 paired runs. Code and data are available at https://github.com/eshwarRA/diff-negf-3d",
-      "url": "https://arxiv.org/abs/2612.06186",
-      "pdf": "https://arxiv.org/pdf/2612.06186v1"
-    },
-    {
-      "id": "2612.06216",
-      "field": "chem",
-      "source": "arXiv",
-      "source_label": "arXiv · cond-mat.mtrl-sci",
-      "published": "2026-12-03",
-      "title_en": "Projectile-trajectory dependence of electronic-energy-loss fluctuations in solids",
-      "title_zh": "离子在晶体中穿行时能量损失为何波动",
-      "one_liner": "用第一性原理模拟大量离子在硅晶体中的轨迹，发现能量损失的波动随速度增加，且与轨迹历史相关。",
-      "why": "如果你好奇粒子如何与物质相互作用，这篇论文用计算机模拟揭示了离子穿过晶体时能量损失的统计规律。它把量子力学和统计物理结合，能让你看到微观轨迹如何影响宏观测量。",
-      "sections": {
-        "background": "当高能离子穿过材料时，会与电子碰撞损失能量。这种能量损失的平均值已被很好理解，但损失的波动（能损歧离）来源复杂：既有量子本质的内在歧离，也有离子路径不同导致的轨迹歧离。实验上难以区分两者，因为离子在晶体中的路径无法直接观测。此前缺乏从第一性原理出发计算轨迹诱导歧离的方法。",
-        "method": "作者开发了一种第一性原理方法：用实时含时密度泛函理论计算非平衡力场，然后让大量氦离子在硅晶体中沿(100)方向传播，模拟长路径。他们分析了出射角很窄的离子，计算能量损失的方差随材料厚度的变化，并与实验比较。",
-        "finding": "模拟显示，轨迹诱导的歧离随离子速度增加，与实验趋势一致。能量损失方差在200到450纳米厚度间非线性增长，且主要来自早期和后期损失之间的协方差。在超通道条件下，他们得到的轨迹诱导贡献只占实验测量的一小部分，与模型估计的内在歧离相符。",
-        "impact": "这项工作澄清了离子动力学在透射能量展宽中的作用，并提供了从第一性原理量化轨迹诱导歧离的途径。未来可能帮助更精确地解释离子束实验，比如在材料分析或辐射损伤研究中。"
-      },
-      "analogy": "就像一群人穿过森林，每人走的路径不同，到达终点时消耗的体力也各异。即使起点和终点相同，路径的曲折会导致体力消耗的波动。",
-      "terms": [
-        {
-          "t": "第一性原理",
-          "d": "基于量子力学基本方程的计算方法，不依赖经验参数。本文用它模拟离子在晶体中的运动，是方法的基础。"
-        },
-        {
-          "t": "能量损失歧离",
-          "d": "离子穿过材料时能量损失值的统计波动。本文研究这种波动的来源，区分轨迹诱导和内在量子效应。"
-        },
-        {
-          "t": "实时含时密度泛函理论",
-          "d": "一种模拟电子在随时间变化的外场下运动的方法。本文用它计算离子运动时的非平衡力场。"
-        },
-        {
-          "t": "晶体通道",
-          "d": "晶体中原子排列形成的开放通道，离子可沿其运动。本文模拟氦离子沿硅的(100)通道传播。"
-        },
-        {
-          "t": "超通道",
-          "d": "离子在晶体通道中运动时几乎不发生大角度散射的状态。本文在此条件下估计内在歧离的贡献。"
-        },
-        {
-          "t": "协方差",
-          "d": "两个变量一起变化的统计量。本文发现早期和后期能量损失的正协方差主导了方差增长。"
-        },
-        {
-          "t": "非平衡力场",
-          "d": "离子运动时电子分布偏离平衡产生的力。本文用实时含时密度泛函理论计算这种力场来传播离子轨迹。"
-        }
-      ],
-      "tags": [
-        "离子与固体相互作用",
-        "计算物理",
-        "统计物理"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Hongrui Zhang",
-        "Emilio Artacho"
-      ],
-      "abstract": "Fluctuations in the energy lost by nuclei projectiles to electrons in matter provide insight into this paradigmatic quantum dissipation process. Here we introduce a first-principles method for propa- gating large ensembles of energetic ions through crystal channels over extended path lengths, using non-equilibrium force fields constructed from real-time time-dependent density-functional theory calculations. Applied to helium ions that traverse silicon single-crystal along (100) thin films, the method reveals trajectory-induced straggling that increases with velocity, consistent with experi- mental measurements, and persists under narrow exit-angle selection. We show that the energy-loss variance grows non-linearly with material thickness between 200 and 450 nm, with covariance be- tween earlier and later losses dominating this growth. Our calculations ratify expectations of an intrinsic straggling (of quantum origin) for hyperchanneling conditions, where the trajectory-induced contribution we obtain is a small fraction of what measured, consistent with a model-based esti- mate of intrinsic energy-loss straggling along a fixed projectile trajectory. Our work clarifies the role of projectile dynamics in transmitted-energy broadening and establishes an ab initio route to quantifying this contribution.",
-      "url": "https://arxiv.org/abs/2612.06216",
-      "pdf": "https://arxiv.org/pdf/2612.06216v1"
-    },
-    {
-      "id": "2612.06222",
-      "field": "math",
-      "source": "arXiv",
-      "source_label": "arXiv · math.NT",
-      "published": "2026-12-03",
-      "title_en": "Perfect powers with bases up to \\(10^4\\) in the Perrin and Padovan sequences",
-      "title_zh": "Perrin和Padovan数列中的完全幂",
-      "one_liner": "论文解决了Perrin和Padovan数列中底数不超过10000的完全幂问题，发现Perrin数列无解，Padovan数列只有4、9、16、49。",
-      "why": "完全幂就是像4、9、16这样能写成某个整数次方的数。这篇论文研究两个类似斐波那契的数列，问其中有没有完全幂。问题陈述简单，结论具体，高中生能动手算前几项，感受“找规律”和“证明没有其他解”的区别。",
-      "sections": {
-        "background": "Perrin数列和Padovan数列都是递推数列，定义类似斐波那契，但初始项不同。寻找数列中的完全幂是数论中的经典问题，比如斐波那契数列中只有1、8、144是完全幂（已证明）。对于Perrin和Padovan数列，之前只知道一些零散结果，没有系统解决底数有界的情况。",
-        "method": "作者使用计算数论方法，结合模算术和丢番图方程技巧。对于每个可能的指数k≥2和底数y≤10000，检查方程U_n = y^k是否有整数解。利用数列的递推性质和模限制缩小范围，最终穷尽所有可能。",
-        "finding": "对于Perrin数列，方程U_n = y^k（k≥2，2≤y≤10000）无解。对于Padovan数列，唯一的解是4、9、16、49，分别对应数列中的某些项。这些数都是完全平方数。",
-        "impact": "这个结果完善了这两个数列中完全幂的知识，展示了计算数论在解决具体丢番图方程中的威力。虽然底数限制在10000以内，但方法可能推广到更大范围。对高中生来说，它说明数学研究不一定需要高深理论，有时系统计算也能发现漂亮结论。"
-      },
-      "analogy": "就像在一串按规则写出的数字中，寻找那些能排成正方形或立方体的数。论文相当于用电脑和数学技巧，检查了所有边长不超过10000的正方形和立方体，发现只有4、9、16、49出现在Padovan数列中。",
-      "terms": [
-        {
-          "t": "完全幂",
-          "d": "能写成某个整数k次方（k≥2）的数，比如4=2²，9=3²。论文研究数列中是否有这样的数。"
-        },
-        {
-          "t": "Perrin数列",
-          "d": "一个递推数列，定义类似斐波那契，但初始项不同。论文证明其中没有底数≤10000的完全幂。"
-        },
-        {
-          "t": "Padovan数列",
-          "d": "另一个递推数列，论文发现其中只有4、9、16、49是底数≤10000的完全幂。"
-        },
-        {
-          "t": "丢番图方程",
-          "d": "未知数只能取整数的方程。论文研究的U_n = y^k就是一类丢番图方程。"
-        },
-        {
-          "t": "模算术",
-          "d": "只关心余数的算术，比如时钟的12小时制。论文用模算术缩小可能的解。"
-        },
-        {
-          "t": "递推数列",
-          "d": "每一项由前面几项按固定规则算出的数列。斐波那契、Perrin、Padovan都是递推数列。"
-        },
-        {
-          "t": "底数",
-          "d": "在y^k中，y就是底数。论文限制底数y不超过10000。"
-        }
-      ],
-      "tags": [
-        "数论",
-        "丢番图方程",
-        "数列"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Youba Bagayoko",
-        "Cherif B. Deme",
-        "Bernadette Faye"
-      ],
-      "abstract": "Let \\((P_n)_{n \\geq 0}\\) be the sequence of Padovan numbers and \\((R_n)_{n \\geq 0}\\) the sequence of Perrin numbers. In this article, we solve the Diophantine equation \\(U_n = y^k\\), where \\(U_n \\in \\{P_n, R_n\\}\\), \\(k \\geq 2\\) and \\(2 \\leq y \\leq 10^4\\). We show that there are no solutions for the Perrin sequence, and the only solutions for the Padovan sequence are \\(4, 9, 16\\), and \\(49\\).",
-      "url": "https://arxiv.org/abs/2612.06222",
-      "pdf": "https://arxiv.org/pdf/2612.06222v1"
-    },
-    {
-      "id": "2612.06228",
-      "field": "math",
-      "source": "arXiv",
-      "source_label": "arXiv · math.CO",
-      "published": "2026-12-03",
-      "title_en": "On the Ramsey number of the Petersen graph",
-      "title_zh": "彼得森图的拉姆齐数至少是22",
-      "one_liner": "论文证明彼得森图的拉姆齐数至少为22，改进了2006年已知的下界19。",
-      "why": "拉姆齐数问的是“最少多少人里一定出现某种结构”，是组合数学里最直观的问题之一。彼得森图是课本里常见的漂亮图形，高中生能画出来，也能理解“找最大团”的意思。这篇论文把一个小问题的下界从19推到22，结论干净，适合作为了解数学研究的入口。",
-      "sections": {
-        "background": "拉姆齐数R(G)是指最小的N，使得任何N个顶点的图要么包含G，要么包含G的补图。精确值很难求，彼得森图这种对称性强的图也不例外。2006年Harborth和Krause给出下界19，之后一直没改进。要证明下界至少22，需要构造一个21个顶点的图，它和它的补图都不含彼得森图。",
-        "method": "作者没有用计算机搜索，而是研究了一个具体的21顶点图——Sachs图。这个图有一个特殊性质：它和它的补图同构（自补）。他们证明Sachs图中不存在与彼得森图同构的子图。由于自补性，补图中也不存在。于是21个顶点的图可以避免彼得森图及其补图，说明拉姆齐数至少22。",
-        "finding": "关键结果是：彼得森图的拉姆齐数R(Petersen) ≥ 22。之前最好的下界是19，这次一下提高了3。证明依赖于Sachs图（21个顶点）不含彼得森图作为子图。结合自补性，得到下界22。上界目前还不知道，所以精确值仍在22和某个上界之间。",
-        "impact": "这个改进虽然只动了下界，但说明小图拉姆齐数的精确值仍然有探索空间。方法上，利用自补图来构造下界例子可能启发类似问题。对高中生来说，它展示了“构造一个反例”在数学证明中的力量，也可能激发对拉姆齐理论中计算与证明结合的兴趣。"
-      },
-      "analogy": "就像要证明“至少23个人里才能保证有3个互相认识或互相不认识”，现在有人构造了一个22人的聚会，里面既没有3个互相认识，也没有3个互相不认识，于是把保证人数从19提高到了22。",
-      "terms": [
-        {
-          "t": "拉姆齐数",
-          "d": "最小的N，使得任何N个顶点的图一定包含某个子图G或它的补图。论文中研究彼得森图的拉姆齐数下界。"
-        },
-        {
-          "t": "彼得森图",
-          "d": "一个10个顶点、15条边的著名图，每个顶点连3条边，常用来举例。论文的目标就是求它的拉姆齐数。"
-        },
-        {
-          "t": "补图",
-          "d": "把原图中没连边的两个顶点连上边，连了边的去掉边，得到的新图。论文利用Sachs图自补的性质。"
-        },
-        {
-          "t": "子图",
-          "d": "从原图中选一些顶点和边构成的图。论文证明Sachs图不含彼得森图作为子图。"
-        },
-        {
-          "t": "自补图",
-          "d": "一个图和它的补图长得一模一样（同构）。Sachs图是21个顶点的自补图，这是证明的关键。"
-        },
-        {
-          "t": "下界",
-          "d": "一个数至少有多大。论文证明拉姆齐数至少22，即下界为22。"
-        },
-        {
-          "t": "上界",
-          "d": "一个数至多大。目前彼得森图拉姆齐数的上界未知，所以精确值还没确定。"
-        }
-      ],
-      "tags": [
-        "组合数学",
-        "拉姆齐理论",
-        "图论"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Dermot McCarthy"
-      ],
-      "abstract": "We prove that the Ramsey number of the Petersen graph is at least 22. This improves on the previously best-known lower bound of 19, due to Harborth and Krause from 2006. To establish our lower bound, we prove that the Sachs graph of order 21, which is self-complementary, does not contain a subgraph isomorphic to the Petersen graph.",
-      "url": "https://arxiv.org/abs/2612.06228",
-      "pdf": "https://arxiv.org/pdf/2612.06228v1"
-    },
-    {
-      "id": "2612.06242",
-      "field": "chem",
-      "source": "arXiv",
-      "source_label": "arXiv · cond-mat.mtrl-sci",
-      "published": "2026-12-03",
-      "title_en": "Electronic origins of Brillouin-zone sampling effects on potential-energy surfaces of defects in solids",
-      "title_zh": "缺陷计算中布里渊区采样如何影响能量面",
-      "one_liner": "研究发现，只在一个特殊k点采样会严重低估缺陷能量面的斜率，使电子俘获系数算错3到4个数量级。",
-      "why": "如果你对材料模拟或半导体缺陷感兴趣，这篇论文用具体例子展示了计算中一个常见简化可能带来巨大误差。它连接了课本中的能带概念和实际科研中的计算陷阱，能让你体会“近似”的代价。",
-      "sections": {
-        "background": "在材料科学中，第一性原理计算常用来预测缺陷行为，比如电子被缺陷俘获的速率。这类计算需要描述缺陷在不同原子位置下的能量，即势能面。但晶体是无限的，计算时只能选取有限的k点（倒空间中的采样点）来代表整个布里渊区。长期以来，很多计算只取Γ点（k=0）以节省时间，但这是否总是可靠？此前并不清楚。",
-        "method": "作者构建了一个简化的两态模型（缺陷态和导带态），解析地研究k点采样如何影响势能面。然后，他们用硒空位缺陷在Sb₂Se₃材料中做实际计算，比较了仅用Γ点和用偏离中心的k点得到的势能面，并计算了电子俘获系数。",
-        "finding": "他们发现两种机制：当缺陷态与导带耦合较强时，晶格位移会使缺陷态离域并继承导带的色散，导致Γ点采样低估势能面梯度。在硒空位例子中，Γ点采样甚至消除了两个势能面的交点，使俘获系数比用正确k点低3到4个数量级。在弱耦合时，不同k点下缺陷能级与导带交叉的构型不同，导致电子占据不同。",
-        "impact": "这项研究提醒人们，常规的Γ点采样可能严重误导缺陷动力学的预测，尤其是当缺陷态与导带耦合时。它可能促使计算材料学领域重新评估采样策略，提高缺陷计算的可靠性，对半导体器件模拟有潜在影响。"
-      },
-      "analogy": "就像用一张低分辨率照片找山路坡度：只拍一个点（Γ点）可能把陡坡拍成缓坡，导致你低估摔倒的风险。要准确判断坡度，得从多个角度拍。",
-      "terms": [
-        {
-          "t": "第一性原理计算",
-          "d": "从量子力学基本方程出发，不依赖经验参数预测材料性质的方法。本文用它计算缺陷的势能面，是研究的核心工具。"
-        },
-        {
-          "t": "势能面",
-          "d": "描述系统能量随原子位置变化的曲面。本文研究k点采样如何影响缺陷势能面的形状，尤其是斜率。"
-        },
-        {
-          "t": "布里渊区",
-          "d": "晶体中电子波矢（k点）的取值范围。本文讨论不同k点采样对计算结果的影响，强调Γ点可能不够。"
-        },
-        {
-          "t": "k点",
-          "d": "倒空间中的波矢采样点，用于近似积分。本文比较了Γ点（k=0）和偏离中心k点的效果，发现差异巨大。"
-        },
-        {
-          "t": "导带",
-          "d": "电子可以自由移动的高能带。本文中，缺陷态与导带的耦合导致势能面对k点敏感。"
-        },
-        {
-          "t": "缺陷态",
-          "d": "晶体缺陷（如空位）在禁带中引入的局部电子能级。本文关注缺陷态与导带的相互作用如何影响势能面。"
-        },
-        {
-          "t": "电子俘获系数",
-          "d": "描述缺陷捕获电子快慢的物理量。本文发现Γ点采样会使该系数低估3-4个数量级，凸显采样重要性。"
-        },
-        {
-          "t": "构型坐标图",
-          "d": "以原子位移为横轴、能量为纵轴的图，用于分析缺陷反应。本文中Γ点采样消除了势能面交点，影响俘获系数。"
-        }
-      ],
-      "tags": [
-        "计算材料学",
-        "缺陷物理",
-        "半导体"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": true,
-      "authors": [
-        "Shanshan Wang",
-        "Junjie Zhou",
-        "Menglin Huang",
-        "Shiyou Chen"
-      ],
-      "abstract": "First-principles calculations of defect dynamics in solids rely on accurate potential-energy surfaces (PESs) of defects away from equilibrium. Lattice displacements can change the relative energies of localized defect states and extended conduction-band (CB) states, making the electronic structure and PES sensitive to Brillouin-zone (BZ) sampling. Here, using a $k$-resolved two-state Hamiltonian, we identify two mechanisms underlying this sampling sensitivity. First, in the presence of finite coupling between the defect and CB states, lattice displacements that bring the defect level closer to the CB reduce the localization of the defect state and cause it to inherit the CB dispersion. This leads to substantial differences in the calculated PES even when the electronic occupations remain unchanged. In this regime, the widely used $Γ$-only sampling in regular defect calculations underestimates the gradient of the PES. We demonstrate this mechanism for electron capture at the selenium vacancy in Sb$_2$Se$_3$, where the underestimation of the PES by $Γ$-only sampling removes the intersection of the two PESs in the configuration-coordinate diagram, yielding a capture coefficient 3-4 orders of magnitude lower than that obtained using an off-center $k$-point. Second, in the weak-coupling regime, the defect level crosses the CB at different lattice configurations at different $k$ points. Different BZ samplings can thus lead to different electronic occupations despite the same nominal supercell charge. For the neutral nitrogen vacancy in GaN, we show that such occupation changes are accompanied by pronounced differences in the local lattice dynamics obtained from ab initio molecular dynamics simulations.",
-      "url": "https://arxiv.org/abs/2612.06242",
-      "pdf": "https://arxiv.org/pdf/2612.06242v1"
-    },
-    {
-      "id": "2612.06250",
-      "field": "bio",
-      "source": "arXiv",
-      "source_label": "arXiv · q-bio.QM",
-      "published": "2026-12-03",
-      "title_en": "A conservative scheme for the Nernst-Planck-Poisson equations with discontinuous coefficients for describing terminal processes in excitable cells",
-      "title_zh": "细胞膜电位变化的计算机模拟：离子如何流动",
-      "one_liner": "科学家建立了一个数值模型，模拟细胞膜内外四种离子（钾、有机阴离子、钠、氯）的分布和电位变化，特别关注有限细胞外空间下从生理平衡到病理平衡的转变。",
-      "why": "这篇论文和高中生物课本里“神经细胞静息电位和动作电位”直接相关。它用计算机模拟离子流动，能帮你理解为什么细胞膜通透性改变会导致电位变化，甚至不可逆的病理状态。内容具体，结论清楚，适合对生物电现象好奇的同学。",
-      "sections": {
-        "background": "细胞膜内外离子浓度差是神经和肌肉细胞产生电信号的基础。课本里讲静息电位和动作电位，但通常假设细胞外空间无限大，离子浓度不变。实际上，在脑组织等狭窄空间里，细胞外离子浓度会随神经元活动而改变，这可能影响细胞功能，甚至导致病理状态。但实验和理论都很难研究这种有限空间下的动态过程，因为需要同时追踪多种离子和电场，计算复杂。",
-        "method": "研究者建立了一个一维的数值模型，把细胞膜、细胞质和细胞外液分成不同区域，用能斯特-普朗克-泊松方程描述离子扩散和电场。他们特别设计了一种“守恒”的数值方法，确保离子不会凭空消失或产生，即使材料性质在边界处突变（比如膜和液体交界）。模型能模拟四种离子（钾、有机阴离子、钠、氯）的浓度和电位随时间变化，还能模拟膜通透性突然改变后的短期动态。",
-        "finding": "模型成功再现了生理平衡电位，并展示了当膜对某些离子的通透性不可逆改变时，离子浓度和电位如何显著变化，甚至进入病理平衡。由于采用了守恒方案，计算高效且准确，能捕捉到细胞外空间有限时离子浓度的累积效应。论文强调，这种“终末过程”（如不可逆的通透性改变）在以往模型中被忽略，但对理解病理机制很重要。",
-        "impact": "这个模型为研究细胞外空间受限时的电生理现象提供了工具，可能帮助理解癫痫、中风等疾病中离子失衡的机制。它也让课本知识更接近真实情况：细胞外离子浓度不是固定不变的。未来或许能用于设计实验或解释临床现象。"
-      },
-      "analogy": "就像在一个小房间里开加湿器，如果房间密闭，湿度会一直上升；如果房间有通风，湿度会稳定。细胞外空间有限时，离子就像水汽，不能无限稀释，浓度变化会影响整个系统的“气候”。",
-      "terms": [
-        {
-          "t": "静息电位",
-          "d": "细胞未受刺激时膜内外的电位差，通常内负外正，由离子浓度差和膜通透性决定。论文中模型能计算并展示其动态变化。"
-        },
-        {
-          "t": "动作电位",
-          "d": "细胞受刺激时膜电位快速反转再恢复的过程，是神经信号的基础。论文关注膜通透性改变如何影响电位，与动作电位机制相关。"
-        },
-        {
-          "t": "离子浓度",
-          "d": "单位体积内离子的数量，决定电位和扩散方向。论文追踪四种离子在细胞内外浓度的时空变化。"
-        },
-        {
-          "t": "膜通透性",
-          "d": "细胞膜允许特定离子通过的能力，由离子通道开闭控制。论文模拟通透性改变对离子分布和电位的影响。"
-        },
-        {
-          "t": "能斯特-普朗克-泊松方程",
-          "d": "描述离子在电场中扩散和迁移的方程组，用于计算离子浓度和电位。论文用其构建数值模型。"
-        },
-        {
-          "t": "数值模型",
-          "d": "用计算机近似求解数学方程的方法。论文建立一维模型模拟细胞膜电生理过程。"
-        },
-        {
-          "t": "守恒方案",
-          "d": "数值计算中保证物质总量不增不减的方法。论文采用它确保离子浓度计算准确。"
-        },
-        {
-          "t": "病理平衡",
-          "d": "偏离正常生理状态的稳定离子分布，可能导致细胞功能障碍。论文模拟了不可逆通透性改变后的病理平衡。"
-        }
-      ],
-      "tags": [
-        "神经科学",
-        "细胞生理",
-        "计算模型"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Andrey Zakharov"
-      ],
-      "abstract": "In this work a numerical electrodiffusion model of the cell membrane has been created. The model is used to study the dynamics of the spatial distribution of four ions in the intracellular and extracellular environment (potassium, organic anions, sodium, and chlorine) and corresponding electrical potential. The main attention is paid to the conservativeness of the numerical scheme required for the correct description of the transition between physiological and pathological equilibria in limited extracellular space conditions which remain poorly investigated both experimentally and theoretically. The created model provides high efficiency and accuracy due to the compactness of the numerical scheme and the choice of the optimal method of coupling flows at the interfaces (cytoplasm-membrane, membrane-extracellular medium) and at the outer boundaries of the simulated space. The conservation of matter in the system is achieved through the implementation of a balance-based approach for the Nernst-Planck-Poisson equations with discontinuous coefficients. The model allows calculating not only equilibrium potentials but also detailed dynamics of ion concentrations and potentials during short-term changes in membrane permeability for different ions. A distinctive feature of the created model is the ability to describe terminal processes like irreversible changes in membrane permeability which leads to significant alteration in ion concentrations both in the cytoplasm and in the extracellular space. The ability to model irreversible and long-lasting processes is a valuable addition to models of this kind. Thus, the proposed approach can be used as a tool for understanding experimental data obtained in the study of spreading depolarizations and negative ultraslow potentials observed during migraines, head injuries and ischemic processes in the brain.",
-      "url": "https://arxiv.org/abs/2612.06250",
-      "pdf": "https://arxiv.org/pdf/2612.06250v1"
-    },
-    {
-      "id": "2612.06264",
-      "field": "math",
-      "source": "arXiv",
-      "source_label": "arXiv · math.CO",
-      "published": "2026-12-03",
-      "title_en": "Lexicographic amplification for directed hypergraphs",
-      "title_zh": "有向超图放大定理解决多个拉姆齐问题",
-      "one_liner": "证明了一个有向超图的放大定理，并用它解决了关于拉姆齐数多项式增长的多个猜想，还否定了多色和定向的Erdős-Hajnal猜想。",
-      "why": "拉姆齐理论研究“无序中必然出现有序”的条件，是组合数学中最直观有趣的分支之一。这篇论文用统一的工具解决了多个长期未解的猜想，展现了数学中“一个定理解决一堆问题”的威力，适合对组合数学感兴趣的高中生。",
-      "sections": {
-        "background": "拉姆齐数R(H,n)表示：用两种颜色给完全图的边染色，使得要么出现一个红色H，要么出现一个蓝色n个点的完全图，所需的最少顶点数。通常R(H,n)随n增长很快，但某些H（如完全二分图）却只有多项式增长。之前数学家猜测了哪些H有多项式增长，但一直未能证明。类似地，Erdős-Hajnal猜想断言某些图中必然存在大的团或独立集，但多色和定向版本一直悬而未决。",
-        "method": "作者研究r-有向超图（每条边是r个不同顶点的有序元组），证明了“放大定理”：对于任意r≥3，存在任意大的r-有向超图，其独立数很小（亚多项式），但在每个小诱导子图上都与单个边的字典序幂一致。这个定理作为黑箱工具，被用来构造反例和证明猜想。",
-        "finding": "应用放大定理，作者证明了Conlon等人关于超图拉姆齐数多项式增长的猜想，以及He和Nie关于Erdős-Rogers函数的更强猜想；否定了至少三种颜色的多色Erdős-Hajnal猜想，并刻画了四种颜色以上所有成立的情形；还否定了有向Erdős-Hajnal猜想（即使对循环三角形也不成立）。",
-        "impact": "这项工作统一解决了许多分散的开放问题，展示了放大定理作为组合工具的威力。它可能改变人们对拉姆齐型问题的理解，并为后续研究提供新方法。"
-      },
-      "analogy": "就像找到一种“万能积木”，它本身很小，但拼出来的大结构却处处与小块积木相似，从而能同时解决多个关于大结构的问题。",
-      "terms": [
-        {
-          "t": "拉姆齐数",
-          "d": "R(H,n)是最小的N，使得任何N个顶点的完全图染红蓝两色，要么有红色H，要么有蓝色n点完全图。论文研究其多项式增长。"
-        },
-        {
-          "t": "有向超图",
-          "d": "每条边是r个不同顶点的有序元组，是超图的推广。论文的放大定理针对这种结构。"
-        },
-        {
-          "t": "独立数",
-          "d": "图中两两不相邻的顶点集合的最大大小。论文构造的图独立数很小（亚多项式）。"
-        },
-        {
-          "t": "字典序幂",
-          "d": "一种构造大图的方法，将小图按字典序组合。论文的放大定理与字典序幂在小范围一致。"
-        },
-        {
-          "t": "Erdős-Hajnal猜想",
-          "d": "断言不含某类诱导子图的图必有大的团或独立集。论文否定了其多色和定向版本。"
-        },
-        {
-          "t": "Erdős-Rogers函数",
-          "d": "拉姆齐数的一种推广，研究超图中独立集的大小。论文证明了其多项式增长的刻画。"
-        }
-      ],
-      "tags": [
-        "组合数学",
-        "拉姆齐理论",
-        "超图"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": true,
-      "authors": [
-        "Sepehr Hajebi"
-      ],
-      "abstract": "An $r$-digraph consists of finitely many vertices and arcs, where each arc is an ordered $r$-tuple of pairwise distinct vertices. We prove an amplification theorem for $r$-digraphs, asserting (roughly) that for every integer $r\\geq 3$, there are arbitrarily large $r$-digraphs with subpolynomial independence number that agree with lexicographic powers of a single arc on every small subdigraph (whereas each such power as a whole has polynomial-size independent sets -- hence the \"amplification\"). This innocent-looking theorem, applied as a black box, resolves a number of open problems concerning polynomial growth of variants of Ramsey numbers; namely, it yields: (1) A proof of a conjecture due to Conlon, Fox, Gunby, He, Mubayi, Suk, Verstraëte, and Yu that characterizes, for each $r\\geq 3$, the $r$-uniform hypergraphs $H$ for which the off-diagonal Ramsey number $R(H,n)$ is polynomial in $n$, and in fact a proof of a stronger conjecture due to He and Nie that characterizes polynomial growth of hypergraph Erdős-Rogers functions for all uniformities $r\\geq 3$; (2) A disproof of the multicolor Erdős-Hajnal conjecture for every number of colors at least three, along with a characterization of all true instances for every number of colors at least four; and (3) A disproof of the directed Erdős-Hajnal conjecture due to Harutyunyan, McDiarmid, and Puig i Surroca (already for the cyclic triangle), and of a stronger conjecture due to Harutyunyan, Le, Newman, and Thomassé, that the dichromatic number of digraphs with no cyclic triangle is polynomially bounded by their independence number.",
-      "url": "https://arxiv.org/abs/2612.06264",
-      "pdf": "https://arxiv.org/pdf/2612.06264v1"
-    },
-    {
-      "id": "2612.06271",
-      "field": "math",
-      "source": "arXiv",
-      "source_label": "arXiv · math.AC",
-      "published": "2026-12-03",
-      "title_en": "Regularity of intermediate ideals between powers of edge ideals",
-      "title_zh": "边理想中间理想的正则性可以无界增长",
-      "one_liner": "否定了Minh和Vu的猜想：在边理想的幂上添加符号幂的生成元，其Castelnuovo-Mumford正则性可以无界增加，甚至在6个顶点的图上。",
-      "why": "这是交换代数与组合数学交叉的经典问题，研究代数对象（理想）的正则性——一个衡量复杂度的指标。论文用简单的图构造出反例，展示了猜想如何被推翻，适合对代数或组合感兴趣的高中生体会数学研究的严谨与意外。",
-      "sections": {
-        "background": "边理想I由图的边对应的单项式生成。它的幂I^q、积分闭包和符号幂I^{(q)}是三种相关的理想。Minh和Vu猜想：在I^q上添加I^{(q)}的极小生成元，不会改变Castelnuovo-Mumford正则性（一个衡量理想复杂度的整数）。这个猜想如果成立，将简化许多计算，但此前只有部分情况被验证。",
-        "method": "作者通过一个“转移公式”：在一类图上，I^q、积分闭包和符号幂的正则性都是2q，此时中间理想的正则性可以用叶子变量上的任意等生成单项式理想的正则性来表示。他们利用这个公式构造反例，并计算了第二类图上所有中间理想的正则性。",
-        "finding": "他们发现正则性可以无界增加，甚至在只有6个顶点的固定图上（这是最少的可能顶点数）。具体给出了8个顶点上q=5的反例，以及一个只在特征2下失败的反例。还证明了Minh和Vu关于积分闭包的刚性定理中q≤4的范围是 sharp 的，并证明了对于团的不交并，刚性成立。",
-        "impact": "这推翻了一个自然猜想，说明中间理想的正则性行为比预想的复杂。结果可能促使人们重新审视相关猜想，并寻找更精细的条件。"
-      },
-      "analogy": "就像以为往汤里加一点调料不会改变味道，结果却发现加某种调料后味道完全变了，而且加得越多变得越厉害。",
-      "terms": [
-        {
-          "t": "边理想",
-          "d": "由图的边对应的单项式生成的理想，是交换代数中研究图与代数关系的桥梁。论文研究其幂和符号幂。"
-        },
-        {
-          "t": "Castelnuovo-Mumford正则性",
-          "d": "衡量理想复杂度的整数，粗略说就是生成元的最大次数。论文证明它可以无界增加。"
-        },
-        {
-          "t": "符号幂",
-          "d": "理想I^{(q)}由所有在I的极小素理想处赋值至少q的多项式组成，比普通幂I^q大。论文研究其生成元。"
-        },
-        {
-          "t": "中间理想",
-          "d": "在I^q和I^{(q)}之间添加部分生成元得到的理想。论文研究其正则性。"
-        },
-        {
-          "t": "积分闭包",
-          "d": "理想I的积分闭包是所有满足某个整系数方程的多项式集合，介于I和其符号幂之间。论文涉及它。"
-        },
-        {
-          "t": "特征2",
-          "d": "指系数域的特征为2，即1+1=0。论文构造了一个只在特征2下失败的反例。"
-        }
-      ],
-      "tags": [
-        "交换代数",
-        "组合数学",
-        "理想理论"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "L. A. Dupont García",
-        "J. Martínez-Bernal"
-      ],
-      "abstract": "Minh and Vu conjectured that adjoining minimal generators of the symbolic power $I^{(q)}$ to the power $I^q$ of an edge ideal $I$ does not change the Castelnuovo--Mumford regularity. We disprove this conjecture: the regularity can increase by an unbounded amount, even on a fixed graph with six vertices, the fewest possible. The examples come from a transfer formula: on a family of graphs for which $I^q$, $\\overline{I^q}$ and $I^{(q)}$ all have regularity $2q$, it expresses the regularity of an intermediate ideal through that of an arbitrary equigenerated monomial ideal in the leaf variables. This yields a counterexample with $q=5$ on eight vertices, and one that fails only in characteristic two. For a second family of graphs we compute the regularity of every ideal obtained by adjoining minimal generators of $\\overline{I^q}$ to $I^q$, which shows that the range $q\\le4$ in the rigidity theorem of Minh and Vu for integral closures is sharp. In contrast, we prove rigidity for disjoint unions of cliques.",
-      "url": "https://arxiv.org/abs/2612.06271",
-      "pdf": "https://arxiv.org/pdf/2612.06271v1"
-    },
-    {
-      "id": "2612.06277",
-      "field": "chip",
-      "source": "arXiv",
-      "source_label": "arXiv · quant-ph",
-      "published": "2026-12-03",
-      "title_en": "Extracting interfacial defect densities in Si/SiGe spin-qubit structures using bias cooling",
-      "title_zh": "用偏压冷却测出硅量子点界面的缺陷密度",
-      "one_liner": "提出一种原位方法，通过不同栅压冷却后测量量子阱开启电压的偏移，提取 Si/SiGe 自旋量子点结构的界面缺陷密度。",
-      "why": "量子计算机是下一代计算硬件的大热门，硅基自旋量子点因为和现有芯片工艺兼容而受关注。但界面缺陷会带来噪声和电压漂移，这篇论文给出一种简单测量缺陷的办法，和高中物理里的电容、晶体管特性有联系。",
-      "sections": {
-        "background": "Si/SiGe 自旋量子点用硅量子阱中的电子自旋编码量子比特，但界面陷阱会俘获电荷，导致工作电压漂移、迟滞和电荷噪声，降低量子比特性能。传统陷阱谱技术很难直接用于低温下无掺杂的积累型异质结，因此需要一种能在实际器件上原位测量界面缺陷密度的方法。",
-        "method": "作者在降温过程中给栅极施加不同偏压，使界面陷阱填充状态不同，然后测量量子阱的开启电压。开启电压的偏移量反映了被填充的陷阱数量，据此提取能量相关的界面陷阱密度。他们用模拟验证了方案，并测量了 Si/SiGe 场效应晶体管退火前后的缺陷密度差异。",
-        "finding": "该方法能定量给出界面陷阱密度随能量的变化，并检测到退火后缺陷密度降低。模拟与实验趋势一致，说明偏压冷却确实能改变陷阱填充并反映在开启电压上。论文没有给出具体数值对比，但强调该协议适用于低温下无掺杂积累型结构。",
-        "impact": "这为量子点器件的工艺优化提供了一个简单、原位的诊断工具，帮助工程师判断退火或界面处理是否有效。如果推广开来，可能加速硅基量子比特的良率提升，但还需要在更多器件上验证。"
-      },
-      "analogy": "就像检查海绵里藏了多少水：先在不同压力下让海绵吸水，再松开看它恢复原状需要多大力，从而推算藏水量。偏压冷却就是改变压力，开启电压就是恢复力。",
-      "terms": [
-        {
-          "t": "自旋量子点",
-          "d": "用半导体中电子自旋作为量子比特的器件。论文研究其 Si/SiGe 结构中的界面缺陷问题。"
-        },
-        {
-          "t": "界面陷阱",
-          "d": "材料界面处能俘获电荷的缺陷态。论文要测量的就是它的密度，因为它会引入噪声和电压漂移。"
-        },
-        {
-          "t": "量子阱",
-          "d": "能限制电子运动的薄层结构。论文通过测量量子阱的开启电压来推断陷阱填充情况。"
-        },
-        {
-          "t": "积累型异质结",
-          "d": "不加掺杂、靠栅压积累电子的半导体异质结构。论文的方法专门针对这种低温器件。"
-        },
-        {
-          "t": "开启电压",
-          "d": "使量子阱中开始出现导电电子的栅压。论文测量不同偏压冷却后开启电压的偏移。"
-        },
-        {
-          "t": "迟滞",
-          "d": "器件特性随电压扫描方向不同而漂移的现象。论文指出界面陷阱是造成迟滞的原因之一。"
-        },
-        {
-          "t": "退火",
-          "d": "加热材料以修复缺陷的工艺。论文对比退火前后缺陷密度，验证测量方法有效。"
-        }
-      ],
-      "tags": [
-        "量子计算",
-        "硅量子点",
-        "界面缺陷"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "Habitamu Y. Walelign",
-        "Lokendra S. Dhami",
-        "John M. Nichol"
-      ],
-      "abstract": "In Si/SiGe spin-qubit heterostructures, interface traps can shift operating voltages, generate hysteresis, and may contribute to charge noise. However, established trap-spectroscopy techniques are difficult to apply directly to undoped accumulation-mode heterostructures at cryogenic temperatures. Here, we introduce an in situ method for determining the energy-dependent interface-trap density in Si/SiGe spin-qubit structures based on measuring shifts in the quantum-well turn-on voltage after cooling under different gate biases. We validate our protocol both in simulation and by measuring the difference in interface defect density of a Si/SiGe field-effect transistor before and after annealing.",
-      "url": "https://arxiv.org/abs/2612.06277",
-      "pdf": "https://arxiv.org/pdf/2612.06277v1"
-    },
-    {
-      "id": "2612.06281",
-      "field": "bio",
-      "source": "arXiv",
-      "source_label": "arXiv · q-bio.NC",
-      "published": "2026-12-03",
-      "title_en": "A dynamical systems theory of reward-modulated learning in linear recurrent networks",
-      "title_zh": "循环神经网络中稀疏奖励学习的动力学理论",
-      "one_liner": "研究者用动力系统理论分析了线性循环网络在稀疏奖励下的学习过程，发现学习速度由学生和教师网络的时间响应决定，循环连接可能加速或延迟学习，取决于两者的对齐程度。",
-      "why": "这篇论文探讨人工智能学习中的“奖励稀疏”问题——就像考试只有最后总分，没有步骤分。它用数学理论解释为什么有些网络学得快，有些卡住。对喜欢数学和AI的同学，能看到课本里的矩阵和特征值如何描述学习过程。",
-      "sections": {
-        "background": "在强化学习中，智能体通过奖励学习，但奖励往往稀疏（比如只在任务成功时给分）。循环神经网络（RNN）有内部记忆，能处理序列，但稀疏奖励下的学习动态不清楚。以往研究多关注算法，缺乏理论理解循环连接如何影响学习。这篇论文用简化的线性网络和教师-学生框架，从动力学角度分析。",
-        "method": "他们设定一个“教师”网络产生目标输出，一个“学生”网络学习。学生用线性化的REINFORCE规则（一种基于奖励梯度的算法）更新权重。由于网络是线性的，轨迹服从高斯分布。他们用传递算子的主特征值刻画奖励概率随回合长度指数衰减，并分析学生和教师时间响应的对齐如何影响奖励可得性。",
-        "finding": "研究发现，循环连接引入时间相关性，使奖励概率成为高斯持续性问题。当学生和教师的时间响应对齐时，奖励更易获得，学习加速；不对齐时，奖励稀少，学习延迟。在奖励受限区域，逃离平台期的时间随回合长度指数增长。这解释了循环网络在稀疏奖励下学习快慢的机制。",
-        "impact": "这项理论工作为理解循环网络在稀疏奖励下的学习提供了定量框架，可能启发更好的训练策略。虽然模型是线性的，但揭示了时间对齐的重要性，对设计AI学习算法有参考价值。"
-      },
-      "analogy": "就像两个人跳舞，如果步调一致（时间响应对齐），很容易配合；如果各跳各的，就很难踩到点。奖励就像音乐节拍，对齐了才能跟上。",
-      "terms": [
-        {
-          "t": "循环神经网络（RNN）",
-          "d": "一种有内部反馈连接的神经网络，能处理序列数据。论文研究线性RNN的学习动态。"
-        },
-        {
-          "t": "稀疏奖励",
-          "d": "只在少数时刻给出奖励信号的学习设定。论文分析这种条件下学习为何困难。"
-        },
-        {
-          "t": "REINFORCE规则",
-          "d": "一种基于策略梯度的强化学习算法。论文使用其线性化版本更新网络权重。"
-        },
-        {
-          "t": "教师-学生框架",
-          "d": "一个网络（教师）产生目标，另一个（学生）学习模仿。论文用此框架分析学习过程。"
-        },
-        {
-          "t": "传递算子",
-          "d": "描述系统状态如何随时间演化的数学对象。论文用其主特征值刻画奖励概率的衰减。"
-        },
-        {
-          "t": "特征值",
-          "d": "矩阵的一个数值，表示变换的缩放因子。论文中主特征值决定奖励概率的指数衰减率。"
-        },
-        {
-          "t": "高斯分布",
-          "d": "常见的钟形曲线概率分布。论文中网络轨迹的联合统计服从高斯分布。"
-        },
-        {
-          "t": "平台期",
-          "d": "学习中奖励长期不提升的阶段。论文研究如何逃离稀疏奖励导致的平台期。"
-        }
-      ],
-      "tags": [
-        "计算神经科学",
-        "强化学习",
-        "动力系统"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Dimitra Maoutsa"
-      ],
-      "abstract": "We study how recurrence shapes sparse-reward learning in linear recurrent networks trained with a linearised REINFORCE rule in a high-dimensional teacher-student setting. We show that learning is governed by the temporal responses of the student and teacher, which determine the joint Gaussian statistics of their trajectories. Recurrence introduces temporal correlations, making the probability of receiving a reward a Gaussian persistence problem. We characterise its exponential decay with episode length through the dominant eigenvalue of a transfer operator, and show that recurrence can either increase or decrease reward availability depending on the alignment of temporal responses between teacher and student. These changes in trajectory statistics can accelerate or delay escape from sparse-reward plateaus, while in a reward-limited regime plateau-escape times grow exponentially with episode length. Our results provide a quantitative theory of how recurrent connectivity and sparse reward interact during learning.",
-      "url": "https://arxiv.org/abs/2612.06281",
-      "pdf": "https://arxiv.org/pdf/2612.06281v1"
-    },
-    {
-      "id": "2612.06282",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · astro-ph.CO",
-      "published": "2026-12-03",
-      "title_en": "Tracing baryons with kinematic Sunyaev-Zel'dovich effect and Fast Radio Bursts",
-      "title_zh": "用快速射电暴和宇宙微波背景追踪宇宙中的普通物质",
-      "one_liner": "结合运动学Sunyaev-Zel'dovich效应和快速射电暴的色散量，可以互补地绘制宇宙中重子物质在不同尺度上的分布。",
-      "why": "宇宙中普通物质（重子）的分布是理解星系形成和宇宙演化的关键，但很难直接看到。这篇论文用两种天文观测手段互补，像拼图一样还原重子地图，能让高中生体会到多信使天文学的魅力。",
-      "sections": {
-        "background": "宇宙中的重子物质（质子、中子等）大约有一半以稀薄气体形式存在于星系之间，很难直接观测。运动学Sunyaev-Zel'dovich效应（kSZ）通过宇宙微波背景光子被运动电子散射来探测电子密度，但信号弱且主要对小尺度敏感。快速射电暴（FRB）的色散量（DM）能直接测量视线方向上的电子总数，但样本少且噪声大。两者各有局限，此前缺乏系统比较和联合分析。",
-        "method": "作者用理论模型预测未来Simons Observatory的kSZ观测和不同数量（10^2到10^5个）及噪声水平的FRB样本，与DESI等大型星系巡天做交叉关联。他们在实空间计算光学深度τ在星系位置上的堆叠信号，在傅里叶空间计算角交叉功率谱C_ℓ^{τg}，比较两种探针在不同尺度和不同红移星系样本上的约束能力。",
-        "finding": "对于大多数配置，kSZ在小尺度上表现更好，而FRB在大尺度上以及与低红移星系样本的交叉关联中给出更紧的约束。两者结合可以覆盖从星系内部到宇宙大尺度结构的广泛尺度，并适用于不同星系族群。例如，FRB数量达到10^4以上时，大尺度约束显著改善。",
-        "impact": "这项研究为未来联合使用kSZ和FRB绘制重子分布提供了路线图，可能帮助解决“失踪重子”问题，并改进对宇宙学参数的测量。随着FRB巡天（如CHIME、SKA）和CMB实验（如Simons Observatory）的推进，这种互补策略有望成为标准工具。"
-      },
-      "analogy": "就像用两种不同的地图应用找路：一个擅长显示小街小巷（kSZ），另一个擅长显示高速公路（FRB），合起来才能既看到细节又看到全局。",
-      "terms": [
-        {
-          "t": "重子物质",
-          "d": "构成恒星、行星和气体的普通物质（质子、中子等），不包括暗物质和暗能量。论文研究如何绘制其在宇宙中的分布。"
-        },
-        {
-          "t": "运动学Sunyaev-Zel'dovich效应（kSZ）",
-          "d": "宇宙微波背景光子被运动中的自由电子散射，产生微小的温度涨落。论文用它来探测星系团和宇宙大尺度结构中的电子密度。"
-        },
-        {
-          "t": "快速射电暴（FRB）",
-          "d": "来自宇宙深处的短暂射电脉冲，其色散量可测量视线方向上的电子总数。论文用FRB样本作为重子分布的探针。"
-        },
-        {
-          "t": "色散量（DM）",
-          "d": "射电信号在不同频率到达时间不同，由此推算出的视线方向电子柱密度。论文用它来约束大尺度上的重子分布。"
-        },
-        {
-          "t": "交叉关联",
-          "d": "将两种不同观测（如kSZ和星系位置）进行统计相关分析，以提取共同信号。论文用此方法比较kSZ和FRB的约束能力。"
-        },
-        {
-          "t": "光学深度（τ）",
-          "d": "光子被散射的概率度量，与电子密度沿视线积分有关。论文在实空间堆叠星系位置上的τ信号。"
-        },
-        {
-          "t": "角交叉功率谱（C_ℓ^{τg}）",
-          "d": "描述光学深度τ和星系密度g在球面谐空间中的相关强度。论文在傅里叶空间用它来 forecast 约束。"
-        },
-        {
-          "t": "DESI",
-          "d": "暗能量光谱仪，正在进行的大规模星系红移巡天。论文用其星系样本作为交叉关联的基准。"
-        }
-      ],
-      "tags": [
-        "宇宙学",
-        "重子分布",
-        "多信使天文"
-      ],
-      "difficulty": 2,
-      "minutes": 4,
-      "pick": true,
-      "authors": [
-        "Alina Sabyr",
-        "Simone Ferraro",
-        "Boryana Hadzhiyska"
-      ],
-      "abstract": "Kinematic Sunyaev-Zel'dovich effect (kSZ) and dispersion measure (DM) of Fast Radio Bursts (FRBs) are direct probes of the electron density in the Universe. In this work, we study their complementarity in mapping the distribution of baryons via cross-correlations in real and Fourier spaces with Large Scale Structure surveys such as the Dark Energy Spectroscopic Instrument (DESI). In particular, we consider future kSZ constraints from Simons Observatory and different scenarios for localized FRB samples: N$^{\\rm tot}_{\\rm FRB}=10^{2}/10^{3}/10^{4}/10^{5}$ and noise levels $σ_{\\rm FRB}=100/200/300$ pc/cm$^{3}$, corresponding to current catalogs and upcoming observations from dedicated surveys. We compute forecasts on optical depth, $τ$, stacked on positions of galaxies in real space and, equivalently, on the angular cross-power spectrum $C_{\\ell}^{τg}$ in Fourier space. We find that for most configurations studied, kSZ performs better on small scales, while FRBs provide tighter constraints on large scales and in cross-correlations with low-$z$ galaxy samples. Together they allow the mapping of baryons across a wide range of scales and galaxy populations.",
-      "url": "https://arxiv.org/abs/2612.06282",
-      "pdf": "https://arxiv.org/pdf/2612.06282v1"
-    },
-    {
-      "id": "2612.06286",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · quant-ph",
-      "published": "2026-12-03",
-      "title_en": "Local ground-state stability under distant perturbations and weak errors in long-range quantum systems",
-      "title_zh": "长程量子系统中局域基态的稳定性",
-      "one_liner": "论文证明了一类长程量子自旋系统的基态对远处扰动和弱误差具有多项式稳定性，且界限与系统体积无关。",
-      "why": "量子系统不可避免地存在误差和扰动，理解基态是否稳定对量子计算和凝聚态物理都很重要。这篇论文给出了数学上严格的稳定性证明，虽然理论性较强，但能让学生了解物理学家如何用数学工具研究量子系统的鲁棒性。",
-      "sections": {
-        "background": "在量子多体系统中，基态的性质通常对局部扰动稳定，但长程相互作用可能破坏这种稳定性。此前的研究多关注短程相互作用，对于长程系统，尤其是幂律衰减的相互作用，稳定性界限尚不清楚。此外，实际系统中存在弱误差，需要定量理解误差如何影响基态。",
-        "method": "论文研究无阻挫哈密顿量（基态是乘积态或类似）且相互作用按幂律衰减的系统。他们证明，在定量可逆性、局域能量控制和边界控制条件下，局域基态测量对远处扰动的响应是多项式小的。对于具有乘积基态和均匀 onsite 激发 gap 的正相互作用，他们得到与扰动强度和支撑大小无关的界限。这些界限在衰减指数α>2D（D为空间维度）时成立，并扩展到有限深度局域幺正电路。",
-        "finding": "他们证明了在α>2D时，基态对远处扰动的响应按距离多项式衰减，且界限与系统体积无关。如果每个格点的总配对耦合均匀小于 onsite gap，则得到改进的距离和误差指数，包括对弱误差强度的线性依赖。匹配例子表明这些指数在该类中是最优的。所有界限也适用于能量接近扰动基态能量的态，且不需要扰动后的谱隙或带隙插值。",
-        "impact": "这项工作为长程量子系统的稳定性提供了严格的理论基础，可能对量子计算中的误差容忍和凝聚态系统中的鲁棒性研究产生影响。它表明即使没有谱隙，基态也可能稳定，这拓宽了稳定性的条件。"
-      },
-      "analogy": "就像一个大班级，如果每个学生只和附近的人说话，那么远处同学的吵闹对你影响很小；即使有人偶尔小声说话，整体秩序也能保持。",
-      "terms": [
-        {
-          "t": "基态",
-          "d": "量子系统能量最低的状态。本文研究基态对扰动的稳定性。"
-        },
-        {
-          "t": "长程相互作用",
-          "d": "粒子间作用力随距离按幂律衰减，而不是指数衰减。本文研究这种系统中的稳定性。"
-        },
-        {
-          "t": "无阻挫哈密顿量",
-          "d": "基态可以同时最小化每个局部项的能量。本文的稳定性证明针对这类系统。"
-        },
-        {
-          "t": "幂律衰减",
-          "d": "相互作用强度随距离按距离的负幂次减小。本文要求衰减指数α>2D。"
-        },
-        {
-          "t": "谱隙",
-          "d": "基态与第一激发态之间的能量差。本文的界限不需要谱隙假设。"
-        },
-        {
-          "t": "局域测量",
-          "d": "只涉及少数粒子的测量。本文研究局域测量对远处扰动的响应。"
-        },
-        {
-          "t": "幺正电路",
-          "d": "由幺正门组成的量子电路，保持概率守恒。本文的结果扩展到有限深度局域幺正电路。"
-        }
-      ],
-      "tags": [
-        "量子多体",
-        "稳定性",
-        "长程相互作用"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Ángela Capel",
-        "Tim Möbus",
-        "Kai Schmidt-Brauns"
-      ],
-      "abstract": "We study how local ground-state measurements respond to distant perturbations and weak errors acting throughout a quantum spin system. For frustration-free Hamiltonians with sufficiently fast power-law decay, we prove polynomial stability under quantitative invertibility, local energy control and boundary control. For positive interactions sharing a product ground state with a uniform on-site excitation gap, we obtain bounds independent of the strength and support size of strictly supported distant perturbations. These bounds hold for decay exponent $α>2D$ in dimension $D$, at arbitrary fixed background coupling, and extend to finite-depth local unitary circuit images. If the total pair coupling per site is uniformly smaller than the on-site gap in the product representation, we obtain improved distance and error exponents, including linear dependence on the weak-error strength. Matching examples show that these exponents are optimal within this class. All bounds are uniform in volume and also apply to states whose energy is close to the perturbed ground-state energy. Neither a perturbed spectral gap nor a gapped interpolation is required. Applications include polarized long-range ferromagnets and entangled cluster ground states.",
-      "url": "https://arxiv.org/abs/2612.06286",
-      "pdf": "https://arxiv.org/pdf/2612.06286v1"
-    },
-    {
-      "id": "2612.06288",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · quant-ph",
-      "published": "2026-12-03",
-      "title_en": "Universality of Entanglement Purification",
-      "title_zh": "纠缠纯化协议的普适性：多数情况下无法保证输出保真度不低于所有输入",
-      "one_liner": "系统研究了纠缠纯化协议能否普适地保证输出态保真度不低于所有输入态，发现对于大多数目标态和操作设置，非平凡普适协议不存在。",
-      "why": "纠缠纯化是量子中继和容错量子计算的基础步骤，但实际中多个输入纠缠态的噪声可能不同。这篇论文回答了“能否保证纯化后不比任何输入差”这个自然问题，结论出人意料，能让学生体会量子信息中的严格限制。",
-      "sections": {
-        "background": "纠缠纯化协议（EPP）将多个含噪纠缠态转化为少数更纯的纠缠态，是量子信息处理的关键。通常假设所有输入态相同，但现实中噪声可能异质。一个自然的问题是：是否存在普适EPP，保证成功输出的保真度不低于所有输入态？此前只有针对两比特贝尔态的部分否定结果，缺乏对任意维度、任意目标态和多种操作设置的完整分析。",
-        "method": "作者在任意局部维度的qudit上，考虑任意纯纠缠目标态和保真度高于任意高阈值的任意噪声，在多种操作设置下（不同信息可用性和催化）系统检验普适EPP的存在性。他们还将结果推广到n-to-k EPP，并定义有效成功输出保真度为k个输出联合保真度的k次根。",
-        "finding": "他们排除了非平凡的可分离（SEP）普适EPP在多种自然操作设置下的存在性。例外仅当目标态的单方约化态秩亏且已知最佳输入，或混合催化剂仅需在成功时保持边缘态。对于n-to-k EPP，k>1消除了单输出EPP的非平凡例外。对于任意纯目标态，某些设置下仍存在普适协议。",
-        "impact": "这一结果明确了纠缠纯化的根本限制，提示实际协议需要针对输入异质性设计，或依赖额外信息。它可能影响量子中继和网络中的资源态制备策略，并推动对更广义纯化协议的研究。"
-      },
-      "analogy": "就像用多个有不同瑕疵的苹果榨汁，想保证混合果汁不比任何一个苹果差。如果苹果瑕疵各异，不加挑选地混合可能反而更差；只有知道哪个苹果最好，或者允许使用催化剂，才能有保证。",
-      "terms": [
-        {
-          "t": "纠缠纯化协议（EPP）",
-          "d": "从多个含噪纠缠态中提取少数更纯纠缠态的过程。论文研究其能否普适地保证输出质量。"
-        },
-        {
-          "t": "保真度",
-          "d": "衡量量子态与目标态接近程度的量，0到1之间。论文要求输出保真度不低于所有输入态。"
-        },
-        {
-          "t": "qudit",
-          "d": "局部维度为d的量子系统，d=2时即量子比特。论文考虑任意维度的qudit。"
-        },
-        {
-          "t": "可分离（SEP）协议",
-          "d": "不利用纠缠的操作，仅通过局部操作和经典通信实现。论文排除了非平凡的SEP普适EPP。"
-        },
-        {
-          "t": "催化剂",
-          "d": "在协议中辅助但不被消耗的量子态。论文考虑混合催化剂仅需边缘保持的例外情况。"
-        },
-        {
-          "t": "秩亏约化态",
-          "d": "单方约化密度矩阵不满秩，意味着该方处于低维子空间。论文发现这是例外出现的条件之一。"
-        },
-        {
-          "t": "n-to-k EPP",
-          "d": "将n个输入态纯化为k个输出态的协议。论文推广了结果并发现k>1消除例外。"
-        }
-      ],
-      "tags": [
-        "量子信息",
-        "纠缠纯化",
-        "量子协议"
-      ],
-      "difficulty": 3,
-      "minutes": 5,
-      "pick": false,
-      "authors": [
-        "Allen Zang",
-        "Xinan Chen",
-        "Eric Chitambar",
-        "Martin Suchara",
-        "Tian Zhong"
-      ],
-      "abstract": "Entanglement purification protocols (EPPs) transform multiple noisy entangled states into fewer less noisy ones. EPPs are thus an essential primitive for resource state preparation in fault-tolerant quantum information processing. Although commonly assumed, identical copies of noisy input state is almost never justified in reality. The potential heterogeneity among the multiple input states poses a natural and important question: can EPPs guarantee that the successful output state always has no lower fidelity than all input states, i.e. can EPPs be universal? Despite the importance, only partial no-go results were known for EPPs of 2-qubit Bell states. Here, we completely examine all pure entangled target states defined on an arbitrary number of qudits of arbitrary local dimension, under arbitrary noise but with fidelity above an arbitrarily high threshold. We rule out nontrivial separable (SEP) universal EPPs under multiple natural operational settings characterized by different levels of available information and catalysis. Exceptions exist only when the target state has a rank-deficient one-party reduced state and the best input is known, or when a mixed catalyst only needs marginal preservation on success. We further generalize to $n$-to-$k$ EPPs and the effective successful output fidelity is given by the $k$-th root of the joint fidelity of the $k$ outputs, and $k>1$ eliminates the nontrivial exceptions for one-output EPPs. In contrast, for arbitrary pure target state and $n\\ge 2,k\\ge 1$, there always exist completely positive partial transpose-preserving (PPT) universal EPPs, as long as the input states have sufficiently high fidelity.",
-      "url": "https://arxiv.org/abs/2612.06288",
-      "pdf": "https://arxiv.org/pdf/2612.06288v1"
-    },
-    {
-      "id": "2612.06295",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · hep-th",
-      "published": "2026-12-03",
-      "title_en": "A Landscape from a Polytope: One Million Candidate de Sitter Vacua",
-      "title_zh": "百万个候选德西特真空：弦论景观的新构造",
-      "one_liner": "研究者在弦论中构造了超过一百万个候选德西特真空，克服了通量量子化障碍，为宇宙加速膨胀提供了更多模型。",
-      "why": "德西特真空是描述宇宙加速膨胀的时空，与暗能量有关。这篇论文在弦论框架下构造了大量候选真空，展示了理论物理如何用数学工具探索宇宙的可能形态。虽然内容较深，但能让学生感受到宇宙学与弦论的联系。",
-      "sections": {
-        "background": "弦论试图统一引力和量子力学，但存在大量可能的真空态，称为“景观”。德西特真空是其中一种，对应宇宙加速膨胀。然而，构造德西特真空面临技术困难，比如三形式通量的狄拉克量子化条件可能禁止某些通量，除非引入特殊结构来抵消异常。此前的研究尚未系统解决这一障碍。",
-        "method": "论文首先处理三形式通量的模2障碍：奇数通量量子化会导致不一致，除非有奇异 orientifold 平面抵消异常。他们提出在七维膜上引入补偿丛，其扭曲可以抵消奇数通量引起的异常。然后构造卡拉比-丘 orientifold，并选择量子化通量，用特定的PSO(8)补偿丛抵消异常。接着提出一种更一般的微扰平坦真空拟设，产生近简并的通量真空景观。最后，结合Klebanov-Strassler throat和反D3膜，实现上浮到亚稳德西特真空。",
-        "finding": "他们成功构造了1,159,086个候选德西特真空，在α'和g_s展开的领头阶。't Hooft耦合g_s M达到约3.45，表明α'展开的控制较好。这些真空具有近简并的能标，微观相对间距很小。通过反D3膜的 supersymmetry breaking 能量，实现了上浮。这是首次大规模构造此类真空，为弦论景观提供了新基础。",
-        "impact": "这项工作为弦论中德西特真空的构造提供了新方法，可能帮助理解宇宙加速膨胀的微观起源。但这些都是候选真空，是否与真实宇宙对应尚不清楚。它展示了数学物理在探索宇宙学问题中的力量。"
-      },
-      "analogy": "就像在一个巨大的迷宫中寻找出口，以前很多路被堵住了，现在他们找到了一种方法打通这些路，一下子发现了一百多万个可能的出口。",
-      "terms": [
-        {
-          "t": "德西特真空",
-          "d": "一种时空解，对应宇宙加速膨胀，与暗能量有关。本文构造了大量候选德西特真空。"
-        },
-        {
-          "t": "弦论景观",
-          "d": "弦论中大量可能的真空态集合。本文在景观中寻找德西特真空。"
-        },
-        {
-          "t": "通量量子化",
-          "d": "弦论中某些场必须取量子化值，类似电荷量子化。本文处理三形式通量的量子化障碍。"
-        },
-        {
-          "t": "orientifold 平面",
-          "d": "弦论中的一种空间结构，可以抵消异常。本文用七维膜和 orientifold 平面构造模型。"
-        },
-        {
-          "t": "卡拉比-丘流形",
-          "d": "弦论中紧致化额外维度的空间。本文构造卡拉比-丘 orientifold。"
-        },
-        {
-          "t": "反D3膜",
-          "d": "一种弦论中的膜，用于打破超对称并上浮真空能量。本文用它实现德西特真空。"
-        },
-        {
-          "t": "'t Hooft耦合",
-          "d": "衡量规范理论耦合强度的参数，g_s M。本文中达到约3.45，表示展开可控。"
-        }
-      ],
-      "tags": [
-        "弦论",
-        "宇宙学",
-        "真空"
-      ],
-      "difficulty": 3,
-      "minutes": 6,
-      "pick": false,
-      "authors": [
-        "Federico Compagnin",
-        "Nate MacFadden",
-        "Liam McAllister",
-        "Jakob Moritz",
-        "Richard Nally",
-        "Andreas Schachner"
-      ],
-      "abstract": "We construct 1,159,086 candidate de Sitter vacua in compactifications of type IIB string theory, at leading order in the $α'$ and $g_s$ expansions. First, we confront the issue of Dirac quantization of three-form flux, following an observation of Frey and Polchinski: in many cases, type IIB compactifications with odd-integer flux quanta are inconsistent, unless exotic orientifold planes cancel the anomaly. This mod 2 obstruction presents a significant restriction on the flux landscape. We overcome the obstruction in a novel way, by devising compensator bundles on seven-branes, whose twists cancel the anomaly induced by odd flux quanta. We then construct Calabi-Yau orientifolds and choose quantized fluxes whose anomalies we cancel with specific $\\mathrm{PSO}(8)$ compensator bundles on a divisor hosting four D7-branes and an O7-plane. Next, we present a new and more general ansatz for perturbatively flat vacua, which yields landscapes of nearly degenerate flux vacua whose observables exhibit microscopic relative spacing. Combining these tools, we construct configurations that each include a Klebanov-Strassler throat containing an anti-D3-brane. The supersymmetry-breaking energy of the anti-D3-brane, computed at leading order in $α'$, causes an uplift to a metastable de Sitter vacuum. The 't Hooft coupling $g_s M$, which measures control of the $α'$ expansion, is as large as $g_s M\\approx 3.45$ in our examples. This work provides a new foundation for part of the type IIB landscape.",
-      "url": "https://arxiv.org/abs/2612.06295",
-      "pdf": "https://arxiv.org/pdf/2612.06295v1"
-    },
-    {
-      "id": "2612.06299",
-      "field": "physics",
-      "source": "arXiv",
-      "source_label": "arXiv · hep-th",
-      "published": "2026-12-03",
-      "title_en": "A tensor is all you need: resolving quantum field theory to four loops and beyond",
-      "title_zh": "张量网络精确求解量子场论至四圈",
-      "one_liner": "用张量网络模拟量子场论，在弱耦合下与微扰论四圈结果吻合，强耦合下与Padé近似误差小于1%。",
-      "why": "这篇论文展示了张量网络这种数值方法如何精确研究量子场论，连接了粒子物理和计算物理。高中生可以从中看到理论计算与数值模拟的配合，适合对物理和计算感兴趣的同学。",
-      "sections": {
-        "background": "量子场论是描述基本粒子的框架，但计算强耦合下的行为极其困难。微扰论在弱耦合下有效，但高阶计算复杂；强耦合下微扰论失效，需要非微扰方法。张量网络是一种处理多体量子系统的数值技术，近年来被尝试用于量子场论，但精度和适用范围仍需验证。",
-        "method": "作者使用张量网络对双标量理论中的弹性散射进行哈密顿模拟，计算动力学观测量。在弱耦合下，他们将结果与微扰论展开到四圈阶进行比较；在强耦合下，与Padé近似（一种从微扰级数外推的方法）比较。通过调整张量网络的键维数控制精度。",
-        "finding": "在弱耦合下，张量网络模拟成功恢复了与四圈微扰论一致的动力学观测量。在强耦合下，结果与Padé近似吻合优于1%，超出了固定阶展开可靠的区域。这表明张量网络能作为研究量子场论的精确“实验室”，兼顾微扰和非微扰区域。",
-        "impact": "张量网络可能成为研究量子场论非微扰行为的通用工具，帮助理解强耦合现象，如粒子物理中的束缚态。它也为量子模拟和经典数值方法之间搭建桥梁。"
-      },
-      "analogy": "就像用高精度地图导航：微扰论是粗略的路线图，只在近处准确；张量网络是更精细的GPS，既能核对近处路线（弱耦合），也能在远处给出可靠方向（强耦合），误差很小。",
-      "terms": [
-        {
-          "t": "张量网络",
-          "d": "一种用张量缩并表示多体量子态的方法，能高效处理纠缠。论文中用它模拟量子场论。"
-        },
-        {
-          "t": "量子场论",
-          "d": "描述粒子及其相互作用的理论框架。论文研究其中的弹性散射。"
-        },
-        {
-          "t": "微扰论",
-          "d": "将相互作用作为小量展开的近似方法。论文在弱耦合下与四圈微扰论比较。"
-        },
-        {
-          "t": "四圈",
-          "d": "微扰展开的阶数，圈数越多计算越复杂。论文验证到四圈精度。"
-        },
-        {
-          "t": "强耦合",
-          "d": "相互作用强度大，微扰论失效的区域。论文用张量网络研究此区域。"
-        },
-        {
-          "t": "Padé近似",
-          "d": "一种从级数展开外推的方法，用于估计强耦合行为。论文中作为强耦合的参考。"
-        },
-        {
-          "t": "弹性散射",
-          "d": "粒子碰撞后动能不变的散射过程。论文计算其动力学观测量。"
-        },
-        {
-          "t": "键维数",
-          "d": "张量网络中控制精度的参数，越大越精确。论文通过调整它保证结果可靠。"
-        }
-      ],
-      "tags": [
-        "量子场论",
-        "张量网络",
-        "计算物理"
-      ],
-      "difficulty": 3,
-      "minutes": 4,
-      "pick": false,
-      "authors": [
-        "S Abel",
-        "M Spannowsky",
-        "S Williams"
-      ],
-      "abstract": "We present tensor networks as a remarkably precise laboratory for studying quantum field theory, both within and beyond the perturbative regime. At weak coupling, we demonstrate that Hamiltonian simulation of elastic scattering in bi-scalar theories can recover dynamical observables that we compare with perturbation theory up to four-loop order. At strong coupling we find close agreement with the Padé approximant to better than a percent level, beyond the range where the fixed-order expansion remains reliable.",
-      "url": "https://arxiv.org/abs/2612.06299",
-      "pdf": "https://arxiv.org/pdf/2612.06299v1"
     }
   ]
 }
