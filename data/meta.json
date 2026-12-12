@@ -11406,5 +11406,222 @@
     "comment": "",
     "url": "https://arxiv.org/abs/2612.17313",
     "pdf": "https://arxiv.org/pdf/2612.17313v1"
+  },
+  "2612.17341": {
+    "id": "2612.17341",
+    "title": "Nanocavity-enabled anti-Stokes initialisation of trions in quantum dots",
+    "abstract": "Anti-Stokes photoluminescence (asPL) from colloidal semiconductor quantum dots (QDs), where light appears at higher photon energy than an optical pump, has application in upconversion light harvesting, optical cooling, and sub-bandgap LED pumping. This phenomenon is important for both technological applications and fundamental understanding of QD defect states and photophysics. Plasmonic nanocavities elicit unconventional optical behaviours from QDs, due to their extreme optical field confinement. Here, CdSe/CdS core/shell QDs embedded in plasmonic nanocavities display asPL for pump photons detuned up to 400 meV below the QD exciton. Such large anti-Stokes shifts are rarely observed. A narrow excitation resonance at 360 meV below the exciton, a linear power dependence, and a shorter prompt decay than Stokes PL (sPL) support a surface-state-assisted pathway to emissive trion-like configurations. Bright and dim asPL populations have comparable mean photon delays, indicating that fluctuations primarily modulate access to the emitting state. We propose a cycle in which charge priming enables sub-gap absorption and near-band-edge recombination, while non-equilibrium interfacial processes supply the energy required for repeated emission. Exciton-polariton signatures and correlated enhancement of asPL and ligand Raman scattering further reveal the influence of the local nanocavity environment. These results provide a route to probe individual sub-gap pathways and explore selective optical access to charged QD states for quantum technologies and optoelectronics.",
+    "authors": [
+      "Lille Børresen",
+      "Zhenyao Jiang",
+      "Rowena Davies",
+      "Shijie Zhu",
+      "Ishaan Lohia",
+      "Caterina Ducati",
+      "Jeremy J. Baumberg",
+      "Rakesh Arul"
+    ],
+    "published": "2026-12-10T18:59:51Z",
+    "primary": "cond-mat.mes-hall",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.17341",
+    "pdf": "https://arxiv.org/pdf/2612.17341v1"
+  },
+  "2612.17082": {
+    "id": "2612.17082",
+    "title": "All-Optical Physical Reservoir Computing Across Nine Decades of Time Enabled by Hybrid Perovskite Opto-Ionics",
+    "abstract": "Metal-halide perovskite photoluminescence intensities depend on excitation history, a consequence of opto-ionic processes that are often regarded as instabilities. Here, we show that this history dependence can support full all-optical reservoir computing across an exceptionally wide temporal range. Using a perovskite microcrystal polymer composite as substrate, carrier trapping, defect screening and ionic migration jointly produce photoluminescence dynamics spanning nine orders of magnitude in time, a far broader range than previously reported for physical reservoirs. We describe the reservoir dynamics with a phenomenological model of parallel linear filters followed by a static nonlinearity, and find high-order interactions beyond first- and second-order expansions. The system offers 3.5 bits of transient memory from 10 Hz to 1 MHz and solves the NARMA2 task with an error below 7x10-2 between 1 - 1000 Hz. Using our model as a digital twin for reservoir evolution, we demonstrate input encoding optimization on benchmark data for spoken-digit recognition, achieving 83% accuracy. Our all-optical inexpensive hardware with exceptional memory bandwidth, together with a full digital model for rapid implementation on any data set, unlocks excited state reservoirs for neuromorphic edge computing.",
+    "authors": [
+      "Philipp Kollenz",
+      "Lissy Phung",
+      "Moritz Lang",
+      "Felix Deschler"
+    ],
+    "published": "2026-12-10T16:52:23Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.17082",
+    "pdf": "https://arxiv.org/pdf/2612.17082v1"
+  },
+  "2612.17078": {
+    "id": "2612.17078",
+    "title": "Exact natural orbitals and occupations of He, H$_2$ and HeH$^+$ from Hylleraas-like wave functions",
+    "abstract": "The density matrix provides a compact description of correlated systems as an alternative to the complex many-body wave function. It admits an exact representation in terms of single-particle natural orbitals and occupations. Starting from Hylleraas-like wave functions, we obtain numerically exact natural orbitals and occupations for the He atom and the H$_2$ and HeH$^+$ dimers. We show that the natural representation has superior convergence. Natural orbitals are very different from independent-particle wave functions, i.e. hydrogenoid orbitals. Our findings may foster new developments, in particular within reduced density-matrix functional theory (RDMFT).",
+    "authors": [
+      "Valerio Olevano",
+      "Paolo E. Trevisanutto"
+    ],
+    "published": "2026-12-10T16:51:11Z",
+    "primary": "cond-mat.other",
+    "comment": "13 pages, 5 figures, 7 tables",
+    "url": "https://arxiv.org/abs/2612.17078",
+    "pdf": "https://arxiv.org/pdf/2612.17078v1"
+  },
+  "2612.15732": {
+    "id": "2612.15732",
+    "title": "Task Adaptation Preferentially Improves Shared Regulatory-Effect Prediction in Genomic Language Models",
+    "abstract": "Task adaptation often improves genomic language models (gLMs), but aggregate benchmark gains do not reveal which biological predictive capabilities improve. We evaluate DNABERT-2 and NT-100M through a progressively stricter hierarchy: sequence classification, quantitative enhancer activity, experimentally measured sequence perturbations, and regulatory effects shared across cellular contexts versus those that differ between them. We compare adaptation with sequence-only models and strong frozen controls incorporating reverse-complement averaging, multilayer representations, nonlinear readouts, and explicit $k$-mer features. Under a matched DeepSTARR protocol, full adaptation improves Pearson correlation from $.542$ to $.677$ for developmental enhancers and from $.609$ to $.773$ for housekeeping enhancers relative to the strongest frozen hybrid. Adaptation also improves prediction of measured Drosophila and human mutation effects, including effects centered within the same parent enhancer, although gains vary across backbones and targets. Most notably, across all six backbone seed combinations, adaptation provides a larger gain for mutation effects shared between HepG2 and K562 than for their cell-specific difference. Clustered analyses strongly support this asymmetry for DNABERT-2, while NT-100M reproduces its direction with weaker inferential support. The asymmetry persists when each cell type is adapted separately, and it replicates in two further backbones, GENERATOR-v2 and HyenaDNA. These findings show that adaptation adds biologically relevant predictive value beyond stronger frozen representations, but its benefit is concentrated in regulatory effects shared across cellular contexts;context-specific effect prediction remains substantially more difficult.",
+    "authors": [
+      "Nirjhor Datta",
+      "Adnan Arefeen",
+      "Swakkhar Shatabda",
+      "M Sohel Rahman"
+    ],
+    "published": "2026-12-09T19:49:23Z",
+    "primary": "q-bio.GN",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.15732",
+    "pdf": "https://arxiv.org/pdf/2612.15732v1"
+  },
+  "2612.15453": {
+    "id": "2612.15453",
+    "title": "VoltEDA: Nonlinear Electrodermal Activity Decomposition Using Volterra-Laguerre Modeling",
+    "abstract": "Common decomposition methods for electrodermal activity (EDA), which reflects sympathetic sudomotor activity, assume linear driver-response dynamics. We developed VoltEDA, a Volterra-Laguerre framework modeling nonlinear interactions among delayed sudomotor inputs. We compared VoltEDA with seven benchmarks using synthetic recordings, experimental heat-pain data (87 participants), and clinical dental-pain data (103 participants). In clean simulations, VoltEDA achieved significantly lower phasic errors than all benchmarks and lower tonic errors than most. The nonlinear third-order model achieved significantly higher median driver F1 (0.68) than the linear first-order model and all benchmarks (up to 0.49). Across pain datasets, VoltEDA captured significantly greater increases in phasic activity relative to prestimulus baseline than several benchmarks, particularly during stronger stimulation, suggesting improved isolation of stimulus-evoked responses. Nonlinear second- and third-order models showed favorable driver sparsity compared with the linear first-order model and most benchmarks. These findings suggest nonlinear modeling improves EDA decomposition, supporting affective state assessment and physiological monitoring.",
+    "authors": [
+      "Youngsun Kong",
+      "Yongbin Lee",
+      "I-Ping Chen",
+      "Ki H. Chon"
+    ],
+    "published": "2026-12-09T18:45:37Z",
+    "primary": "eess.SP",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.15453",
+    "pdf": "https://arxiv.org/pdf/2612.15453v1"
+  },
+  "2612.17302": {
+    "id": "2612.17302",
+    "title": "Novel constraints on dark-matter decays using COMAP line intensity mapping",
+    "abstract": "One potential solution to the mystery of dark matter's nature is the axion, an ultra-light, long-lived particle which can decay directly into two photons via the axion-photon coupling. For the first time, we use line intensity mapping (LIM) to test observationally for radiative decay from axion dark matter. We search for radiation with the LIM experiment COMAP, using the HETDEX and DESI galaxy catalogues as tracers of extragalactic dark matter overdensities within the COMAP volume and stacking on the positions of these tracer catalogues. We probe rest frequencies from $88-150\\,\\mathrm{GHz}$ at $2.4<z<3.4$ (the COMAP redshift range of interest), corresponding to axion masses $0.73-1.25\\,\\mathrm{meV}$. We find no evidence for dark matter decay. In our most sensitive frequency range ($m_a = 0.8-0.9\\,{\\rm meV}$), we place an average upper limit on the axion decay rate $Γ< 3.8\\times10^{-29}\\,\\mathrm{s^{-1}}$. Across the mass range accessible with COMAP, this result is the deepest available observational constraint on radiative dark matter decay directly measured from dark matter itself, as opposed to from other potential axion interactions such as with magnetic fields. The limit on $Γ$ corresponds to a constraint on the axion-photon coupling constant $|g_{aγγ}| < 9.0\\times 10^{-8}\\,\\mathrm{GeV^{-1}}$ in the same bin. This result suggests that stacking of LIM data on the positions of galaxy surveys will be an effective technique for searching for dark-matter decay, especially at lower redshifts and higher frequencies.",
+    "authors": [
+      "Delaney A. Dunne",
+      "Finneas Moser",
+      "Kieran A. Cleary",
+      "J. Richard Bond",
+      "Patrick C. Breysse",
+      "Dongwoo T. Chung",
+      "Dustin Davis",
+      "Hans Kristian Eriksen",
+      "Daniel J. Farrow",
+      "Joshua Ott Gundersen",
+      "Gary J. Hill",
+      "Gabriel A. Hoerning",
+      "Junhan Kim",
+      "MinSu Ko",
+      "Maja Lujan Niemeyer",
+      "Jonas G. S. Lunde",
+      "Samuel R. Mason",
+      "Erin Mentuch Cooper",
+      "Jens C. Niemeyer",
+      "Donald P. Schneider",
+      "Samuel A. Valentine",
+      "Ingunn Katherine Wehus"
+    ],
+    "published": "2026-12-10T18:53:43Z",
+    "primary": "hep-ph",
+    "comment": "15 pages, 6 figures. Submitted to PRD",
+    "url": "https://arxiv.org/abs/2612.17302",
+    "pdf": "https://arxiv.org/pdf/2612.17302v1"
+  },
+  "2612.17268": {
+    "id": "2612.17268",
+    "title": "Metallic Thermoelectrics: Scattering back to the metal age",
+    "abstract": "Thermoelectricity was first discovered in metals over two centuries ago, but research subsequently shifted toward semiconductors, whose larger Seebeck coefficients offered a more straightforward route to high performance. Metals thus became a relatively unexplored class of thermoelectric materials, despite their high electrical conductivity and advantages in mechanical robustness, machinability, and electrical contacts. Here, we review a recently emerging paradigm to engineer metallic thermoelectrics based on energy-dependent interband scattering. A narrow band of electronic states, positioned asymmetrically relative to the Fermi energy, selectively scatters carriers from a broader conduction band. This intrinsic energy-filtering mechanism enhances the Seebeck coefficient $S$ while preserving high electrical conductivity $σ$. Unlike conventional semiconductors, where $S$ and $σ$ are governed by the same conducting states, metals offer the possibility of tuning these properties independently through distinct electronic bands. Moreover, the Wiedemann-Franz law implies that electronic heat conduction dominates in good metals, reducing the need for extensive lattice thermal conductivity optimization. In this Account, we discuss the interplay between narrow electronic bands, carrier scattering, and transport properties, highlighting the opportunities and challenges of this approach. We examine the importance of band alignment and preserving high conductivity, and discuss how electronic-structure engineering may reopen metals as a promising class of thermoelectric materials, expanding the design space beyond the conventional semiconductor-centered paradigm.",
+    "authors": [
+      "Andrej Pustogow",
+      "Fabian Garmroudi"
+    ],
+    "published": "2026-12-10T18:38:52Z",
+    "primary": "cond-mat.mtrl-sci",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.17268",
+    "pdf": "https://arxiv.org/pdf/2612.17268v1"
+  },
+  "2612.16975": {
+    "id": "2612.16975",
+    "title": "Universal physical reservoir computing with dipole-coupled nanoscale magnets",
+    "abstract": "Physical reservoir computing (PRC) utilizes a physical system to perform computation and can be efficiently used in edge devices due to their non-linear and complex dynamics. In this work, an irregular array of shape-anisotropic dipole-coupled planar nanomagnets is used to perform complex tasks efficiently. The input nanomagnet is driven by the input data for a specific task encoded by its anisotropy and controls its magnetization dynamics. The input nanomagnet is proximal to other nanoscale magnets and therefore couples to them through a strong dipole-interaction. Overall, the magnetization dynamics of this system provides nonlinearity, temporal delay, and facilitates higher-dimensional transformations of the input signals. To evaluate the computational capabilities in dynamical systems, we performed nonlinear autoregressive moving average (NARMA) and Lorenz attractor time series tasks with high accuracy. We also show a pattern recognition task with 5 math symbols with accuracy better than 90% illustrating that the same nanomagnet based reservoir is capable of multiple prediction and classification tasks. The ease of design, fabrication, and simplicity of operation presented by this device gives the potential to be implemented readily in edge computing devices, while its versatility in performing different predication and classifications tasks demonstrates its universality in applications by just retraining the output layer with linear regression. Furthermore, we show that defects do not significantly degrade the performance of the reservoir. This establishes the feasibility of practical nanomagnetic reservoirs for a wide range of edge applications",
+    "authors": [
+      "Md Fahim F Chowdhury",
+      "Prosenjit Das",
+      "Md Mahadi Rajib",
+      "Jayasimha Atulasimha"
+    ],
+    "published": "2026-12-10T15:53:40Z",
+    "primary": "cond-mat.mes-hall",
+    "comment": "11 pages, 10 figures",
+    "url": "https://arxiv.org/abs/2612.16975",
+    "pdf": "https://arxiv.org/pdf/2612.16975v1"
+  },
+  "2612.17325": {
+    "id": "2612.17325",
+    "title": "An efficient quantum Fourier transform over the symmetric group",
+    "abstract": "We construct an explicit circuit implementation of the quantum Fourier transform (QFT) over the symmetric group $S_n$ using $\\widetilde{O}(n^{5/2})$ one- and two-qubit gates and $\\widetilde{O}(n)$ qubits. This improves upon the prior state of the art using $\\widetilde{O}(n^{3})$ gates by Bruinsma, Grinko, and Ozols (2026) via the inductive construction of Beals (STOC 1997). Our reduction in gate complexity is achieved via replacing the $O(n)$-step inner loop in the Beals-type construction that uncomputes an ancilla register by an $O(n^{1/2})$-step oblivious amplitude amplification protocol. To facilitate future implementation and improvement, we compute logical resource estimates for the QFT over $S_n$ at arbitrary $n$ in an open-source repository, and we identify the dominant constant factor costs.",
+    "authors": [
+      "Joel Rajakumar",
+      "Dikshant Rathore",
+      "Leo Zhou"
+    ],
+    "published": "2026-12-10T18:58:45Z",
+    "primary": "quant-ph",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.17325",
+    "pdf": "https://arxiv.org/pdf/2612.17325v1"
+  },
+  "2612.17039": {
+    "id": "2612.17039",
+    "title": "A Ray-Tracing GPU Simulator Calibrated Through LLM Agents",
+    "abstract": "Real-time ray tracing has turned the GPU's ray-tracing (RT) hardware into an active topic of architecture research. Vulkan-Sim, the public cycle-level simulator of Vulkan ray tracing, made much of this research possible. Since 2023, at least six papers at major architecture conferences have built on it. However, its RT unit models hardware that NVIDIA does not document. Thus, its users cannot tell how closely each mechanism follows a real GPU. Its standard workloads also come from LumiBench, a fixed set of static scenes simplified to run on Vulkan-Sim. We present ArcoSim, a ray-tracing GPU simulator built on Vulkan-Sim and calibrated against a real GPU. With our path tracer for glTF, ArcoSim simulates multi-frame animated graphics applications. Its functional model follows the Vulkan specification, so it traces as many rays as the GPU, to within 0.3% on average. For the timing model, we target an NVIDIA RTX 3070 Ti Laptop GPU as a case study, measure its RT pipeline with microbenchmarks and model the mechanisms they reveal. The measurements suggest that the RT core takes individual rays from many warps and that pairs of streaming multiprocessors (SMs) share a resource that limits traversal. We calibrate ArcoSim in a loop in which large language model (LLM) agents propose model changes and diagnose errors. We test each change on private workloads withheld from them. To our knowledge, ArcoSim's RT unit is the first built from measurements of a commercial RT core and validated against it. Our evaluation shows that on LumiBench at 128x128, Vulkan-Sim with this GPU's public specifications has an average frame-cycle error of 270%, compared to 16.5% for ArcoSim. ArcoSim is 7.8x faster, which makes larger frames practical. At 256x256, its average error is 7.2% on 57 public glTF scenes from LumiBench, 3D model collections and games, and 4.4% on an animated scene of 30 frames.",
+    "authors": [
+      "Raul Taranco",
+      "Antonio González"
+    ],
+    "published": "2026-12-10T16:22:19Z",
+    "primary": "cs.AR",
+    "comment": "14 pages, 10 figures, 5 tables",
+    "url": "https://arxiv.org/abs/2612.17039",
+    "pdf": "https://arxiv.org/pdf/2612.17039v1"
+  },
+  "2612.17289": {
+    "id": "2612.17289",
+    "title": "In Silico Analysis of Visual Property Representations Across Cortical Regions and Representational Metrics",
+    "abstract": "Visual neuroscience often faces a tradeoff between experimental control and stimulus richness: tightly controlled studies typically probe a small number of properties, whereas natural-image datasets provide scale and realism, but contain many entangled sources of variation. We introduce an in silico framework that combines generative image editing with image-to-fMRI models to study controlled variation in naturalistic face images. We vary one facial property at a time within matched image sets and repeat the same edits across diverse identities. The predicted responses show broad but heterogeneous property representation across visual cortical regions. We assess the consistency of these patterns across three image-to-fMRI models and nine participants from two fMRI datasets. We further compare five complementary analysis families (response sensitivity, cross-identity representational geometry, coding-direction consistency, linear decoding, and property-wise encoding) and find that they agree only partially. Together, the framework enables controlled comparisons across diverse, naturalistic images and visual cortical regions, and the results suggest that conclusions about what is \"represented\" depend on the question we ask and the metric we use to answer it.",
+    "authors": [
+      "Navve Wasserman",
+      "Colin Conwell"
+    ],
+    "published": "2026-12-10T18:48:41Z",
+    "primary": "q-bio.NC",
+    "comment": "",
+    "url": "https://arxiv.org/abs/2612.17289",
+    "pdf": "https://arxiv.org/pdf/2612.17289v1"
+  },
+  "2612.17212": {
+    "id": "2612.17212",
+    "title": "On hypergraphs with cliques of size $p+1$ among any $kp+1$ vertices",
+    "abstract": "We improve results of Frankl and of Frankl--Huang--Rödl on the following question: What is the minimum possible number of edges that an $r$-uniform hypergraph on $n$ vertices can have, if among any $kp+1$ vertices there is a clique of size $p+1$? Here $p$ is assumed to be large with respect to $r$ and $k$, and $n$ is assumed to be large with respect to $p$. Under these assumptions we give an exact answer to this problem, which in particular resolves a conjecture of Frankl, Huang and Rödl. We also prove a stability version of our result.",
+    "authors": [
+      "Marcus Kühn",
+      "Lisa Sauermann"
+    ],
+    "published": "2026-12-10T18:01:57Z",
+    "primary": "math.CO",
+    "comment": "15 pages",
+    "url": "https://arxiv.org/abs/2612.17212",
+    "pdf": "https://arxiv.org/pdf/2612.17212v1"
+  },
+  "2612.17338": {
+    "id": "2612.17338",
+    "title": "Gaussian limit profiles for cut-and-paste processes",
+    "abstract": "We consider the mixing time of the cut-and-paste process. Under a mild hypothesis, we prove that the total variation limit profile is Gaussian, with a $\\sqrt{\\log n}$ cutoff window. This extends the results of Crane and Lalley, which established the cutoff phenomenon for this process. As an application, we show that the twisted Bose-Einstein Markov chain on $[k]^n$ has the same total-variation Gaussian limit profile and cutoff window. This generalizes the recent limit profile result of Nestoridi and Sly in the $k=2$ case. For the non-twisted Bose-Einstein Markov chain, this also resolves the total-variation part of Diaconis, Lin, and Ram's cutoff conjecture.",
+    "authors": [
+      "Ivan Z. Feng",
+      "J. E. Paguyo"
+    ],
+    "published": "2026-12-10T18:59:44Z",
+    "primary": "math.PR",
+    "comment": "11 pages. Comments welcome",
+    "url": "https://arxiv.org/abs/2612.17338",
+    "pdf": "https://arxiv.org/pdf/2612.17338v1"
   }
 }
